@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resultado do diagnóstico | FINPATH</title>
+    <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body class="result-page">
+    <header class="navbar">
+        <a class="logo" href="./index.html" aria-label="FINPATH, voltar ao início">FIN<span>PATH</span></a>
+        <a class="login-link" href="./index.html">Voltar ao início</a>
+    </header>
+
+    <main class="result-main">
+        <section class="result-card" data-result-page aria-labelledby="result-title">
+            <div class="result-header">
+                <span class="auth-eyebrow">DIAGNÓSTICO CONCLUÍDO</span>
+                <h1 id="result-title">Seu resultado</h1>
+                <p>Este resultado ajuda a identificar o melhor ponto de partida para seus estudos.</p>
+            </div>
+
+            <div class="result-summary">
+                <div class="level-summary">
+                    <span>Seu nível atual</span>
+                    <strong data-result-level>—</strong>
+                    <p data-result-description></p>
+                </div>
+
+                <div class="score-summary" aria-label="Pontuação do diagnóstico">
+                    <strong data-result-percentage>—</strong>
+                    <span data-result-score></span>
+                </div>
+            </div>
+
+            <div class="topic-results">
+                <h2>Desempenho por assunto</h2>
+                <div class="topic-list" data-topic-results></div>
+            </div>
+
+            <aside class="recommended-path">
+                <div>
+                    <span>TRILHA RECOMENDADA</span>
+                    <h2 data-recommended-path>Educação Financeira</h2>
+                    <p data-path-description></p>
+                </div>
+                <button class="auth-submit dashboard-button" type="button" disabled>Dashboard em breve</button>
+            </aside>
+
+            <div class="result-actions">
+                <a class="secondary-action" href="./diagnostico.html">Refazer diagnóstico</a>
+                <a class="primary-button" href="./index.html">Voltar ao início</a>
+            </div>
+
+            <p class="result-storage-note">Resultado temporário desta demonstração. Ele não foi enviado nem salvo em um banco de dados.</p>
+        </section>
+    </main>
+
+    <script src="./scripts/main.js"></script>
+</body>
+</html>

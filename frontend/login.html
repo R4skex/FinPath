@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrar | FINPATH</title>
+    <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body class="auth-page">
+    <header class="navbar">
+        <a class="logo" href="./index.html" aria-label="FINPATH, voltar ao início">FIN<span>PATH</span></a>
+        <a class="login-link" href="./index.html">Voltar ao início</a>
+    </header>
+
+    <main class="auth-main">
+        <section class="auth-card" aria-labelledby="auth-title">
+            <span class="auth-eyebrow">BEM-VINDO DE VOLTA</span>
+            <h1 id="auth-title">Entre na sua conta</h1>
+            <p class="auth-description">Continue sua jornada de aprendizado financeiro.</p>
+
+            <form class="auth-form" data-auth-form="login">
+                <div class="form-field">
+                    <label for="login-email">E-mail</label>
+                    <input id="login-email" name="email" type="email" autocomplete="email" placeholder="seu@email.com" required>
+                </div>
+                <div class="form-field">
+                    <label for="login-password">Senha</label>
+                    <input id="login-password" name="password" type="password" autocomplete="current-password" placeholder="Digite sua senha" required>
+                </div>
+                <button class="auth-submit" type="submit">Entrar</button>
+                <p class="form-message" role="status" aria-live="polite"></p>
+            </form>
+
+            <p class="auth-switch">Ainda não tem conta? <a href="./registro.html">Criar conta</a></p>
+        </section>
+    </main>
+
+    <script src="./scripts/main.js"></script>
+</body>
+</html>

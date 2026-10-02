@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diagnóstico financeiro | FINPATH</title>
+    <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body class="diagnostic-page">
+    <header class="navbar">
+        <a class="logo" href="./index.html" aria-label="FINPATH, voltar ao início">FIN<span>PATH</span></a>
+        <a class="login-link" href="./index.html">Sair do diagnóstico</a>
+    </header>
+
+    <main class="diagnostic-main">
+        <section class="diagnostic-card" data-diagnostic aria-labelledby="diagnostic-title">
+            <div class="diagnostic-heading">
+                <div>
+                    <span class="auth-eyebrow">DIAGNÓSTICO FINANCEIRO</span>
+                    <h1 id="diagnostic-title">Descubra seu nível de conhecimento</h1>
+                </div>
+                <span class="question-counter" data-question-counter></span>
+            </div>
+
+            <p class="diagnostic-intro">Responda às perguntas com atenção. O resultado será usado futuramente para recomendar uma trilha de estudos.</p>
+
+            <div class="diagnostic-progress" aria-hidden="true">
+                <div data-diagnostic-progress></div>
+            </div>
+
+            <form class="question-form" data-question-form>
+                <fieldset>
+                    <legend data-question-text></legend>
+                    <div class="answer-list" data-answer-list></div>
+                </fieldset>
+
+                <p class="form-message error" data-question-message role="alert" aria-live="polite"></p>
+
+                <div class="diagnostic-actions">
+                    <button class="secondary-action" type="button" data-previous-question>Voltar</button>
+                    <button class="auth-submit diagnostic-next" type="submit" data-next-question>Próxima pergunta</button>
+                </div>
+            </form>
+
+            <div class="diagnostic-result" data-diagnostic-result hidden aria-live="polite"></div>
+        </section>
+    </main>
+
+    <script src="./scripts/main.js"></script>
+</body>
+</html>
