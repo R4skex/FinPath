@@ -8,6 +8,31 @@ var __awaiter = (this && this.__awaiter) || function (thisArg, _arguments, P, ge
         step((generator = generator.apply(thisArg, _arguments || [])).next());
     });
 };
+function verificarSessao() {
+    return __awaiter(this, void 0, void 0, function* () {
+        const paginaProtegida = document.querySelector("[data-diagnostic], [data-result-page]");
+        if (!paginaProtegida)
+            return;
+        try {
+            const response = yield fetch("/api/auth/me", {
+                credentials: "same-origin",
+                cache: "no-store"
+            });
+            if (response.status === 401) {
+                window.location.replace("./login.html");
+                return;
+            }
+            if (!response.ok) {
+                throw new Error("Não foi possível verificar a sessão.");
+            }
+        }
+        catch (_a) {
+            paginaProtegida.textContent =
+                "Não foi possível verificar sua sessão. Atualize a página para tentar novamente.";
+        }
+    });
+}
+void verificarSessao();
 const authForm = document.querySelector("[data-auth-form]");
 authForm === null || authForm === void 0 ? void 0 : authForm.addEventListener("submit", (event) => __awaiter(void 0, void 0, void 0, function* () {
     var _a, _b, _c, _d;
@@ -84,143 +109,163 @@ authForm === null || authForm === void 0 ? void 0 : authForm.addEventListener("s
  * Futuramente, o array será substituído por uma requisição à API ASP.NET Core, que buscará
  * as questões no SQL Server. O gabarito também deverá permanecer apenas no backend.
  */
-const diagnosticQuestions = [
-    {
-        id: 1,
-        topic: "Orçamento pessoal",
-        statement: "Qual é a principal finalidade de um orçamento pessoal?",
-        alternatives: [
-            "Registrar receitas e despesas para planejar o uso do dinheiro",
-            "Aumentar automaticamente a renda mensal",
-            "Eliminar qualquer tipo de gasto variável",
-            "Substituir a necessidade de uma reserva financeira"
-        ],
-        correctAlternative: 0
-    },
-    {
-        id: 2,
-        topic: "Reserva de emergência",
-        statement: "Para qual situação a reserva de emergência deve ser utilizada?",
-        alternatives: [
-            "Compra de um produto em promoção",
-            "Despesa inesperada, como perda de renda ou problema de saúde",
-            "Investimento especulativo de curto prazo",
-            "Pagamento habitual da fatura do cartão"
-        ],
-        correctAlternative: 1
-    },
-    {
-        id: 3,
-        topic: "Juros",
-        statement: "O que acontece em uma dívida sujeita a juros compostos quando ela não é paga?",
-        alternatives: [
-            "Os juros deixam de existir após o primeiro mês",
-            "O valor permanece sempre igual",
-            "Os juros passam a incidir também sobre os juros acumulados",
-            "A dívida é automaticamente parcelada sem custo"
-        ],
-        correctAlternative: 2
-    },
-    {
-        id: 4,
-        topic: "Inflação",
-        statement: "Qual é um efeito comum da inflação sobre o dinheiro ao longo do tempo?",
-        alternatives: [
-            "Aumento garantido dos salários",
-            "Redução do poder de compra",
-            "Eliminação dos riscos de investimento",
-            "Queda obrigatória de todos os preços"
-        ],
-        correctAlternative: 1
-    },
-    {
-        id: 5,
-        topic: "Investimentos",
-        statement: "Por que é importante conhecer seu perfil de investidor?",
-        alternatives: [
-            "Para garantir lucro em qualquer investimento",
-            "Para evitar estudar os produtos financeiros",
-            "Para escolher investimentos compatíveis com objetivos e tolerância a riscos",
-            "Para investir todo o dinheiro em um único produto"
-        ],
-        correctAlternative: 2
-    }
-];
 const diagnostic = document.querySelector("[data-diagnostic]");
-if (diagnostic) {
-    const questionForm = diagnostic.querySelector("[data-question-form]");
-    const questionText = diagnostic.querySelector("[data-question-text]");
-    const answerList = diagnostic.querySelector("[data-answer-list]");
-    const counter = diagnostic.querySelector("[data-question-counter]");
-    const progress = diagnostic.querySelector("[data-diagnostic-progress]");
-    const previousButton = diagnostic.querySelector("[data-previous-question]");
-    const nextButton = diagnostic.querySelector("[data-next-question]");
-    const message = diagnostic.querySelector("[data-question-message]");
-    const answers = new Array(diagnosticQuestions.length);
-    let currentQuestion = 0;
-    const renderQuestion = () => {
-        const question = diagnosticQuestions[currentQuestion];
-        if (!questionText || !answerList || !counter || !progress || !previousButton || !nextButton || !message)
+function iniciarDiagnostico() {
+    return __awaiter(this, void 0, void 0, function* () {
+        if (!diagnostic)
             return;
-        questionText.textContent = question.statement;
-        counter.textContent = `Pergunta ${currentQuestion + 1} de ${diagnosticQuestions.length}`;
-        progress.style.width = `${((currentQuestion + 1) / diagnosticQuestions.length) * 100}%`;
-        previousButton.disabled = currentQuestion === 0;
-        nextButton.textContent = currentQuestion === diagnosticQuestions.length - 1 ? "Ver resultado" : "Próxima pergunta";
-        message.textContent = "";
-        answerList.innerHTML = question.alternatives.map((alternative, index) => `
-            <label class="answer-option">
-                <input type="radio" name="answer" value="${index}" ${answers[currentQuestion] === index ? "checked" : ""}>
-                <span>${alternative}</span>
-            </label>
-        `).join("");
-    };
-    const showResult = () => {
-        const score = answers.reduce((total, answer, index) => total + (answer === diagnosticQuestions[index].correctAlternative ? 1 : 0), 0);
-        const percentage = Math.round((score / diagnosticQuestions.length) * 100);
-        const level = score <= 2 ? "Iniciante" : score <= 4 ? "Intermediário" : "Avançado";
-        const diagnosticResult = {
-            score,
-            total: diagnosticQuestions.length,
-            percentage,
-            level,
-            topics: diagnosticQuestions.map((question, index) => ({
-                name: question.topic,
-                correct: answers[index] === question.correctAlternative
-            }))
-        };
-        /*
-         * ARMAZENAMENTO PROVISÓRIO
-         * O sessionStorage é usado somente para enviar o resultado à página seguinte.
-         * Futuramente, as respostas serão corrigidas e salvas pela API no SQL Server.
-         */
-        sessionStorage.setItem("finpathDiagnosticResult", JSON.stringify(diagnosticResult));
-        window.location.href = "./resultado.html";
-    };
-    questionForm === null || questionForm === void 0 ? void 0 : questionForm.addEventListener("submit", (event) => {
-        event.preventDefault();
-        const selectedAnswer = questionForm.querySelector("input[name='answer']:checked");
-        if (!selectedAnswer) {
-            if (message)
-                message.textContent = "Selecione uma alternativa para continuar.";
+        const questionForm = diagnostic.querySelector("[data-question-form]");
+        const questionText = diagnostic.querySelector("[data-question-text]");
+        const answerList = diagnostic.querySelector("[data-answer-list]");
+        const counter = diagnostic.querySelector("[data-question-counter]");
+        const progress = diagnostic.querySelector("[data-diagnostic-progress]");
+        const previousButton = diagnostic.querySelector("[data-previous-question]");
+        const nextButton = diagnostic.querySelector("[data-next-question]");
+        const message = diagnostic.querySelector("[data-question-message]");
+        if (!questionForm || !questionText || !answerList || !counter ||
+            !progress || !previousButton || !nextButton || !message) {
             return;
         }
-        answers[currentQuestion] = Number(selectedAnswer.value);
-        if (currentQuestion === diagnosticQuestions.length - 1) {
-            showResult();
-            return;
-        }
-        currentQuestion++;
-        renderQuestion();
-    });
-    previousButton === null || previousButton === void 0 ? void 0 : previousButton.addEventListener("click", () => {
-        if (currentQuestion > 0) {
-            currentQuestion--;
+        previousButton.disabled = true;
+        nextButton.disabled = true;
+        message.textContent = "Carregando perguntas...";
+        try {
+            const response = yield fetch("/api/diagnostico/perguntas", {
+                credentials: "same-origin",
+                cache: "no-store"
+            });
+            if (response.status === 401) {
+                window.location.replace("./login.html");
+                return;
+            }
+            if (!response.ok) {
+                throw new Error("Não foi possível carregar as perguntas.");
+            }
+            const questions = yield response.json();
+            if (questions.length === 0) {
+                throw new Error("Ainda não há perguntas disponíveis.");
+            }
+            const answers = new Array(questions.length);
+            let currentQuestion = 0;
+            let submitting = false;
+            const renderQuestion = () => {
+                const question = questions[currentQuestion];
+                questionText.textContent = question.enunciado;
+                counter.textContent =
+                    `Pergunta ${currentQuestion + 1} de ${questions.length}`;
+                progress.style.width =
+                    `${((currentQuestion + 1) / questions.length) * 100}%`;
+                previousButton.disabled = currentQuestion === 0;
+                nextButton.disabled = false;
+                nextButton.textContent =
+                    currentQuestion === questions.length - 1
+                        ? "Ver resultado"
+                        : "Próxima pergunta";
+                message.textContent = "";
+                answerList.replaceChildren();
+                for (const alternative of question.alternativas) {
+                    const label = document.createElement("label");
+                    label.className = "answer-option";
+                    const input = document.createElement("input");
+                    input.type = "radio";
+                    input.name = "answer";
+                    input.value = String(alternative.id);
+                    input.checked =
+                        answers[currentQuestion] === alternative.id;
+                    const text = document.createElement("span");
+                    text.textContent = alternative.texto;
+                    label.append(input, text);
+                    answerList.append(label);
+                }
+            };
+            questionForm.addEventListener("submit", (event) => __awaiter(this, void 0, void 0, function* () {
+                event.preventDefault();
+                if (submitting)
+                    return;
+                const selected = questionForm.querySelector("input[name='answer']:checked");
+                if (!selected) {
+                    message.textContent =
+                        "Selecione uma alternativa para continuar.";
+                    return;
+                }
+                answers[currentQuestion] = Number(selected.value);
+                if (currentQuestion < questions.length - 1) {
+                    currentQuestion++;
+                    renderQuestion();
+                    return;
+                }
+                submitting = true;
+                previousButton.disabled = true;
+                nextButton.disabled = true;
+                message.textContent = "Calculando resultado...";
+                try {
+                    const tokenResponse = yield fetch("/api/auth/csrf", {
+                        credentials: "same-origin",
+                        cache: "no-store"
+                    });
+                    if (tokenResponse.status === 401) {
+                        window.location.replace("./login.html");
+                        return;
+                    }
+                    if (!tokenResponse.ok) {
+                        throw new Error("Não foi possível preparar o envio.");
+                    }
+                    const { token } = yield tokenResponse.json();
+                    const resultResponse = yield fetch("/api/diagnostico/corrigir", {
+                        method: "POST",
+                        credentials: "same-origin",
+                        headers: {
+                            "Content-Type": "application/json",
+                            "X-CSRF-TOKEN": token
+                        },
+                        body: JSON.stringify({
+                            respostas: questions.map((question, index) => ({
+                                perguntaId: question.id,
+                                alternativaId: answers[index]
+                            }))
+                        })
+                    });
+                    if (resultResponse.status === 401) {
+                        window.location.replace("./login.html");
+                        return;
+                    }
+                    const data = yield resultResponse.json().catch(() => null);
+                    if (!resultResponse.ok) {
+                        throw new Error((data === null || data === void 0 ? void 0 : data.mensagem) ||
+                            (data === null || data === void 0 ? void 0 : data.title) ||
+                            "Não foi possível calcular o resultado.");
+                    }
+                    const result = data;
+                    sessionStorage.setItem("finpathDiagnosticResult", JSON.stringify(result));
+                    window.location.href = "./resultado.html";
+                }
+                catch (error) {
+                    message.textContent = error instanceof Error
+                        ? error.message
+                        : "Não foi possível enviar as respostas.";
+                }
+                finally {
+                    submitting = false;
+                    previousButton.disabled = currentQuestion === 0;
+                    nextButton.disabled = false;
+                }
+            }));
+            previousButton.addEventListener("click", () => {
+                if (submitting || currentQuestion === 0)
+                    return;
+                currentQuestion--;
+                renderQuestion();
+            });
             renderQuestion();
         }
+        catch (error) {
+            message.textContent = error instanceof Error
+                ? error.message
+                : "Não foi possível carregar o diagnóstico.";
+        }
     });
-    renderQuestion();
 }
+void iniciarDiagnostico();
 const resultPage = document.querySelector("[data-result-page]");
 if (resultPage) {
     const storedResult = sessionStorage.getItem("finpathDiagnosticResult");
@@ -263,4 +308,96 @@ if (resultPage) {
         }
     }
 }
+const logoutButton = document.querySelector("[data-logout]");
+logoutButton === null || logoutButton === void 0 ? void 0 : logoutButton.addEventListener("click", () => __awaiter(void 0, void 0, void 0, function* () {
+    logoutButton.disabled = true;
+    try {
+        const tokenResponse = yield fetch("/api/auth/csrf", {
+            credentials: "same-origin",
+            cache: "no-store"
+        });
+        if (tokenResponse.status === 401) {
+            window.location.replace("./login.html");
+            return;
+        }
+        if (!tokenResponse.ok) {
+            throw new Error("Não foi possível preparar a saída.");
+        }
+        const { token } = yield tokenResponse.json();
+        const response = yield fetch("/api/auth/logout", {
+            method: "POST",
+            credentials: "same-origin",
+            headers: {
+                "X-CSRF-TOKEN": token
+            }
+        });
+        if (!response.ok && response.status !== 401) {
+            throw new Error("Não foi possível encerrar a sessão.");
+        }
+        sessionStorage.removeItem("finpathDiagnosticResult");
+        window.location.replace("./login.html");
+    }
+    catch (_a) {
+        alert("Não foi possível sair. Tente novamente.");
+    }
+    finally {
+        logoutButton.disabled = false;
+    }
+}));
+function carregarHistorico() {
+    return __awaiter(this, void 0, void 0, function* () {
+        const page = document.querySelector("[data-history-page]");
+        if (!page)
+            return;
+        const message = page.querySelector("[data-history-message]");
+        const list = page.querySelector("[data-history-list]");
+        if (!message || !list)
+            return;
+        try {
+            const response = yield fetch("/api/diagnostico/historico", {
+                credentials: "same-origin",
+                cache: "no-store"
+            });
+            if (response.status === 401) {
+                window.location.replace("./login.html");
+                return;
+            }
+            if (!response.ok) {
+                throw new Error("Não foi possível carregar o histórico.");
+            }
+            const historico = yield response.json();
+            list.replaceChildren();
+            if (historico.length === 0) {
+                message.textContent =
+                    "Você ainda não realizou nenhum diagnóstico.";
+                return;
+            }
+            const dateFormatter = new Intl.DateTimeFormat("pt-BR", {
+                dateStyle: "short",
+                timeStyle: "short"
+            });
+            for (const diagnostico of historico) {
+                const item = document.createElement("div");
+                item.className = "topic-result";
+                const details = document.createElement("span");
+                const date = dateFormatter.format(new Date(diagnostico.criadoEm));
+                details.textContent =
+                    `${date} — ${diagnostico.acertos} de ` +
+                        `${diagnostico.totalPerguntas} respostas corretas`;
+                const result = document.createElement("strong");
+                result.textContent =
+                    `${diagnostico.percentual}% · ${diagnostico.nivel}`;
+                item.append(details, result);
+                list.append(item);
+            }
+            message.textContent = "";
+        }
+        catch (error) {
+            message.textContent = error instanceof Error
+                ? error.message
+                : "Não foi possível carregar o histórico.";
+        }
+    });
+}
+void carregarHistorico();
 //# sourceMappingURL=main.js.map

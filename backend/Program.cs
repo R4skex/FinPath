@@ -7,6 +7,7 @@ using System.Security.Claims;
 using Microsoft.AspNetCore.Authentication;
 using Microsoft.AspNetCore.Authentication.Cookies;
 using Microsoft.Extensions.FileProviders;
+using Microsoft.AspNetCore.Antiforgery;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -42,6 +43,15 @@ builder.Services
     });
 
 builder.Services.AddAuthorization();
+
+builder.Services.AddAntiforgery(options =>
+{
+    options.HeaderName = "X-CSRF-TOKEN";
+});
+
+builder.Services.AddScoped<PerguntaRepository>();
+builder.Services.AddScoped<DiagnosticoRepository>();
+
 var app = builder.Build();
 var frontendPath = Path.GetFullPath(
     Path.Combine(app.Environment.ContentRootPath, "..", "frontend"));
@@ -237,6 +247,141 @@ app.MapGet("/api/auth/me", (HttpContext context) =>
         nome = context.User.FindFirstValue(ClaimTypes.Name),
         email = context.User.FindFirstValue(ClaimTypes.Email)
     });
+}).RequireAuthorization();
+
+app.MapGet("/api/auth/csrf", (
+    HttpContext context,
+    IAntiforgery antiforgery) =>
+{
+    context.Response.Headers.CacheControl = "no-store";
+
+    var tokens = antiforgery.GetAndStoreTokens(context);
+
+    return Results.Ok(new
+    {
+        token = tokens.RequestToken
+    });
+}).RequireAuthorization();
+
+app.MapPost("/api/auth/logout", async (
+    HttpContext context,
+    IAntiforgery antiforgery) =>
+{
+    try
+    {
+        await antiforgery.ValidateRequestAsync(context);
+    }
+    catch (AntiforgeryValidationException)
+    {
+        return Results.BadRequest(new
+        {
+            mensagem = "Requisição inválida. Atualize a página."
+        });
+    }
+
+    await context.SignOutAsync(
+        CookieAuthenticationDefaults.AuthenticationScheme);
+
+    return Results.Ok(new
+    {
+        mensagem = "Sessão encerrada."
+    });
+}).RequireAuthorization();
+
+app.MapGet("/api/diagnostico/perguntas", async (
+    PerguntaRepository repository,
+    CancellationToken cancellationToken) =>
+{
+    var perguntas = await repository.ListarAsync(cancellationToken);
+
+    return Results.Ok(perguntas);
+}).RequireAuthorization();
+
+app.MapPost("/api/diagnostico/corrigir", async (
+    DiagnosticoRequest request,
+    PerguntaRepository repository,
+    DiagnosticoRepository diagnosticoRepository,
+    HttpContext context,
+    IAntiforgery antiforgery,
+    CancellationToken cancellationToken) =>
+{
+    try
+    {
+        await antiforgery.ValidateRequestAsync(context);
+    }
+    catch (AntiforgeryValidationException)
+    {
+        return Results.BadRequest(new
+        {
+            mensagem = "Requisição inválida. Atualize a página."
+        });
+    }
+
+    if (request.Respostas is null ||
+        request.Respostas.Count == 0 ||
+        request.Respostas.Any(resposta => resposta is null))
+    {
+        return Results.BadRequest(new
+        {
+            mensagem = "Envie as respostas do diagnóstico."
+        });
+    }
+
+    try
+    {
+        if (!int.TryParse(
+        context.User.FindFirstValue(ClaimTypes.NameIdentifier),
+        out var usuarioId))
+    {
+        return Results.Unauthorized();
+    }
+
+    var resultado = await repository.CorrigirAsync(
+        request.Respostas,
+        cancellationToken);
+
+    await diagnosticoRepository.SalvarAsync(
+        usuarioId,
+        resultado,
+        request.Respostas,
+        cancellationToken);
+
+    return Results.Ok(resultado);
+    }
+    catch (ArgumentException exception)
+    {
+        return Results.BadRequest(new
+        {
+            mensagem = exception.Message
+        });
+    }
+    catch (InvalidOperationException)
+    {
+        return Results.Problem(
+            title: "O diagnóstico não está disponível no momento.",
+            statusCode: 503);
+    }
+}).RequireAuthorization();
+
+app.MapGet("/api/diagnostico/historico", async (
+    DiagnosticoRepository repository,
+    HttpContext context,
+    CancellationToken cancellationToken) =>
+{
+    if (!int.TryParse(
+        context.User.FindFirstValue(ClaimTypes.NameIdentifier),
+        out var usuarioId))
+    {
+        return Results.Unauthorized();
+    }
+
+    context.Response.Headers.CacheControl = "no-store";
+
+    var historico = await repository.ListarPorUsuarioAsync(
+        usuarioId,
+        cancellationToken);
+
+    return Results.Ok(historico);
 }).RequireAuthorization();
 
 app.Run();
