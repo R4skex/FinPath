@@ -10,6 +10,8 @@
     <header class="navbar">
         <a class="logo" href="./index.html" aria-label="FINPATH, voltar ao início">FIN<span>PATH</span></a>
         <a class="login-link" href="./index.html">Voltar ao início</a>
+        <a class="login-link" href="./historico.html">Meu histórico</a>
+        <a class="login-link" href="./trilha.html">Minha trilha</a>
         <button type="button" class="login-link" data-logout>Sair</button>
     </header>
 
@@ -42,10 +44,10 @@
             <aside class="recommended-path">
                 <div>
                     <span>TRILHA RECOMENDADA</span>
-                    <h2 data-recommended-path>Educação Financeira</h2>
-                    <p data-path-description></p>
+                    <h2 data-recommended-path>Carregando trilha...</h2>
+                    <p data-path-description aria-live="polite"></p>
                 </div>
-                <button class="auth-submit dashboard-button" type="button" disabled>Dashboard em breve</button>
+                <a class="auth-submit dashboard-button" href="./trilha.html">Ver minha trilha</a>
             </aside>
 
             <div class="result-actions">
@@ -53,10 +55,10 @@
                 <a class="primary-button" href="./index.html">Voltar ao início</a>
             </div>
 
-            <p class="result-storage-note">Resultado temporário desta demonstração. Ele não foi enviado nem salvo em um banco de dados.</p>
+            <p class="result-storage-note">Seu diagnóstico foi salvo. Consulte os resultados anteriores em Meu histórico.</p>
         </section>
     </main>
 
-    <script src="./scripts/main.js"></script>
+    <script src="./scripts/main.js?v=recomendacao-1"></script>
 </body>
 </html>

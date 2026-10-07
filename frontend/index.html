@@ -26,8 +26,11 @@
         </nav>
 
         <div class="nav-actions">
-            <a href="./login.html" class="login-link">Entrar</a>
-            <a href="./registro.html" class="register-button">Criar conta</a>
+            <a href="./login.html" class="login-link" data-guest-action>Entrar</a>
+            <a href="./registro.html" class="register-button" data-guest-action>Criar conta</a>
+            <a href="./diagnostico.html" class="login-link" data-member-action hidden>Realizar diagnóstico</a>
+            <a href="./historico.html" class="login-link" data-member-action hidden>Meu histórico</a>
+            <button type="button" class="login-link" data-member-action data-logout hidden>Sair</button>
         </div>
 
     </header>
@@ -57,7 +60,7 @@
 
                 <div class="hero-buttons">
 
-                    <a href="./registro.html" class="primary-button">
+                    <a href="./registro.html" class="primary-button" data-diagnostic-start>
                         Descobrir minha trilha
                     </a>
 
@@ -338,7 +341,7 @@
     </footer>
 
 
-    <script src="./scripts/main.js"></script>
+    <script src="./scripts/main.js?v=home-login-2"></script>
 
 </body>
 </html>

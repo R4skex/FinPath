@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha trilha | FINPATH</title>
+    <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body class="result-page">
+    <header class="navbar">
+        <a class="logo" href="./index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="./historico.html">Meu histórico</a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <section class="result-card" data-track-page
+                 aria-labelledby="track-title">
+            <div class="result-header">
+                <span class="auth-eyebrow" data-track-level>
+                    TRILHA RECOMENDADA
+                </span>
+
+                <h1 id="track-title" data-track-title>Minha trilha</h1>
+                <p data-track-description></p>
+            </div>
+
+            <p data-track-message role="status" aria-live="polite">
+                Carregando trilha...
+            </p>
+
+            <div class="topic-list" data-track-modules></div>
+
+            <div class="result-actions">
+                <a class="secondary-action" href="./diagnostico.html">
+                    Realizar novo diagnóstico
+                </a>
+
+                <a class="primary-button" href="./index.html">
+                    Voltar ao início
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <script src="./scripts/main.js?v=recomendacao-1"></script>
+</body>
+</html>

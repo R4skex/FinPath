@@ -33,76 +33,34 @@ function verificarSessao() {
     });
 }
 void verificarSessao();
-const authForm = document.querySelector("[data-auth-form]");
-authForm === null || authForm === void 0 ? void 0 : authForm.addEventListener("submit", (event) => __awaiter(void 0, void 0, void 0, function* () {
-    var _a, _b, _c, _d;
-    event.preventDefault();
-    const message = authForm.querySelector(".form-message");
-    const button = authForm.querySelector("button[type='submit']");
-    if (!message || !button)
-        return;
-    message.textContent = "";
-    message.classList.remove("error");
-    const formData = new FormData(authForm);
-    const isRegister = authForm.dataset.authForm === "register";
-    const email = String((_a = formData.get("email")) !== null && _a !== void 0 ? _a : "");
-    const senha = String((_b = formData.get("password")) !== null && _b !== void 0 ? _b : "");
-    if (isRegister) {
-        const confirmation = String((_c = formData.get("confirm-password")) !== null && _c !== void 0 ? _c : "");
-        if (senha !== confirmation) {
-            message.textContent = "As senhas não coincidem.";
-            message.classList.add("error");
+function atualizarHome() {
+    return __awaiter(this, void 0, void 0, function* () {
+        const guestActions = document.querySelectorAll("[data-guest-action]");
+        if (guestActions.length === 0)
             return;
+        try {
+            const response = yield fetch("/api/auth/me", {
+                credentials: "same-origin",
+                cache: "no-store"
+            });
+            if (!response.ok)
+                return;
+            guestActions.forEach(element => { element.hidden = true; });
+            document.querySelectorAll("[data-member-action]")
+                .forEach(element => { element.hidden = false; });
+            document.querySelectorAll('a[href="./registro.html"]')
+                .forEach(link => { link.href = "./diagnostico.html"; });
+            const diagnosticStart = document.querySelector("[data-diagnostic-start]");
+            if (diagnosticStart) {
+                diagnosticStart.textContent = "Realizar diagnóstico";
+            }
         }
-    }
-    const endpoint = isRegister
-        ? "/api/auth/cadastro"
-        : "/api/auth/login";
-    const body = isRegister
-        ? {
-            nome: String((_d = formData.get("name")) !== null && _d !== void 0 ? _d : ""),
-            email,
-            senha
+        catch (_a) {
+            // Keep the public navigation available if the API cannot be reached.
         }
-        : { email, senha };
-    button.disabled = true;
-    message.textContent = "Aguarde...";
-    try {
-        const response = yield fetch(endpoint, {
-            method: "POST",
-            credentials: "same-origin",
-            headers: {
-                "Content-Type": "application/json"
-            },
-            body: JSON.stringify(body)
-        });
-        const data = yield response.json().catch(() => null);
-        if (!response.ok) {
-            const validationErrors = (data === null || data === void 0 ? void 0 : data.errors)
-                ? Object.values(data.errors).flat().join(" ")
-                : "";
-            throw new Error((data === null || data === void 0 ? void 0 : data.mensagem) ||
-                validationErrors ||
-                "Não foi possível concluir. Tente novamente.");
-        }
-        if (isRegister) {
-            // O cadastro cria a conta; o login cria a sessão.
-            window.location.href = "./login.html";
-        }
-        else {
-            window.location.href = "./diagnostico.html";
-        }
-    }
-    catch (error) {
-        message.textContent = error instanceof Error
-            ? error.message
-            : "Não foi possível conectar à API.";
-        message.classList.add("error");
-    }
-    finally {
-        button.disabled = false;
-    }
-}));
+    });
+}
+void atualizarHome();
 /*
  * DADOS PROVISÓRIOS DO FRONTEND
  * Estas questões existem somente para demonstrar o fluxo enquanto a API não está pronta.
@@ -279,7 +237,6 @@ if (resultPage) {
         const percentage = resultPage.querySelector("[data-result-percentage]");
         const score = resultPage.querySelector("[data-result-score]");
         const topicResults = resultPage.querySelector("[data-topic-results]");
-        const pathDescription = resultPage.querySelector("[data-path-description]");
         const descriptions = {
             "Iniciante": "Você está construindo sua base financeira. Começar pelos conceitos fundamentais ajudará na sua evolução.",
             "Intermediário": "Você já domina parte dos fundamentos e pode aprofundar os assuntos que ainda precisam de atenção.",
@@ -293,11 +250,6 @@ if (resultPage) {
             percentage.textContent = `${diagnosticResult.percentage}%`;
         if (score)
             score.textContent = `${diagnosticResult.score} de ${diagnosticResult.total} respostas corretas`;
-        if (pathDescription) {
-            pathDescription.textContent = diagnosticResult.level === "Avançado"
-                ? "Revise os fundamentos e prepare-se para avançar aos conteúdos de certificação."
-                : "Fortaleça sua organização, planejamento, reserva de emergência e primeiros investimentos.";
-        }
         if (topicResults) {
             topicResults.innerHTML = diagnosticResult.topics.map((topic) => `
                 <div class="topic-result ${topic.correct ? "correct" : "review"}">
@@ -400,4 +352,95 @@ function carregarHistorico() {
     });
 }
 void carregarHistorico();
+function carregarTrilha() {
+    return __awaiter(this, void 0, void 0, function* () {
+        const page = document.querySelector("[data-track-page]");
+        if (!page)
+            return;
+        const title = page.querySelector("[data-track-title]");
+        const level = page.querySelector("[data-track-level]");
+        const description = page.querySelector("[data-track-description]");
+        const message = page.querySelector("[data-track-message]");
+        const modules = page.querySelector("[data-track-modules]");
+        if (!title || !level || !description || !message || !modules) {
+            return;
+        }
+        try {
+            const response = yield fetch("/api/trilhas/recomendada", {
+                credentials: "same-origin",
+                cache: "no-store"
+            });
+            if (response.status === 401) {
+                window.location.replace("./login.html");
+                return;
+            }
+            const data = yield response.json().catch(() => null);
+            if (!response.ok) {
+                throw new Error((data === null || data === void 0 ? void 0 : data.mensagem) ||
+                    "Não foi possível carregar sua trilha.");
+            }
+            const trilha = data;
+            title.textContent = trilha.titulo;
+            level.textContent = `Nível ${trilha.nivel}`;
+            description.textContent = trilha.descricao;
+            modules.replaceChildren();
+            for (const modulo of trilha.modulos) {
+                const item = document.createElement("article");
+                item.className = "topic-result";
+                const content = document.createElement("div");
+                const moduleTitle = document.createElement("h2");
+                moduleTitle.textContent =
+                    `${modulo.ordem}. ${modulo.titulo}`;
+                const moduleDescription = document.createElement("p");
+                moduleDescription.textContent = modulo.descricao;
+                content.append(moduleTitle, moduleDescription);
+                item.append(content);
+                modules.append(item);
+            }
+            message.textContent = trilha.modulos.length === 0
+                ? "Esta trilha ainda não possui módulos."
+                : "";
+        }
+        catch (error) {
+            message.textContent = error instanceof Error
+                ? error.message
+                : "Não foi possível carregar sua trilha.";
+        }
+    });
+}
+void carregarTrilha();
+function carregarRecomendacaoResultado() {
+    return __awaiter(this, void 0, void 0, function* () {
+        if (!resultPage || !sessionStorage.getItem("finpathDiagnosticResult"))
+            return;
+        const title = resultPage.querySelector("[data-recommended-path]");
+        const description = resultPage.querySelector("[data-path-description]");
+        if (!title || !description)
+            return;
+        try {
+            const response = yield fetch("/api/trilhas/recomendada", {
+                credentials: "same-origin",
+                cache: "no-store"
+            });
+            if (response.status === 401) {
+                window.location.replace("./login.html");
+                return;
+            }
+            const data = yield response.json().catch(() => null);
+            if (!response.ok) {
+                throw new Error((data === null || data === void 0 ? void 0 : data.mensagem) || "Não foi possível carregar a recomendação. Atualize a página para tentar novamente.");
+            }
+            const trilha = data;
+            title.textContent = trilha.titulo;
+            description.textContent = trilha.descricao;
+        }
+        catch (error) {
+            title.textContent = "Recomendação indisponível";
+            description.textContent = error instanceof Error
+                ? error.message
+                : "Não foi possível carregar a recomendação. Atualize a página para tentar novamente.";
+        }
+    });
+}
+void carregarRecomendacaoResultado();
 //# sourceMappingURL=main.js.map

@@ -27,95 +27,36 @@ async function verificarSessao(): Promise<void> {
 
 void verificarSessao();
 
-const authForm =
-    document.querySelector<HTMLFormElement>("[data-auth-form]");
-
-authForm?.addEventListener("submit", async (event) => {
-    event.preventDefault();
-
-    const message = authForm.querySelector<HTMLElement>(".form-message");
-    const button = authForm.querySelector<HTMLButtonElement>(
-        "button[type='submit']"
-    );
-
-    if (!message || !button) return;
-
-    message.textContent = "";
-    message.classList.remove("error");
-
-    const formData = new FormData(authForm);
-    const isRegister = authForm.dataset.authForm === "register";
-
-    const email = String(formData.get("email") ?? "");
-    const senha = String(formData.get("password") ?? "");
-
-    if (isRegister) {
-        const confirmation = String(
-            formData.get("confirm-password") ?? ""
-        );
-
-        if (senha !== confirmation) {
-            message.textContent = "As senhas não coincidem.";
-            message.classList.add("error");
-            return;
-        }
-    }
-
-    const endpoint = isRegister
-        ? "/api/auth/cadastro"
-        : "/api/auth/login";
-
-    const body = isRegister
-        ? {
-            nome: String(formData.get("name") ?? ""),
-            email,
-            senha
-        }
-        : { email, senha };
-
-    button.disabled = true;
-    message.textContent = "Aguarde...";
+async function atualizarHome(): Promise<void> {
+    const guestActions = document.querySelectorAll<HTMLElement>("[data-guest-action]");
+    if (guestActions.length === 0) return;
 
     try {
-        const response = await fetch(endpoint, {
-            method: "POST",
+        const response = await fetch("/api/auth/me", {
             credentials: "same-origin",
-            headers: {
-                "Content-Type": "application/json"
-            },
-            body: JSON.stringify(body)
+            cache: "no-store"
         });
 
-        const data = await response.json().catch(() => null);
+        if (!response.ok) return;
 
-        if (!response.ok) {
-            const validationErrors = data?.errors
-                ? Object.values(data.errors).flat().join(" ")
-                : "";
+        guestActions.forEach(element => { element.hidden = true; });
+        document.querySelectorAll<HTMLElement>("[data-member-action]")
+            .forEach(element => { element.hidden = false; });
 
-            throw new Error(
-                data?.mensagem ||
-                validationErrors ||
-                "Não foi possível concluir. Tente novamente."
-            );
+        document.querySelectorAll<HTMLAnchorElement>('a[href="./registro.html"]')
+            .forEach(link => { link.href = "./diagnostico.html"; });
+
+        const diagnosticStart = document.querySelector<HTMLAnchorElement>("[data-diagnostic-start]");
+        if (diagnosticStart) {
+            diagnosticStart.textContent = "Realizar diagnóstico";
         }
-
-        if (isRegister) {
-            // O cadastro cria a conta; o login cria a sessão.
-            window.location.href = "./login.html";
-        } else {
-            window.location.href = "./diagnostico.html";
-        }
-    } catch (error) {
-        message.textContent = error instanceof Error
-            ? error.message
-            : "Não foi possível conectar à API.";
-
-        message.classList.add("error");
-    } finally {
-        button.disabled = false;
+    } catch {
+        // Keep the public navigation available if the API cannot be reached.
     }
-});
+}
+
+void atualizarHome();
+
 
 interface DiagnosticQuestion {
     id: number;
@@ -372,7 +313,6 @@ if (resultPage) {
         const percentage = resultPage.querySelector<HTMLElement>("[data-result-percentage]");
         const score = resultPage.querySelector<HTMLElement>("[data-result-score]");
         const topicResults = resultPage.querySelector<HTMLElement>("[data-topic-results]");
-        const pathDescription = resultPage.querySelector<HTMLElement>("[data-path-description]");
 
         const descriptions: Record<string, string> = {
             "Iniciante": "Você está construindo sua base financeira. Começar pelos conceitos fundamentais ajudará na sua evolução.",
@@ -384,11 +324,6 @@ if (resultPage) {
         if (description) description.textContent = descriptions[diagnosticResult.level];
         if (percentage) percentage.textContent = `${diagnosticResult.percentage}%`;
         if (score) score.textContent = `${diagnosticResult.score} de ${diagnosticResult.total} respostas corretas`;
-        if (pathDescription) {
-            pathDescription.textContent = diagnosticResult.level === "Avançado"
-                ? "Revise os fundamentos e prepare-se para avançar aos conteúdos de certificação."
-                : "Fortaleça sua organização, planejamento, reserva de emergência e primeiros investimentos.";
-        }
 
         if (topicResults) {
             topicResults.innerHTML = diagnosticResult.topics.map((topic) => `
@@ -527,3 +462,131 @@ async function carregarHistorico(): Promise<void> {
 }
 
 void carregarHistorico();
+
+interface TrilhaRecomendada {
+    id: number;
+    nivel: string;
+    titulo: string;
+    descricao: string;
+    modulos: Array<{
+        id: number;
+        titulo: string;
+        descricao: string;
+        ordem: number;
+    }>;
+}
+
+async function carregarTrilha(): Promise<void> {
+    const page =
+        document.querySelector<HTMLElement>("[data-track-page]");
+
+    if (!page) return;
+
+    const title =
+        page.querySelector<HTMLElement>("[data-track-title]");
+    const level =
+        page.querySelector<HTMLElement>("[data-track-level]");
+    const description =
+        page.querySelector<HTMLElement>("[data-track-description]");
+    const message =
+        page.querySelector<HTMLElement>("[data-track-message]");
+    const modules =
+        page.querySelector<HTMLElement>("[data-track-modules]");
+
+    if (!title || !level || !description || !message || !modules) {
+        return;
+    }
+
+    try {
+        const response = await fetch("/api/trilhas/recomendada", {
+            credentials: "same-origin",
+            cache: "no-store"
+        });
+
+        if (response.status === 401) {
+            window.location.replace("./login.html");
+            return;
+        }
+
+        const data = await response.json().catch(() => null);
+
+        if (!response.ok) {
+            throw new Error(
+                data?.mensagem ||
+                "Não foi possível carregar sua trilha."
+            );
+        }
+
+        const trilha: TrilhaRecomendada = data;
+
+        title.textContent = trilha.titulo;
+        level.textContent = `Nível ${trilha.nivel}`;
+        description.textContent = trilha.descricao;
+
+        modules.replaceChildren();
+
+        for (const modulo of trilha.modulos) {
+            const item = document.createElement("article");
+            item.className = "topic-result";
+
+            const content = document.createElement("div");
+
+            const moduleTitle = document.createElement("h2");
+            moduleTitle.textContent =
+                `${modulo.ordem}. ${modulo.titulo}`;
+
+            const moduleDescription = document.createElement("p");
+            moduleDescription.textContent = modulo.descricao;
+
+            content.append(moduleTitle, moduleDescription);
+            item.append(content);
+            modules.append(item);
+        }
+
+        message.textContent = trilha.modulos.length === 0
+            ? "Esta trilha ainda não possui módulos."
+            : "";
+    } catch (error) {
+        message.textContent = error instanceof Error
+            ? error.message
+            : "Não foi possível carregar sua trilha.";
+    }
+}
+
+void carregarTrilha();
+
+async function carregarRecomendacaoResultado(): Promise<void> {
+    if (!resultPage || !sessionStorage.getItem("finpathDiagnosticResult")) return;
+
+    const title = resultPage.querySelector<HTMLElement>("[data-recommended-path]");
+    const description = resultPage.querySelector<HTMLElement>("[data-path-description]");
+    if (!title || !description) return;
+
+    try {
+        const response = await fetch("/api/trilhas/recomendada", {
+            credentials: "same-origin",
+            cache: "no-store"
+        });
+
+        if (response.status === 401) {
+            window.location.replace("./login.html");
+            return;
+        }
+
+        const data = await response.json().catch(() => null);
+        if (!response.ok) {
+            throw new Error(data?.mensagem || "Não foi possível carregar a recomendação. Atualize a página para tentar novamente.");
+        }
+
+        const trilha: TrilhaRecomendada = data;
+        title.textContent = trilha.titulo;
+        description.textContent = trilha.descricao;
+    } catch (error) {
+        title.textContent = "Recomendação indisponível";
+        description.textContent = error instanceof Error
+            ? error.message
+            : "Não foi possível carregar a recomendação. Atualize a página para tentar novamente.";
+    }
+}
+
+void carregarRecomendacaoResultado();

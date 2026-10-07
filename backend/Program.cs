@@ -51,6 +51,7 @@ builder.Services.AddAntiforgery(options =>
 
 builder.Services.AddScoped<PerguntaRepository>();
 builder.Services.AddScoped<DiagnosticoRepository>();
+builder.Services.AddScoped<TrilhaRepository>();
 
 var app = builder.Build();
 var frontendPath = Path.GetFullPath(
@@ -65,7 +66,14 @@ app.UseDefaultFiles(new DefaultFilesOptions
 
 app.UseStaticFiles(new StaticFileOptions
 {
-    FileProvider = frontendProvider
+    FileProvider = frontendProvider,
+    OnPrepareResponse = context =>
+    {
+        if (app.Environment.IsDevelopment())
+        {
+            context.Context.Response.Headers.CacheControl = "no-store";
+        }
+    }
 });
 app.UseAuthentication();
 app.UseAuthorization();
@@ -382,6 +390,36 @@ app.MapGet("/api/diagnostico/historico", async (
         cancellationToken);
 
     return Results.Ok(historico);
+}).RequireAuthorization();
+
+app.MapGet("/api/trilhas/recomendada", async (
+    TrilhaRepository repository,
+    HttpContext context,
+    CancellationToken cancellationToken) =>
+{
+    if (!int.TryParse(
+        context.User.FindFirstValue(ClaimTypes.NameIdentifier),
+        out var usuarioId))
+    {
+        return Results.Unauthorized();
+    }
+
+    context.Response.Headers.CacheControl = "no-store";
+
+    var trilha = await repository.BuscarRecomendadaAsync(
+        usuarioId,
+        cancellationToken);
+
+    if (trilha is null)
+    {
+        return Results.NotFound(new
+        {
+            mensagem =
+                "Nenhuma trilha disponível. Realize um diagnóstico primeiro."
+        });
+    }
+
+    return Results.Ok(trilha);
 }).RequireAuthorization();
 
 app.Run();
