@@ -5,10 +5,18 @@ public record TemaResultado(
     bool Correct
 );
 
+public record BlocoResultado(
+    string Nome,
+    int Acertos,
+    int Total
+);
+
 public record DiagnosticoResponse(
     int Score,
     int Total,
     int Percentage,
     string Level,
-    List<TemaResultado> Topics
+    List<TemaResultado> Topics,
+    List<BlocoResultado> Blocos,
+    string MotivoRecomendacao
 );

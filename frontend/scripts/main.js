@@ -8,6 +8,8 @@ var __awaiter = (this && this.__awaiter) || function (thisArg, _arguments, P, ge
         step((generator = generator.apply(thisArg, _arguments || [])).next());
     });
 };
+var _a;
+var _b;
 function verificarSessao() {
     return __awaiter(this, void 0, void 0, function* () {
         const paginaProtegida = document.querySelector("[data-diagnostic], [data-result-page]");
@@ -244,12 +246,32 @@ if (resultPage) {
         };
         if (level)
             level.textContent = diagnosticResult.level;
-        if (description)
-            description.textContent = descriptions[diagnosticResult.level];
+        if (description) {
+            description.textContent = (_b = diagnosticResult.motivoRecomendacao) !== null && _b !== void 0 ? _b : descriptions[diagnosticResult.level];
+        }
         if (percentage)
             percentage.textContent = `${diagnosticResult.percentage}%`;
         if (score)
             score.textContent = `${diagnosticResult.score} de ${diagnosticResult.total} respostas corretas`;
+        const blocks = resultPage.querySelector("[data-result-blocks]");
+        if (blocks) {
+            blocks.replaceChildren();
+            if ((_a = diagnosticResult.blocos) === null || _a === void 0 ? void 0 : _a.length) {
+                for (const bloco of diagnosticResult.blocos) {
+                    const item = document.createElement("div");
+                    item.className = "topic-result";
+                    const name = document.createElement("span");
+                    name.textContent = bloco.nome;
+                    const points = document.createElement("strong");
+                    points.textContent = `${bloco.acertos} de ${bloco.total} acertos`;
+                    item.append(name, points);
+                    blocks.append(item);
+                }
+            }
+            else {
+                blocks.textContent = "Realize um novo diagnóstico para ver os acertos por bloco.";
+            }
+        }
         if (topicResults) {
             topicResults.innerHTML = diagnosticResult.topics.map((topic) => `
                 <div class="topic-result ${topic.correct ? "correct" : "review"}">

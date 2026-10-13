@@ -73,6 +73,12 @@ interface DiagnosticResult {
     total: number;
     percentage: number;
     level: string;
+    blocos?: Array<{
+        nome: string;
+        acertos: number;
+        total: number;
+    }>;
+    motivoRecomendacao?: string;
     topics: Array<{
         name: string;
         correct: boolean;
@@ -321,9 +327,35 @@ if (resultPage) {
         };
 
         if (level) level.textContent = diagnosticResult.level;
-        if (description) description.textContent = descriptions[diagnosticResult.level];
+        if (description) {
+            description.textContent = diagnosticResult.motivoRecomendacao
+                ?? descriptions[diagnosticResult.level];
+        }
         if (percentage) percentage.textContent = `${diagnosticResult.percentage}%`;
         if (score) score.textContent = `${diagnosticResult.score} de ${diagnosticResult.total} respostas corretas`;
+
+        const blocks = resultPage.querySelector<HTMLElement>("[data-result-blocks]");
+        if (blocks) {
+            blocks.replaceChildren();
+
+            if (diagnosticResult.blocos?.length) {
+                for (const bloco of diagnosticResult.blocos) {
+                    const item = document.createElement("div");
+                    item.className = "topic-result";
+
+                    const name = document.createElement("span");
+                    name.textContent = bloco.nome;
+
+                    const points = document.createElement("strong");
+                    points.textContent = `${bloco.acertos} de ${bloco.total} acertos`;
+
+                    item.append(name, points);
+                    blocks.append(item);
+                }
+            } else {
+                blocks.textContent = "Realize um novo diagnóstico para ver os acertos por bloco.";
+            }
+        }
 
         if (topicResults) {
             topicResults.innerHTML = diagnosticResult.topics.map((topic) => `
