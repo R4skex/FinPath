@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aulas do módulo | FINPATH</title>
+    <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body class="result-page">
+    <header class="navbar">
+        <a class="logo" href="./index.html">FIN<span>PATH</span></a>
+        <a class="login-link" href="./trilha.html">Minha trilha</a>
+        <button type="button" class="login-link" data-logout>Sair</button>
+    </header>
+
+    <main class="result-main">
+        <section class="result-card" data-lessons-page
+                 aria-labelledby="lessons-title">
+            <div class="result-header">
+                <span class="auth-eyebrow">CONTEÚDO DO MÓDULO</span>
+                <h1 id="lessons-title">Aulas</h1>
+            </div>
+
+            <p data-lessons-message role="status" aria-live="polite">
+                Carregando aulas...
+            </p>
+
+            <div class="topic-list" data-lessons-list></div>
+
+            <div class="result-actions">
+                <a class="secondary-action" href="./trilha.html">
+                    Voltar para minha trilha
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <script src="./scripts/main.js?v=aulas-1"></script>
+</body>
+</html>

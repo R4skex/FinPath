@@ -415,8 +415,12 @@ function carregarTrilha() {
                     `${modulo.ordem}. ${modulo.titulo}`;
                 const moduleDescription = document.createElement("p");
                 moduleDescription.textContent = modulo.descricao;
+                const link = document.createElement("a");
+                link.className = "login-link";
+                link.href = `./aulas.html?moduloId=${modulo.id}`;
+                link.textContent = "Ver aulas";
                 content.append(moduleTitle, moduleDescription);
-                item.append(content);
+                item.append(content, link);
                 modules.append(item);
             }
             message.textContent = trilha.modulos.length === 0
@@ -465,4 +469,200 @@ function carregarRecomendacaoResultado() {
     });
 }
 void carregarRecomendacaoResultado();
+function obterIdParametro(nome) {
+    const valor = new URLSearchParams(window.location.search).get(nome);
+    if (!valor || !/^[1-9]\d*$/.test(valor))
+        return null;
+    const id = Number(valor);
+    return Number.isSafeInteger(id) && id <= 2147483647
+        ? id
+        : null;
+}
+function carregarListaAulas() {
+    return __awaiter(this, void 0, void 0, function* () {
+        const page = document.querySelector("[data-lessons-page]");
+        if (!page)
+            return;
+        const message = page.querySelector("[data-lessons-message]");
+        const list = page.querySelector("[data-lessons-list]");
+        if (!message || !list)
+            return;
+        const moduloId = obterIdParametro("moduloId");
+        if (moduloId === null) {
+            message.textContent =
+                "Módulo inválido. Volte à sua trilha e escolha um módulo.";
+            return;
+        }
+        try {
+            const response = yield fetch(`/api/modulos/${moduloId}/aulas`, {
+                credentials: "same-origin",
+                cache: "no-store"
+            });
+            if (response.status === 401) {
+                window.location.replace("./login.html");
+                return;
+            }
+            if (!response.ok) {
+                throw new Error("Não foi possível carregar as aulas.");
+            }
+            const aulas = yield response.json();
+            list.replaceChildren();
+            for (const aula of aulas) {
+                const item = document.createElement("div");
+                item.className = "topic-result";
+                const title = document.createElement("span");
+                title.textContent = `${aula.ordem}. ${aula.titulo}`;
+                const link = document.createElement("a");
+                link.className = "login-link";
+                link.href = `./aula.html?id=${aula.id}`;
+                link.textContent = "Abrir aula";
+                item.append(title, link);
+                list.append(item);
+            }
+            message.textContent = aulas.length === 0
+                ? "Este módulo ainda não possui aulas cadastradas."
+                : "";
+        }
+        catch (error) {
+            message.textContent = error instanceof Error
+                ? error.message
+                : "Não foi possível carregar as aulas.";
+        }
+    });
+}
+function configurarProgressoAula(page, aulaId) {
+    return __awaiter(this, void 0, void 0, function* () {
+        const button = page.querySelector("[data-complete-lesson]");
+        const message = page.querySelector("[data-lesson-progress]");
+        if (!button || !message)
+            return;
+        const mostrarProgresso = (progresso) => {
+            button.disabled = progresso.concluida;
+            button.textContent = progresso.concluida
+                ? "Aula concluída"
+                : "Concluir aula";
+            message.textContent = progresso.concluida
+                ? "Sua conclusão foi salva."
+                : "";
+        };
+        try {
+            const response = yield fetch(`/api/aulas/${aulaId}/progresso`, {
+                credentials: "same-origin",
+                cache: "no-store"
+            });
+            if (response.status === 401) {
+                window.location.replace("./login.html");
+                return;
+            }
+            if (!response.ok) {
+                throw new Error("Não foi possível consultar seu progresso.");
+            }
+            const progresso = yield response.json();
+            mostrarProgresso(progresso);
+        }
+        catch (error) {
+            button.disabled = true;
+            button.textContent = "Progresso indisponível";
+            message.textContent = error instanceof Error
+                ? `${error.message} Atualize a página para tentar novamente.`
+                : "Atualize a página para consultar seu progresso.";
+            return;
+        }
+        button.addEventListener("click", () => __awaiter(this, void 0, void 0, function* () {
+            button.disabled = true;
+            button.textContent = "Salvando...";
+            message.textContent = "";
+            try {
+                const tokenResponse = yield fetch("/api/auth/csrf", {
+                    credentials: "same-origin",
+                    cache: "no-store"
+                });
+                if (tokenResponse.status === 401) {
+                    window.location.replace("./login.html");
+                    return;
+                }
+                if (!tokenResponse.ok) {
+                    throw new Error("Não foi possível preparar a conclusão.");
+                }
+                const { token } = yield tokenResponse.json();
+                const response = yield fetch(`/api/aulas/${aulaId}/concluir`, {
+                    method: "POST",
+                    credentials: "same-origin",
+                    headers: {
+                        "X-CSRF-TOKEN": token
+                    }
+                });
+                if (response.status === 401) {
+                    window.location.replace("./login.html");
+                    return;
+                }
+                const data = yield response.json().catch(() => null);
+                if (!response.ok) {
+                    throw new Error((data === null || data === void 0 ? void 0 : data.mensagem) ||
+                        "Não foi possível salvar a conclusão.");
+                }
+                const progresso = data;
+                mostrarProgresso(progresso);
+            }
+            catch (error) {
+                button.disabled = false;
+                button.textContent = "Concluir aula";
+                message.textContent = error instanceof Error
+                    ? error.message
+                    : "Não foi possível salvar. Tente novamente.";
+            }
+        }));
+    });
+}
+function carregarAula() {
+    return __awaiter(this, void 0, void 0, function* () {
+        const page = document.querySelector("[data-lesson-page]");
+        if (!page)
+            return;
+        const title = page.querySelector("[data-lesson-title]");
+        const moduleTitle = page.querySelector("[data-lesson-module]");
+        const content = page.querySelector("[data-lesson-content]");
+        const message = page.querySelector("[data-lesson-message]");
+        const back = page.querySelector("[data-lesson-back]");
+        if (!title || !moduleTitle || !content || !message || !back) {
+            return;
+        }
+        const aulaId = obterIdParametro("id");
+        if (aulaId === null) {
+            message.textContent =
+                "Aula inválida. Escolha uma aula pela página do módulo.";
+            return;
+        }
+        try {
+            const response = yield fetch(`/api/aulas/${aulaId}`, {
+                credentials: "same-origin",
+                cache: "no-store"
+            });
+            if (response.status === 401) {
+                window.location.replace("./login.html");
+                return;
+            }
+            const data = yield response.json().catch(() => null);
+            if (!response.ok) {
+                throw new Error((data === null || data === void 0 ? void 0 : data.mensagem) || "Não foi possível carregar a aula.");
+            }
+            const aula = data;
+            title.textContent = aula.titulo;
+            moduleTitle.textContent = aula.moduloTitulo;
+            content.textContent = aula.conteudo;
+            back.href = `./aulas.html?moduloId=${aula.moduloId}`;
+            back.textContent = "Voltar às aulas do módulo";
+            document.title = `${aula.titulo} | FINPATH`;
+            message.textContent = "";
+            yield configurarProgressoAula(page, aula.id);
+        }
+        catch (error) {
+            message.textContent = error instanceof Error
+                ? error.message
+                : "Não foi possível carregar a aula.";
+        }
+    });
+}
+void carregarListaAulas();
+void carregarAula();
 //# sourceMappingURL=main.js.map

@@ -52,6 +52,8 @@ builder.Services.AddAntiforgery(options =>
 builder.Services.AddScoped<PerguntaRepository>();
 builder.Services.AddScoped<DiagnosticoRepository>();
 builder.Services.AddScoped<TrilhaRepository>();
+builder.Services.AddScoped<AulaRepository>();
+builder.Services.AddScoped<ProgressoAulaRepository>();
 
 var app = builder.Build();
 var frontendPath = Path.GetFullPath(
@@ -420,6 +422,145 @@ app.MapGet("/api/trilhas/recomendada", async (
     }
 
     return Results.Ok(trilha);
+}).RequireAuthorization();
+
+app.MapGet("/api/modulos/{moduloId:int}/aulas", async (
+    int moduloId,
+    AulaRepository repository,
+    CancellationToken cancellationToken) =>
+{
+    if (moduloId <= 0)
+    {
+        return Results.BadRequest(new
+        {
+            mensagem = "Informe um módulo válido."
+        });
+    }
+
+    var aulas = await repository.ListarPorModuloAsync(
+        moduloId,
+        cancellationToken);
+
+    return Results.Ok(aulas);
+}).RequireAuthorization();
+
+app.MapGet("/api/aulas/{aulaId:int}", async (
+    int aulaId,
+    AulaRepository repository,
+    CancellationToken cancellationToken) =>
+{
+    if (aulaId <= 0)
+    {
+        return Results.BadRequest(new
+        {
+            mensagem = "Informe uma aula válida."
+        });
+    }
+
+    var aula = await repository.BuscarPorIdAsync(
+        aulaId,
+        cancellationToken);
+
+    if (aula is null)
+    {
+        return Results.NotFound(new
+        {
+            mensagem = "Aula não encontrada."
+        });
+    }
+
+    return Results.Ok(aula);
+}).RequireAuthorization(); 
+
+app.MapGet("/api/aulas/{aulaId:int}/progresso", async (
+    int aulaId,
+    ProgressoAulaRepository repository,
+    HttpContext context,
+    CancellationToken cancellationToken) =>
+{
+    if (aulaId <= 0)
+    {
+        return Results.BadRequest(new
+        {
+            mensagem = "Informe uma aula válida."
+        });
+    }
+
+    if (!int.TryParse(
+        context.User.FindFirstValue(ClaimTypes.NameIdentifier),
+        out var usuarioId))
+    {
+        return Results.Unauthorized();
+    }
+
+    context.Response.Headers.CacheControl = "no-store";
+
+    var progresso = await repository.ConsultarAsync(
+        usuarioId,
+        aulaId,
+        cancellationToken);
+
+    if (progresso is null)
+    {
+        return Results.NotFound(new
+        {
+            mensagem = "Aula não encontrada."
+        });
+    }
+
+    return Results.Ok(progresso);
+}).RequireAuthorization();
+
+app.MapPost("/api/aulas/{aulaId:int}/concluir", async (
+    int aulaId,
+    ProgressoAulaRepository repository,
+    HttpContext context,
+    IAntiforgery antiforgery,
+    CancellationToken cancellationToken) =>
+{
+    if (aulaId <= 0)
+    {
+        return Results.BadRequest(new
+        {
+            mensagem = "Informe uma aula válida."
+        });
+    }
+
+    if (!int.TryParse(
+        context.User.FindFirstValue(ClaimTypes.NameIdentifier),
+        out var usuarioId))
+    {
+        return Results.Unauthorized();
+    }
+
+    try
+    {
+        await antiforgery.ValidateRequestAsync(context);
+    }
+    catch (AntiforgeryValidationException)
+    {
+        return Results.BadRequest(new
+        {
+            mensagem = "Requisição inválida. Atualize a página."
+        });
+    }
+
+    context.Response.Headers.CacheControl = "no-store";
+
+    var progresso = await repository.ConcluirAsync(
+        usuarioId,
+        aulaId,
+        cancellationToken);
+
+    if (progresso is null)
+    {
+        return Results.NotFound(new
+        {
+            mensagem = "Aula não encontrada."
+        });
+    }
+
+    return Results.Ok(progresso);
 }).RequireAuthorization();
 
 app.Run();
