@@ -1026,3 +1026,7 @@ footer {
         width: 100%;
     }
 }
+
+[data-module-quiz][hidden] {
+    display: none;
+}

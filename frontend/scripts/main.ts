@@ -505,6 +505,8 @@ interface TrilhaRecomendada {
         titulo: string;
         descricao: string;
         ordem: number;
+        totalAulas: number;
+        aulasConcluidas: number;
     }>;
 }
 
@@ -555,6 +557,39 @@ async function carregarTrilha(): Promise<void> {
         level.textContent = `Nível ${trilha.nivel}`;
         description.textContent = trilha.descricao;
 
+        const progressText =
+            page.querySelector<HTMLElement>("[data-track-progress-text]");
+        const progressBar =
+            page.querySelector<HTMLProgressElement>("[data-track-progress]");
+        const preparation =
+            page.querySelector<HTMLElement>("[data-track-preparation]");
+
+        const totalAulas = trilha.modulos.reduce(
+            (total, modulo) => total + modulo.totalAulas, 0);
+        const aulasConcluidas = trilha.modulos.reduce(
+            (total, modulo) => total + modulo.aulasConcluidas, 0);
+        const percentual = totalAulas > 0
+            ? Math.round((aulasConcluidas / totalAulas) * 100)
+            : 0;
+        const modulosEmPreparacao = trilha.modulos.filter(
+            modulo => modulo.totalAulas === 0).length;
+
+        if (progressText) {
+            progressText.textContent = totalAulas > 0
+                ? `${aulasConcluidas} de ${totalAulas} aulas disponíveis concluídas — ${percentual}%.`
+                : "Ainda não há aulas disponíveis nesta trilha.";
+        }
+        if (progressBar) {
+            progressBar.value = percentual;
+        }
+        if (preparation) {
+            preparation.textContent = modulosEmPreparacao === 0
+                ? ""
+                : `${modulosEmPreparacao} ${modulosEmPreparacao === 1
+                    ? "módulo ainda está em preparação."
+                    : "módulos ainda estão em preparação."}`;
+        }
+
         modules.replaceChildren();
 
         for (const modulo of trilha.modulos) {
@@ -575,8 +610,20 @@ async function carregarTrilha(): Promise<void> {
             link.href = `./aulas.html?moduloId=${modulo.id}`;
             link.textContent = "Ver aulas";
 
-            content.append(moduleTitle, moduleDescription);
-            item.append(content, link);
+            const moduleProgress = document.createElement("p");
+            if (modulo.totalAulas === 0) {
+                moduleProgress.textContent = "Conteúdo em preparação.";
+                content.append(moduleTitle, moduleDescription, moduleProgress);
+                item.append(content);
+            } else {
+                moduleProgress.textContent =
+                    `${modulo.aulasConcluidas} de ${modulo.totalAulas} aulas concluídas.`;
+                link.textContent = modulo.aulasConcluidas === modulo.totalAulas
+                    ? "Rever aulas"
+                    : "Ver aulas";
+                content.append(moduleTitle, moduleDescription, moduleProgress);
+                item.append(content, link);
+            }
             modules.append(item);
         }
 
@@ -634,6 +681,7 @@ interface AulaResumo {
     moduloId: number;
     titulo: string;
     ordem: number;
+    concluida?: boolean;
 }
 
 interface AulaDetalhe extends AulaResumo {
@@ -673,6 +721,31 @@ async function carregarListaAulas(): Promise<void> {
             "Módulo inválido. Volte à sua trilha e escolha um módulo.";
         return;
     }
+    const quizLink =
+    page.querySelector<HTMLAnchorElement>("[data-module-quiz]");
+
+    if (quizLink) {
+        quizLink.href = `./quiz.html?moduloId=${moduloId}`;
+
+        try {
+            const quizResponse = await fetch(
+                `/api/modulos/${moduloId}/quiz`,
+                {
+                    credentials: "same-origin",
+                    cache: "no-store"
+                }
+            );
+
+            if (quizResponse.status === 401) {
+                window.location.replace("./login.html");
+                return;
+            }
+
+            quizLink.hidden = !quizResponse.ok;
+        } catch {
+            quizLink.hidden = true;
+        }
+    }
 
     try {
         const response = await fetch(
@@ -708,13 +781,27 @@ async function carregarListaAulas(): Promise<void> {
             link.href = `./aula.html?id=${aula.id}`;
             link.textContent = "Abrir aula";
 
-            item.append(title, link);
+            const status = document.createElement("strong");
+            status.textContent = aula.concluida
+                ? "Concluída"
+                : "Pendente";
+
+            link.textContent = aula.concluida
+                ? "Rever aula"
+                : "Abrir aula";
+
+            const details = document.createElement("div");
+            details.append(title, document.createElement("br"), status);
+
+            item.append(details, link);
             list.append(item);
         }
 
+        const concluidas = aulas.filter(aula => aula.concluida).length;
+
         message.textContent = aulas.length === 0
-            ? "Este módulo ainda não possui aulas cadastradas."
-            : "";
+        ? "Conteúdo em preparação."
+        : `${concluidas} de ${aulas.length} aulas concluídas.`;
     } catch (error) {
         message.textContent = error instanceof Error
             ? error.message
@@ -906,3 +993,289 @@ async function carregarAula(): Promise<void> {
 
 void carregarListaAulas();
 void carregarAula();
+
+interface QuizModulo {
+    id: number;
+    moduloId: number;
+    titulo: string;
+    percentualAprovacao: number;
+    questoes: Array<{
+        id: number;
+        enunciado: string;
+        ordem: number;
+        alternativas: Array<{
+            id: number;
+            texto: string;
+        }>;
+    }>;
+}
+
+interface ResultadoQuiz {
+    tentativaId: number;
+    quizId: number;
+    acertos: number;
+    totalQuestoes: number;
+    percentual: number;
+    percentualAprovacao: number;
+    aprovado: boolean;
+    questoes: Array<{
+        questaoId: number;
+        correta: boolean;
+        explicacao: string;
+    }>;
+}
+
+async function carregarQuiz(): Promise<void> {
+    const page =
+        document.querySelector<HTMLElement>("[data-quiz-page]");
+
+    if (!page) return;
+
+    const title =
+        page.querySelector<HTMLElement>("[data-quiz-title]");
+    const description =
+        page.querySelector<HTMLElement>("[data-quiz-description]");
+    const message =
+        page.querySelector<HTMLElement>("[data-quiz-message]");
+    const form =
+        page.querySelector<HTMLFormElement>("[data-quiz-form]");
+    const questions =
+        page.querySelector<HTMLElement>("[data-quiz-questions]");
+    const submit =
+        page.querySelector<HTMLButtonElement>("[data-quiz-submit]");
+    const result =
+        page.querySelector<HTMLElement>("[data-quiz-result]");
+    const score =
+        page.querySelector<HTMLElement>("[data-quiz-score]");
+    const status =
+        page.querySelector<HTMLElement>("[data-quiz-status]");
+    const feedback =
+        page.querySelector<HTMLElement>("[data-quiz-feedback]");
+    const retry =
+        page.querySelector<HTMLButtonElement>("[data-quiz-retry]");
+    const back =
+        page.querySelector<HTMLAnchorElement>("[data-quiz-back]");
+
+    if (!title || !description || !message || !form || !questions ||
+        !submit || !result || !score || !status || !feedback ||
+        !retry || !back) {
+        return;
+    }
+
+    const moduloId = obterIdParametro("moduloId");
+
+    if (moduloId === null) {
+        message.textContent = "Módulo inválido.";
+        return;
+    }
+
+    back.href = `./aulas.html?moduloId=${moduloId}`;
+    back.textContent = "Voltar às aulas do módulo";
+
+    try {
+        const response = await fetch(
+            `/api/modulos/${moduloId}/quiz`,
+            {
+                credentials: "same-origin",
+                cache: "no-store"
+            }
+        );
+
+        if (response.status === 401) {
+            window.location.replace("./login.html");
+            return;
+        }
+
+        const data = await response.json().catch(() => null);
+
+        if (!response.ok) {
+            throw new Error(
+                data?.mensagem ||
+                data?.title ||
+                "Não foi possível carregar o quiz."
+            );
+        }
+
+        const quiz: QuizModulo = data;
+
+        title.textContent = quiz.titulo;
+        description.textContent =
+            `Responda às ${quiz.questoes.length} questões. ` +
+            `A aprovação exige ${quiz.percentualAprovacao}% de acertos.`;
+
+        questions.replaceChildren();
+
+        for (const questao of quiz.questoes) {
+            const fieldset = document.createElement("fieldset");
+            fieldset.className = "question-form";
+
+            const legend = document.createElement("legend");
+            legend.textContent =
+                `${questao.ordem}. ${questao.enunciado}`;
+
+            const alternatives = document.createElement("div");
+            alternatives.className = "answer-list";
+
+            for (const alternativa of questao.alternativas) {
+                const label = document.createElement("label");
+                label.className = "answer-option";
+
+                const input = document.createElement("input");
+                input.type = "radio";
+                input.name = `questao-${questao.id}`;
+                input.value = String(alternativa.id);
+                input.required = true;
+
+                const text = document.createElement("span");
+                text.textContent = alternativa.texto;
+
+                label.append(input, text);
+                alternatives.append(label);
+            }
+
+            fieldset.append(legend, alternatives);
+            questions.append(fieldset);
+        }
+
+        message.textContent = "";
+        form.hidden = false;
+        let sending = false;
+
+        form.addEventListener("submit", async (event) => {
+            event.preventDefault();
+
+            if (sending || !form.reportValidity()) return;
+
+            const formData = new FormData(form);
+
+            const respostas = quiz.questoes.map(questao => ({
+                questaoId: questao.id,
+                alternativaId: Number(
+                    formData.get(`questao-${questao.id}`)
+                )
+            }));
+
+            sending = true;
+            submit.disabled = true;
+            message.textContent = "Enviando respostas...";
+
+            try {
+                const tokenResponse = await fetch("/api/auth/csrf", {
+                    credentials: "same-origin",
+                    cache: "no-store"
+                });
+
+                if (tokenResponse.status === 401) {
+                    window.location.replace("./login.html");
+                    return;
+                }
+
+                if (!tokenResponse.ok) {
+                    throw new Error("Não foi possível preparar o envio.");
+                }
+
+                const { token } = await tokenResponse.json();
+
+                const correctionResponse = await fetch(
+                    `/api/quizzes/${quiz.id}/respostas`,
+                    {
+                        method: "POST",
+                        credentials: "same-origin",
+                        headers: {
+                            "Content-Type": "application/json",
+                            "X-CSRF-TOKEN": token
+                        },
+                        body: JSON.stringify({ respostas })
+                    }
+                );
+
+                if (correctionResponse.status === 401) {
+                    window.location.replace("./login.html");
+                    return;
+                }
+
+                const correction =
+                    await correctionResponse.json().catch(() => null);
+
+                if (!correctionResponse.ok) {
+                    throw new Error(
+                        correction?.mensagem ||
+                        correction?.title ||
+                        "Não foi possível corrigir o quiz."
+                    );
+                }
+
+                const resultado: ResultadoQuiz = correction;
+
+                score.textContent =
+                    `${resultado.acertos} de ` +
+                    `${resultado.totalQuestoes} acertos — ` +
+                    `${resultado.percentual.toLocaleString("pt-BR")}%.`;
+
+                status.textContent = resultado.aprovado
+                    ? "Você atingiu o percentual de aprovação!"
+                    : `Você ainda não atingiu os ` +
+                      `${resultado.percentualAprovacao}% necessários. ` +
+                      "Revise as explicações e tente novamente.";
+
+                feedback.replaceChildren();
+
+                for (const questao of quiz.questoes) {
+                    const correcao = resultado.questoes.find(
+                        item => item.questaoId === questao.id
+                    );
+
+                    if (!correcao) continue;
+
+                    const item = document.createElement("article");
+                    item.className = "topic-result";
+
+                    const content = document.createElement("div");
+
+                    const heading = document.createElement("h3");
+                    heading.textContent =
+                        `${questao.ordem}. ` +
+                        `${correcao.correta ? "Acertou" : "Revisar"}`;
+
+                    const statement = document.createElement("p");
+                    statement.textContent = questao.enunciado;
+
+                    const explanation = document.createElement("p");
+                    explanation.textContent = correcao.explicacao;
+
+                    content.append(heading, statement, explanation);
+                    item.append(content);
+                    feedback.append(item);
+                }
+
+                form.hidden = true;
+                result.hidden = false;
+                message.textContent =
+                    `Tentativa ${resultado.tentativaId} salva.`;
+
+                result.scrollIntoView({ block: "start" });
+            } catch (error) {
+                message.textContent = error instanceof Error
+                    ? error.message
+                    : "Não foi possível enviar as respostas.";
+            } finally {
+                sending = false;
+                submit.disabled = false;
+            }
+        });
+
+        retry.addEventListener("click", () => {
+            form.reset();
+            result.hidden = true;
+            form.hidden = false;
+            message.textContent = "";
+            form.scrollIntoView({ block: "start" });
+        });
+    } catch (error) {
+        message.textContent = error instanceof Error
+            ? error.message
+            : "Não foi possível carregar o quiz.";
+    }
+}
+
+void carregarQuiz();

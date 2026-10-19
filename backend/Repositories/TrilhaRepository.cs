@@ -31,26 +31,39 @@ public class TrilhaRepository
 
         await using var command = connection.CreateCommand();
 
-        command.CommandText = """
-            SELECT
-                t.Id,
-                t.Nivel,
-                t.Titulo,
-                t.Descricao,
-                m.Id,
-                m.Titulo,
-                m.Descricao,
-                m.Ordem
-            FROM dbo.Trilhas t
-            LEFT JOIN dbo.Modulos m ON m.TrilhaId = t.Id
-            WHERE t.Nivel = (
-                SELECT TOP (1) d.Nivel
-                FROM dbo.Diagnosticos d
-                WHERE d.UsuarioId = @UsuarioId
-                ORDER BY d.CriadoEm DESC, d.Id DESC
-            )
-            ORDER BY m.Ordem;
-            """;
+       command.CommandText = """
+    SELECT
+        t.Id,
+        t.Nivel,
+        t.Titulo,
+        t.Descricao,
+        m.Id,
+        m.Titulo,
+        m.Descricao,
+        m.Ordem,
+        (
+            SELECT COUNT(*)
+            FROM dbo.Aulas a
+            WHERE a.ModuloId = m.Id
+        ) AS TotalAulas,
+        (
+            SELECT COUNT(*)
+            FROM dbo.Aulas a
+            INNER JOIN dbo.ProgressoAulas p
+                ON p.AulaId = a.Id
+               AND p.UsuarioId = @UsuarioId
+            WHERE a.ModuloId = m.Id
+        ) AS AulasConcluidas
+    FROM dbo.Trilhas t
+    LEFT JOIN dbo.Modulos m ON m.TrilhaId = t.Id
+    WHERE t.Nivel = (
+        SELECT TOP (1) d.Nivel
+        FROM dbo.Diagnosticos d
+        WHERE d.UsuarioId = @UsuarioId
+        ORDER BY d.CriadoEm DESC, d.Id DESC
+    )
+    ORDER BY m.Ordem;
+    """;
 
         command.Parameters.Add("@UsuarioId", SqlDbType.Int).Value =
             usuarioId;
@@ -76,7 +89,9 @@ public class TrilhaRepository
                     reader.GetInt32(4),
                     reader.GetString(5),
                     reader.GetString(6),
-                    reader.GetInt32(7)
+                    reader.GetInt32(7),
+                    reader.GetInt32(8),
+                    reader.GetInt32(9)
                 ));
             }
         }

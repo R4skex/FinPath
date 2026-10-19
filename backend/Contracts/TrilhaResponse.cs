@@ -4,7 +4,9 @@ public record ModuloResponse(
     int Id,
     string Titulo,
     string Descricao,
-    int Ordem
+    int Ordem,
+    int TotalAulas,
+    int AulasConcluidas
 );
 
 public record TrilhaResponse(

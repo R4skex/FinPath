@@ -54,6 +54,7 @@ builder.Services.AddScoped<DiagnosticoRepository>();
 builder.Services.AddScoped<TrilhaRepository>();
 builder.Services.AddScoped<AulaRepository>();
 builder.Services.AddScoped<ProgressoAulaRepository>();
+builder.Services.AddScoped<QuizRepository>();
 
 var app = builder.Build();
 var frontendPath = Path.GetFullPath(
@@ -427,6 +428,7 @@ app.MapGet("/api/trilhas/recomendada", async (
 app.MapGet("/api/modulos/{moduloId:int}/aulas", async (
     int moduloId,
     AulaRepository repository,
+    HttpContext context,
     CancellationToken cancellationToken) =>
 {
     if (moduloId <= 0)
@@ -437,7 +439,17 @@ app.MapGet("/api/modulos/{moduloId:int}/aulas", async (
         });
     }
 
+    if (!int.TryParse(
+        context.User.FindFirstValue(ClaimTypes.NameIdentifier),
+        out var usuarioId))
+    {
+        return Results.Unauthorized();
+    }
+
+    context.Response.Headers.CacheControl = "no-store";
+
     var aulas = await repository.ListarPorModuloAsync(
+        usuarioId,
         moduloId,
         cancellationToken);
 
@@ -561,6 +573,126 @@ app.MapPost("/api/aulas/{aulaId:int}/concluir", async (
     }
 
     return Results.Ok(progresso);
+}).RequireAuthorization();
+
+app.MapGet("/api/modulos/{moduloId:int}/quiz", async (
+    int moduloId,
+    QuizRepository repository,
+    HttpContext context,
+    CancellationToken cancellationToken) =>
+{
+    if (moduloId <= 0)
+    {
+        return Results.BadRequest(new
+        {
+            mensagem = "Informe um módulo válido."
+        });
+    }
+
+    context.Response.Headers.CacheControl = "no-store";
+
+    try
+    {
+        var quiz = await repository.BuscarPorModuloAsync(
+            moduloId,
+            cancellationToken);
+
+        if (quiz is null)
+        {
+            return Results.NotFound(new
+            {
+                mensagem = "Este módulo ainda não possui quiz."
+            });
+        }
+
+        return Results.Ok(quiz);
+    }
+    catch (InvalidOperationException)
+    {
+        return Results.Problem(
+            title: "O quiz está indisponível no momento.",
+            statusCode: 503);
+    }
+}).RequireAuthorization();
+
+app.MapPost("/api/quizzes/{quizId:int}/respostas", async (
+    int quizId,
+    QuizRequest request,
+    QuizRepository repository,
+    HttpContext context,
+    IAntiforgery antiforgery,
+    CancellationToken cancellationToken) =>
+{
+    if (quizId <= 0)
+    {
+        return Results.BadRequest(new
+        {
+            mensagem = "Informe um quiz válido."
+        });
+    }
+
+    if (!int.TryParse(
+        context.User.FindFirstValue(ClaimTypes.NameIdentifier),
+        out var usuarioId))
+    {
+        return Results.Unauthorized();
+    }
+
+    try
+    {
+        await antiforgery.ValidateRequestAsync(context);
+    }
+    catch (AntiforgeryValidationException)
+    {
+        return Results.BadRequest(new
+        {
+            mensagem = "Requisição inválida. Atualize a página."
+        });
+    }
+
+    if (request.Respostas is null ||
+        request.Respostas.Count == 0 ||
+        request.Respostas.Any(resposta => resposta is null))
+    {
+        return Results.BadRequest(new
+        {
+            mensagem = "Envie as respostas do quiz."
+        });
+    }
+
+    context.Response.Headers.CacheControl = "no-store";
+
+    try
+    {
+        var resultado = await repository.CorrigirAsync(
+            quizId,
+            usuarioId,
+            request.Respostas,
+            cancellationToken);
+
+        if (resultado is null)
+        {
+            return Results.NotFound(new
+            {
+                mensagem = "Quiz não encontrado."
+            });
+        }
+
+        return Results.Ok(resultado);
+    }
+    catch (ArgumentException exception)
+    {
+        return Results.BadRequest(new
+        {
+            mensagem = exception.Message
+        });
+    }
+    catch (InvalidOperationException)
+    {
+        return Results.Problem(
+            title: "O quiz está indisponível no momento.",
+            statusCode: 503);
+    }
 }).RequireAuthorization();
 
 app.Run();

@@ -4,7 +4,8 @@ public record AulaResumoResponse(
     int Id,
     int ModuloId,
     string Titulo,
-    int Ordem
+    int Ordem,
+    bool Concluida
 );
 
 public record AulaResponse(

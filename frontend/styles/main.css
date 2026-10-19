@@ -914,5 +914,8 @@ footer > p {
     width: 100%;
   }
 }
+[data-module-quiz][hidden] {
+  display: none;
+}
 
 /*# sourceMappingURL=main.css.map */
