@@ -55,6 +55,7 @@ builder.Services.AddScoped<TrilhaRepository>();
 builder.Services.AddScoped<AulaRepository>();
 builder.Services.AddScoped<ProgressoAulaRepository>();
 builder.Services.AddScoped<QuizRepository>();
+builder.Services.AddScoped<QuizTrilhaRepository>();
 
 var app = builder.Build();
 var frontendPath = Path.GetFullPath(
@@ -693,6 +694,149 @@ app.MapPost("/api/quizzes/{quizId:int}/respostas", async (
             title: "O quiz está indisponível no momento.",
             statusCode: 503);
     }
+}).RequireAuthorization();
+
+app.MapPost("/api/trilhas/{trilhaId:int}/avaliacao/tentativas", async (
+    int trilhaId,
+    QuizTrilhaRepository repository,
+    HttpContext context,
+    IAntiforgery antiforgery,
+    CancellationToken cancellationToken) =>
+{
+    if (trilhaId <= 0)
+    {
+        return Results.BadRequest(new
+        {
+            mensagem = "Informe uma trilha válida."
+        });
+    }
+
+    if (!int.TryParse(
+        context.User.FindFirstValue(ClaimTypes.NameIdentifier),
+        out var usuarioId))
+    {
+        return Results.Unauthorized();
+    }
+
+    try
+    {
+        await antiforgery.ValidateRequestAsync(context);
+    }
+    catch (AntiforgeryValidationException)
+    {
+        return Results.BadRequest(new
+        {
+            mensagem = "Requisição inválida. Atualize a página."
+        });
+    }
+
+    context.Response.Headers.CacheControl = "no-store";
+
+    try
+    {
+        var tentativa = await repository.IniciarOuRetomarAsync(
+            usuarioId,
+            trilhaId,
+            cancellationToken);
+
+        if (tentativa is null)
+        {
+            return Results.NotFound(new
+            {
+                mensagem = "Esta trilha ainda não possui avaliação final."
+            });
+        }
+
+        return Results.Ok(tentativa);
+    }
+    catch (SqlException exception)
+        when (exception.Number is 51000 or 1205)
+    {
+        return Results.Problem(
+            title: "Não foi possível iniciar a tentativa. Tente novamente.",
+            statusCode: 503);
+    }
+    catch (SqlException exception)
+        when (exception.Number is 51001 or 51002)
+    {
+        return Results.Problem(
+            title: "O banco de questões desta avaliação está incompleto.",
+            statusCode: 503);
+    }
+    catch (InvalidOperationException)
+    {
+        return Results.Problem(
+            title: "A avaliação está indisponível no momento.",
+            statusCode: 503);
+    }
+}).RequireAuthorization();
+
+app.MapPost("/api/avaliacao-trilha/tentativas/{tentativaId:int}/respostas", async (
+    int tentativaId,
+    QuizTrilhaRequest request,
+    QuizTrilhaRepository repository,
+    HttpContext context,
+    IAntiforgery antiforgery,
+    CancellationToken cancellationToken) =>
+{
+    context.Response.Headers.CacheControl = "no-store";
+    if (!int.TryParse(context.User.FindFirstValue(ClaimTypes.NameIdentifier), out var usuarioId))
+        return Results.Unauthorized();
+
+    try { await antiforgery.ValidateRequestAsync(context); }
+    catch (AntiforgeryValidationException)
+    {
+        return Results.BadRequest(new { mensagem = "Requisição inválida. Atualize a página." });
+    }
+
+    if (tentativaId <= 0 || request.Respostas is null || request.Respostas.Count != 25 ||
+        request.Respostas.Any(r => r is null || r.QuestaoTentativaId <= 0 || r.AlternativaTentativaId <= 0) ||
+        request.Respostas.Select(r => r.QuestaoTentativaId).Distinct().Count() != 25)
+        return Results.BadRequest(new { mensagem = "Responda às 25 questões, sem duplicações." });
+
+    try
+    {
+        var resultado = await repository.ConcluirAsync(usuarioId, tentativaId, request.Respostas, cancellationToken);
+        return resultado is null
+            ? Results.NotFound(new { mensagem = "Tentativa não encontrada para este usuário." })
+            : Results.Ok(resultado);
+    }
+    catch (SqlException exception) when (exception.Number == 51010)
+    {
+        return Results.BadRequest(new { mensagem = exception.Message });
+    }
+    catch (SqlException exception) when (exception.Number is 51011 or 1205)
+    {
+        return Results.Problem(title: "Não foi possível concluir a avaliação. Tente novamente.", statusCode: 503);
+    }
+    catch (InvalidOperationException)
+    {
+        return Results.Problem(title: "O resultado está indisponível no momento.", statusCode: 503);
+    }
+}).RequireAuthorization();
+
+app.MapGet("/api/avaliacao-trilha/historico", async (
+    QuizTrilhaRepository repository, HttpContext context, CancellationToken cancellationToken) =>
+{
+    context.Response.Headers.CacheControl = "no-store";
+    if (!int.TryParse(context.User.FindFirstValue(ClaimTypes.NameIdentifier), out var usuarioId))
+        return Results.Unauthorized();
+    return Results.Ok(await repository.ListarHistoricoAsync(usuarioId, cancellationToken));
+}).RequireAuthorization();
+
+app.MapGet("/api/avaliacao-trilha/tentativas/{tentativaId:int}", async (
+    int tentativaId, QuizTrilhaRepository repository, HttpContext context,
+    CancellationToken cancellationToken) =>
+{
+    context.Response.Headers.CacheControl = "no-store";
+    if (!int.TryParse(context.User.FindFirstValue(ClaimTypes.NameIdentifier), out var usuarioId))
+        return Results.Unauthorized();
+    if (tentativaId <= 0)
+        return Results.BadRequest(new { mensagem = "Informe uma tentativa válida." });
+    var resultado = await repository.BuscarResultadoAsync(usuarioId, tentativaId, cancellationToken);
+    return resultado is null
+        ? Results.NotFound(new { mensagem = "Revisão não disponível para esta tentativa." })
+        : Results.Ok(resultado);
 }).RequireAuthorization();
 
 app.Run();

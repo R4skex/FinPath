@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliação final da trilha | FINPATH</title>
+    <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body class="diagnostic-page">
+    <header class="navbar">
+        <a class="logo" href="./index.html">FIN<span>PATH</span></a>
+        <a class="login-link" href="./trilha.html">Minha trilha</a>
+        <button type="button" class="login-link" data-logout>Sair</button>
+    </header>
+    <main class="diagnostic-main">
+        <section class="diagnostic-card" data-final-assessment-page aria-labelledby="assessment-title">
+            <div class="diagnostic-heading">
+                <div>
+                    <span class="auth-eyebrow">AVALIAÇÃO FINAL</span>
+                    <h1 id="assessment-title" data-final-title>Avaliação da trilha</h1>
+                </div>
+                <span class="question-counter" data-final-counter hidden></span>
+            </div>
+            <p class="diagnostic-intro">São 25 questões dos seis módulos. Uma tentativa em andamento mantém as mesmas questões e alternativas.</p>
+            <button type="button" class="auth-submit" data-final-start>
+                Iniciar ou retomar avaliação
+            </button>
+            <p class="form-message" data-final-message role="status" aria-live="polite"></p>
+            <p data-final-summary></p>
+            <div class="diagnostic-progress" data-final-progress-track hidden aria-hidden="true">
+                <div data-final-progress></div>
+            </div>
+            <form class="question-form" data-final-form hidden>
+                <div data-final-questions></div>
+                <div class="diagnostic-actions">
+                    <button type="button" class="secondary-action" data-final-previous>Voltar</button>
+                    <button type="submit" class="auth-submit diagnostic-next" data-final-submit>Próxima pergunta</button>
+                </div>
+            </form>
+            <section data-final-result hidden aria-labelledby="final-result-title">
+                <h2 id="final-result-title">Resultado da avaliação</h2>
+                <p data-final-score></p>
+                <p data-final-status></p>
+                <div class="topic-list" data-final-feedback></div>
+            </section>
+            <div class="result-actions">
+                <a class="secondary-action" href="./historico-avaliacoes.html">Histórico de avaliações</a>
+                <a class="secondary-action" href="./trilha.html">Voltar à minha trilha</a>
+            </div>
+        </section>
+    </main>
+    <script src="./scripts/main.js?v=historico-avaliacoes-1"></script>
+</body>
+</html>

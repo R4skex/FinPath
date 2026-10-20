@@ -6,38 +6,45 @@
     <title>Quiz do módulo | FINPATH</title>
     <link rel="stylesheet" href="./styles/main.css">
 </head>
-<body class="result-page">
+<body class="diagnostic-page">
     <header class="navbar">
         <a class="logo" href="./index.html">FIN<span>PATH</span></a>
         <a class="login-link" href="./trilha.html">Minha trilha</a>
         <button type="button" class="login-link" data-logout>Sair</button>
     </header>
 
-    <main class="result-main">
-        <section class="result-card" data-quiz-page
+    <main class="diagnostic-main">
+        <section class="diagnostic-card" data-quiz-page
                  aria-labelledby="quiz-title">
-            <div class="result-header">
-                <span class="auth-eyebrow">AVALIAÇÃO DO MÓDULO</span>
-                <h1 id="quiz-title" data-quiz-title>Quiz</h1>
-                <p data-quiz-description></p>
+            <div class="diagnostic-heading">
+                <div>
+                    <span class="auth-eyebrow">AVALIAÇÃO DO MÓDULO</span>
+                    <h1 id="quiz-title" data-quiz-title>Quiz</h1>
+                </div>
+                <span class="question-counter" data-quiz-counter hidden></span>
+            </div>
+            <p class="diagnostic-intro" data-quiz-description></p>
+            <div class="diagnostic-progress" data-quiz-progress-track hidden aria-hidden="true">
+                <div data-quiz-progress></div>
             </div>
 
-            <p data-quiz-message role="status" aria-live="polite">
+            <p class="form-message" data-quiz-message role="status" aria-live="polite">
                 Carregando quiz...
             </p>
 
-            <form data-quiz-form hidden>
-                <div class="topic-list" data-quiz-questions></div>
+            <form class="question-form" data-quiz-form hidden>
+                <div data-quiz-questions></div>
 
-                <div class="result-actions">
-                    <button class="auth-submit" type="submit"
+                <div class="diagnostic-actions">
+                    <button class="secondary-action" type="button" data-quiz-previous>Voltar</button>
+                    <button class="auth-submit diagnostic-next" type="submit"
                             data-quiz-submit>
                         Enviar respostas
                     </button>
                 </div>
             </form>
 
-            <section data-quiz-result hidden
+            <section class="diagnostic-result" data-quiz-result hidden
                      aria-labelledby="quiz-result-title">
                 <h2 id="quiz-result-title">Resultado</h2>
                 <p data-quiz-score></p>
@@ -59,6 +66,6 @@
         </section>
     </main>
 
-    <script src="./scripts/main.js?v=quiz-1"></script>
+    <script src="./scripts/main.js?v=quiz-2"></script>
 </body>
 </html>

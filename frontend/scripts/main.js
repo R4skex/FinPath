@@ -405,6 +405,12 @@ function carregarTrilha() {
             title.textContent = trilha.titulo;
             level.textContent = `Nível ${trilha.nivel}`;
             description.textContent = trilha.descricao;
+            const assessmentContainer = page.querySelector("[data-track-assessment-link]");
+            const assessmentLink = assessmentContainer === null || assessmentContainer === void 0 ? void 0 : assessmentContainer.querySelector("a");
+            if (assessmentContainer && assessmentLink) {
+                assessmentLink.href = `./avaliacao-trilha.html?trilhaId=${trilha.id}`;
+                assessmentContainer.hidden = false;
+            }
             const progressText = page.querySelector("[data-track-progress-text]");
             const progressBar = page.querySelector("[data-track-progress]");
             const preparation = page.querySelector("[data-track-preparation]");
@@ -752,6 +758,12 @@ function carregarQuiz() {
             !retry || !back) {
             return;
         }
+        const counter = page.querySelector("[data-quiz-counter]");
+        const progressTrack = page.querySelector("[data-quiz-progress-track]");
+        const progress = page.querySelector("[data-quiz-progress]");
+        const previous = page.querySelector("[data-quiz-previous]");
+        if (!counter || !progressTrack || !progress || !previous)
+            return;
         const moduloId = obterIdParametro("moduloId");
         if (moduloId === null) {
             message.textContent = "Módulo inválido.";
@@ -775,6 +787,9 @@ function carregarQuiz() {
                     "Não foi possível carregar o quiz.");
             }
             const quiz = data;
+            if (quiz.questoes.length === 0) {
+                throw new Error("Este quiz ainda não possui perguntas.");
+            }
             title.textContent = quiz.titulo;
             description.textContent =
                 `Responda às ${quiz.questoes.length} questões. ` +
@@ -782,7 +797,7 @@ function carregarQuiz() {
             questions.replaceChildren();
             for (const questao of quiz.questoes) {
                 const fieldset = document.createElement("fieldset");
-                fieldset.className = "question-form";
+                fieldset.tabIndex = -1;
                 const legend = document.createElement("legend");
                 legend.textContent =
                     `${questao.ordem}. ${questao.enunciado}`;
@@ -804,6 +819,33 @@ function carregarQuiz() {
                 fieldset.append(legend, alternatives);
                 questions.append(fieldset);
             }
+            let currentQuestion = 0;
+            const fieldsets = Array.from(questions.querySelectorAll("fieldset"));
+            function showQuestion(focus = false) {
+                fieldsets.forEach((fieldset, index) => {
+                    fieldset.hidden = index !== currentQuestion;
+                    fieldset.querySelectorAll("input").forEach(input => {
+                        input.required = index === currentQuestion;
+                    });
+                });
+                counter.textContent = `Pergunta ${currentQuestion + 1} de ${quiz.questoes.length}`;
+                progress.style.width = `${((currentQuestion + 1) / quiz.questoes.length) * 100}%`;
+                previous.disabled = currentQuestion === 0;
+                submit.textContent = currentQuestion === quiz.questoes.length - 1
+                    ? "Enviar respostas" : "Próxima pergunta";
+                if (focus)
+                    fieldsets[currentQuestion].focus();
+            }
+            previous.addEventListener("click", () => {
+                if (sending || currentQuestion === 0)
+                    return;
+                currentQuestion--;
+                message.textContent = "";
+                showQuestion(true);
+            });
+            counter.hidden = false;
+            progressTrack.hidden = false;
+            showQuestion();
             message.textContent = "";
             form.hidden = false;
             let sending = false;
@@ -811,6 +853,11 @@ function carregarQuiz() {
                 event.preventDefault();
                 if (sending || !form.reportValidity())
                     return;
+                if (currentQuestion < quiz.questoes.length - 1) {
+                    currentQuestion++;
+                    showQuestion(true);
+                    return;
+                }
                 const formData = new FormData(form);
                 const respostas = quiz.questoes.map(questao => ({
                     questaoId: questao.id,
@@ -818,6 +865,7 @@ function carregarQuiz() {
                 }));
                 sending = true;
                 submit.disabled = true;
+                previous.disabled = true;
                 message.textContent = "Enviando respostas...";
                 try {
                     const tokenResponse = yield fetch("/api/auth/csrf", {
@@ -881,6 +929,8 @@ function carregarQuiz() {
                         item.append(content);
                         feedback.append(item);
                     }
+                    counter.hidden = true;
+                    progressTrack.hidden = true;
                     form.hidden = true;
                     result.hidden = false;
                     message.textContent =
@@ -895,10 +945,15 @@ function carregarQuiz() {
                 finally {
                     sending = false;
                     submit.disabled = false;
+                    previous.disabled = currentQuestion === 0;
                 }
             }));
             retry.addEventListener("click", () => {
                 form.reset();
+                currentQuestion = 0;
+                counter.hidden = false;
+                progressTrack.hidden = false;
+                showQuestion(true);
                 result.hidden = true;
                 form.hidden = false;
                 message.textContent = "";
@@ -913,4 +968,393 @@ function carregarQuiz() {
     });
 }
 void carregarQuiz();
+function prepararAvaliacaoTrilha() {
+    return __awaiter(this, void 0, void 0, function* () {
+        const page = document.querySelector("[data-final-assessment-page]");
+        if (!page)
+            return;
+        const button = page.querySelector("[data-final-start]");
+        const title = page.querySelector("[data-final-title]");
+        const message = page.querySelector("[data-final-message]");
+        const summary = page.querySelector("[data-final-summary]");
+        const questions = page.querySelector("[data-final-questions]");
+        const form = page.querySelector("[data-final-form]");
+        const submit = page.querySelector("[data-final-submit]");
+        const result = page.querySelector("[data-final-result]");
+        const score = page.querySelector("[data-final-score]");
+        const status = page.querySelector("[data-final-status]");
+        const feedback = page.querySelector("[data-final-feedback]");
+        const previous = page.querySelector("[data-final-previous]");
+        const counter = page.querySelector("[data-final-counter]");
+        const progressTrack = page.querySelector("[data-final-progress-track]");
+        const progress = page.querySelector("[data-final-progress]");
+        if (!button || !title || !message || !summary || !questions ||
+            !form || !submit || !result || !score || !status || !feedback ||
+            !previous || !counter || !progressTrack || !progress)
+            return;
+        let tentativaAtual = null;
+        let sending = false;
+        let currentQuestion = 0;
+        // A validação é feita explicitamente para a pergunta visível.
+        form.noValidate = true;
+        const mostrarQuestao = (scroll = false) => {
+            var _a;
+            if (!tentativaAtual)
+                return;
+            const total = tentativaAtual.questoes.length;
+            Array.from(questions.children).forEach((element, index) => {
+                const fieldset = element;
+                fieldset.hidden = index !== currentQuestion;
+                fieldset.querySelectorAll("input").forEach(input => {
+                    input.required = index === currentQuestion;
+                });
+            });
+            counter.hidden = false;
+            progressTrack.hidden = false;
+            counter.textContent = `Pergunta ${currentQuestion + 1} de ${total}`;
+            progress.style.width = `${((currentQuestion + 1) / total) * 100}%`;
+            previous.disabled = sending || currentQuestion === 0;
+            submit.textContent = currentQuestion === total - 1 ? "Enviar avaliação" : "Próxima pergunta";
+            if (scroll) {
+                form.scrollIntoView({ block: "start" });
+                const heading = (_a = questions.children[currentQuestion]) === null || _a === void 0 ? void 0 : _a.querySelector("legend");
+                if (heading) {
+                    heading.tabIndex = -1;
+                    heading.focus({ preventScroll: true });
+                }
+            }
+        };
+        previous.addEventListener("click", () => {
+            if (sending || currentQuestion === 0)
+                return;
+            currentQuestion--;
+            message.textContent = "";
+            mostrarQuestao(true);
+        });
+        const chaveRascunho = (id) => `finpathAvaliacaoRascunho:${id}`;
+        form.addEventListener("change", () => {
+            if (!tentativaAtual)
+                return;
+            const valores = {};
+            const dados = new FormData(form);
+            for (const questao of tentativaAtual.questoes) {
+                const valor = dados.get(`final-${questao.id}`);
+                if (typeof valor === "string")
+                    valores[String(questao.id)] = valor;
+            }
+            try {
+                sessionStorage.setItem(chaveRascunho(tentativaAtual.tentativaId), JSON.stringify(valores));
+            }
+            catch (_a) { /* A indisponibilidade do rascunho não impede o envio. */ }
+        });
+        const trilhaId = obterIdParametro("trilhaId");
+        button.disabled = true;
+        if (trilhaId === null) {
+            message.textContent = "Escolha a avaliação pela página Minha trilha.";
+            return;
+        }
+        try {
+            const session = yield fetch("/api/auth/me", {
+                credentials: "same-origin", cache: "no-store"
+            });
+            if (session.status === 401) {
+                window.location.replace("./login.html");
+                return;
+            }
+            if (!session.ok)
+                throw new Error("Não foi possível verificar sua sessão. Atualize a página.");
+        }
+        catch (error) {
+            message.textContent = error instanceof Error ? error.message : "Não foi possível conectar à API.";
+            return;
+        }
+        button.disabled = false;
+        button.addEventListener("click", () => __awaiter(this, void 0, void 0, function* () {
+            if (sending)
+                return;
+            button.disabled = true;
+            message.textContent = "Preparando sua avaliação...";
+            try {
+                const tokenResponse = yield fetch("/api/auth/csrf", {
+                    credentials: "same-origin", cache: "no-store"
+                });
+                if (tokenResponse.status === 401) {
+                    window.location.replace("./login.html");
+                    return;
+                }
+                if (!tokenResponse.ok)
+                    throw new Error("Não foi possível preparar a avaliação. Tente novamente.");
+                const { token } = yield tokenResponse.json();
+                const response = yield fetch(`/api/trilhas/${trilhaId}/avaliacao/tentativas`, {
+                    method: "POST",
+                    credentials: "same-origin",
+                    headers: { "X-CSRF-TOKEN": token }
+                });
+                if (response.status === 401) {
+                    window.location.replace("./login.html");
+                    return;
+                }
+                const data = yield response.json().catch(() => null);
+                if (!response.ok) {
+                    throw new Error((data === null || data === void 0 ? void 0 : data.mensagem) || (data === null || data === void 0 ? void 0 : data.title) || "Não foi possível iniciar a avaliação.");
+                }
+                const tentativa = data;
+                if (tentativa.questoes.length !== 25 ||
+                    tentativa.questoes.some(questao => questao.alternativas.length !== 4)) {
+                    throw new Error("A avaliação recebida está incompleta. Tente novamente.");
+                }
+                tentativaAtual = tentativa;
+                let rascunho = {};
+                try {
+                    const salvo = JSON.parse(sessionStorage.getItem(chaveRascunho(tentativa.tentativaId)) || "{}");
+                    if (salvo && typeof salvo === "object" && !Array.isArray(salvo))
+                        rascunho = salvo;
+                }
+                catch (_a) { /* Um rascunho inválido não deve impedir a avaliação. */ }
+                title.textContent = tentativa.titulo;
+                summary.textContent = `Tentativa ${tentativa.tentativaId} — 25 questões. ` +
+                    `Aprovação: ${tentativa.percentualAprovacao}% de acertos.`;
+                questions.replaceChildren();
+                for (const questao of tentativa.questoes) {
+                    const article = document.createElement("fieldset");
+                    const moduleTitle = document.createElement("p");
+                    moduleTitle.className = "auth-eyebrow";
+                    moduleTitle.textContent = questao.moduloTitulo;
+                    const heading = document.createElement("legend");
+                    heading.textContent = `${questao.ordem}. ${questao.enunciado}`;
+                    const alternatives = document.createElement("div");
+                    alternatives.className = "answer-list";
+                    for (const alternativa of questao.alternativas) {
+                        const option = document.createElement("label");
+                        option.className = "answer-option";
+                        const input = document.createElement("input");
+                        input.type = "radio";
+                        input.name = `final-${questao.id}`;
+                        input.value = String(alternativa.id);
+                        input.required = true;
+                        input.checked = rascunho[String(questao.id)] === input.value;
+                        const text = document.createElement("span");
+                        text.textContent = alternativa.texto;
+                        option.append(input, text);
+                        alternatives.append(option);
+                    }
+                    article.append(heading, moduleTitle, alternatives);
+                    questions.append(article);
+                }
+                form.hidden = false;
+                result.hidden = true;
+                const escolhas = new FormData(form);
+                const primeiraPendente = tentativa.questoes.findIndex(questao => !escolhas.get(`final-${questao.id}`));
+                currentQuestion = primeiraPendente < 0 ? 0 : primeiraPendente;
+                mostrarQuestao();
+                message.textContent = "Escolha uma alternativa para avançar. Suas escolhas ficam como rascunho nesta aba.";
+                button.textContent = "Retomar esta avaliação";
+            }
+            catch (error) {
+                message.textContent = error instanceof Error ? error.message : "Não foi possível carregar a avaliação.";
+            }
+            finally {
+                button.disabled = false;
+            }
+        }));
+        form.addEventListener("submit", (event) => __awaiter(this, void 0, void 0, function* () {
+            event.preventDefault();
+            if (sending || !tentativaAtual || !form.reportValidity())
+                return;
+            if (currentQuestion < tentativaAtual.questoes.length - 1) {
+                currentQuestion++;
+                message.textContent = "";
+                mostrarQuestao(true);
+                return;
+            }
+            const tentativa = tentativaAtual;
+            const dados = new FormData(form);
+            const primeiraPendente = tentativa.questoes.findIndex(questao => !dados.get(`final-${questao.id}`));
+            if (primeiraPendente >= 0) {
+                currentQuestion = primeiraPendente;
+                mostrarQuestao(true);
+                form.reportValidity();
+                return;
+            }
+            const respostas = tentativa.questoes.map(questao => ({
+                questaoTentativaId: questao.id,
+                alternativaTentativaId: Number(dados.get(`final-${questao.id}`))
+            }));
+            sending = true;
+            submit.disabled = true;
+            previous.disabled = true;
+            button.disabled = true;
+            questions.querySelectorAll("input").forEach(input => { input.disabled = true; });
+            message.textContent = "Corrigindo e salvando sua avaliação...";
+            try {
+                const tokenResponse = yield fetch("/api/auth/csrf", {
+                    credentials: "same-origin", cache: "no-store"
+                });
+                if (tokenResponse.status === 401) {
+                    window.location.replace("./login.html");
+                    return;
+                }
+                if (!tokenResponse.ok)
+                    throw new Error("Não foi possível preparar o envio. Tente novamente.");
+                const { token } = yield tokenResponse.json();
+                const response = yield fetch(`/api/avaliacao-trilha/tentativas/${tentativa.tentativaId}/respostas`, {
+                    method: "POST", credentials: "same-origin",
+                    headers: { "Content-Type": "application/json", "X-CSRF-TOKEN": token },
+                    body: JSON.stringify({ respostas })
+                });
+                if (response.status === 401) {
+                    window.location.replace("./login.html");
+                    return;
+                }
+                const data = yield response.json().catch(() => null);
+                if (!response.ok)
+                    throw new Error((data === null || data === void 0 ? void 0 : data.mensagem) || (data === null || data === void 0 ? void 0 : data.title) || "Não foi possível concluir a avaliação.");
+                const resultado = data;
+                score.textContent = `${resultado.acertos} de ${resultado.totalQuestoes} acertos — ${resultado.percentual.toLocaleString("pt-BR")}%.`;
+                status.textContent = resultado.aprovado
+                    ? "Você atingiu o percentual de aprovação!"
+                    : `Você ainda não atingiu os ${resultado.percentualAprovacao}% necessários. Revise os assuntos abaixo.`;
+                feedback.replaceChildren();
+                for (const correcao of resultado.questoes) {
+                    const article = document.createElement("article");
+                    const heading = document.createElement("h3");
+                    heading.textContent = `${correcao.ordem}. ${correcao.correta ? "Acertou" : "Revisar"} — ${correcao.moduloTitulo}`;
+                    article.append(heading);
+                    for (const texto of [correcao.enunciado,
+                        `Sua resposta: ${correcao.respostaEscolhida}`,
+                        `Resposta correta: ${correcao.respostaCorreta}`, correcao.explicacao]) {
+                        const paragraph = document.createElement("p");
+                        paragraph.textContent = texto;
+                        article.append(paragraph);
+                    }
+                    feedback.append(article);
+                }
+                form.hidden = true;
+                result.hidden = false;
+                counter.hidden = true;
+                progressTrack.hidden = true;
+                tentativaAtual = null;
+                try {
+                    sessionStorage.removeItem(chaveRascunho(tentativa.tentativaId));
+                }
+                catch (_a) { /* Sem efeito na gravação do servidor. */ }
+                message.textContent = `Tentativa ${resultado.tentativaId} concluída e salva.`;
+                button.textContent = "Iniciar nova avaliação";
+                result.scrollIntoView({ block: "start" });
+            }
+            catch (error) {
+                message.textContent = error instanceof Error ? error.message : "Não foi possível enviar. Tente novamente.";
+            }
+            finally {
+                sending = false;
+                submit.disabled = false;
+                button.disabled = false;
+                questions.querySelectorAll("input").forEach(input => { input.disabled = false; });
+                previous.disabled = currentQuestion === 0;
+            }
+        }));
+    });
+}
+void prepararAvaliacaoTrilha();
+function carregarHistoricoAvaliacoes() {
+    return __awaiter(this, void 0, void 0, function* () {
+        const page = document.querySelector("[data-final-history-page]");
+        if (!page)
+            return;
+        const title = page.querySelector("[data-final-history-title]");
+        const message = page.querySelector("[data-final-history-message]");
+        const list = page.querySelector("[data-final-history-list]");
+        const review = page.querySelector("[data-final-history-review]");
+        const score = page.querySelector("[data-final-history-score]");
+        const status = page.querySelector("[data-final-history-status]");
+        const feedback = page.querySelector("[data-final-history-feedback]");
+        if (!title || !message || !list || !review || !score || !status || !feedback)
+            return;
+        const reviewing = new URLSearchParams(window.location.search).has("tentativaId");
+        const tentativaId = obterIdParametro("tentativaId");
+        if (reviewing && tentativaId === null) {
+            message.textContent = "Tentativa inválida. Escolha uma avaliação pelo histórico.";
+            return;
+        }
+        const dateFormatter = new Intl.DateTimeFormat("pt-BR", {
+            dateStyle: "short", timeStyle: "short"
+        });
+        try {
+            const url = reviewing
+                ? `/api/avaliacao-trilha/tentativas/${tentativaId}`
+                : "/api/avaliacao-trilha/historico";
+            const response = yield fetch(url, { credentials: "same-origin", cache: "no-store" });
+            if (response.status === 401) {
+                window.location.replace("./login.html");
+                return;
+            }
+            const data = yield response.json().catch(() => null);
+            if (!response.ok)
+                throw new Error((data === null || data === void 0 ? void 0 : data.mensagem) || (data === null || data === void 0 ? void 0 : data.title) || "Não foi possível carregar suas avaliações.");
+            if (reviewing) {
+                const resultado = data;
+                title.textContent = resultado.titulo;
+                document.title = `Tentativa ${resultado.tentativaId} | FINPATH`;
+                score.textContent = `Tentativa ${resultado.tentativaId} — ${dateFormatter.format(new Date(resultado.concluidoEm))} — ` +
+                    `${resultado.acertos} de ${resultado.totalQuestoes} acertos (${resultado.percentual.toLocaleString("pt-BR")}%).`;
+                status.textContent = `${resultado.aprovado ? "Aprovado" : "Percentual de aprovação não atingido"}. ` +
+                    `Critério desta tentativa: ${resultado.percentualAprovacao}%.`;
+                feedback.replaceChildren();
+                for (const correcao of resultado.questoes) {
+                    const article = document.createElement("article");
+                    const heading = document.createElement("h3");
+                    heading.textContent = `${correcao.ordem}. ${correcao.correta ? "Acertou" : "Revisar"} — ${correcao.moduloTitulo}`;
+                    article.append(heading);
+                    for (const texto of [correcao.enunciado, `Sua resposta: ${correcao.respostaEscolhida}`,
+                        `Resposta correta: ${correcao.respostaCorreta}`, correcao.explicacao]) {
+                        const paragraph = document.createElement("p");
+                        paragraph.textContent = texto;
+                        article.append(paragraph);
+                    }
+                    feedback.append(article);
+                }
+                review.hidden = false;
+                message.textContent = "";
+                return;
+            }
+            const historico = data;
+            list.replaceChildren();
+            for (const tentativa of historico) {
+                const article = document.createElement("article");
+                article.className = "topic-result";
+                const details = document.createElement("div");
+                const heading = document.createElement("h2");
+                heading.textContent = tentativa.trilhaTitulo;
+                const date = document.createElement("p");
+                date.textContent = `Tentativa ${tentativa.tentativaId} — ${dateFormatter.format(new Date(tentativa.concluidoEm))}`;
+                const points = document.createElement("p");
+                points.textContent = `${tentativa.acertos} de ${tentativa.totalQuestoes} acertos — ${tentativa.percentual.toLocaleString("pt-BR")}%.`;
+                const approval = document.createElement("strong");
+                approval.textContent = tentativa.aprovado ? "Aprovado" : "Percentual de aprovação não atingido";
+                details.append(heading, date, points, approval);
+                article.append(details);
+                if (tentativa.revisaoDisponivel) {
+                    const link = document.createElement("a");
+                    link.className = "login-link";
+                    link.href = `./historico-avaliacoes.html?tentativaId=${tentativa.tentativaId}`;
+                    link.textContent = "Revisar respostas";
+                    article.append(link);
+                }
+                else {
+                    const note = document.createElement("p");
+                    note.textContent = "Esta tentativa possui apenas o resumo salvo.";
+                    details.append(note);
+                }
+                list.append(article);
+            }
+            message.textContent = historico.length === 0
+                ? "Você ainda não concluiu nenhuma avaliação final de trilha."
+                : `${historico.length} ${historico.length === 1 ? "avaliação concluída" : "avaliações concluídas"}. Datas no horário local.`;
+        }
+        catch (error) {
+            message.textContent = error instanceof Error ? error.message : "Não foi possível carregar o histórico. Tente novamente.";
+        }
+    });
+}
+void carregarHistoricoAvaliacoes();
 //# sourceMappingURL=main.js.map
