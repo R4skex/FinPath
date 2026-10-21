@@ -327,6 +327,8 @@ a {
 }
 
 .path-card {
+  display: flex;
+  flex-direction: column;
   background: #ffffff;
   padding: 32px;
   border-radius: 14px;
@@ -348,7 +350,8 @@ a {
 }
 .path-card a {
   display: inline-block;
-  margin-top: 20px;
+  margin-top: auto;
+  padding-top: 20px;
   color: #2563eb;
   font-weight: 600;
 }
@@ -914,6 +917,65 @@ footer > p {
     width: 100%;
   }
 }
+.lesson-content {
+  margin-top: 28px;
+  color: #475569;
+  font-size: 16px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+.lesson-content h2, .lesson-content h3, .lesson-content h4, .lesson-content h5, .lesson-content h6 {
+  margin: 32px 0 12px;
+  color: #0f172a;
+  line-height: 1.35;
+  font-size: 21px;
+}
+.lesson-content > :first-child {
+  margin-top: 0;
+}
+.lesson-content h2 {
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e2e8f0;
+}
+.lesson-content p {
+  margin: 0 0 16px;
+}
+.lesson-content strong {
+  color: #0f172a;
+}
+.lesson-content ul, .lesson-content ol {
+  margin: 12px 0 20px;
+  padding-left: 26px;
+}
+.lesson-content li {
+  margin: 6px 0;
+  padding-left: 4px;
+}
+.lesson-content li::marker {
+  color: #2563eb;
+}
+.lesson-content blockquote {
+  margin: 20px 0;
+  padding: 20px 24px;
+  border-left: 4px solid #2563eb;
+  border-radius: 0 12px 12px 0;
+  background: #eff6ff;
+  color: #1e40af;
+  font-size: 18px;
+}
+.lesson-content blockquote strong {
+  color: inherit;
+}
+@media (max-width: 480px) {
+  .lesson-content h2 {
+    font-size: 19px;
+  }
+  .lesson-content blockquote {
+    padding: 16px;
+    font-size: 16px;
+  }
+}
+
 [data-module-quiz][hidden] {
   display: none;
 }

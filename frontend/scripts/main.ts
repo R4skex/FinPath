@@ -934,6 +934,71 @@ async function configurarProgressoAula(
     });
 }
 
+// Renderiza os elementos editoriais da aula sem interpretar HTML do servidor.
+function renderizarConteudoAula(container: HTMLElement, texto: string): void {
+    const fragment = document.createDocumentFragment();
+    let paragraph: HTMLParagraphElement | null = null;
+    let list: HTMLUListElement | HTMLOListElement | null = null;
+
+    function adicionarTexto(element: HTMLElement, value: string): void {
+        const partes = value.split(/(\*\*[^*]+\*\*)/g);
+        for (const parte of partes) {
+            if (parte.startsWith("**") && parte.endsWith("**") && parte.length > 4) {
+                const strong = document.createElement("strong");
+                strong.textContent = parte.slice(2, -2);
+                element.append(strong);
+            } else {
+                element.append(document.createTextNode(parte));
+            }
+        }
+    }
+
+    for (const linha of texto.replace(/\r\n?/g, "\n").split("\n")) {
+        const value = linha.trim();
+        if (!value) {
+            paragraph = null;
+            list = null;
+            continue;
+        }
+
+        const heading = /^(#{1,6})\s+(.+)$/.exec(value);
+        const item = /^(?:[-*+]\s+|\d+\.\s+)(.+)$/.exec(value);
+        if (heading) {
+            const element = document.createElement(`h${Math.min(6, Math.max(2, heading[1].length))}`);
+            adicionarTexto(element, heading[2]);
+            fragment.append(element);
+            paragraph = null;
+            list = null;
+        } else if (value.startsWith("> ")) {
+            const quote = document.createElement("blockquote");
+            adicionarTexto(quote, value.slice(2));
+            fragment.append(quote);
+            paragraph = null;
+            list = null;
+        } else if (item) {
+            const tag = /^\d+\./.test(value) ? "ol" : "ul";
+            if (!list || list.tagName.toLowerCase() !== tag) {
+                list = document.createElement(tag);
+                fragment.append(list);
+            }
+            const element = document.createElement("li");
+            adicionarTexto(element, item[1]);
+            list.append(element);
+            paragraph = null;
+        } else {
+            list = null;
+            if (!paragraph) {
+                paragraph = document.createElement("p");
+                fragment.append(paragraph);
+            } else {
+                paragraph.append(document.createElement("br"));
+            }
+            adicionarTexto(paragraph, value);
+        }
+    }
+    container.replaceChildren(fragment);
+}
+
 async function carregarAula(): Promise<void> {
     const page =
         document.querySelector<HTMLElement>("[data-lesson-page]");
@@ -986,7 +1051,7 @@ async function carregarAula(): Promise<void> {
 
         title.textContent = aula.titulo;
         moduleTitle.textContent = aula.moduloTitulo;
-        content.textContent = aula.conteudo;
+        renderizarConteudoAula(content, aula.conteudo);
         back.href = `./aulas.html?moduloId=${aula.moduloId}`;
         back.textContent = "Voltar às aulas do módulo";
 
