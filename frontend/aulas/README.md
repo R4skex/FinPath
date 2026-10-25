@@ -35,6 +35,11 @@ O banco continua guardando o cadastro das aulas, seus títulos, a ordem e o prog
 
 As 30 aulas existentes foram exportadas sem mudar seus IDs ou o progresso. A coluna antiga `Aulas.Conteudo` foi preservada como segurança, mas a API já não a consulta. Não use os scripts antigos de estilização para editar estas páginas.
 
+O módulo de Matemática financeira básica recebeu uma sexta aula, **Introdução aos
+sistemas SAC e Price** (ID 31). O cadastro está em
+`../../backend/Sql/iniciante-modulo-2-aula-sac-price.sql`; o conteúdo está no HTML.
+Os exemplos comparativos usam tabelas com a classe compartilhada `lesson-table`.
+
 Novas aulas precisam de cadastro no banco e de entrada no catálogo. Enquanto a coluna legada `Conteudo` existir como NOT NULL, esse cadastro pode usar uma string vazia nessa coluna; o texto deve ser escrito no HTML.
 
 ## Acesso

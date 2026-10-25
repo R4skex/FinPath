@@ -969,6 +969,45 @@ footer > p {
 .lesson-content blockquote strong {
   color: inherit;
 }
+.lesson-content .lesson-table {
+  margin: 20px 0;
+  overflow-x: auto;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+.lesson-content .lesson-table:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 3px;
+}
+.lesson-content .lesson-table table {
+  width: 100%;
+  min-width: 620px;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.lesson-content .lesson-table caption {
+  padding: 14px 16px;
+  text-align: left;
+  font-weight: 700;
+  color: #0f172a;
+}
+.lesson-content .lesson-table th, .lesson-content .lesson-table td {
+  padding: 12px 14px;
+  border-top: 1px solid #e2e8f0;
+  text-align: right;
+  white-space: nowrap;
+}
+.lesson-content .lesson-table thead th {
+  background: #eff6ff;
+  color: #0f172a;
+}
+.lesson-content .lesson-table th:first-child {
+  text-align: left;
+}
+.lesson-content .lesson-table--text th, .lesson-content .lesson-table--text td {
+  text-align: left;
+  white-space: normal;
+}
 @media (max-width: 480px) {
   .lesson-content h2 {
     font-size: 19px;

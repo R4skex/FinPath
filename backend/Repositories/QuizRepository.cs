@@ -6,6 +6,7 @@ namespace FinPath.Api.Repositories;
 
 public class QuizRepository
 {
+    private const int MaximoQuestoes = 10;
     private readonly string _connectionString;
 
     public QuizRepository(IConfiguration configuration)
@@ -96,11 +97,11 @@ public class QuizRepository
         }
 
         if (quiz is not null &&
-            (quiz.Questoes.Count == 0 ||
+            (quiz.Questoes.Count == 0 || quiz.Questoes.Count > MaximoQuestoes ||
              quiz.Questoes.Any(q => q.Alternativas.Count < 2)))
         {
             throw new InvalidOperationException(
-                "O quiz não possui perguntas e alternativas suficientes.");
+                "O quiz deve ter entre 1 e 10 questões, com pelo menos duas alternativas por questão.");
         }
 
         return quiz;
@@ -175,7 +176,7 @@ public class QuizRepository
             }
         }
 
-        if (questoes.Count == 0 ||
+        if (questoes.Count == 0 || questoes.Count > MaximoQuestoes ||
             questoes.Values.Any(q =>
                 q.Alternativas.Count < 2 ||
                 q.Alternativas.Values.Count(correta => correta) != 1))

@@ -22,6 +22,31 @@ public class TrilhaRepository
         _connectionString = connectionString;
     }
 
+    public async Task<ProgressoTrilhaResponse?> ConsultarProgressoAsync(
+        int usuarioId, int trilhaId, CancellationToken cancellationToken)
+    {
+        await using var connection = new SqlConnection(_connectionString);
+        await connection.OpenAsync(cancellationToken);
+        await using var command = connection.CreateCommand();
+        command.CommandText = """
+            SELECT t.Id, COUNT(a.Id), COUNT(p.AulaId)
+            FROM dbo.Trilhas t
+            LEFT JOIN dbo.Modulos m ON m.TrilhaId = t.Id
+            LEFT JOIN dbo.Aulas a ON a.ModuloId = m.Id
+            LEFT JOIN dbo.ProgressoAulas p ON p.AulaId = a.Id AND p.UsuarioId = @UsuarioId
+            WHERE t.Id = @TrilhaId
+            GROUP BY t.Id;
+            """;
+        command.Parameters.Add("@UsuarioId", SqlDbType.Int).Value = usuarioId;
+        command.Parameters.Add("@TrilhaId", SqlDbType.Int).Value = trilhaId;
+        await using var reader = await command.ExecuteReaderAsync(cancellationToken);
+        if (!await reader.ReadAsync(cancellationToken)) return null;
+        var total = reader.GetInt32(1);
+        var concluidas = reader.GetInt32(2);
+        return new ProgressoTrilhaResponse(reader.GetInt32(0), total, concluidas,
+            total == 0 ? 0 : (int)Math.Round(100.0 * concluidas / total, MidpointRounding.AwayFromZero));
+    }
+
     public async Task<TrilhaResponse?> BuscarRecomendadaAsync(
         int usuarioId,
         CancellationToken cancellationToken)

@@ -94,9 +94,13 @@ public class AulaRepository
                 a.ModuloId,
                 m.Titulo,
                 a.Titulo,
-                a.Ordem
+                a.Ordem,
+                t.Id,
+                t.Titulo,
+                t.Nivel
             FROM dbo.Aulas a
             INNER JOIN dbo.Modulos m ON m.Id = a.ModuloId
+            INNER JOIN dbo.Trilhas t ON t.Id = m.TrilhaId
             WHERE a.Id = @AulaId;
             """;
 
@@ -114,7 +118,11 @@ public class AulaRepository
             reader.GetString(2),
             reader.GetString(3),
             _catalogo.ObterPagina(reader.GetInt32(0), reader.GetInt32(1)),
-            reader.GetInt32(4)
+            reader.GetInt32(4),
+            reader.GetInt32(5),
+            reader.GetString(6),
+            reader.GetString(7),
+            _catalogo.ObterMaterial(reader.GetInt32(0), reader.GetInt32(1))
         );
     }
 }

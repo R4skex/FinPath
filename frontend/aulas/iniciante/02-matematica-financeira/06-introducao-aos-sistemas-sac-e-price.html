@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introdução aos sistemas SAC e Price | FINPATH</title>
+    <link rel="stylesheet" href="/styles/main.css?v=matematica-2">
+</head>
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">FIN<span>PATH</span></a>
+        <a class="login-link" href="/trilha.html">Minha trilha</a>
+        <button type="button" class="login-link" data-logout>Sair</button>
+    </header>
+    <main class="result-main">
+        <article class="result-card" data-lesson-page data-lesson-static
+                 data-lesson-id="31" aria-labelledby="lesson-title">
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>Matemática financeira básica</span>
+                <h1 id="lesson-title" data-lesson-title>Introdução aos sistemas SAC e Price</h1>
+            </div>
+            <p data-lesson-message role="status" aria-live="polite">Verificando sua sessão...</p>
+            <!-- Conteúdo editorial da aula. O progresso é controlado pelo TypeScript compartilhado. -->
+            <div class="lesson-content" data-lesson-content hidden>
+                <p><strong>Nível:</strong> Iniciante · <strong>Trilha:</strong> Fundamentos financeiros · <strong>Aula:</strong> 6 de 6 do módulo.</p>
+
+                <p>Entenda como um financiamento é pago ao longo do tempo e como a divisão entre juros e amortização muda nos sistemas SAC e Price.</p>
+
+                <h2>Objetivos da aula</h2>
+                <ul>
+                    <li>Distinguir saldo devedor, amortização, juros e prestação.</li>
+                    <li>Reconhecer o que permanece constante no SAC e no modelo Price.</li>
+                    <li>Comparar os pagamentos sem escolher um financiamento apenas pela primeira parcela.</li>
+                </ul>
+
+                <h2>O que é amortização?</h2>
+                <p>Amortizar é reduzir o principal da dívida. Os juros remuneram o uso do dinheiro e não representam, por si só, redução do valor emprestado. Nos exemplos desta aula:</p>
+                <blockquote><strong>Prestação = amortização + juros.<br>Saldo final = saldo inicial do período - amortização.</strong></blockquote>
+                <p>Os juros de cada mês são calculados sobre o saldo devedor no início daquele mês. Em um contrato real, o encargo mensal também pode incluir seguros, tarifas e outras cobranças.</p>
+
+                <h2>Condições dos exemplos</h2>
+                <p>Considere R$ 3.000 financiados em três pagamentos mensais, com taxa efetiva fixa de 1% ao mês. O primeiro pagamento ocorre um mês após a liberação integral do dinheiro. Os exemplos não incluem entrada, carência, correção por índice, tributos, seguros ou tarifas. A taxa é hipotética.</p>
+
+                <h2>SAC: Sistema de Amortização Constante</h2>
+                <p>No SAC, a amortização é a mesma em cada período. Como o saldo devedor diminui, os juros caem. Nessas condições, as prestações também diminuem.</p>
+                <blockquote><strong>Amortização = valor financiado / número de pagamentos.<br>R$ 3.000 / 3 = R$ 1.000 por mês.</strong></blockquote>
+                <div class="lesson-table" role="region" aria-label="Tabela do exemplo de financiamento pelo SAC" tabindex="0">
+                    <table>
+                        <caption>Exemplo prático: evolução do financiamento no SAC</caption>
+                        <thead>
+                            <tr><th scope="col">Mês</th><th scope="col">Juros</th><th scope="col">Amortização</th><th scope="col">Prestação</th><th scope="col">Saldo após pagar</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">1</th><td>R$ 30,00</td><td>R$ 1.000,00</td><td>R$ 1.030,00</td><td>R$ 2.000,00</td></tr>
+                            <tr><th scope="row">2</th><td>R$ 20,00</td><td>R$ 1.000,00</td><td>R$ 1.020,00</td><td>R$ 1.000,00</td></tr>
+                            <tr><th scope="row">3</th><td>R$ 10,00</td><td>R$ 1.000,00</td><td>R$ 1.010,00</td><td>R$ 0,00</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>No primeiro mês, 1% de R$ 3.000 corresponde a R$ 30 de juros. Somando a amortização de R$ 1.000, a prestação é de R$ 1.030. Ao final dos três meses, as prestações somam R$ 3.060, dos quais R$ 60 são juros.</p>
+
+                <h2>Price: prestações constantes no modelo básico</h2>
+                <p>No sistema francês de amortização, conhecido como Tabela Price, a prestação de amortização e juros permanece constante quando a taxa é fixa e os pagamentos ocorrem em intervalos iguais, sem correção ou cobranças adicionais. Conforme a dívida cai, os juros diminuem e a parte destinada à amortização aumenta.</p>
+                <p>Para uma taxa positiva, a prestação pode ser calculada por:</p>
+                <blockquote><strong>P = VP x i / [1 - (1 + i)^(-n)].</strong></blockquote>
+                <p>P é a prestação; VP, o valor financiado; i, a taxa efetiva por período em decimal; e n, o número de pagamentos. Para taxa zero, a prestação é simplesmente VP / n.</p>
+                <p>Com os dados do exemplo, P = 3.000 x 0,01 / [1 - (1,01)^(-3)], aproximadamente R$ 1.020,07. Depois de calcular os juros de cada mês, a amortização é obtida pela diferença entre prestação e juros.</p>
+                <div class="lesson-table" role="region" aria-label="Tabela do exemplo de financiamento pelo sistema Price" tabindex="0">
+                    <table>
+                        <caption>Exemplo prático: evolução no Price, com valores em centavos</caption>
+                        <thead>
+                            <tr><th scope="col">Mês</th><th scope="col">Juros</th><th scope="col">Amortização</th><th scope="col">Prestação</th><th scope="col">Saldo após pagar</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">1</th><td>R$ 30,00</td><td>R$ 990,07</td><td>R$ 1.020,07</td><td>R$ 2.009,93</td></tr>
+                            <tr><th scope="row">2</th><td>R$ 20,10</td><td>R$ 999,97</td><td>R$ 1.020,07</td><td>R$ 1.009,96</td></tr>
+                            <tr><th scope="row">3</th><td>R$ 10,10</td><td>R$ 1.009,96</td><td>R$ 1.020,06</td><td>R$ 0,00</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>A última prestação foi ajustada em um centavo para quitar o saldo após os arredondamentos. O total pago é de R$ 3.060,20, com R$ 60,20 de juros.</p>
+
+                <h2>Como interpretar a comparação?</h2>
+                <p>No SAC do exemplo, a primeira prestação é maior e o principal cai mais rapidamente. No Price, a primeira prestação é menor, mas a amortização inicial também é menor. A diferença de juros decorre da evolução do saldo devedor nessas condições.</p>
+                <p>Em propostas reais, compare valor liberado, taxa, prazo, datas, indexadores, garantias, Custo Efetivo Total (CET) e capacidade de pagamento. O nome do sistema e o valor da primeira parcela não são suficientes para decidir.</p>
+
+                <h2>Conceitos importantes</h2>
+                <ul>
+                    <li><strong>Saldo devedor:</strong> principal que ainda precisa ser amortizado.</li>
+                    <li><strong>Amortização:</strong> parte do pagamento que reduz esse principal.</li>
+                    <li><strong>Juros:</strong> custo calculado sobre o saldo devedor segundo a taxa do período.</li>
+                    <li><strong>SAC:</strong> amortização constante; prestações decrescentes no exemplo sem correção e custos adicionais.</li>
+                    <li><strong>Price:</strong> prestação constante no modelo básico; amortização crescente e juros decrescentes.</li>
+                </ul>
+
+                <h2>Resumo</h2>
+                <p>Uma prestação reúne componentes com funções diferentes. No SAC, a amortização é constante. No modelo Price, a prestação é constante e sua composição muda. Examine a evolução da dívida e as condições completas antes de comparar financiamentos.</p>
+
+                <h2>Atividade</h2>
+                <p>Considere R$ 2.000 financiados em quatro meses pelo SAC, a 1% ao mês, com as mesmas hipóteses simplificadas. Calcule a amortização, os juros do primeiro mês, a primeira prestação e o saldo após esse pagamento.</p>
+
+                <h2>Conferência</h2>
+                <p>A amortização é R$ 2.000 / 4 = R$ 500. Os juros iniciais são R$ 20. A primeira prestação é R$ 520 e o saldo devedor passa a R$ 1.500.</p>
+
+                <h2>Referências e leitura complementar</h2>
+                <ul>
+                    <li>BANCO CENTRAL DO BRASIL. <a href="https://www3.bcb.gov.br/CALCIDADAO/publico/exibirMetodologiaFinanciamentoPrestacoesFixas.do?method=exibirMetodologiaFinanciamentoPrestacoesFixas">Calculadora do Cidadão: metodologia do financiamento com prestações fixas</a>.</li>
+                    <li>EDUCAÇÃO FINANCEIRA NAS ESCOLAS. <a href="https://gmw.investidor.gov.br/wp-content/uploads/2021/03/EM-Livro2-GrandesProjetos.pdf">Ensino Médio, livro 2: grandes projetos</a>. Seção sobre casa própria e sistemas de amortização, disponível no Portal do Investidor.</li>
+                    <li>Leitura complementar: ASSAF NETO, Alexandre. <a href="https://www.grupogen.com.br/livro-mercado-financeiro-alexandre-assaf-neto-editora-atlas-9786559776719"><cite>Mercado Financeiro</cite></a>. Atlas. Catálogo da editora.</li>
+                </ul>
+            </div>
+            <div class="diagnostic-actions">
+                <button class="auth-submit" type="button" data-complete-lesson disabled>Verificando progresso...</button>
+            </div>
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+            <div class="result-actions">
+                <a class="secondary-action" href="/aulas.html?moduloId=2" data-lesson-back>Voltar às aulas do módulo</a>
+            </div>
+        </article>
+    </main>
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

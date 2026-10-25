@@ -15,5 +15,9 @@ public record AulaResponse(
     string ModuloTitulo,
     string Titulo,
     string? PaginaUrl,
-    int Ordem
+    int Ordem,
+    int TrilhaId,
+    string TrilhaTitulo,
+    string Nivel,
+    string? MaterialUrl
 );

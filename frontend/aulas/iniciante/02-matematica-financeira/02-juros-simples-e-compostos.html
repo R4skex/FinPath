@@ -19,12 +19,20 @@
                 <span class="auth-eyebrow" data-lesson-module>Matemática financeira básica</span>
                 <h1 id="lesson-title" data-lesson-title>Juros simples e compostos</h1>
             </div>
-            <p data-lesson-message role="status" aria-live="polite">Verificando sua sess?o...</p>
-            <!-- Edite o conte?do desta aula diretamente entre estas tags. -->
+            <p data-lesson-message role="status" aria-live="polite">Verificando sua sessão...</p>
+            <!-- Conteúdo editorial da aula. O progresso é controlado pelo TypeScript compartilhado. -->
             <div class="lesson-content" data-lesson-content hidden>
-<h2>Objetivo</h2>
+<p><strong>Nível:</strong> Iniciante · <strong>Trilha:</strong> Fundamentos financeiros · <strong>Aula:</strong> 2 de 6 do módulo.</p>
 
-<p>Compreender como o regime de capitalização altera o crescimento de um valor.</p>
+<p>Compare duas formas de calcular juros e entenda como a capitalização altera o crescimento de uma aplicação ou dívida ao longo do tempo.</p>
+
+<h2>Objetivos da aula</h2>
+
+<ul>
+<li>Identificar capital, taxa, prazo, juros e montante.</li>
+<li>Calcular o montante nos regimes simples e composto.</li>
+<li>Usar a taxa e o prazo na mesma unidade de tempo.</li>
+</ul>
 
 <h2>Elementos do cálculo</h2>
 
@@ -35,13 +43,15 @@ M = montante final.</p>
 
 <p>A taxa e o prazo precisam usar a mesma unidade. Uma taxa mensal deve ser combinada com um prazo em meses.</p>
 
+<p>Para encontrar somente os juros, subtraia o capital inicial do montante: <strong>J = M - C</strong>. Uma taxa de 2% deve entrar nas fórmulas como 0,02.</p>
+
 <h2>Juros simples</h2>
 
 <p>Os juros são calculados sobre o capital inicial:</p>
 
 <blockquote><strong>M = C x (1 + i x n).</strong></blockquote>
 
-<h2>Exemplo</h2>
+<h2>Exemplo prático: juros simples</h2>
 
 <p>R$ 1.000 a 2% ao mês durante três meses:</p>
 
@@ -59,6 +69,17 @@ M = montante final.</p>
 
 <blockquote><strong>M = 1.000 x (1,02)^3 = R$ 1.061,21, aproximadamente.</strong></blockquote>
 
+<h2>Exemplo prático: a evolução do saldo composto</h2>
+
+<ul>
+<li>Início: R$ 1.000.</li>
+<li>Após um mês: R$ 1.000 x 1,02 = R$ 1.020.</li>
+<li>Após dois meses: R$ 1.020 x 1,02 = R$ 1.040,40.</li>
+<li>Após três meses: R$ 1.040,40 x 1,02 = aproximadamente R$ 1.061,21.</li>
+</ul>
+
+<p>Os juros totais são aproximadamente R$ 61,21 no regime composto e R$ 60 no simples. Preserve as casas decimais durante o cálculo e arredonde o resultado apresentado; contratos podem ter regras próprias de arredondamento.</p>
+
 <h2>Por que os valores diferem?</h2>
 
 <p>Nos juros simples, a base permanece em R$ 1.000.<br>
@@ -68,6 +89,19 @@ Nos compostos, o saldo aumenta a cada período e passa a gerar novos juros.</p>
 
 <p>Os exemplos desconsideram impostos, tarifas, aportes e retiradas. Em contratos reais, confira as condições da operação.</p>
 
+<h2>Conceitos importantes</h2>
+
+<ul>
+<li><strong>Capital:</strong> valor inicial da operação.</li>
+<li><strong>Juros:</strong> acréscimo calculado segundo a taxa, o prazo e o regime da operação.</li>
+<li><strong>Montante:</strong> capital somado aos juros.</li>
+<li><strong>Capitalização composta:</strong> incorporação dos juros ao saldo que servirá de base para o período seguinte.</li>
+</ul>
+
+<h2>Resumo</h2>
+
+<p>Nos juros simples, o cálculo usa o capital inicial. Nos compostos, usa o saldo atualizado. Verifique o regime da operação e mantenha taxa e prazo na mesma unidade antes de aplicar a fórmula.</p>
+
 <h2>Atividade</h2>
 
 <p>Calcule o montante de R$ 2.000 a 10% ao ano por dois anos nos dois regimes.</p>
@@ -76,13 +110,20 @@ Nos compostos, o saldo aumenta a cada período e passa a gerar novos juros.</p>
 
 <p>Juros simples: R$ 2.400.<br>
 Juros compostos: R$ 2.420.</p>
+
+<h2>Referências e leitura complementar</h2>
+
+<ul>
+<li>BANCO CENTRAL DO BRASIL. <a href="https://www.bcb.gov.br/content/cidadaniafinanceira/documentos_cidadania/Cuidando_do_seu_dinheiro_Gestao_de_Financas_Pessoais/caderno_cidadania_financeira.pdf">Caderno de Educação Financeira</a>. Temas: valor do dinheiro no tempo e juros.</li>
+<li>Leitura complementar: ASSAF NETO, Alexandre. <a href="https://www.grupogen.com.br/livro-mercado-financeiro-alexandre-assaf-neto-editora-atlas-9786559776719"><cite>Mercado Financeiro</cite></a>. Atlas. Catálogo da editora.</li>
+</ul>
             </div>
             <div class="diagnostic-actions">
                 <button class="auth-submit" type="button" data-complete-lesson disabled>Verificando progresso...</button>
             </div>
             <p data-lesson-progress role="status" aria-live="polite"></p>
             <div class="result-actions">
-                <a class="secondary-action" href="/aulas.html?moduloId=2" data-lesson-back>Voltar ?s aulas do m?dulo</a>
+                <a class="secondary-action" href="/aulas.html?moduloId=2" data-lesson-back>Voltar às aulas do módulo</a>
             </div>
         </article>
     </main>
