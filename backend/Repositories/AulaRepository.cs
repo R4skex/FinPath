@@ -1,14 +1,16 @@
 using System.Data;
 using FinPath.Api.Contracts;
 using Microsoft.Data.SqlClient;
+using FinPath.Api.Services;
 
 namespace FinPath.Api.Repositories;
 
 public class AulaRepository
 {
     private readonly string _connectionString;
+    private readonly AulaCatalogo _catalogo;
 
-    public AulaRepository(IConfiguration configuration)
+    public AulaRepository(IConfiguration configuration, AulaCatalogo catalogo)
     {
         var connectionString =
             configuration.GetConnectionString("FinPath");
@@ -20,6 +22,7 @@ public class AulaRepository
         }
 
         _connectionString = connectionString;
+        _catalogo = catalogo;
     }
 
     public async Task<List<AulaResumoResponse>> ListarPorModuloAsync(
@@ -68,7 +71,8 @@ public class AulaRepository
             reader.GetInt32(1),
             reader.GetString(2),
             reader.GetInt32(3),
-            reader.GetBoolean(4)
+            reader.GetBoolean(4),
+            _catalogo.ObterPagina(reader.GetInt32(0), reader.GetInt32(1))
         ));
     }
 
@@ -90,7 +94,6 @@ public class AulaRepository
                 a.ModuloId,
                 m.Titulo,
                 a.Titulo,
-                a.Conteudo,
                 a.Ordem
             FROM dbo.Aulas a
             INNER JOIN dbo.Modulos m ON m.Id = a.ModuloId
@@ -110,8 +113,8 @@ public class AulaRepository
             reader.GetInt32(1),
             reader.GetString(2),
             reader.GetString(3),
-            reader.GetString(4),
-            reader.GetInt32(5)
+            _catalogo.ObterPagina(reader.GetInt32(0), reader.GetInt32(1)),
+            reader.GetInt32(4)
         );
     }
 }

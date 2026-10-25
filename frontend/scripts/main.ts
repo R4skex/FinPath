@@ -12,7 +12,7 @@ async function verificarSessao(): Promise<void> {
         });
 
         if (response.status === 401) {
-            window.location.replace("./login.html");
+            window.location.replace("/login.html");
             return;
         }
 
@@ -131,7 +131,7 @@ async function iniciarDiagnostico(): Promise<void> {
         });
 
         if (response.status === 401) {
-            window.location.replace("./login.html");
+            window.location.replace("/login.html");
             return;
         }
 
@@ -226,7 +226,7 @@ async function iniciarDiagnostico(): Promise<void> {
                 });
 
                 if (tokenResponse.status === 401) {
-                    window.location.replace("./login.html");
+                    window.location.replace("/login.html");
                     return;
                 }
 
@@ -255,7 +255,7 @@ async function iniciarDiagnostico(): Promise<void> {
                 );
 
                 if (resultResponse.status === 401) {
-                    window.location.replace("./login.html");
+                    window.location.replace("/login.html");
                     return;
                 }
 
@@ -381,7 +381,7 @@ logoutButton?.addEventListener("click", async () => {
         });
 
         if (tokenResponse.status === 401) {
-            window.location.replace("./login.html");
+            window.location.replace("/login.html");
             return;
         }
 
@@ -404,7 +404,7 @@ logoutButton?.addEventListener("click", async () => {
         }
 
         sessionStorage.removeItem("finpathDiagnosticResult");
-        window.location.replace("./login.html");
+        window.location.replace("/login.html");
     } catch {
         alert("Não foi possível sair. Tente novamente.");
     } finally {
@@ -441,7 +441,7 @@ async function carregarHistorico(): Promise<void> {
         });
 
         if (response.status === 401) {
-            window.location.replace("./login.html");
+            window.location.replace("/login.html");
             return;
         }
 
@@ -538,7 +538,7 @@ async function carregarTrilha(): Promise<void> {
         });
 
         if (response.status === 401) {
-            window.location.replace("./login.html");
+            window.location.replace("/login.html");
             return;
         }
 
@@ -662,7 +662,7 @@ async function carregarRecomendacaoResultado(): Promise<void> {
         });
 
         if (response.status === 401) {
-            window.location.replace("./login.html");
+            window.location.replace("/login.html");
             return;
         }
 
@@ -691,11 +691,11 @@ interface AulaResumo {
     titulo: string;
     ordem: number;
     concluida?: boolean;
+    paginaUrl?: string | null;
 }
 
 interface AulaDetalhe extends AulaResumo {
     moduloTitulo: string;
-    conteudo: string;
 }
 
 function obterIdParametro(nome: string): number | null {
@@ -746,7 +746,7 @@ async function carregarListaAulas(): Promise<void> {
             );
 
             if (quizResponse.status === 401) {
-                window.location.replace("./login.html");
+                window.location.replace("/login.html");
                 return;
             }
 
@@ -766,7 +766,7 @@ async function carregarListaAulas(): Promise<void> {
         );
 
         if (response.status === 401) {
-            window.location.replace("./login.html");
+            window.location.replace("/login.html");
             return;
         }
 
@@ -787,7 +787,7 @@ async function carregarListaAulas(): Promise<void> {
 
             const link = document.createElement("a");
             link.className = "login-link";
-            link.href = `./aula.html?id=${aula.id}`;
+            link.href = aula.paginaUrl ?? `/aula.html?id=${aula.id}`;
             link.textContent = "Abrir aula";
 
             const status = document.createElement("strong");
@@ -856,7 +856,7 @@ async function configurarProgressoAula(
         );
 
         if (response.status === 401) {
-            window.location.replace("./login.html");
+            window.location.replace("/login.html");
             return;
         }
 
@@ -887,7 +887,7 @@ async function configurarProgressoAula(
             });
 
             if (tokenResponse.status === 401) {
-                window.location.replace("./login.html");
+                window.location.replace("/login.html");
                 return;
             }
 
@@ -909,7 +909,7 @@ async function configurarProgressoAula(
             );
 
             if (response.status === 401) {
-                window.location.replace("./login.html");
+                window.location.replace("/login.html");
                 return;
             }
 
@@ -935,69 +935,6 @@ async function configurarProgressoAula(
 }
 
 // Renderiza os elementos editoriais da aula sem interpretar HTML do servidor.
-function renderizarConteudoAula(container: HTMLElement, texto: string): void {
-    const fragment = document.createDocumentFragment();
-    let paragraph: HTMLParagraphElement | null = null;
-    let list: HTMLUListElement | HTMLOListElement | null = null;
-
-    function adicionarTexto(element: HTMLElement, value: string): void {
-        const partes = value.split(/(\*\*[^*]+\*\*)/g);
-        for (const parte of partes) {
-            if (parte.startsWith("**") && parte.endsWith("**") && parte.length > 4) {
-                const strong = document.createElement("strong");
-                strong.textContent = parte.slice(2, -2);
-                element.append(strong);
-            } else {
-                element.append(document.createTextNode(parte));
-            }
-        }
-    }
-
-    for (const linha of texto.replace(/\r\n?/g, "\n").split("\n")) {
-        const value = linha.trim();
-        if (!value) {
-            paragraph = null;
-            list = null;
-            continue;
-        }
-
-        const heading = /^(#{1,6})\s+(.+)$/.exec(value);
-        const item = /^(?:[-*+]\s+|\d+\.\s+)(.+)$/.exec(value);
-        if (heading) {
-            const element = document.createElement(`h${Math.min(6, Math.max(2, heading[1].length))}`);
-            adicionarTexto(element, heading[2]);
-            fragment.append(element);
-            paragraph = null;
-            list = null;
-        } else if (value.startsWith("> ")) {
-            const quote = document.createElement("blockquote");
-            adicionarTexto(quote, value.slice(2));
-            fragment.append(quote);
-            paragraph = null;
-            list = null;
-        } else if (item) {
-            const tag = /^\d+\./.test(value) ? "ol" : "ul";
-            if (!list || list.tagName.toLowerCase() !== tag) {
-                list = document.createElement(tag);
-                fragment.append(list);
-            }
-            const element = document.createElement("li");
-            adicionarTexto(element, item[1]);
-            list.append(element);
-            paragraph = null;
-        } else {
-            list = null;
-            if (!paragraph) {
-                paragraph = document.createElement("p");
-                fragment.append(paragraph);
-            } else {
-                paragraph.append(document.createElement("br"));
-            }
-            adicionarTexto(paragraph, value);
-        }
-    }
-    container.replaceChildren(fragment);
-}
 
 async function carregarAula(): Promise<void> {
     const page =
@@ -1020,9 +957,13 @@ async function carregarAula(): Promise<void> {
         return;
     }
 
-    const aulaId = obterIdParametro("id");
+    const paginaEstatica = page.hasAttribute("data-lesson-static");
+    const idPagina = page.dataset.lessonId;
+    const aulaId = idPagina && /^[1-9]\d*$/.test(idPagina)
+        ? Number(idPagina)
+        : obterIdParametro("id");
 
-    if (aulaId === null) {
+    if (aulaId === null || !Number.isSafeInteger(aulaId) || aulaId > 2147483647) {
         message.textContent =
             "Aula inválida. Escolha uma aula pela página do módulo.";
         return;
@@ -1035,7 +976,7 @@ async function carregarAula(): Promise<void> {
         });
 
         if (response.status === 401) {
-            window.location.replace("./login.html");
+            window.location.replace("/login.html");
             return;
         }
 
@@ -1049,10 +990,18 @@ async function carregarAula(): Promise<void> {
 
         const aula: AulaDetalhe = data;
 
+        if (!paginaEstatica) {
+            if (!aula.paginaUrl) {
+                throw new Error("O conteúdo desta aula ainda não está disponível.");
+            }
+            window.location.replace(aula.paginaUrl);
+            return;
+        }
+
         title.textContent = aula.titulo;
         moduleTitle.textContent = aula.moduloTitulo;
-        renderizarConteudoAula(content, aula.conteudo);
-        back.href = `./aulas.html?moduloId=${aula.moduloId}`;
+        content.hidden = false;
+        back.href = `/aulas.html?moduloId=${aula.moduloId}`;
         back.textContent = "Voltar às aulas do módulo";
 
         document.title = `${aula.titulo} | FINPATH`;
@@ -1162,7 +1111,7 @@ async function carregarQuiz(): Promise<void> {
         );
 
         if (response.status === 401) {
-            window.location.replace("./login.html");
+            window.location.replace("/login.html");
             return;
         }
 
@@ -1282,7 +1231,7 @@ async function carregarQuiz(): Promise<void> {
                 });
 
                 if (tokenResponse.status === 401) {
-                    window.location.replace("./login.html");
+                    window.location.replace("/login.html");
                     return;
                 }
 
@@ -1306,7 +1255,7 @@ async function carregarQuiz(): Promise<void> {
                 );
 
                 if (correctionResponse.status === 401) {
-                    window.location.replace("./login.html");
+                    window.location.replace("/login.html");
                     return;
                 }
 
@@ -1528,7 +1477,7 @@ async function prepararAvaliacaoTrilha(): Promise<void> {
             credentials: "same-origin", cache: "no-store"
         });
         if (session.status === 401) {
-            window.location.replace("./login.html");
+            window.location.replace("/login.html");
             return;
         }
         if (!session.ok) throw new Error("Não foi possível verificar sua sessão. Atualize a página.");
@@ -1548,7 +1497,7 @@ async function prepararAvaliacaoTrilha(): Promise<void> {
                 credentials: "same-origin", cache: "no-store"
             });
             if (tokenResponse.status === 401) {
-                window.location.replace("./login.html");
+                window.location.replace("/login.html");
                 return;
             }
             if (!tokenResponse.ok) throw new Error("Não foi possível preparar a avaliação. Tente novamente.");
@@ -1560,7 +1509,7 @@ async function prepararAvaliacaoTrilha(): Promise<void> {
                 headers: { "X-CSRF-TOKEN": token }
             });
             if (response.status === 401) {
-                window.location.replace("./login.html");
+                window.location.replace("/login.html");
                 return;
             }
 
@@ -1663,7 +1612,7 @@ async function prepararAvaliacaoTrilha(): Promise<void> {
                 credentials: "same-origin", cache: "no-store"
             });
             if (tokenResponse.status === 401) {
-                window.location.replace("./login.html");
+                window.location.replace("/login.html");
                 return;
             }
             if (!tokenResponse.ok) throw new Error("Não foi possível preparar o envio. Tente novamente.");
@@ -1674,7 +1623,7 @@ async function prepararAvaliacaoTrilha(): Promise<void> {
                 body: JSON.stringify({ respostas })
             });
             if (response.status === 401) {
-                window.location.replace("./login.html");
+                window.location.replace("/login.html");
                 return;
             }
             const data = await response.json().catch(() => null);
@@ -1765,7 +1714,7 @@ async function carregarHistoricoAvaliacoes(): Promise<void> {
             : "/api/avaliacao-trilha/historico";
         const response = await fetch(url, { credentials: "same-origin", cache: "no-store" });
         if (response.status === 401) {
-            window.location.replace("./login.html");
+            window.location.replace("/login.html");
             return;
         }
         const data = await response.json().catch(() => null);

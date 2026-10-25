@@ -1031,6 +1031,10 @@ footer {
 }
 
 .lesson-content {
+    &[hidden] {
+        display: none;
+    }
+
     margin-top: 28px;
     color: $text;
     font-size: 16px;

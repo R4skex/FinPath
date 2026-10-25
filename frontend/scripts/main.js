@@ -21,7 +21,7 @@ function verificarSessao() {
                 cache: "no-store"
             });
             if (response.status === 401) {
-                window.location.replace("./login.html");
+                window.location.replace("/login.html");
                 return;
             }
             if (!response.ok) {
@@ -95,7 +95,7 @@ function iniciarDiagnostico() {
                 cache: "no-store"
             });
             if (response.status === 401) {
-                window.location.replace("./login.html");
+                window.location.replace("/login.html");
                 return;
             }
             if (!response.ok) {
@@ -164,7 +164,7 @@ function iniciarDiagnostico() {
                         cache: "no-store"
                     });
                     if (tokenResponse.status === 401) {
-                        window.location.replace("./login.html");
+                        window.location.replace("/login.html");
                         return;
                     }
                     if (!tokenResponse.ok) {
@@ -186,7 +186,7 @@ function iniciarDiagnostico() {
                         })
                     });
                     if (resultResponse.status === 401) {
-                        window.location.replace("./login.html");
+                        window.location.replace("/login.html");
                         return;
                     }
                     const data = yield resultResponse.json().catch(() => null);
@@ -291,7 +291,7 @@ logoutButton === null || logoutButton === void 0 ? void 0 : logoutButton.addEven
             cache: "no-store"
         });
         if (tokenResponse.status === 401) {
-            window.location.replace("./login.html");
+            window.location.replace("/login.html");
             return;
         }
         if (!tokenResponse.ok) {
@@ -309,7 +309,7 @@ logoutButton === null || logoutButton === void 0 ? void 0 : logoutButton.addEven
             throw new Error("Não foi possível encerrar a sessão.");
         }
         sessionStorage.removeItem("finpathDiagnosticResult");
-        window.location.replace("./login.html");
+        window.location.replace("/login.html");
     }
     catch (_a) {
         alert("Não foi possível sair. Tente novamente.");
@@ -333,7 +333,7 @@ function carregarHistorico() {
                 cache: "no-store"
             });
             if (response.status === 401) {
-                window.location.replace("./login.html");
+                window.location.replace("/login.html");
                 return;
             }
             if (!response.ok) {
@@ -393,7 +393,7 @@ function carregarTrilha() {
                 cache: "no-store"
             });
             if (response.status === 401) {
-                window.location.replace("./login.html");
+                window.location.replace("/login.html");
                 return;
             }
             const data = yield response.json().catch(() => null);
@@ -492,7 +492,7 @@ function carregarRecomendacaoResultado() {
                 cache: "no-store"
             });
             if (response.status === 401) {
-                window.location.replace("./login.html");
+                window.location.replace("/login.html");
                 return;
             }
             const data = yield response.json().catch(() => null);
@@ -523,6 +523,7 @@ function obterIdParametro(nome) {
 }
 function carregarListaAulas() {
     return __awaiter(this, void 0, void 0, function* () {
+        var _a;
         const page = document.querySelector("[data-lessons-page]");
         if (!page)
             return;
@@ -545,12 +546,12 @@ function carregarListaAulas() {
                     cache: "no-store"
                 });
                 if (quizResponse.status === 401) {
-                    window.location.replace("./login.html");
+                    window.location.replace("/login.html");
                     return;
                 }
                 quizLink.hidden = !quizResponse.ok;
             }
-            catch (_a) {
+            catch (_b) {
                 quizLink.hidden = true;
             }
         }
@@ -560,7 +561,7 @@ function carregarListaAulas() {
                 cache: "no-store"
             });
             if (response.status === 401) {
-                window.location.replace("./login.html");
+                window.location.replace("/login.html");
                 return;
             }
             if (!response.ok) {
@@ -575,7 +576,7 @@ function carregarListaAulas() {
                 title.textContent = `${aula.ordem}. ${aula.titulo}`;
                 const link = document.createElement("a");
                 link.className = "login-link";
-                link.href = `./aula.html?id=${aula.id}`;
+                link.href = (_a = aula.paginaUrl) !== null && _a !== void 0 ? _a : `/aula.html?id=${aula.id}`;
                 link.textContent = "Abrir aula";
                 const status = document.createElement("strong");
                 status.textContent = aula.concluida
@@ -622,7 +623,7 @@ function configurarProgressoAula(page, aulaId) {
                 cache: "no-store"
             });
             if (response.status === 401) {
-                window.location.replace("./login.html");
+                window.location.replace("/login.html");
                 return;
             }
             if (!response.ok) {
@@ -649,7 +650,7 @@ function configurarProgressoAula(page, aulaId) {
                     cache: "no-store"
                 });
                 if (tokenResponse.status === 401) {
-                    window.location.replace("./login.html");
+                    window.location.replace("/login.html");
                     return;
                 }
                 if (!tokenResponse.ok) {
@@ -664,7 +665,7 @@ function configurarProgressoAula(page, aulaId) {
                     }
                 });
                 if (response.status === 401) {
-                    window.location.replace("./login.html");
+                    window.location.replace("/login.html");
                     return;
                 }
                 const data = yield response.json().catch(() => null);
@@ -686,71 +687,6 @@ function configurarProgressoAula(page, aulaId) {
     });
 }
 // Renderiza os elementos editoriais da aula sem interpretar HTML do servidor.
-function renderizarConteudoAula(container, texto) {
-    const fragment = document.createDocumentFragment();
-    let paragraph = null;
-    let list = null;
-    function adicionarTexto(element, value) {
-        const partes = value.split(/(\*\*[^*]+\*\*)/g);
-        for (const parte of partes) {
-            if (parte.startsWith("**") && parte.endsWith("**") && parte.length > 4) {
-                const strong = document.createElement("strong");
-                strong.textContent = parte.slice(2, -2);
-                element.append(strong);
-            }
-            else {
-                element.append(document.createTextNode(parte));
-            }
-        }
-    }
-    for (const linha of texto.replace(/\r\n?/g, "\n").split("\n")) {
-        const value = linha.trim();
-        if (!value) {
-            paragraph = null;
-            list = null;
-            continue;
-        }
-        const heading = /^(#{1,6})\s+(.+)$/.exec(value);
-        const item = /^(?:[-*+]\s+|\d+\.\s+)(.+)$/.exec(value);
-        if (heading) {
-            const element = document.createElement(`h${Math.min(6, Math.max(2, heading[1].length))}`);
-            adicionarTexto(element, heading[2]);
-            fragment.append(element);
-            paragraph = null;
-            list = null;
-        }
-        else if (value.startsWith("> ")) {
-            const quote = document.createElement("blockquote");
-            adicionarTexto(quote, value.slice(2));
-            fragment.append(quote);
-            paragraph = null;
-            list = null;
-        }
-        else if (item) {
-            const tag = /^\d+\./.test(value) ? "ol" : "ul";
-            if (!list || list.tagName.toLowerCase() !== tag) {
-                list = document.createElement(tag);
-                fragment.append(list);
-            }
-            const element = document.createElement("li");
-            adicionarTexto(element, item[1]);
-            list.append(element);
-            paragraph = null;
-        }
-        else {
-            list = null;
-            if (!paragraph) {
-                paragraph = document.createElement("p");
-                fragment.append(paragraph);
-            }
-            else {
-                paragraph.append(document.createElement("br"));
-            }
-            adicionarTexto(paragraph, value);
-        }
-    }
-    container.replaceChildren(fragment);
-}
 function carregarAula() {
     return __awaiter(this, void 0, void 0, function* () {
         const page = document.querySelector("[data-lesson-page]");
@@ -764,8 +700,12 @@ function carregarAula() {
         if (!title || !moduleTitle || !content || !message || !back) {
             return;
         }
-        const aulaId = obterIdParametro("id");
-        if (aulaId === null) {
+        const paginaEstatica = page.hasAttribute("data-lesson-static");
+        const idPagina = page.dataset.lessonId;
+        const aulaId = idPagina && /^[1-9]\d*$/.test(idPagina)
+            ? Number(idPagina)
+            : obterIdParametro("id");
+        if (aulaId === null || !Number.isSafeInteger(aulaId) || aulaId > 2147483647) {
             message.textContent =
                 "Aula inválida. Escolha uma aula pela página do módulo.";
             return;
@@ -776,7 +716,7 @@ function carregarAula() {
                 cache: "no-store"
             });
             if (response.status === 401) {
-                window.location.replace("./login.html");
+                window.location.replace("/login.html");
                 return;
             }
             const data = yield response.json().catch(() => null);
@@ -784,10 +724,17 @@ function carregarAula() {
                 throw new Error((data === null || data === void 0 ? void 0 : data.mensagem) || "Não foi possível carregar a aula.");
             }
             const aula = data;
+            if (!paginaEstatica) {
+                if (!aula.paginaUrl) {
+                    throw new Error("O conteúdo desta aula ainda não está disponível.");
+                }
+                window.location.replace(aula.paginaUrl);
+                return;
+            }
             title.textContent = aula.titulo;
             moduleTitle.textContent = aula.moduloTitulo;
-            renderizarConteudoAula(content, aula.conteudo);
-            back.href = `./aulas.html?moduloId=${aula.moduloId}`;
+            content.hidden = false;
+            back.href = `/aulas.html?moduloId=${aula.moduloId}`;
             back.textContent = "Voltar às aulas do módulo";
             document.title = `${aula.titulo} | FINPATH`;
             message.textContent = "";
@@ -843,7 +790,7 @@ function carregarQuiz() {
                 cache: "no-store"
             });
             if (response.status === 401) {
-                window.location.replace("./login.html");
+                window.location.replace("/login.html");
                 return;
             }
             const data = yield response.json().catch(() => null);
@@ -939,7 +886,7 @@ function carregarQuiz() {
                         cache: "no-store"
                     });
                     if (tokenResponse.status === 401) {
-                        window.location.replace("./login.html");
+                        window.location.replace("/login.html");
                         return;
                     }
                     if (!tokenResponse.ok) {
@@ -956,7 +903,7 @@ function carregarQuiz() {
                         body: JSON.stringify({ respostas })
                     });
                     if (correctionResponse.status === 401) {
-                        window.location.replace("./login.html");
+                        window.location.replace("/login.html");
                         return;
                     }
                     const correction = yield correctionResponse.json().catch(() => null);
@@ -1124,7 +1071,7 @@ function prepararAvaliacaoTrilha() {
                 credentials: "same-origin", cache: "no-store"
             });
             if (session.status === 401) {
-                window.location.replace("./login.html");
+                window.location.replace("/login.html");
                 return;
             }
             if (!session.ok)
@@ -1145,7 +1092,7 @@ function prepararAvaliacaoTrilha() {
                     credentials: "same-origin", cache: "no-store"
                 });
                 if (tokenResponse.status === 401) {
-                    window.location.replace("./login.html");
+                    window.location.replace("/login.html");
                     return;
                 }
                 if (!tokenResponse.ok)
@@ -1157,7 +1104,7 @@ function prepararAvaliacaoTrilha() {
                     headers: { "X-CSRF-TOKEN": token }
                 });
                 if (response.status === 401) {
-                    window.location.replace("./login.html");
+                    window.location.replace("/login.html");
                     return;
                 }
                 const data = yield response.json().catch(() => null);
@@ -1257,7 +1204,7 @@ function prepararAvaliacaoTrilha() {
                     credentials: "same-origin", cache: "no-store"
                 });
                 if (tokenResponse.status === 401) {
-                    window.location.replace("./login.html");
+                    window.location.replace("/login.html");
                     return;
                 }
                 if (!tokenResponse.ok)
@@ -1269,7 +1216,7 @@ function prepararAvaliacaoTrilha() {
                     body: JSON.stringify({ respostas })
                 });
                 if (response.status === 401) {
-                    window.location.replace("./login.html");
+                    window.location.replace("/login.html");
                     return;
                 }
                 const data = yield response.json().catch(() => null);
@@ -1351,7 +1298,7 @@ function carregarHistoricoAvaliacoes() {
                 : "/api/avaliacao-trilha/historico";
             const response = yield fetch(url, { credentials: "same-origin", cache: "no-store" });
             if (response.status === 401) {
-                window.location.replace("./login.html");
+                window.location.replace("/login.html");
                 return;
             }
             const data = yield response.json().catch(() => null);

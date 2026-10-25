@@ -917,6 +917,9 @@ footer > p {
     width: 100%;
   }
 }
+.lesson-content[hidden] {
+  display: none;
+}
 .lesson-content {
   margin-top: 28px;
   color: #475569;

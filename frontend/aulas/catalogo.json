@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "moduloId": 1,
+    "arquivo": "/aulas/iniciante/01-organizacao-financeira/01-receitas-despesas-e-saldo-mensal.html"
+  },
+  {
+    "id": 2,
+    "moduloId": 1,
+    "arquivo": "/aulas/iniciante/01-organizacao-financeira/02-como-montar-e-acompanhar-um-orcamento.html"
+  },
+  {
+    "id": 3,
+    "moduloId": 1,
+    "arquivo": "/aulas/iniciante/01-organizacao-financeira/03-patrimonio-ativos-e-passivos.html"
+  },
+  {
+    "id": 4,
+    "moduloId": 1,
+    "arquivo": "/aulas/iniciante/01-organizacao-financeira/04-endividamento-e-capacidade-de-pagamento.html"
+  },
+  {
+    "id": 5,
+    "moduloId": 1,
+    "arquivo": "/aulas/iniciante/01-organizacao-financeira/05-metas-financeiras-e-reserva-de-emergencia.html"
+  },
+  {
+    "id": 6,
+    "moduloId": 2,
+    "arquivo": "/aulas/iniciante/02-matematica-financeira/01-porcentagem-e-variacoes-percentuais.html"
+  },
+  {
+    "id": 7,
+    "moduloId": 2,
+    "arquivo": "/aulas/iniciante/02-matematica-financeira/02-juros-simples-e-compostos.html"
+  },
+  {
+    "id": 8,
+    "moduloId": 2,
+    "arquivo": "/aulas/iniciante/02-matematica-financeira/03-taxas-e-equivalencia.html"
+  },
+  {
+    "id": 9,
+    "moduloId": 2,
+    "arquivo": "/aulas/iniciante/02-matematica-financeira/04-valor-presente-e-valor-futuro.html"
+  },
+  {
+    "id": 10,
+    "moduloId": 2,
+    "arquivo": "/aulas/iniciante/02-matematica-financeira/05-inflacao-e-rentabilidade-real.html"
+  },
+  {
+    "id": 11,
+    "moduloId": 3,
+    "arquivo": "/aulas/iniciante/03-economia-cotidiano/01-inflacao-e-poder-de-compra.html"
+  },
+  {
+    "id": 12,
+    "moduloId": 3,
+    "arquivo": "/aulas/iniciante/03-economia-cotidiano/02-selic-e-cdi.html"
+  },
+  {
+    "id": 13,
+    "moduloId": 3,
+    "arquivo": "/aulas/iniciante/03-economia-cotidiano/03-politica-monetaria-e-politica-fiscal.html"
+  },
+  {
+    "id": 14,
+    "moduloId": 3,
+    "arquivo": "/aulas/iniciante/03-economia-cotidiano/04-cambio-e-seus-efeitos-no-cotidiano.html"
+  },
+  {
+    "id": 15,
+    "moduloId": 3,
+    "arquivo": "/aulas/iniciante/03-economia-cotidiano/05-pib-e-atividade-economica.html"
+  },
+  {
+    "id": 16,
+    "moduloId": 1002,
+    "arquivo": "/aulas/iniciante/04-sistema-financeiro/01-para-que-serve-o-sistema-financeiro-nacional.html"
+  },
+  {
+    "id": 17,
+    "moduloId": 1002,
+    "arquivo": "/aulas/iniciante/04-sistema-financeiro/02-orgaos-normativos-e-entidades-supervisoras.html"
+  },
+  {
+    "id": 18,
+    "moduloId": 1002,
+    "arquivo": "/aulas/iniciante/04-sistema-financeiro/03-bancos-corretoras-e-distribuidoras.html"
+  },
+  {
+    "id": 19,
+    "moduloId": 1002,
+    "arquivo": "/aulas/iniciante/04-sistema-financeiro/04-negociacao-liquidacao-e-custodia.html"
+  },
+  {
+    "id": 20,
+    "moduloId": 1002,
+    "arquivo": "/aulas/iniciante/04-sistema-financeiro/05-autorregulacao-e-protecao-do-investidor.html"
+  },
+  {
+    "id": 21,
+    "moduloId": 1003,
+    "arquivo": "/aulas/iniciante/05-primeiros-investimentos/01-objetivos-e-perfil-do-investidor.html"
+  },
+  {
+    "id": 22,
+    "moduloId": 1003,
+    "arquivo": "/aulas/iniciante/05-primeiros-investimentos/02-risco-retorno-e-diversificacao.html"
+  },
+  {
+    "id": 23,
+    "moduloId": 1003,
+    "arquivo": "/aulas/iniciante/05-primeiros-investimentos/03-renda-fixa-e-titulos-publicos.html"
+  },
+  {
+    "id": 24,
+    "moduloId": 1003,
+    "arquivo": "/aulas/iniciante/05-primeiros-investimentos/04-titulos-bancarios-e-comparacao-de-resultados.html"
+  },
+  {
+    "id": 25,
+    "moduloId": 1003,
+    "arquivo": "/aulas/iniciante/05-primeiros-investimentos/05-fundos-acoes-e-previdencia-primeiros-conceitos.html"
+  },
+  {
+    "id": 26,
+    "moduloId": 1004,
+    "arquivo": "/aulas/iniciante/06-credito-consumo/01-consumo-consciente-e-planejamento-de-compras.html"
+  },
+  {
+    "id": 27,
+    "moduloId": 1004,
+    "arquivo": "/aulas/iniciante/06-credito-consumo/02-cartao-de-credito-e-controle-da-fatura.html"
+  },
+  {
+    "id": 28,
+    "moduloId": 1004,
+    "arquivo": "/aulas/iniciante/06-credito-consumo/03-cheque-especial-emprestimo-e-financiamento.html"
+  },
+  {
+    "id": 29,
+    "moduloId": 1004,
+    "arquivo": "/aulas/iniciante/06-credito-consumo/04-custo-efetivo-total-e-comparacao-de-propostas.html"
+  },
+  {
+    "id": 30,
+    "moduloId": 1004,
+    "arquivo": "/aulas/iniciante/06-credito-consumo/05-renegociacao-de-dividas-e-prevencao-a-golpes.html"
+  }
+]

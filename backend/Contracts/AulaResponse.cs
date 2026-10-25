@@ -5,7 +5,8 @@ public record AulaResumoResponse(
     int ModuloId,
     string Titulo,
     int Ordem,
-    bool Concluida
+    bool Concluida,
+    string? PaginaUrl = null
 );
 
 public record AulaResponse(
@@ -13,6 +14,6 @@ public record AulaResponse(
     int ModuloId,
     string ModuloTitulo,
     string Titulo,
-    string Conteudo,
+    string? PaginaUrl,
     int Ordem
 );

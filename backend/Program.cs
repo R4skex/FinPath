@@ -8,6 +8,7 @@ using Microsoft.AspNetCore.Authentication;
 using Microsoft.AspNetCore.Authentication.Cookies;
 using Microsoft.Extensions.FileProviders;
 using Microsoft.AspNetCore.Antiforgery;
+using FinPath.Api.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -53,6 +54,7 @@ builder.Services.AddScoped<PerguntaRepository>();
 builder.Services.AddScoped<DiagnosticoRepository>();
 builder.Services.AddScoped<TrilhaRepository>();
 builder.Services.AddScoped<AulaRepository>();
+builder.Services.AddSingleton<AulaCatalogo>();
 builder.Services.AddScoped<ProgressoAulaRepository>();
 builder.Services.AddScoped<QuizRepository>();
 builder.Services.AddScoped<QuizTrilhaRepository>();
@@ -62,6 +64,23 @@ var frontendPath = Path.GetFullPath(
     Path.Combine(app.Environment.ContentRootPath, "..", "frontend"));
 
 var frontendProvider = new PhysicalFileProvider(frontendPath);
+
+app.UseAuthentication();
+app.UseAuthorization();
+
+// As páginas HTML das aulas continuam exigindo a sessão autenticada.
+app.Use(async (context, next) =>
+{
+    if (context.Request.Path.StartsWithSegments("/aulas") &&
+        context.Request.Path.Value?.EndsWith(".html", StringComparison.OrdinalIgnoreCase) == true &&
+        context.User.Identity?.IsAuthenticated != true)
+    {
+        context.Response.Headers.CacheControl = "no-store";
+        context.Response.Redirect("/login.html");
+        return;
+    }
+    await next();
+});
 
 app.UseDefaultFiles(new DefaultFilesOptions
 {
@@ -73,14 +92,13 @@ app.UseStaticFiles(new StaticFileOptions
     FileProvider = frontendProvider,
     OnPrepareResponse = context =>
     {
-        if (app.Environment.IsDevelopment())
+        if (app.Environment.IsDevelopment() ||
+            context.Context.Request.Path.StartsWithSegments("/aulas"))
         {
             context.Context.Response.Headers.CacheControl = "no-store";
         }
     }
 });
-app.UseAuthentication();
-app.UseAuthorization();
 
 app.MapGet("/api/health", () => Results.Ok(new { status = "ok" }));
 
