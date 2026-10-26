@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Taxas nominais, efetivas e equivalentes | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html">Minha trilha</a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="42"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    Matemática financeira aplicada
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Taxas nominais, efetivas e equivalentes
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+<div class="lesson-content" data-lesson-content hidden>
+<p><strong>Nível:</strong> Intermediário · <strong>Trilha:</strong> Mercado financeiro e base CPA · <strong>Módulo:</strong> Matemática financeira aplicada · <strong>Aula:</strong> 3 de 8.</p>
+
+<p>Antes de comparar duas taxas, precisamos identificar o período a que se referem e como ocorre a capitalização. Uma taxa anunciada ao ano com capitalização mensal não deve ser interpretada automaticamente como taxa efetiva anual.</p>
+<h2>Objetivos da aula</h2><ul><li>Distinguir taxas proporcionais e equivalentes.</li><li>Converter taxas efetivas no regime composto.</li><li>Interpretar uma taxa nominal com periodicidade de capitalização definida.</li></ul>
+<h2>Taxa efetiva e fator de acumulação</h2>
+<p>A taxa efetiva mede a variação decorrente dos juros no período de referência. Uma taxa efetiva de 1% ao mês corresponde ao fator mensal 1,01. Após dois meses, com capitalização composta e taxa constante, o fator é 1,01² = 1,0201.</p>
+<p>Para converter uma taxa efetiva mensal em anual, com 12 períodos mensais: <strong>i anual = (1 + i mensal)<sup>12</sup> − 1</strong>. No sentido inverso: <strong>i mensal = (1 + i anual)<sup>1/12</sup> − 1</strong>.</p>
+<h2>Taxas equivalentes</h2><p>Taxas de períodos diferentes são equivalentes quando produzem o mesmo montante no mesmo horizonte, sob o regime considerado. Uma taxa de 1% ao mês equivale a aproximadamente <strong>12,6825% ao ano</strong> no regime composto, pois 1,01<sup>12</sup> − 1 ≈ 0,126825.</p>
+<p>Multiplicar 1% por 12 resulta em 12% ao ano, uma taxa proporcional. No regime composto ela não produz o mesmo fator de acumulação. Na capitalização simples, a proporcionalidade é compatível com a equivalência no horizonte considerado.</p>
+<h2>Taxa nominal com capitalização definida</h2><p>Considere a convenção de <strong>12% ao ano, nominal, com capitalização mensal</strong>. A taxa periódica é 12% ÷ 12 = 1% ao mês. Ao acumular esse fator por 12 meses, obtemos taxa efetiva anual de aproximadamente 12,6825%.</p>
+<p>Já 12% <em>efetivos</em> ao ano equivalem a aproximadamente 0,948879% ao mês: 1,12<sup>1/12</sup> − 1. A diferença está na convenção explicitada, não apenas no número anunciado.</p>
+<h2>Exemplo prático: comparar propostas</h2><p>A proposta A informa 1% efetivo ao mês; B informa 12,5% efetivos ao ano. Sem custos ou movimentações adicionais, em 12 meses e com R$ 10.000: A resulta em R$ 11.268,25 e B em R$ 11.250. A comparação só é válida se riscos, liquidez, prazo e demais condições forem compatíveis.</p>
+<h2>Contagem de dias</h2><p>Contratos podem utilizar dias úteis, corridos ou outras convenções. Uma base de 252 dias úteis e outra de 365 dias corridos não devem ser misturadas sem identificar o intervalo e a regra. Em uma base de N períodos por ano, a taxa efetiva por período é (1 + i anual)<sup>1/N</sup> − 1.</p>
+<h2>Conceitos importantes</h2><ul><li><strong>Taxa proporcional:</strong> obtida pela proporção entre prazos.</li><li><strong>Taxa equivalente:</strong> preserva o fator de acumulação no mesmo horizonte.</li><li><strong>Taxa nominal:</strong> deve ser lida junto à periodicidade de capitalização especificada.</li></ul>
+<h2>Resumo</h2><p>Compare taxas no mesmo período e regime. Em juros compostos, use potências e raízes. Identifique a base de dias e evite confundir taxa nominal de juros com rentabilidade nominal em oposição à real, assunto de outra aula.</p>
+<h2>Atividade de reflexão</h2><p>Uma aplicação rende 2% efetivos ao mês por três meses. Qual é a taxa efetiva trimestral? Ela é igual a 6%?</p><details><summary>Conferir o cálculo</summary><p>(1,02³ − 1) × 100 = <strong>6,1208%</strong>. Os 6% são proporcionais, mas não equivalentes no regime composto. Sobre R$ 1.000, o valor final é R$ 1.061,208 antes do arredondamento.</p></details>
+<h2>Referências e leitura complementar</h2><ul>
+<li>BANCO CENTRAL DO BRASIL. <a href="https://www3.bcb.gov.br/CALCIDADAO/publico/exibirMetodologiaFinanciamentoPrestacoesFixas.do?method=exibirMetodologiaFinanciamentoPrestacoesFixas">Metodologia do financiamento com prestações fixas.</a></li>
+<li>BANCO CENTRAL DO BRASIL. <a href="https://www3.bcb.gov.br/CALCIDADAO/publico/exibirMetodologiaValorFuturoCapital.do?method=exibirMetodologiaValorFuturoCapital">Metodologia do valor futuro de um capital.</a></li>
+<li>ANBIMA. <a href="https://data.anbima.com.br/regra-de-marcacao-a-mercado">Marcação a mercado.</a></li>
+<li>Leitura complementar: ASSAF NETO, Alexandre. <cite>Mercado Financeiro</cite>. Atlas.</li></ul>
+</div>
+
+            <div class="diagnostic-actions">
+                <button
+                    class="auth-submit"
+                    type="button"
+                    data-complete-lesson
+                    disabled
+                >
+                    Verificando progresso...
+                </button>
+            </div>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-action"
+                    href="/aulas.html?moduloId=5"
+                    data-lesson-back
+                >
+                    Voltar às aulas do módulo
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fluxo de caixa, valor presente e valor futuro | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html">Minha trilha</a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="41"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    Matemática financeira aplicada
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Fluxo de caixa, valor presente e valor futuro
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+<div class="lesson-content" data-lesson-content hidden>
+<p><strong>Nível:</strong> Intermediário · <strong>Trilha:</strong> Mercado financeiro e base CPA · <strong>Módulo:</strong> Matemática financeira aplicada · <strong>Aula:</strong> 2 de 8.</p>
+
+<p>Receber R$ 1.000 hoje e receber R$ 1.000 daqui a um ano são situações distintas. Para comparar alternativas, precisamos posicionar os pagamentos no tempo e transportá-los para uma mesma data com uma taxa coerente.</p>
+<h2>Objetivos da aula</h2><ul><li>Representar entradas e saídas em uma linha do tempo.</li><li>Calcular valor presente e valor futuro no regime composto.</li><li>Descontar fluxos que ocorrem em datas diferentes.</li><li>Comparar pagamento à vista e pagamento futuro sob hipóteses explícitas.</li></ul>
+<h2>Fluxo de caixa e ponto de vista</h2>
+<p>Um fluxo de caixa reúne valores e datas das movimentações. Pela perspectiva do investidor, o aporte costuma ser representado como saída negativa e o recebimento como entrada positiva. Para a contraparte, os sinais podem se inverter.</p>
+<p>O instante t = 0 é a data de referência, normalmente hoje. Se os períodos forem meses, t = 1 é o final do primeiro mês e t = 2 o final do segundo. Uma data sem movimentação não deve ser confundida com um recebimento.</p>
+<h3>Exemplo de linha do tempo</h3>
+<div class="lesson-table lesson-table--text"><table><caption>Perspectiva de quem aplica e recebe um único pagamento</caption><thead><tr><th scope="col">Data</th><th scope="col">Movimentação</th><th scope="col">Interpretação</th></tr></thead><tbody><tr><td>Hoje, t = 0</td><td>− R$ 1.000</td><td>Saída para realizar a aplicação</td></tr><tr><td>Final do mês 1</td><td>R$ 0</td><td>Sem recebimento intermediário</td></tr><tr><td>Final do mês 2</td><td>+ R$ 1.102,50</td><td>Recebimento final</td></tr></tbody></table></div>
+<h2>Valor futuro: transportar para uma data posterior</h2>
+<p>O valor futuro (VF) projeta um valor presente (VP) mediante uma taxa por período e um número de períodos. No regime composto:</p>
+<p><strong>VF = VP × (1 + i)<sup>n</sup></strong></p>
+<p>R$ 1.000 a uma taxa hipotética de 5% ao mês, por dois meses, resultam em VF = 1.000 × 1,05<sup>2</sup> = <strong>R$ 1.102,50.</strong> A taxa elevada é usada apenas para facilitar a visualização do cálculo, sem representar promessa de investimento.</p>
+<h2>Valor presente: transportar para uma data anterior</h2>
+<p>O valor presente é obtido descontando o fluxo futuro. No desconto racional composto, usamos a operação inversa da capitalização:</p>
+<p><strong>VP = VF ÷ (1 + i)<sup>n</sup></strong></p>
+<p>Assim, R$ 1.102,50 recebidos em dois meses, à taxa de desconto de 5% ao mês, correspondem a VP = 1.102,50 ÷ 1,05<sup>2</sup> = <strong>R$ 1.000.</strong></p>
+<p>A diferença entre o valor futuro e seu valor presente é o desconto em reais. Neste exemplo, são R$ 102,50. Não calcule o valor presente simplesmente subtraindo i × n do valor futuro: isso representa outra convenção, não a inversa da capitalização composta.</p>
+<h2>Comparando à vista e a prazo</h2>
+<p>Um bem custa R$ 980 hoje ou R$ 1.000 daqui a um mês. Para uma taxa de oportunidade hipotética de 1% ao mês, o valor presente do pagamento futuro é:</p>
+<p><strong>VP = 1.000 ÷ 1,01 ≈ R$ 990,10.</strong></p>
+<p>Nessa taxa e considerando apenas esses fluxos, pagar R$ 980 hoje tem menor custo em valor presente. Para inverter a análise, R$ 980 aplicados a 1% por um mês virariam R$ 989,80, insuficientes para quitar R$ 1.000.</p>
+<p>A decisão real também considera disponibilidade de caixa, risco, liquidez, impostos e custos. A taxa de oportunidade deve refletir uma alternativa comparável e efetivamente acessível; não é adequado usar um retorno arriscado como se fosse garantido.</p>
+<h2>Mais de um recebimento</h2>
+<p>Cada fluxo precisa ser descontado pelo número de períodos entre sua data e a data de referência. Para uma taxa constante, somamos os valores presentes: <strong>VP total = Σ [FC<sub>t</sub> ÷ (1 + i)<sup>t</sup>]</strong>.</p>
+<p>Considere R$ 500 no final do mês 1 e R$ 500 no final do mês 2, a 1% ao mês. O primeiro vale hoje R$ 495,0495…; o segundo, R$ 490,1480…. A soma, arredondada ao final, é <strong>R$ 985,20</strong>.</p>
+<p>Não desconte R$ 1.000 integralmente por dois meses, porque metade será recebida antes. Evite também arredondar cada etapa cedo demais: nesse exemplo, somar parcelas já arredondadas pode produzir diferença de um centavo.</p>
+<h2>Taxa de desconto e preço</h2>
+<p>Mantidos os mesmos fluxos futuros positivos, uma taxa de desconto maior reduz seu valor presente. Essa relação ajuda a compreender a precificação de títulos, que será aprofundada ao estudar marcação a mercado.</p>
+<p>As fórmulas desta aula pressupõem taxa constante e períodos compatíveis. Fluxos com datas irregulares e estruturas de taxas diferentes exigem convenções e fatores próprios.</p>
+<h2>Conceitos importantes</h2><ul><li><strong>Data focal:</strong> data para a qual os fluxos são transportados.</li><li><strong>Capitalizar:</strong> levar um valor para o futuro.</li><li><strong>Descontar:</strong> trazer um fluxo futuro para uma data anterior.</li><li><strong>Custo de oportunidade:</strong> retorno ou benefício da alternativa relevante à qual se renuncia.</li></ul>
+<h2>Resumo</h2><p>Desenhe os fluxos com seus sinais e datas. Para comparar valores, escolha uma data focal e uma taxa consistente. Capitalizar e descontar são operações inversas no mesmo regime; em vários pagamentos, trate cada data separadamente.</p>
+<h2>Atividade de reflexão</h2><p>Você receberá R$ 1.210 daqui a dois anos. Usando taxa de desconto hipotética de 10% ao ano, qual é o valor presente? E qual seria se o recebimento ocorresse em apenas um ano?</p>
+<details><summary>Conferir o cálculo</summary><p>Em dois anos: VP = 1.210 ÷ 1,10<sup>2</sup> = R$ 1.000. Em um ano: VP = 1.210 ÷ 1,10 = R$ 1.100.</p><p>Antecipar o mesmo recebimento aumenta seu valor presente quando a taxa é positiva. Os valores são equivalências matemáticas na taxa adotada, não garantias de que um crédito possa ser vendido por esses preços.</p></details>
+<h2>Referências e leitura complementar</h2><ul>
+<li>BANCO CENTRAL DO BRASIL. <a href="https://www3.bcb.gov.br/CALCIDADAO/publico/exibirMetodologiaValorFuturoCapital.do?method=exibirMetodologiaValorFuturoCapital">Calculadora do Cidadão: metodologia do valor futuro de um capital.</a></li>
+<li>COMISSÃO DE VALORES MOBILIÁRIOS. <a href="https://cvmweb.cvm.gov.br/SWB/Sistemas/SCW/CPublica/CAnalitica/Glossario/FormDescricaoTermo.aspx?termo=jurcomp">Glossário: juros compostos.</a></li>
+<li>Leitura complementar: ASSAF NETO, Alexandre. <cite>Mercado Financeiro</cite>. Atlas.</li></ul>
+</div>
+
+            <div class="diagnostic-actions">
+                <button
+                    class="auth-submit"
+                    type="button"
+                    data-complete-lesson
+                    disabled
+                >
+                    Verificando progresso...
+                </button>
+            </div>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-action"
+                    href="/aulas.html?moduloId=5"
+                    data-lesson-back
+                >
+                    Voltar às aulas do módulo
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

@@ -153,5 +153,85 @@
     "id": 30,
     "moduloId": 1004,
     "arquivo": "/aulas/iniciante/06-credito-consumo/05-renegociacao-de-dividas-e-prevencao-a-golpes.html"
+  },
+  {
+  "id": 32,
+  "moduloId": 4,
+  "arquivo": "/aulas/intermediario/01-estrutura-e-dinamica-do-mercado-financeiro/01-intermediacao-financeira-e-estrutura-do-sfn.html"
+  },
+  {
+    "id": 33,
+    "moduloId": 4,
+    "arquivo": "/aulas/intermediario/01-estrutura-e-dinamica-do-mercado-financeiro/02-orgaos-normativos-supervisores-e-operadores.html"
+  },
+  {
+    "id": 34,
+    "moduloId": 4,
+    "arquivo": "/aulas/intermediario/01-estrutura-e-dinamica-do-mercado-financeiro/03-segmentos-do-mercado-financeiro.html"
+  },
+  {
+    "id": 35,
+    "moduloId": 4,
+    "arquivo": "/aulas/intermediario/01-estrutura-e-dinamica-do-mercado-financeiro/04-mercado-primario-e-secundario.html"
+  },
+  {
+    "id": 36,
+    "moduloId": 4,
+    "arquivo": "/aulas/intermediario/01-estrutura-e-dinamica-do-mercado-financeiro/05-politicas-monetaria-fiscal-e-cambial.html"
+  },
+  {
+    "id": 37,
+    "moduloId": 4,
+    "arquivo": "/aulas/intermediario/01-estrutura-e-dinamica-do-mercado-financeiro/06-copom-selic-e-instrumentos-de-politica-monetaria.html"
+  },
+  {
+    "id": 38,
+    "moduloId": 4,
+    "arquivo": "/aulas/intermediario/01-estrutura-e-dinamica-do-mercado-financeiro/07-sistemas-de-pagamento-compensacao-e-liquidacao.html"
+  },
+  {
+    "id": 39,
+    "moduloId": 4,
+    "arquivo": "/aulas/intermediario/01-estrutura-e-dinamica-do-mercado-financeiro/08-registro-custodia-b3-e-sistema-selic.html"
+  },
+  {
+    "id": 40,
+    "moduloId": 5,
+    "arquivo": "/aulas/intermediario/02-matematica-financeira-aplicada/01-capitalizacao-simples-e-composta.html"
+  },
+  {
+    "id": 41,
+    "moduloId": 5,
+    "arquivo": "/aulas/intermediario/02-matematica-financeira-aplicada/02-fluxo-de-caixa-valor-presente-e-valor-futuro.html"
+  },
+  {
+    "id": 42,
+    "moduloId": 5,
+    "arquivo": "/aulas/intermediario/02-matematica-financeira-aplicada/03-taxas-nominais-efetivas-e-equivalentes.html"
+  },
+  {
+    "id": 43,
+    "moduloId": 5,
+    "arquivo": "/aulas/intermediario/02-matematica-financeira-aplicada/04-desconto-racional-e-comercial.html"
+  },
+  {
+    "id": 44,
+    "moduloId": 5,
+    "arquivo": "/aulas/intermediario/02-matematica-financeira-aplicada/05-series-de-pagamentos-e-acumulacao.html"
+  },
+  {
+    "id": 45,
+    "moduloId": 5,
+    "arquivo": "/aulas/intermediario/02-matematica-financeira-aplicada/06-sistemas-de-amortizacao-sac-e-price.html"
+  },
+  {
+    "id": 46,
+    "moduloId": 5,
+    "arquivo": "/aulas/intermediario/02-matematica-financeira-aplicada/07-rentabilidade-nominal-real-e-liquida.html"
+  },
+  {
+    "id": 47,
+    "moduloId": 5,
+    "arquivo": "/aulas/intermediario/02-matematica-financeira-aplicada/08-estrutura-de-juros-e-marcacao-a-mercado.html"
   }
 ]

@@ -444,6 +444,22 @@ app.MapGet("/api/trilhas/recomendada", async (
     return Results.Ok(trilha);
 }).RequireAuthorization();
 
+app.MapGet("/api/trilhas/{trilhaId:int}", async (
+    int trilhaId, TrilhaRepository repository, HttpContext context,
+    CancellationToken cancellationToken) =>
+{
+    if (trilhaId <= 0)
+        return Results.BadRequest(new { mensagem = "Informe uma trilha válida." });
+    if (!int.TryParse(context.User.FindFirstValue(ClaimTypes.NameIdentifier), out var usuarioId))
+        return Results.Unauthorized();
+
+    context.Response.Headers.CacheControl = "no-store";
+    var trilha = await repository.BuscarRecomendadaAsync(usuarioId, cancellationToken, trilhaId);
+    return trilha is null
+        ? Results.NotFound(new { mensagem = "Trilha não encontrada." })
+        : Results.Ok(trilha);
+}).RequireAuthorization();
+
 app.MapGet("/api/trilhas/{trilhaId:int}/progresso", async (
     int trilhaId, TrilhaRepository repository, HttpContext context,
     CancellationToken cancellationToken) =>

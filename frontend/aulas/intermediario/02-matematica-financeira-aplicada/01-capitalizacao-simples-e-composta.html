@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Capitalização simples e composta | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html">Minha trilha</a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="40"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    Matemática financeira aplicada
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Capitalização simples e composta
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+<div class="lesson-content" data-lesson-content hidden>
+<p><strong>Nível:</strong> Intermediário · <strong>Trilha:</strong> Mercado financeiro e base CPA · <strong>Módulo:</strong> Matemática financeira aplicada · <strong>Aula:</strong> 1 de 8.</p>
+
+<p>A taxa de juros só pode ser interpretada junto com o prazo e o regime de capitalização. Nesta aula, vamos comparar como um mesmo capital evolui quando os juros incidem apenas sobre o valor inicial ou sobre o saldo acumulado.</p>
+<h2>Objetivos da aula</h2>
+<ul><li>Identificar capital, juros, montante, taxa e prazo.</li><li>Calcular resultados nos regimes simples e composto.</li><li>Usar taxas e prazos na mesma unidade.</li><li>Comparar propostas sem confundir valor acumulado com rendimento.</li></ul>
+<h2>Organizando os dados antes de calcular</h2>
+<p>O <strong>capital inicial (C)</strong> é o valor aplicado ou tomado emprestado no início. Os <strong>juros (J)</strong> representam a remuneração ou o custo do capital. O <strong>montante (M)</strong> é o capital acrescido dos juros: M = C + J.</p>
+<p>A <strong>taxa (i)</strong> deve estar na forma decimal: 2% = 0,02. O <strong>prazo (n)</strong> indica quantos períodos são considerados. Para uma taxa mensal, use o número de meses; para uma taxa anual, o número de anos, respeitando o regime e a convenção da operação.</p>
+<blockquote>Nos exemplos desta aula, a taxa é constante, não há novos aportes ou retiradas e os valores são brutos, sem impostos, tarifas ou inadimplência.</blockquote>
+<h2>Capitalização simples</h2>
+<p>Nos juros simples, os juros de cada período são calculados sobre o capital inicial. Para períodos de igual duração e taxa constante, o acréscimo em reais é constante.</p>
+<p><strong>J = C × i × n</strong><br><strong>M = C × (1 + i × n)</strong></p>
+<h3>Exemplo resolvido</h3>
+<p>Para C = R$ 2.000, i = 2% ao mês e n = 3 meses:</p>
+<ol><li>Converta a taxa: 2 ÷ 100 = 0,02.</li><li>Calcule os juros: 2.000 × 0,02 × 3 = R$ 120.</li><li>Some ao capital: 2.000 + 120 = <strong>R$ 2.120.</strong></li></ol>
+<p>Cada mês acrescenta R$ 40, pois a base continua sendo R$ 2.000. O saldo total aumenta, mas os juros já apurados não são incorporados à base do cálculo seguinte.</p>
+<h2>Capitalização composta</h2>
+<p>Nos juros compostos, os juros incorporados ao saldo passam a compor a base dos períodos seguintes. O fator (1 + i) é aplicado sucessivamente ao capital.</p>
+<p><strong>M = C × (1 + i)<sup>n</sup></strong><br><strong>J = M − C</strong></p>
+<p>Usando os mesmos dados: M = 2.000 × 1,02<sup>3</sup> = R$ 2.122,416. Arredondando apenas o resultado final, o montante é <strong>R$ 2.122,42</strong> e os juros são R$ 122,42.</p>
+<h2>Comparação período a período</h2>
+<div class="lesson-table"><table><caption>R$ 2.000 a 2% ao mês, sem movimentações adicionais</caption><thead><tr><th scope="col">Mês</th><th scope="col">Saldo simples</th><th scope="col">Saldo composto</th></tr></thead><tbody><tr><td>0</td><td>R$ 2.000,00</td><td>R$ 2.000,00</td></tr><tr><td>1</td><td>R$ 2.040,00</td><td>R$ 2.040,00</td></tr><tr><td>2</td><td>R$ 2.080,00</td><td>R$ 2.080,80</td></tr><tr><td>3</td><td>R$ 2.120,00</td><td>R$ 2.122,42</td></tr></tbody></table></div>
+<p>No primeiro período, os resultados coincidem. Com taxa positiva e mais de um período inteiro, o efeito da capitalização composta aparece. As duas fórmulas descrevem regimes diferentes; não são opções intercambiáveis para um mesmo contrato.</p>
+<h2>Taxa mensal não é taxa anual dividida automaticamente</h2>
+<p>Uma taxa efetiva de 2% ao mês, capitalizada por 12 meses, corresponde a (1,02<sup>12</sup> − 1) × 100 ≈ <strong>26,82% ao ano</strong>. Multiplicar 2% por 12 produz 24%, uma taxa proporcional, que não é a taxa efetiva anual equivalente no regime composto.</p>
+<p>Ao ler uma proposta, identifique se a taxa informada é nominal ou efetiva e qual é a periodicidade de capitalização. A equivalência entre taxas será aprofundada nas próximas aulas.</p>
+<h2>Aplicação e dívida</h2>
+<p>O mesmo mecanismo matemático pode representar crescimento de uma aplicação ou de um saldo devedor. Uma dívida com parcelas exige analisar os pagamentos: não se pode aplicar a fórmula de um único capital sem considerar amortizações, encargos e datas.</p>
+<p>Da mesma forma, uma aplicação com depósitos mensais exige tratar cada aporte pelo tempo em que ele permanece investido. Não é correto supor que todos os depósitos renderam desde a data inicial.</p>
+<h2>Conceitos importantes</h2>
+<ul><li><strong>Capital:</strong> base inicial da operação.</li><li><strong>Montante:</strong> capital acrescido dos juros.</li><li><strong>Capitalização:</strong> forma pela qual os juros são acumulados.</li><li><strong>Taxa equivalente:</strong> taxa de outro período que produz o mesmo fator de acumulação no regime considerado.</li></ul>
+<h2>Resumo</h2><p>Nos juros simples, a base permanece no capital inicial. Nos compostos, o saldo acumulado é a base seguinte. Antes de calcular, alinhe unidades, converta a taxa para decimal e verifique se há movimentações ou custos adicionais.</p>
+<h2>Atividade de reflexão</h2><p>Um capital de R$ 5.000 permanece por dois meses a 1% ao mês, sem aportes ou retiradas. Calcule montante e juros nos dois regimes. Por que os montantes são diferentes?</p>
+<details><summary>Conferir o cálculo</summary><p>No regime simples: M = 5.000 × (1 + 0,01 × 2) = R$ 5.100; J = R$ 100.</p><p>No composto: M = 5.000 × 1,01<sup>2</sup> = R$ 5.100,50; J = R$ 100,50. Os R$ 0,50 adicionais são os juros do segundo mês sobre os R$ 50 incorporados no primeiro.</p></details>
+<h2>Referências e leitura complementar</h2><ul>
+<li>BANCO CENTRAL DO BRASIL. <a href="https://www3.bcb.gov.br/CALCIDADAO/publico/exibirMetodologiaValorFuturoCapital.do?method=exibirMetodologiaValorFuturoCapital">Calculadora do Cidadão: metodologia do valor futuro de um capital.</a></li>
+<li>COMISSÃO DE VALORES MOBILIÁRIOS. <a href="https://cvmweb.cvm.gov.br/SWB/Sistemas/SCW/CPublica/CAnalitica/Glossario/FormDescricaoTermo.aspx?termo=jurcomp">Glossário: juros compostos.</a></li>
+<li>Leitura complementar: ASSAF NETO, Alexandre. <cite>Mercado Financeiro</cite>. Atlas.</li></ul>
+</div>
+
+            <div class="diagnostic-actions">
+                <button
+                    class="auth-submit"
+                    type="button"
+                    data-complete-lesson
+                    disabled
+                >
+                    Verificando progresso...
+                </button>
+            </div>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-action"
+                    href="/aulas.html?moduloId=5"
+                    data-lesson-back
+                >
+                    Voltar às aulas do módulo
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

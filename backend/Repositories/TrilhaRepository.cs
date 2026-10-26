@@ -49,7 +49,8 @@ public class TrilhaRepository
 
     public async Task<TrilhaResponse?> BuscarRecomendadaAsync(
         int usuarioId,
-        CancellationToken cancellationToken)
+        CancellationToken cancellationToken,
+        int? trilhaId = null)
     {
         await using var connection = new SqlConnection(_connectionString);
         await connection.OpenAsync(cancellationToken);
@@ -81,17 +82,20 @@ public class TrilhaRepository
         ) AS AulasConcluidas
     FROM dbo.Trilhas t
     LEFT JOIN dbo.Modulos m ON m.TrilhaId = t.Id
-    WHERE t.Nivel = (
+    WHERE (@TrilhaId IS NOT NULL AND t.Id = @TrilhaId)
+       OR (@TrilhaId IS NULL AND t.Nivel = (
         SELECT TOP (1) d.Nivel
         FROM dbo.Diagnosticos d
         WHERE d.UsuarioId = @UsuarioId
         ORDER BY d.CriadoEm DESC, d.Id DESC
-    )
+    ))
     ORDER BY m.Ordem;
     """;
 
         command.Parameters.Add("@UsuarioId", SqlDbType.Int).Value =
             usuarioId;
+        command.Parameters.Add("@TrilhaId", SqlDbType.Int).Value =
+            (object?)trilhaId ?? DBNull.Value;
 
         await using var reader =
             await command.ExecuteReaderAsync(cancellationToken);

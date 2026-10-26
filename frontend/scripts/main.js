@@ -388,7 +388,15 @@ function carregarTrilha() {
             return;
         }
         try {
-            const response = yield fetch("/api/trilhas/recomendada", {
+            const parametros = new URLSearchParams(window.location.search);
+            const trilhaId = parametros.get("trilhaId");
+            if (trilhaId !== null && !/^[1-9]\d*$/.test(trilhaId)) {
+                throw new Error("Informe uma trilha válida.");
+            }
+            const endpoint = trilhaId === null
+                ? "/api/trilhas/recomendada"
+                : `/api/trilhas/${trilhaId}`;
+            const response = yield fetch(endpoint, {
                 credentials: "same-origin",
                 cache: "no-store"
             });
