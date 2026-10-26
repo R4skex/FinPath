@@ -233,5 +233,325 @@
     "id": 47,
     "moduloId": 5,
     "arquivo": "/aulas/intermediario/02-matematica-financeira-aplicada/08-estrutura-de-juros-e-marcacao-a-mercado.html"
+  },
+  {
+    "id": 48,
+    "moduloId": 6,
+    "arquivo": "/aulas/intermediario/03-mercado-de-credito-e-renda-fixa/01-credito-renda-fixa-e-caracteristicas-das-emissoes.html"
+  },
+  {
+    "id": 49,
+    "moduloId": 6,
+    "arquivo": "/aulas/intermediario/03-mercado-de-credito-e-renda-fixa/02-titulos-publicos-selic-prefixado-e-ipca.html"
+  },
+  {
+    "id": 50,
+    "moduloId": 6,
+    "arquivo": "/aulas/intermediario/03-mercado-de-credito-e-renda-fixa/03-cdb-rdb-e-captacao-bancaria.html"
+  },
+  {
+    "id": 51,
+    "moduloId": 6,
+    "arquivo": "/aulas/intermediario/03-mercado-de-credito-e-renda-fixa/04-lci-lca-lcd-e-letras-financeiras.html"
+  },
+  {
+    "id": 52,
+    "moduloId": 6,
+    "arquivo": "/aulas/intermediario/03-mercado-de-credito-e-renda-fixa/05-debentures-e-financiamento-de-empresas.html"
+  },
+  {
+    "id": 53,
+    "moduloId": 6,
+    "arquivo": "/aulas/intermediario/03-mercado-de-credito-e-renda-fixa/06-cri-cra-e-securitizacao-de-recebiveis.html"
+  },
+  {
+    "id": 54,
+    "moduloId": 6,
+    "arquivo": "/aulas/intermediario/03-mercado-de-credito-e-renda-fixa/07-operacoes-compromissadas.html"
+  },
+  {
+    "id": 55,
+    "moduloId": 6,
+    "arquivo": "/aulas/intermediario/03-mercado-de-credito-e-renda-fixa/08-garantias-fgc-e-limites-de-protecao.html"
+  },
+  {
+    "id": 56,
+    "moduloId": 6,
+    "arquivo": "/aulas/intermediario/03-mercado-de-credito-e-renda-fixa/09-tributacao-e-retornos-liquidos.html"
+  },
+  {
+    "id": 57,
+    "moduloId": 6,
+    "arquivo": "/aulas/intermediario/03-mercado-de-credito-e-renda-fixa/10-riscos-preco-e-marcacao-a-mercado.html"
+  },
+  {
+    "id": 58,
+    "moduloId": 1006,
+    "arquivo": "/aulas/intermediario/04-mercado-de-capitais-e-acoes/01-mercado-de-capitais-ipo-e-ofertas-publicas.html"
+  },
+  {
+    "id": 59,
+    "moduloId": 1006,
+    "arquivo": "/aulas/intermediario/04-mercado-de-capitais-e-acoes/02-acoes-on-pn-e-direitos-do-acionista.html"
+  },
+  {
+    "id": 60,
+    "moduloId": 1006,
+    "arquivo": "/aulas/intermediario/04-mercado-de-capitais-e-acoes/03-dividendos-jcp-e-eventos-societarios.html"
+  },
+  {
+    "id": 61,
+    "moduloId": 1006,
+    "arquivo": "/aulas/intermediario/04-mercado-de-capitais-e-acoes/04-negociacao-em-bolsa-ordens-e-liquidacao.html"
+  },
+  {
+    "id": 62,
+    "moduloId": 1006,
+    "arquivo": "/aulas/intermediario/04-mercado-de-capitais-e-acoes/05-indices-de-mercado-e-benchmarks.html"
+  },
+  {
+    "id": 63,
+    "moduloId": 1006,
+    "arquivo": "/aulas/intermediario/04-mercado-de-capitais-e-acoes/06-etfs-e-fundos-de-indice.html"
+  },
+  {
+    "id": 64,
+    "moduloId": 1006,
+    "arquivo": "/aulas/intermediario/04-mercado-de-capitais-e-acoes/07-bdrs-e-exposicao-internacional.html"
+  },
+  {
+    "id": 65,
+    "moduloId": 1006,
+    "arquivo": "/aulas/intermediario/04-mercado-de-capitais-e-acoes/08-fundos-imobiliarios-e-seus-riscos.html"
+  },
+  {
+    "id": 66,
+    "moduloId": 1006,
+    "arquivo": "/aulas/intermediario/04-mercado-de-capitais-e-acoes/09-introducao-a-analise-de-acoes.html"
+  },
+  {
+    "id": 67,
+    "moduloId": 1005,
+    "arquivo": "/aulas/intermediario/05-fundos-de-investimento/01-estrutura-classes-e-subclasses.html"
+  },
+  {
+    "id": 68,
+    "moduloId": 1005,
+    "arquivo": "/aulas/intermediario/05-fundos-de-investimento/02-classes-abertas-fechadas-e-responsabilidade.html"
+  },
+  {
+    "id": 69,
+    "moduloId": 1005,
+    "arquivo": "/aulas/intermediario/05-fundos-de-investimento/03-cotas-aplicacao-cotizacao-e-resgate.html"
+  },
+  {
+    "id": 70,
+    "moduloId": 1005,
+    "arquivo": "/aulas/intermediario/05-fundos-de-investimento/04-administrador-gestor-custodiante-e-distribuidor.html"
+  },
+  {
+    "id": 71,
+    "moduloId": 1005,
+    "arquivo": "/aulas/intermediario/05-fundos-de-investimento/05-tipos-de-fundos-e-politica-de-investimento.html"
+  },
+  {
+    "id": 72,
+    "moduloId": 1005,
+    "arquivo": "/aulas/intermediario/05-fundos-de-investimento/06-taxas-de-administracao-gestao-e-distribuicao.html"
+  },
+  {
+    "id": 73,
+    "moduloId": 1005,
+    "arquivo": "/aulas/intermediario/05-fundos-de-investimento/07-taxa-de-performance-e-comparacao-de-resultados.html"
+  },
+  {
+    "id": 74,
+    "moduloId": 1005,
+    "arquivo": "/aulas/intermediario/05-fundos-de-investimento/08-riscos-liquidez-e-diversificacao.html"
+  },
+  {
+    "id": 75,
+    "moduloId": 1005,
+    "arquivo": "/aulas/intermediario/05-fundos-de-investimento/09-tributacao-e-come-cotas.html"
+  },
+  {
+    "id": 76,
+    "moduloId": 1005,
+    "arquivo": "/aulas/intermediario/05-fundos-de-investimento/10-documentos-governanca-e-selecao-de-fundos.html"
+  },
+  {
+    "id": 77,
+    "moduloId": 1010,
+    "arquivo": "/aulas/intermediario/06-risco-e-retorno/01-retorno-esperado-realizado-e-risco-retorno.html"
+  },
+  {
+    "id": 78,
+    "moduloId": 1010,
+    "arquivo": "/aulas/intermediario/06-risco-e-retorno/02-risco-de-mercado-e-fatores-de-preco.html"
+  },
+  {
+    "id": 79,
+    "moduloId": 1010,
+    "arquivo": "/aulas/intermediario/06-risco-e-retorno/03-risco-de-credito-e-de-contraparte.html"
+  },
+  {
+    "id": 80,
+    "moduloId": 1010,
+    "arquivo": "/aulas/intermediario/06-risco-e-retorno/04-risco-de-liquidez-e-horizonte.html"
+  },
+  {
+    "id": 81,
+    "moduloId": 1010,
+    "arquivo": "/aulas/intermediario/06-risco-e-retorno/05-risco-sistematico-e-nao-sistematico.html"
+  },
+  {
+    "id": 82,
+    "moduloId": 1010,
+    "arquivo": "/aulas/intermediario/06-risco-e-retorno/06-volatilidade-e-interpretacao-das-oscilacoes.html"
+  },
+  {
+    "id": 83,
+    "moduloId": 1010,
+    "arquivo": "/aulas/intermediario/06-risco-e-retorno/07-correlacao-e-comportamento-conjunto.html"
+  },
+  {
+    "id": 84,
+    "moduloId": 1010,
+    "arquivo": "/aulas/intermediario/06-risco-e-retorno/08-diversificacao-e-construcao-de-carteira.html"
+  },
+  {
+    "id": 85,
+    "moduloId": 1007,
+    "arquivo": "/aulas/intermediario/07-previdencia-complementar/01-previdencia-social-aberta-e-fechada.html"
+  },
+  {
+    "id": 86,
+    "moduloId": 1007,
+    "arquivo": "/aulas/intermediario/07-previdencia-complementar/02-pgbl-vgbl-e-bases-de-tributacao.html"
+  },
+  {
+    "id": 87,
+    "moduloId": 1007,
+    "arquivo": "/aulas/intermediario/07-previdencia-complementar/03-acumulacao-contribuicoes-e-investimentos.html"
+  },
+  {
+    "id": 88,
+    "moduloId": 1007,
+    "arquivo": "/aulas/intermediario/07-previdencia-complementar/04-taxas-carregamento-e-custos.html"
+  },
+  {
+    "id": 89,
+    "moduloId": 1007,
+    "arquivo": "/aulas/intermediario/07-previdencia-complementar/05-tributacao-progressiva-e-ajuste-anual.html"
+  },
+  {
+    "id": 90,
+    "moduloId": 1007,
+    "arquivo": "/aulas/intermediario/07-previdencia-complementar/06-tributacao-regressiva-e-prazo.html"
+  },
+  {
+    "id": 91,
+    "moduloId": 1007,
+    "arquivo": "/aulas/intermediario/07-previdencia-complementar/07-portabilidade-resgate-e-carencias.html"
+  },
+  {
+    "id": 92,
+    "moduloId": 1007,
+    "arquivo": "/aulas/intermediario/07-previdencia-complementar/08-beneficiarios-e-modalidades-de-renda.html"
+  },
+  {
+    "id": 93,
+    "moduloId": 1007,
+    "arquivo": "/aulas/intermediario/07-previdencia-complementar/09-planejamento-e-adequacao-ao-investidor.html"
+  },
+  {
+    "id": 94,
+    "moduloId": 1008,
+    "arquivo": "/aulas/intermediario/08-perfil-do-investidor-e-suitability/01-objetivos-financeiros-e-prioridades.html"
+  },
+  {
+    "id": 95,
+    "moduloId": 1008,
+    "arquivo": "/aulas/intermediario/08-perfil-do-investidor-e-suitability/02-horizonte-e-necessidade-de-liquidez.html"
+  },
+  {
+    "id": 96,
+    "moduloId": 1008,
+    "arquivo": "/aulas/intermediario/08-perfil-do-investidor-e-suitability/03-situacao-financeira-e-capacidade-de-risco.html"
+  },
+  {
+    "id": 97,
+    "moduloId": 1008,
+    "arquivo": "/aulas/intermediario/08-perfil-do-investidor-e-suitability/04-tolerancia-conhecimento-e-experiencia.html"
+  },
+  {
+    "id": 98,
+    "moduloId": 1008,
+    "arquivo": "/aulas/intermediario/08-perfil-do-investidor-e-suitability/05-api-e-interpretacao-do-perfil.html"
+  },
+  {
+    "id": 99,
+    "moduloId": 1008,
+    "arquivo": "/aulas/intermediario/08-perfil-do-investidor-e-suitability/06-suitability-e-adequacao-cliente-produto.html"
+  },
+  {
+    "id": 100,
+    "moduloId": 1008,
+    "arquivo": "/aulas/intermediario/08-perfil-do-investidor-e-suitability/07-comunicacao-de-riscos-e-atendimento.html"
+  },
+  {
+    "id": 101,
+    "moduloId": 1008,
+    "arquivo": "/aulas/intermediario/08-perfil-do-investidor-e-suitability/08-atualizacao-do-perfil-e-acompanhamento.html"
+  },
+  {
+    "id": 102,
+    "moduloId": 1009,
+    "arquivo": "/aulas/intermediario/09-etica-regulamentacao-e-seguranca/01-principios-eticos-e-conduta-profissional.html"
+  },
+  {
+    "id": 103,
+    "moduloId": 1009,
+    "arquivo": "/aulas/intermediario/09-etica-regulamentacao-e-seguranca/02-regulacao-supervisao-e-anbima.html"
+  },
+  {
+    "id": 104,
+    "moduloId": 1009,
+    "arquivo": "/aulas/intermediario/09-etica-regulamentacao-e-seguranca/03-conflitos-de-interesse-e-transparencia.html"
+  },
+  {
+    "id": 105,
+    "moduloId": 1009,
+    "arquivo": "/aulas/intermediario/09-etica-regulamentacao-e-seguranca/04-pld-ftp-e-conhecimento-do-cliente.html"
+  },
+  {
+    "id": 106,
+    "moduloId": 1009,
+    "arquivo": "/aulas/intermediario/09-etica-regulamentacao-e-seguranca/05-operacoes-suspeitas-comunicacao-e-sigilo.html"
+  },
+  {
+    "id": 107,
+    "moduloId": 1009,
+    "arquivo": "/aulas/intermediario/09-etica-regulamentacao-e-seguranca/06-protecao-de-dados-e-sigilo.html"
+  },
+  {
+    "id": 108,
+    "moduloId": 1009,
+    "arquivo": "/aulas/intermediario/09-etica-regulamentacao-e-seguranca/07-seguranca-digital-e-prevencao-a-fraudes.html"
+  },
+  {
+    "id": 109,
+    "moduloId": 1009,
+    "arquivo": "/aulas/intermediario/09-etica-regulamentacao-e-seguranca/08-financas-sustentaveis-esg-e-greenwashing.html"
+  },
+  {
+    "id": 110,
+    "moduloId": 1009,
+    "arquivo": "/aulas/intermediario/09-etica-regulamentacao-e-seguranca/09-uso-etico-de-inteligencia-artificial.html"
+  },
+  {
+    "id": 111,
+    "moduloId": 1009,
+    "arquivo": "/aulas/intermediario/09-etica-regulamentacao-e-seguranca/10-fintechs-instituicoes-e-meios-de-pagamento.html"
   }
 ]
