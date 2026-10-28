@@ -510,6 +510,36 @@ interface TrilhaRecomendada {
     }>;
 }
 
+function criarIconeTrilha(tipo: string): SVGSVGElement {
+    const desenhos: Record<string, string> = {
+        banco: '<path d="m3 9 9-6 9 6H3Zm2 3v7m5-7v7m4-7v7m5-7v7M3 21h18"/>',
+        calculadora: '<rect x="5" y="2" width="14" height="20" rx="2"/><path d="M8 6h8M8 10h1m3 0h1m3 0h.01M8 14h1m3 0h1m3 0h.01M8 18h1m3 0h1m3 0h.01"/>',
+        documento: '<rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 7h8M8 11h8M8 15h5M8 19h3"/>',
+        grafico: '<path d="M3 17v4h3v-4H3Zm7-5v9h3v-9h-3Zm7-5v14h3V7h-3ZM3 11l7-4 4 1 7-6m-5 0h5v5"/>',
+        camadas: '<path d="m12 3 10 5-10 5L2 8l10-5Zm-10 9 10 5 10-5M2 16l10 5 10-5"/>',
+        carteira: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 9h18M7 5V3h10v2m-7 8h4m-4 4h4"/>',
+        escudo: '<path d="m12 2 9 4v6c0 5-9 10-9 10S3 17 3 12V6l9-4Z"/>',
+        pessoas: '<circle cx="12" cy="7" r="3"/><path d="M6 21v-3a6 6 0 0 1 12 0v3H6Z"/><circle cx="3.5" cy="10" r="2"/><circle cx="20.5" cy="10" r="2"/><path d="M2 21v-5m20 5v-5"/>',
+        seguranca: '<path d="M13 2H4v20h10M13 2v6h6l-6-6ZM8 7h2m-2 5h5m-5 4h3m7-4 5 2v3c0 3-5 5-5 5s-5-2-5-5v-3l5-2Z"/>',
+        trofeu: '<path d="M8 3h8v6a4 4 0 0 1-8 0V3Zm0 2H4v3a4 4 0 0 0 4 4m8-7h4v3a4 4 0 0 1-4 4m-4 1v5m-4 3h8m-10 0h12"/>',
+        reiniciar: '<path d="M3 11a9 9 0 1 1 2 7M3 4v7h7"/>',
+        casa: '<path d="m3 10 9-8 9 8v11h-6v-7H9v7H3V10Z"/>',
+        seta: '<path d="m9 5 7 7-7 7"/>'
+    };
+    const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    svg.setAttribute("viewBox", "0 0 24 24");
+    svg.setAttribute("fill", "none");
+    svg.setAttribute("stroke", "currentColor");
+    svg.setAttribute("stroke-width", "1.8");
+    svg.setAttribute("stroke-linecap", "round");
+    svg.setAttribute("stroke-linejoin", "round");
+    svg.setAttribute("aria-hidden", "true");
+    svg.setAttribute("focusable", "false");
+    // Os desenhos são constantes locais; nenhum conteúdo da API é interpretado como HTML.
+    svg.innerHTML = desenhos[tipo] || desenhos.documento;
+    return svg;
+}
+
 async function carregarTrilha(): Promise<void> {
     const page =
         document.querySelector<HTMLElement>("[data-track-page]");
@@ -560,6 +590,15 @@ async function carregarTrilha(): Promise<void> {
         }
 
         const trilha: TrilhaRecomendada = data;
+        const usarCardsModulos = trilha.id === 1 || trilha.id === 2;
+        document.body.classList.toggle("track-modules-page", usarCardsModulos);
+        if (usarCardsModulos) {
+            const iconesAcoes = ["documento", "trofeu", "reiniciar", "casa"];
+            page.querySelectorAll<HTMLAnchorElement>(".result-actions a")
+                .forEach((link, index) => {
+                    if (!link.querySelector("svg")) link.prepend(criarIconeTrilha(iconesAcoes[index]));
+                });
+        }
 
         title.textContent = trilha.titulo;
         level.textContent = `Nível ${trilha.nivel}`;
@@ -614,6 +653,18 @@ async function carregarTrilha(): Promise<void> {
             item.className = "topic-result";
 
             const content = document.createElement("div");
+            if (usarCardsModulos) {
+                item.classList.add("track-module");
+                content.className = "track-module-content";
+                const icon = document.createElement("span");
+                icon.className = "track-module-icon";
+                const tipos = trilha.id === 1
+                    ? ["carteira", "calculadora", "grafico", "banco", "camadas", "seguranca"]
+                    : ["banco", "calculadora", "documento", "grafico",
+                        "camadas", "carteira", "escudo", "pessoas", "seguranca"];
+                icon.append(criarIconeTrilha(tipos[modulo.ordem - 1] || "documento"));
+                item.append(icon);
+            }
 
             const moduleTitle = document.createElement("h2");
             moduleTitle.textContent =
@@ -628,6 +679,20 @@ async function carregarTrilha(): Promise<void> {
             link.textContent = "Ver aulas";
 
             const moduleProgress = document.createElement("p");
+            if (usarCardsModulos) {
+                moduleProgress.className = "track-module-status";
+                moduleTitle.id = `module-title-${modulo.id}`;
+                item.setAttribute("aria-labelledby", moduleTitle.id);
+                if (modulo.totalAulas > 0) {
+                    const progress = document.createElement("progress");
+                    progress.className = "track-module-progress";
+                    progress.max = modulo.totalAulas;
+                    progress.value = modulo.aulasConcluidas;
+                    progress.setAttribute("aria-label", `Progresso: ${modulo.titulo}`);
+                    content.append(moduleTitle, moduleDescription, progress);
+                }
+                link.className = "track-module-link";
+            }
             if (modulo.totalAulas === 0) {
                 moduleProgress.textContent = "Conteúdo em preparação.";
                 content.append(moduleTitle, moduleDescription, moduleProgress);
@@ -638,7 +703,12 @@ async function carregarTrilha(): Promise<void> {
                 link.textContent = modulo.aulasConcluidas === modulo.totalAulas
                     ? "Rever aulas"
                     : "Ver aulas";
-                content.append(moduleTitle, moduleDescription, moduleProgress);
+                if (usarCardsModulos) {
+                    content.append(moduleProgress);
+                    link.append(criarIconeTrilha("seta"));
+                } else {
+                    content.append(moduleTitle, moduleDescription, moduleProgress);
+                }
                 item.append(content, link);
             }
             modules.append(item);

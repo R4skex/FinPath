@@ -1022,4 +1022,221 @@ footer > p {
   display: none;
 }
 
+/* Cards compartilhados pelas trilhas iniciante e intermediária */
+.track-modules-page {
+  background: radial-gradient(ellipse at top left, #edf5ff 0, transparent 45%), radial-gradient(ellipse at bottom right, #edf5ff 0, transparent 45%), #f8fafc;
+}
+.track-modules-page .result-main {
+  padding: 36px 24px 48px;
+}
+.track-modules-page [data-track-page] {
+  max-width: 1200px;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+.track-modules-page .result-header {
+  margin: 0 auto 30px;
+  max-width: 720px;
+}
+.track-modules-page .result-header h1 {
+  font-size: clamp(26px, 3vw, 36px);
+}
+.track-modules-page .result-header p {
+  line-height: 1.6;
+}
+.track-modules-page [data-track-message] {
+  margin-bottom: 16px;
+  color: #475569;
+}
+.track-modules-page [data-track-message]:empty {
+  display: none;
+}
+.track-modules-page [data-track-modules] {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.track-modules-page .track-module {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 18px;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #e3ecf7;
+  border-radius: 14px;
+  box-shadow: 0 5px 22px rgba(30, 64, 100, 0.045);
+}
+.track-modules-page .track-module h2 {
+  margin: 0 0 5px;
+  color: #0f172a;
+  font-size: 16px;
+  line-height: 1.25;
+}
+.track-modules-page .track-module p {
+  color: #475569;
+  font-size: 12px;
+  line-height: 1.4;
+}
+.track-modules-page .track-module .track-module-status {
+  margin-top: 5px;
+  font-size: 11px;
+  color: #64748b;
+}
+.track-modules-page .track-module-content {
+  min-width: 0;
+}
+.track-modules-page .track-module-icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  color: #2160ff;
+  background: #ecf4ff;
+}
+.track-modules-page .track-module-icon svg {
+  width: 30px;
+  height: 30px;
+}
+.track-modules-page .track-module-progress {
+  display: block;
+  appearance: none;
+  width: 100%;
+  height: 7px;
+  margin-top: 9px;
+  border: 0;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #e7ecf4;
+  color: #2160ff;
+}
+.track-modules-page .track-module-progress::-webkit-progress-bar {
+  background: #e7ecf4;
+  border-radius: 10px;
+}
+.track-modules-page .track-module-progress::-webkit-progress-value {
+  background: #2160ff;
+  border-radius: 10px;
+}
+.track-modules-page .track-module-progress::-moz-progress-bar {
+  background: #2160ff;
+  border-radius: 10px;
+}
+.track-modules-page .track-module-link {
+  display: inline-flex;
+  align-items: center;
+  align-self: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 11px 12px;
+  border-radius: 8px;
+  background: #edf5ff;
+  color: #1457ee;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.track-modules-page .track-module-link svg {
+  width: 14px;
+  height: 14px;
+}
+.track-modules-page .track-module-link:hover {
+  background: #deebff;
+}
+.track-modules-page .result-actions {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+.track-modules-page .result-actions [data-track-assessment-link]:not([hidden]) {
+  display: flex;
+}
+.track-modules-page .result-actions a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 48px;
+  padding: 12px;
+  border: 1px solid #dfe9f7;
+  border-radius: 9px;
+  font-size: 12px;
+  line-height: 1.4;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(30, 64, 100, 0.04);
+}
+.track-modules-page .result-actions .secondary-action {
+  background: #ffffff;
+  color: #18346a;
+}
+.track-modules-page .result-actions .primary-button {
+  background: #2160ff;
+  color: #ffffff;
+  border-color: #2160ff;
+}
+.track-modules-page .result-actions .primary-button:hover {
+  background: #1e40af;
+}
+.track-modules-page .result-actions .secondary-action:hover {
+  background: #edf5ff;
+}
+.track-modules-page .result-actions svg {
+  width: 21px;
+  height: 21px;
+  flex-shrink: 0;
+}
+.track-modules-page .result-actions .secondary-action svg {
+  color: #2160ff;
+}
+.track-modules-page a:focus-visible {
+  outline: 3px solid #93b8ff;
+  outline-offset: 3px;
+}
+@media (max-width: 1000px) {
+  .track-modules-page .track-module {
+    gap: 12px;
+    padding: 16px;
+    grid-template-columns: 44px minmax(0, 1fr) auto;
+  }
+  .track-modules-page .track-module-icon {
+    width: 44px;
+    height: 44px;
+  }
+  .track-modules-page .track-module h2 {
+    font-size: 14px;
+  }
+}
+@media (max-width: 760px) {
+  .track-modules-page .result-main {
+    padding: 28px 16px;
+  }
+  .track-modules-page [data-track-modules] {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .track-modules-page .result-actions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 380px) {
+  .track-modules-page .track-module {
+    grid-template-columns: 40px minmax(0, 1fr);
+  }
+  .track-modules-page .track-module-icon {
+    width: 40px;
+    height: 40px;
+  }
+  .track-modules-page .track-module-link {
+    grid-column: 2;
+    justify-self: start;
+  }
+  .track-modules-page .result-actions {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 /*# sourceMappingURL=main.css.map */
