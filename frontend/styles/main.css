@@ -1022,6 +1022,138 @@ footer > p {
   display: none;
 }
 
+.track-navbar {
+  height: auto;
+  min-height: 80px;
+  gap: 24px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+.track-navbar .logo {
+  flex-shrink: 0;
+}
+.track-navbar .track-navigation {
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  gap: 8px;
+}
+.track-navbar .track-navigation-item {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 50px;
+  padding: 12px 16px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: #475569;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.track-navbar .track-navigation-item svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.track-navbar .track-navigation-item.is-active {
+  background: #edf5ff;
+  color: #2160ff;
+}
+.track-navbar .track-navigation-item.is-active::after {
+  content: "";
+  position: absolute;
+  right: 16px;
+  bottom: -6px;
+  left: 16px;
+  height: 3px;
+  border-radius: 3px 3px 0 0;
+  background: #2160ff;
+}
+.track-navbar .track-navigation-item:disabled {
+  cursor: default;
+  opacity: 0.65;
+}
+.track-navbar a.track-navigation-item:hover {
+  background: #edf5ff;
+  color: #2160ff;
+}
+.track-navbar .track-logout {
+  padding: 10px 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #475569;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.track-navbar .track-logout:hover {
+  background: #edf5ff;
+  color: #2160ff;
+}
+.track-navbar a:focus-visible, .track-navbar button:focus-visible {
+  outline: 3px solid #93b8ff;
+  outline-offset: 3px;
+}
+@media (max-width: 1100px) {
+  .track-navbar {
+    gap: 16px;
+    padding-right: 24px;
+    padding-left: 24px;
+  }
+  .track-navbar .track-navigation-item {
+    gap: 7px;
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+}
+@media (max-width: 850px) {
+  .track-navbar {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 12px;
+    padding: 16px 20px;
+  }
+  .track-navbar .track-navigation {
+    grid-row: 2;
+    grid-column: 1/-1;
+  }
+  .track-navbar .track-navigation-item {
+    flex: 1;
+  }
+  .track-navbar .track-logout {
+    grid-row: 1;
+    grid-column: 2;
+  }
+}
+@media (max-width: 520px) {
+  .track-navbar {
+    padding-right: 12px;
+    padding-left: 12px;
+  }
+  .track-navbar .track-navigation {
+    gap: 2px;
+  }
+  .track-navbar .track-navigation-item {
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+    padding: 10px 4px;
+    font-size: 11px;
+  }
+}
+
 /* Cards compartilhados pelas trilhas iniciante e intermediária */
 .track-modules-page {
   background: radial-gradient(ellipse at top left, #edf5ff 0, transparent 45%), radial-gradient(ellipse at bottom right, #edf5ff 0, transparent 45%), #f8fafc;
