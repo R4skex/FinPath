@@ -524,7 +524,10 @@ function criarIconeTrilha(tipo: string): SVGSVGElement {
         trofeu: '<path d="M8 3h8v6a4 4 0 0 1-8 0V3Zm0 2H4v3a4 4 0 0 0 4 4m8-7h4v3a4 4 0 0 1-4 4m-4 1v5m-4 3h8m-10 0h12"/>',
         reiniciar: '<path d="M3 11a9 9 0 1 1 2 7M3 4v7h7"/>',
         casa: '<path d="m3 10 9-8 9 8v11h-6v-7H9v7H3V10Z"/>',
-        seta: '<path d="m9 5 7 7-7 7"/>'
+        seta: '<path d="m9 5 7 7-7 7"/>',
+        voltar: '<path d="m10 5-7 7 7 7M3 12h18"/>',
+        concluir: '<path d="m5 12 4 4L19 6"/>',
+        reproduzir: '<path d="m8 4 12 8-12 8V4Z"/>'
     };
     const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
     svg.setAttribute("viewBox", "0 0 24 24");
@@ -808,11 +811,66 @@ async function carregarListaAulas(): Promise<void> {
             "Módulo inválido. Volte à sua trilha e escolha um módulo.";
         return;
     }
+    // A ordem dos módulos é diferente dos IDs cadastrados no banco.
+    const trilhasComCards = [
+        {
+            id: 1,
+            titulo: "Fundamentos financeiros",
+            modulos: [
+                { id: 1, titulo: "Organização financeira pessoal" },
+                { id: 2, titulo: "Matemática financeira básica" },
+                { id: 3, titulo: "Economia para o cotidiano" },
+                { id: 1002, titulo: "Sistema Financeiro Nacional" },
+                { id: 1003, titulo: "Primeiros investimentos" },
+                { id: 1004, titulo: "Crédito e consumo consciente" }
+            ]
+        },
+        {
+            id: 2,
+            titulo: "Mercado financeiro e base CPA",
+            modulos: [
+                { id: 4, titulo: "Estrutura e dinâmica do mercado financeiro" },
+                { id: 5, titulo: "Matemática financeira aplicada" },
+                { id: 6, titulo: "Mercado de crédito e renda fixa" },
+                { id: 1006, titulo: "Mercado de capitais e ações" },
+                { id: 1005, titulo: "Fundos de investimento" },
+                { id: 1010, titulo: "Risco e retorno" },
+                { id: 1007, titulo: "Previdência complementar" },
+                { id: 1008, titulo: "Perfil do investidor e suitability" },
+                { id: 1009, titulo: "Ética, regulamentação e segurança" }
+            ]
+        }
+    ];
+    const trilha = trilhasComCards.find(item => item.modulos.some(modulo => modulo.id === moduloId));
+    const listaEstilizada = trilha !== undefined;
+    document.body.classList.toggle("module-lessons-page", listaEstilizada);
+    const breadcrumb = document.querySelector<HTMLElement>("[data-lessons-breadcrumb]");
+    if (breadcrumb) breadcrumb.hidden = !listaEstilizada;
+    if (trilha) {
+        const moduloIndex = trilha.modulos.findIndex(modulo => modulo.id === moduloId);
+        const modulo = trilha.modulos[moduloIndex];
+        const moduleTitle = page.querySelector<HTMLElement>("#lessons-title");
+        if (moduleTitle) moduleTitle.textContent = modulo.titulo;
+        const moduleLabel = document.querySelector<HTMLElement>("[data-lessons-module]");
+        if (moduleLabel) moduleLabel.textContent = `${moduloIndex + 1}. ${modulo.titulo}`;
+        const trackLink = document.querySelector<HTMLAnchorElement>("[data-lessons-track]");
+        if (trackLink) {
+            trackLink.href = `./trilha.html?trilhaId=${trilha.id}`;
+            trackLink.textContent = trilha.titulo;
+        }
+        document.title = `${modulo.titulo} | FINPATH`;
+        const back = page.querySelector<HTMLAnchorElement>("[data-module-back]");
+        if (back) {
+            back.href = `./trilha.html?trilhaId=${trilha.id}`;
+            back.prepend(criarIconeTrilha("voltar"));
+        }
+    }
     const quizLink =
     page.querySelector<HTMLAnchorElement>("[data-module-quiz]");
 
     if (quizLink) {
         quizLink.href = `./quiz.html?moduloId=${moduloId}`;
+        if (listaEstilizada) quizLink.prepend(criarIconeTrilha("documento"));
 
         try {
             const quizResponse = await fetch(
@@ -857,10 +915,10 @@ async function carregarListaAulas(): Promise<void> {
         list.replaceChildren();
 
         for (const aula of aulas) {
-            const item = document.createElement("div");
+            const item = document.createElement(listaEstilizada ? "article" : "div");
             item.className = "topic-result";
 
-            const title = document.createElement("span");
+            const title = document.createElement(listaEstilizada ? "h2" : "span");
             title.textContent = `${aula.ordem}. ${aula.titulo}`;
 
             const link = document.createElement("a");
@@ -878,13 +936,41 @@ async function carregarListaAulas(): Promise<void> {
                 : "Abrir aula";
 
             const details = document.createElement("div");
-            details.append(title, document.createElement("br"), status);
+            if (listaEstilizada) {
+                item.classList.add("lesson-list-card");
+                if (aula.concluida) item.classList.add("is-complete");
+                title.id = `lesson-list-title-${aula.id}`;
+                item.setAttribute("aria-labelledby", title.id);
+                const marker = document.createElement("span");
+                marker.className = "lesson-list-marker";
+                marker.setAttribute("aria-hidden", "true");
+                if (aula.concluida) marker.append(criarIconeTrilha("concluir"));
+                else marker.textContent = String(aula.ordem);
+                details.className = "lesson-list-details";
+                status.className = "lesson-list-status";
+                details.append(title, status);
+                link.className = "lesson-list-open";
+                link.setAttribute("aria-label", `${link.textContent}: ${aula.titulo}`);
+                link.prepend(criarIconeTrilha(aula.concluida ? "reiniciar" : "reproduzir"));
+                item.append(marker);
+            } else {
+                details.append(title, document.createElement("br"), status);
+            }
 
             item.append(details, link);
             list.append(item);
         }
 
         const concluidas = aulas.filter(aula => aula.concluida).length;
+        if (listaEstilizada) {
+            const summary = page.querySelector<HTMLElement>("[data-lessons-progress-summary]");
+            const bar = page.querySelector<HTMLProgressElement>("[data-lessons-progress]");
+            const percentage = page.querySelector<HTMLElement>("[data-lessons-percentage]");
+            const value = aulas.length > 0 ? Math.round(concluidas / aulas.length * 100) : 0;
+            if (summary) summary.hidden = aulas.length === 0;
+            if (bar) bar.value = value;
+            if (percentage) percentage.textContent = `${value}%`;
+        }
 
         message.textContent = aulas.length === 0
         ? "Conteúdo em preparação."
