@@ -83,14 +83,39 @@ public class QuizTrilhaRepository
                     Quantidade INT NOT NULL
                 );
 
-                INSERT INTO @Regras (OrdemModulo, Quantidade)
-                VALUES
-                    (1, 4),
-                    (2, 5),
-                    (3, 4),
-                    (4, 4),
-                    (5, 4),
-                    (6, 4);
+                IF @TrilhaId = 1
+                BEGIN
+                    -- Mantém a distribuição da trilha iniciante.
+                    INSERT INTO @Regras (OrdemModulo, Quantidade)
+                    VALUES
+                        (1, 4),
+                        (2, 5),
+                        (3, 4),
+                        (4, 4),
+                        (5, 4),
+                        (6, 4);
+                END
+                ELSE IF @TrilhaId = 2
+                BEGIN
+                    -- Contempla os nove módulos da trilha intermediária.
+                    INSERT INTO @Regras (OrdemModulo, Quantidade)
+                    VALUES
+                        (1, 3),
+                        (2, 3),
+                        (3, 3),
+                        (4, 3),
+                        (5, 3),
+                        (6, 3),
+                        (7, 3),
+                        (8, 2),
+                        (9, 2);
+                END
+                ELSE
+                BEGIN
+                    THROW 51001,
+                        N'Esta trilha ainda não possui distribuição de questões configurada.',
+                        1;
+                END;
 
                 -- Considera somente questões ativas e válidas.
                 SELECT
