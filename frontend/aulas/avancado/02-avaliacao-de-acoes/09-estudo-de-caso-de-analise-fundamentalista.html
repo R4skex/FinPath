@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="description"
+        content="Aplique indicadores, análise de caixa, múltiplos e fluxo de caixa descontado em um estudo de caso de empresa fictícia."
+    >
+
+    <title>Estudo de caso de análise fundamentalista | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html?trilhaId=3">
+            Trilha avançada
+        </a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="128"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    Avaliação de ações
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Estudo de caso de análise fundamentalista
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> Avaliação de ações ·
+                    <strong>Aula:</strong> 9 de 9.
+                </p>
+
+                <p>
+                    Nesta aula, reuniremos os conceitos do módulo
+                    para analisar uma empresa fictícia.
+                    O objetivo é conectar os números,
+                    identificar hipóteses e produzir
+                    uma conclusão fundamentada.
+                </p>
+
+                <h2>Objetivos da aula</h2>
+
+                <ul>
+                    <li>Ler resultado, patrimônio e caixa de forma integrada.</li>
+                    <li>Calcular indicadores e múltiplos consistentes.</li>
+                    <li>Comparar referências de avaliação.</li>
+                    <li>Identificar premissas que precisam de comprovação.</li>
+                    <li>Redigir uma síntese com fatos, hipóteses e riscos.</li>
+                </ul>
+
+                <h2>1. Conhecendo a empresa</h2>
+
+                <p>
+                    A Empresa Horizonte é inteiramente fictícia.
+                    Ela vende equipamentos para outras empresas,
+                    mantém estoques e concede prazo aos clientes.
+                    Também precisa investir na manutenção
+                    e expansão de sua estrutura.
+                </p>
+
+                <p>
+                    Neste exercício, existe uma única classe
+                    com 10 milhões de ações de direitos iguais,
+                    sem emissão ou recompra durante o ano.
+                    A cotação de referência é R$ 12 por ação.
+                </p>
+
+                <p>
+                    Os valores totais das demonstrações
+                    estão em milhões de reais.
+                    Preços e valores por ação estão em reais.
+                    Os dados foram simplificados
+                    para permitir a conciliação dos cálculos.
+                </p>
+
+                <h2>2. Resultado do exercício</h2>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Resultado anual da empresa fictícia"
+                    tabindex="0"
+                >
+                    <table>
+                        <caption>
+                            Resultado anual — R$ milhões
+                        </caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Parcela</th>
+                                <th scope="col">Valor</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Receita líquida</th>
+                                <td>100,0</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Custos dos produtos vendidos</th>
+                                <td>−60,0</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Lucro bruto</th>
+                                <td>40,0</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Despesas operacionais, sem depreciação</th>
+                                <td>−20,0</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Depreciação</th>
+                                <td>−5,0</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">EBIT do exemplo</th>
+                                <td>15,0</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Despesa de juros</th>
+                                <td>−2,0</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Resultado antes dos tributos sobre o lucro</th>
+                                <td>13,0</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Tributos sobre o lucro</th>
+                                <td>−4,0</td>
+                            </tr>
+                        </tbody>
+
+                        <tfoot>
+                            <tr>
+                                <th scope="row">Lucro líquido</th>
+                                <td><strong>9,0</strong></td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+
+                <p>
+                    Os custos e despesas anteriores
+                    não incluem a depreciação apresentada separadamente.
+                    O EBITDA do exemplo é:
+                    15 + 5 = <strong>R$ 20 milhões</strong>.
+                </p>
+
+                <p>
+                    Os tributos são uma hipótese do exercício,
+                    sem representar uma alíquota geral
+                    aplicável a outras empresas.
+                </p>
+
+                <h2>3. Posição patrimonial</h2>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Balanço simplificado inicial e final"
+                    tabindex="0"
+                >
+                    <table>
+                        <caption>
+                            Balanço simplificado — R$ milhões
+                        </caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Conta</th>
+                                <th scope="col">Início do ano</th>
+                                <th scope="col">Final do ano</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Caixa</th>
+                                <td>3,6</td>
+                                <td>10,0</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Contas a receber</th>
+                                <td>10,0</td>
+                                <td>25,0</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Estoques</th>
+                                <td>20,0</td>
+                                <td>28,0</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Imobilizado líquido</th>
+                                <td>51,0</td>
+                                <td>53,0</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Ativo total</th>
+                                <td><strong>84,6</strong></td>
+                                <td><strong>116,0</strong></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Fornecedores operacionais</th>
+                                <td>10,0</td>
+                                <td>16,0</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Dívida financeira de curto prazo</th>
+                                <td>5,0</td>
+                                <td>10,0</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Dívida financeira de longo prazo</th>
+                                <td>15,0</td>
+                                <td>30,0</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Patrimônio líquido</th>
+                                <td>54,6</td>
+                                <td>60,0</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Passivo e patrimônio líquido</th>
+                                <td><strong>84,6</strong></td>
+                                <td><strong>116,0</strong></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    A empresa pagou dividendos de R$ 3,6 milhões.
+                    Sem outras alterações patrimoniais:
+                </p>
+
+                <p>
+                    Patrimônio final =
+                    54,6 + 9 − 3,6.<br>
+                    <strong>
+                        Patrimônio final = R$ 60 milhões.
+                    </strong>
+                </p>
+
+                <p>
+                    O imobilizado também pode ser conciliado:
+                    51 + 7 de investimentos
+                    − 5 de depreciação = 53 milhões.
+                </p>
+
+                <h2>4. O lucro virou caixa?</h2>
+
+                <p>
+                    As contas a receber aumentaram 15 milhões,
+                    os estoques aumentaram 8 milhões
+                    e os fornecedores aumentaram 6 milhões.
+                </p>
+
+                <p>
+                    Neste caso, juros e tributos foram pagos
+                    e estão incluídos no fluxo operacional.
+                    Não existem outros ajustes
+                    nas contas apresentadas.
+                </p>
+
+                <p>
+                    Caixa operacional =
+                    lucro + depreciação
+                    − aumento de clientes
+                    − aumento de estoques
+                    + aumento de fornecedores.
+                </p>
+
+                <p>
+                    Caixa operacional =
+                    9 + 5 − 15 − 8 + 6.<br>
+                    <strong>
+                        Caixa operacional = − R$ 3 milhões.
+                    </strong>
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Conciliação da variação do caixa"
+                    tabindex="0"
+                >
+                    <table>
+                        <caption>
+                            Movimentação do caixa — R$ milhões
+                        </caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Componente</th>
+                                <th scope="col">Valor</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Caixa das atividades operacionais</th>
+                                <td>−3,0</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Compra de imobilizado</th>
+                                <td>−7,0</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Novos empréstimos recebidos</th>
+                                <td>+20,0</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Dividendos pagos</th>
+                                <td>−3,6</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Variação total do caixa</th>
+                                <td>+6,4</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Caixa inicial</th>
+                                <td>3,6</td>
+                            </tr>
+                        </tbody>
+
+                        <tfoot>
+                            <tr>
+                                <th scope="row">Caixa final</th>
+                                <td><strong>10,0</strong></td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+
+                <p>
+                    O caixa aumentou, mas a operação consumiu recursos.
+                    O financiamento recebido ajudou a sustentar
+                    operação, investimentos e distribuições.
+                </p>
+
+                <blockquote>
+                    Lucro positivo e aumento do caixa
+                    não dispensam a análise
+                    da origem dos recursos.
+                </blockquote>
+
+                <p>
+                    Precisamos investigar se o crescimento
+                    dos recebíveis e estoques é temporário,
+                    sazonal ou sinal de dificuldades.
+                    Os números, sozinhos,
+                    não demonstram a causa.
+                </p>
+
+                <h2>5. Indicadores selecionados</h2>
+
+                <p>
+                    Todas as medidas de resultado abaixo
+                    correspondem ao mesmo ano.
+                    Para o ROE, utilizamos
+                    patrimônio líquido médio:
+                </p>
+
+                <p>
+                    PL médio = (54,6 + 60) ÷ 2.<br>
+                    <strong>PL médio = R$ 57,3 milhões.</strong>
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Indicadores da empresa fictícia"
+                    tabindex="0"
+                >
+                    <table>
+                        <caption>
+                            Indicadores calculados com as definições do exercício
+                        </caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Indicador</th>
+                                <th scope="col">Cálculo</th>
+                                <th scope="col">Resultado</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Margem bruta</th>
+                                <td>40 ÷ 100</td>
+                                <td>40%</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Margem EBITDA</th>
+                                <td>20 ÷ 100</td>
+                                <td>20%</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Margem líquida</th>
+                                <td>9 ÷ 100</td>
+                                <td>9%</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">ROE</th>
+                                <td>9 ÷ 57,3</td>
+                                <td>15,71%</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Liquidez corrente</th>
+                                <td>(10 + 25 + 28) ÷ (16 + 10)</td>
+                                <td>2,42</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Dívida líquida/EBITDA</th>
+                                <td>(40 − 10) ÷ 20</td>
+                                <td>1,5 vez</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Cobertura de juros</th>
+                                <td>15 ÷ 2</td>
+                                <td>7,5 vezes</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    A liquidez corrente inclui recebíveis
+                    e estoques, que não são caixa imediato.
+                    A análise deve considerar
+                    a qualidade desses ativos
+                    e as datas de pagamento das obrigações.
+                </p>
+
+                <p>
+                    A dívida líquida/EBITDA utiliza
+                    a dívida financeira e o caixa definidos.
+                    Seu resultado não representa
+                    um prazo garantido de quitação.
+                </p>
+
+                <h2>6. Preço, múltiplos e dividendos</h2>
+
+                <p>
+                    Com preço de R$ 12
+                    e 10 milhões de ações:
+                </p>
+
+                <p>
+                    Capitalização de mercado =
+                    12 × 10 milhões.<br>
+                    <strong>
+                        Capitalização = R$ 120 milhões.
+                    </strong>
+                </p>
+
+                <p>
+                    Lucro por ação =
+                    9 milhões ÷ 10 milhões = R$ 0,90.<br>
+                    Valor patrimonial por ação =
+                    60 milhões ÷ 10 milhões = R$ 6,00.
+                </p>
+
+                <p>
+                    <strong>
+                        P/L = 12 ÷ 0,90 ≈ 13,33 vezes.
+                    </strong><br>
+                    <strong>
+                        P/VP = 12 ÷ 6 = 2 vezes.
+                    </strong>
+                </p>
+
+                <p>
+                    Para os modelos simplificados do exercício,
+                    trataremos os R$ 10 milhões de caixa
+                    como excedentes, sem outros ajustes:
+                </p>
+
+                <p>
+                    EV = 120 + 40 − 10 = 150 milhões.<br>
+                    <strong>
+                        EV/EBITDA = 150 ÷ 20 = 7,5 vezes.
+                    </strong>
+                </p>
+
+                <p>
+                    A hipótese de caixa excedente
+                    precisa ser verificada em uma análise real,
+                    especialmente porque a operação
+                    está absorvendo recursos.
+                </p>
+
+                <h3>Distribuição de resultados</h3>
+
+                <p>
+                    Payout = 3,6 ÷ 9 = 40%.<br>
+                    Dividendo por ação =
+                    3,6 milhões ÷ 10 milhões = R$ 0,36.<br>
+                    Dividend yield = 0,36 ÷ 12 = 3%.
+                </p>
+
+                <p>
+                    O payout relaciona os dividendos ao lucro.
+                    O DY relaciona a distribuição ao preço.
+                    Nenhum deles garante a repetição
+                    do pagamento.
+                </p>
+
+                <h2>7. Avaliação relativa</h2>
+
+                <p>
+                    Suponha que uma análise de comparáveis
+                    tenha selecionado EV/EBITDA de referência
+                    de oito vezes.
+                    O enunciado fornece essa referência;
+                    sua validade ainda depende
+                    da qualidade dos comparáveis.
+                </p>
+
+                <p>
+                    EV implícito = 8 × 20 = 160 milhões.<br>
+                    Capital próprio = 160 − 40 + 10
+                    = 130 milhões.<br>
+                    <strong>
+                        Valor implícito por ação = R$ 13,00.
+                    </strong>
+                </p>
+
+                <p>
+                    O valor fica acima da cotação de R$ 12,
+                    mas a diferença depende
+                    do múltiplo adotado
+                    e dos fundamentos utilizados.
+                </p>
+
+                <h2>8. Avaliação por fluxo de caixa descontado</h2>
+
+                <p>
+                    Considere as seguintes projeções,
+                    em milhões de reais:
+                </p>
+
+                <ul>
+                    <li>FCFF do ano 1: 10.</li>
+                    <li>FCFF do ano 2: 12.</li>
+                    <li>FCFF do ano 3: 14.</li>
+                    <li>WACC constante: 10% ao ano.</li>
+                    <li>Crescimento terminal: 3% ao ano.</li>
+                </ul>
+
+                <p>
+                    Utilizando o procedimento da aula 6:
+                </p>
+
+                <p>
+                    FCFF do ano 4 = 14 × 1,03 = 14,42.<br>
+                    Valor terminal no ano 3 =
+                    14,42 ÷ (0,10 − 0,03) = 206.
+                </p>
+
+                <p>
+                    Valor das operações =
+                    10 ÷ 1,10
+                    + 12 ÷ 1,10²
+                    + 14 ÷ 1,10³
+                    + 206 ÷ 1,10³.
+                </p>
+
+                <p>
+                    <strong>
+                        Valor das operações ≈ R$ 184,30 milhões.
+                    </strong>
+                </p>
+
+                <p>
+                    Capital próprio ≈
+                    184,30 − 40 + 10
+                    = R$ 154,30 milhões.<br>
+                    <strong>
+                        Valor estimado por ação ≈ R$ 15,43.
+                    </strong>
+                </p>
+
+                <p>
+                    Os cálculos mantêm precisão
+                    antes do arredondamento.
+                </p>
+
+                <h3>Qual é a principal questão da projeção?</h3>
+
+                <p>
+                    A operação histórica consumiu caixa,
+                    mas o modelo projeta FCFF positivo
+                    já no próximo ano.
+                    Precisamos explicar essa transição.
+                </p>
+
+                <p>
+                    Uma construção hipotética
+                    para o FCFF do ano 1 seria:
+                </p>
+
+                <ul>
+                    <li>EBIT projetado: 20 milhões.</li>
+                    <li>Hipótese de tributação operacional: 25%.</li>
+                    <li>Depreciação e amortização: 4 milhões.</li>
+                    <li>CAPEX: 7 milhões.</li>
+                    <li>Aumento do capital de giro operacional: 2 milhões.</li>
+                </ul>
+
+                <p>
+                    FCFF = 20 × 0,75 + 4 − 7 − 2.<br>
+                    <strong>FCFF = R$ 10 milhões.</strong>
+                </p>
+
+                <p>
+                    A hipótese exige melhora do EBIT
+                    de 15 para 20 milhões
+                    e redução importante da absorção
+                    de capital de giro.
+                </p>
+
+                <p>
+                    No histórico, o aumento de clientes
+                    e estoques, líquido de fornecedores,
+                    consumiu 15 + 8 − 6 = 17 milhões.
+                    Na projeção, esse consumo cai para 2 milhões.
+                </p>
+
+                <p>
+                    Antes de aceitar o valor calculado,
+                    investigue quais mudanças operacionais
+                    sustentariam essa melhora.
+                    Os tributos projetados também são
+                    uma hipótese específica do modelo.
+                </p>
+
+                <h2>9. Comparando resultados e sensibilidade</h2>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Comparação das referências de avaliação"
+                    tabindex="0"
+                >
+                    <table>
+                        <caption>
+                            Valores por ação sob hipóteses diferentes
+                        </caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Referência</th>
+                                <th scope="col">Valor</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Cotação hipotética</th>
+                                <td>R$ 12,00</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">EV/EBITDA de referência de 8 vezes</th>
+                                <td>R$ 13,00</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">DCF: WACC 10% e g 3%</th>
+                                <td>R$ 15,43</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Sensibilidade do DCF: WACC 11% e g 2%</th>
+                                <td>R$ 11,50</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    O último teste mantém
+                    os FCFFs explícitos de 10, 12 e 14 milhões,
+                    alterando apenas WACC e crescimento terminal.
+                    É uma sensibilidade,
+                    não uma descrição econômica completa.
+                </p>
+
+                <p>
+                    Nesse teste, o valor fica abaixo
+                    da cotação de R$ 12.
+                    Portanto, a conclusão depende
+                    de premissas relevantes.
+                </p>
+
+                <p>
+                    Não devemos escolher apenas
+                    o maior valor nem calcular uma média
+                    e tratá-la automaticamente
+                    como resposta correta.
+                    Investigue por que os métodos
+                    e hipóteses divergem.
+                </p>
+
+                <h2>10. Perguntas que a análise ainda precisa responder</h2>
+
+                <ul>
+                    <li>
+                        O aumento de recebíveis acompanha
+                        vendas saudáveis ou piora
+                        na capacidade de pagamento dos clientes?
+                    </li>
+                    <li>
+                        Os estoques adicionais possuem demanda
+                        ou podem exigir descontos e perdas?
+                    </li>
+                    <li>
+                        A empresa conseguirá reduzir
+                        a necessidade de capital de giro
+                        como projetado?
+                    </li>
+                    <li>
+                        Há evidências para a melhora
+                        do resultado operacional?
+                    </li>
+                    <li>
+                        O caixa considerado excedente
+                        é realmente dispensável à operação?
+                    </li>
+                    <li>
+                        A referência de oito vezes EBITDA
+                        considera empresas com riscos
+                        e perspectivas comparáveis?
+                    </li>
+                    <li>
+                        O crescimento terminal
+                        é compatível com reinvestimento,
+                        maturidade e condições do negócio?
+                    </li>
+                </ul>
+
+                <p>
+                    Uma boa análise identifica
+                    o que os dados mostram
+                    e o que ainda depende
+                    de investigação.
+                </p>
+
+                <h2>Atividade de reflexão</h2>
+
+                <p>
+                    Redija uma síntese curta
+                    sobre a Empresa Horizonte.
+                    Inclua:
+                </p>
+
+                <ol>
+                    <li>Um ponto observado no resultado.</li>
+                    <li>Um ponto observado no caixa.</li>
+                    <li>Uma premissa importante da avaliação.</li>
+                    <li>Uma informação adicional que você buscaria.</li>
+                </ol>
+
+                <details>
+                    <summary>Conferir uma possível síntese</summary>
+
+                    <p>
+                        A Empresa Horizonte apresentou
+                        lucro líquido de R$ 9 milhões,
+                        mas consumiu R$ 3 milhões
+                        nas atividades operacionais.
+                        O aumento do caixa foi sustentado
+                        por financiamento,
+                        e não pela geração operacional.
+                    </p>
+
+                    <p>
+                        A avaliação por DCF depende
+                        de melhora do resultado
+                        e de menor absorção de capital de giro.
+                        Um teste com taxas diferentes
+                        reduz o valor estimado
+                        para abaixo da cotação hipotética.
+                    </p>
+
+                    <p>
+                        Antes de formar uma conclusão,
+                        seria necessário investigar
+                        a qualidade dos recebíveis,
+                        a situação dos estoques
+                        e as evidências que sustentam
+                        a projeção de caixa.
+                    </p>
+
+                    <p>
+                        Essa síntese conecta fatos,
+                        hipóteses e riscos
+                        sem transformar o resultado
+                        de um modelo em certeza.
+                    </p>
+                </details>
+
+                <h2>Encerramento do módulo</h2>
+
+                <p>
+                    Você estudou preço e valor,
+                    demonstrações financeiras,
+                    indicadores, dividendos,
+                    múltiplos, fluxo de caixa descontado,
+                    desconto de dividendos
+                    e análise de sensibilidade.
+                </p>
+
+                <p>
+                    No estudo de caso,
+                    o objetivo foi utilizar essas ferramentas
+                    em conjunto.
+                    Indicadores descrevem partes do negócio;
+                    os modelos organizam hipóteses;
+                    a conclusão depende
+                    da qualidade das informações
+                    e da coerência da análise.
+                </p>
+
+                <p>
+                    O próximo módulo será
+                    <strong>Risco e retorno avançado</strong>.
+                </p>
+
+                <h2>Referências e leitura complementar</h2>
+
+                <ul>
+                    <li>
+                        ASSAF NETO, Alexandre.
+                        <cite>Mercado Financeiro</cite>. Atlas.
+                    </li>
+
+                    <li>
+                        CFA INSTITUTE.
+                        <a href="https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/equity-valuation-applications-and-processes">
+                            Equity Valuation:
+                            Applications and Processes.
+                        </a>
+                        Em inglês.
+                    </li>
+
+                    <li>
+                        CFA INSTITUTE.
+                        <a href="https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/free-cash-flow-valuation">
+                            Free Cash Flow Valuation.
+                        </a>
+                        Em inglês.
+                    </li>
+
+                    <li>
+                        COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS.
+                        <a href="https://www.cpc.org.br/CPC/Documentos-emitidos/Pronunciamentos/Pronunciamento?Id=34">
+                            CPC 03 (R2) —
+                            Demonstração dos Fluxos de Caixa.
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="diagnostic-actions">
+                <button
+                    class="auth-submit"
+                    type="button"
+                    data-complete-lesson
+                    disabled
+                >
+                    Verificando progresso...
+                </button>
+            </div>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-action"
+                    href="/aulas/avancado/02-avaliacao-de-acoes/08-premissas-cenarios-e-sensibilidade.html"
+                >
+                    Aula anterior
+                </a>
+
+                <a
+                    class="secondary-action"
+                    href="/aulas.html?moduloId=8"
+                    data-lesson-back
+                >
+                    Voltar às aulas do módulo
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

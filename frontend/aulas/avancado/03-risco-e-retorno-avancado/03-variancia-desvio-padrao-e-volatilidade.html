@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Aprenda a calcular e interpretar variância, desvio-padrão e volatilidade dos retornos."
+    >
+
+    <title>Variância, desvio-padrão e volatilidade | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html?trilhaId=3">
+            Trilha avançada
+        </a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="131"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    Risco e retorno avançado
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Variância, desvio-padrão e volatilidade
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> Risco e retorno avançado ·
+                    <strong>Aula:</strong> 3 de 8.
+                </p>
+
+                <p>
+                    Dois investimentos podem apresentar o mesmo retorno
+                    esperado e resultados possíveis muito diferentes.
+                    Nesta aula, vamos medir essa dispersão e entender
+                    o que ela informa sobre o risco.
+                </p>
+
+                <h2>Objetivos da aula</h2>
+
+                <ul>
+                    <li>Entender os desvios dos retornos em relação à média.</li>
+                    <li>Calcular variância e desvio-padrão de cenários.</li>
+                    <li>Calcular o desvio-padrão de uma amostra histórica.</li>
+                    <li>Interpretar a volatilidade e reconhecer seus limites.</li>
+                </ul>
+
+                <p>
+                    Os exemplos são hipotéticos. Consideramos retornos
+                    nominais de períodos comparáveis, sem custos,
+                    tributos, aportes ou retiradas intermediárias.
+                </p>
+
+                <h2>1. Retorno esperado não descreve toda a distribuição</h2>
+
+                <p>
+                    Considere dois investimentos com dois cenários
+                    igualmente prováveis:
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Comparação entre investimentos com a mesma média"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Investimento</th>
+                                <th scope="col">Cenário 1: 50%</th>
+                                <th scope="col">Cenário 2: 50%</th>
+                                <th scope="col">Retorno esperado</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">A</th>
+                                <td>4%</td>
+                                <td>6%</td>
+                                <td>5%</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">B</th>
+                                <td>−15%</td>
+                                <td>25%</td>
+                                <td>5%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    Ambos têm média de 5%, mas o investimento B apresenta
+                    resultados mais afastados dessa média.
+                    A variância e o desvio-padrão permitem quantificar
+                    essa diferença.
+                </p>
+
+                <h2>2. O que é um desvio?</h2>
+
+                <p>
+                    O desvio é a diferença entre um retorno e sua média.
+                    Para um cenário:
+                </p>
+
+                <p>
+                    <strong>Desvio = retorno do cenário − retorno esperado.</strong>
+                </p>
+
+                <p>
+                    No investimento A, os desvios são −1 e +1 ponto percentual.
+                    No investimento B, são −20 e +20 pontos percentuais.
+                </p>
+
+                <p>
+                    Se simplesmente somarmos os desvios ponderados,
+                    os valores positivos e negativos se anulam.
+                    Para medir a dispersão, podemos elevar os desvios
+                    ao quadrado antes de calcular sua média.
+                </p>
+
+                <h2>3. Variância de uma distribuição de cenários</h2>
+
+                <p>
+                    Quando temos cenários com probabilidades definidas,
+                    calculamos:
+                </p>
+
+                <p>
+                    <strong>
+                        σ² = Σ pᵢ × (Rᵢ − μ)²
+                    </strong>
+                </p>
+
+                <ul>
+                    <li><strong>σ²:</strong> variância do retorno.</li>
+                    <li><strong>pᵢ:</strong> probabilidade de cada cenário.</li>
+                    <li><strong>Rᵢ:</strong> retorno em cada cenário.</li>
+                    <li><strong>μ:</strong> retorno esperado.</li>
+                    <li><strong>Σ:</strong> soma das contribuições dos cenários.</li>
+                </ul>
+
+                <p>
+                    As probabilidades devem somar 1.
+                    Nesta fórmula, os retornos serão escritos em decimais:
+                    5% corresponde a 0,05.
+                </p>
+
+                <p>
+                    <strong>Investimento A:</strong><br>
+                    σ² = 0,50 × (0,04 − 0,05)²
+                    + 0,50 × (0,06 − 0,05)²<br>
+                    σ² = 0,0001.
+                </p>
+
+                <p>
+                    <strong>Investimento B:</strong><br>
+                    σ² = 0,50 × (−0,15 − 0,05)²
+                    + 0,50 × (0,25 − 0,05)²<br>
+                    σ² = 0,04.
+                </p>
+
+                <p>
+                    A variância é expressa em unidades de retorno
+                    ao quadrado. Por isso, costuma ser menos intuitiva
+                    para comunicar resultados.
+                </p>
+
+                <h2>4. Desvio-padrão: a raiz da variância</h2>
+
+                <p>
+                    O desvio-padrão é a raiz quadrada da variância:
+                </p>
+
+                <p>
+                    <strong>σ = √σ².</strong>
+                </p>
+
+                <p>
+                    Ele volta à mesma escala dos retornos:
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>Investimento A:</strong>
+                        √0,0001 = 0,01 = 1%.
+                    </li>
+
+                    <li>
+                        <strong>Investimento B:</strong>
+                        √0,04 = 0,20 = 20%.
+                    </li>
+                </ul>
+
+                <p>
+                    O investimento B possui maior dispersão em torno
+                    do mesmo retorno esperado de 5%.
+                    Isso não significa que ele necessariamente terá
+                    o maior retorno realizado.
+                </p>
+
+                <h2>5. Exemplo com os cenários da aula anterior</h2>
+
+                <p>
+                    Vamos retomar a distribuição utilizada na aula
+                    de probabilidades e cenários.
+                    Seu retorno esperado é de 3% ao ano.
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Cálculo da variância ponderada por probabilidades"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Cenário</th>
+                                <th scope="col">Probabilidade</th>
+                                <th scope="col">Retorno decimal</th>
+                                <th scope="col">Desvio: R − 0,03</th>
+                                <th scope="col">p × desvio²</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Crise</th>
+                                <td>10%</td>
+                                <td>−0,30</td>
+                                <td>−0,33</td>
+                                <td>0,01089</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Fraco</th>
+                                <td>20%</td>
+                                <td>−0,10</td>
+                                <td>−0,13</td>
+                                <td>0,00338</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Intermediário</th>
+                                <td>50%</td>
+                                <td>0,08</td>
+                                <td>0,05</td>
+                                <td>0,00125</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Favorável</th>
+                                <td>20%</td>
+                                <td>0,20</td>
+                                <td>0,17</td>
+                                <td>0,00578</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    <strong>Variância:</strong><br>
+                    σ² = 0,01089 + 0,00338 + 0,00125 + 0,00578<br>
+                    σ² = 0,02130.
+                </p>
+
+                <p>
+                    <strong>Desvio-padrão:</strong><br>
+                    σ = √0,02130 ≈ 0,14595.<br>
+                    Portanto, o desvio-padrão do retorno anual
+                    desse modelo é aproximadamente <strong>14,59%</strong>.
+                </p>
+
+                <p>
+                    Não interprete a variância 0,02130 como uma
+                    volatilidade de 2,13%. É necessário extrair a raiz
+                    quadrada para obter o desvio-padrão.
+                </p>
+
+                <h2>6. O que esse resultado significa?</h2>
+
+                <p>
+                    O retorno esperado de 3% representa a média
+                    ponderada do modelo. O desvio-padrão de 14,59%
+                    resume a dispersão dos possíveis retornos
+                    em torno dessa média.
+                </p>
+
+                <p>
+                    Ele não representa a probabilidade de perder dinheiro.
+                    Na distribuição apresentada, essa probabilidade é
+                    de 30%, obtida somando os dois cenários de perda.
+                </p>
+
+                <p>
+                    Também não é uma perda máxima de 14,59%.
+                    O próprio modelo inclui um retorno de −30%.
+                </p>
+
+                <p>
+                    Sem uma hipótese adequada sobre a distribuição,
+                    não podemos afirmar que determinado percentual
+                    dos resultados ficará entre a média menos um
+                    desvio-padrão e a média mais um desvio-padrão.
+                </p>
+
+                <h2>7. Desvio-padrão de uma amostra histórica</h2>
+
+                <p>
+                    Outra situação é observar retornos passados
+                    e utilizá-los como uma amostra para estimar
+                    a variabilidade do processo que os gerou.
+                </p>
+
+                <p>
+                    Nesse caso, a fórmula usual da variância amostral é:
+                </p>
+
+                <p>
+                    <strong>
+                        s² = Σ(Rₜ − R̄)² ÷ (n − 1).
+                    </strong>
+                </p>
+
+                <ul>
+                    <li><strong>Rₜ:</strong> retorno de cada período.</li>
+                    <li><strong>R̄:</strong> média aritmética da amostra.</li>
+                    <li><strong>n:</strong> quantidade de observações.</li>
+                    <li><strong>s²:</strong> variância amostral.</li>
+                </ul>
+
+                <p>
+                    Considere três retornos anuais:
+                    −10%, 0% e +10%.
+                    A média aritmética é 0%.
+                </p>
+
+                <p>
+                    s² = [(−0,10)² + 0² + 0,10²] ÷ (3 − 1)<br>
+                    s² = 0,02 ÷ 2 = 0,01.<br>
+                    s = √0,01 = 0,10 = <strong>10%</strong>.
+                </p>
+
+                <p>
+                    O divisor n − 1 é utilizado porque estimamos
+                    a média a partir da própria amostra.
+                    Essa correção tem propriedades estatísticas
+                    sob as hipóteses usuais de amostragem.
+                </p>
+
+                <p>
+                    Se o objetivo fosse apenas descrever aqueles
+                    três valores como o conjunto completo de interesse,
+                    poderíamos calcular a variância descritiva
+                    dividindo por n. É preciso informar qual medida
+                    foi utilizada.
+                </p>
+
+                <p>
+                    Três observações servem para aprender o cálculo,
+                    mas oferecem pouca informação para avaliar
+                    o comportamento futuro de um investimento.
+                </p>
+
+                <h2>8. Volatilidade e período de medição</h2>
+
+                <p>
+                    Em finanças, o desvio-padrão dos retornos
+                    é frequentemente utilizado como medida
+                    de volatilidade.
+                </p>
+
+                <p>
+                    Ao apresentar uma volatilidade, informe:
+                </p>
+
+                <ul>
+                    <li>A frequência dos retornos: diária, mensal ou anual.</li>
+                    <li>O intervalo de dados utilizado.</li>
+                    <li>Se a medida é histórica ou estimada para o futuro.</li>
+                    <li>Se os retornos são simples ou logarítmicos.</li>
+                    <li>O método usado em qualquer conversão de período.</li>
+                </ul>
+
+                <p>
+                    Uma volatilidade mensal de 2% não é diretamente
+                    comparável a uma volatilidade anual de 10%.
+                    As frequências precisam ser compatíveis.
+                </p>
+
+                <p>
+                    A conversão pela raiz do tempo depende de hipóteses.
+                    Por exemplo, variâncias de retornos logarítmicos
+                    se somam quando os períodos não apresentam
+                    covariância entre si; a regra usual também
+                    pressupõe estabilidade da variância por período.
+                </p>
+
+                <p>
+                    Não multiplique automaticamente uma volatilidade
+                    mensal por 12. Para retornos simples acumulados,
+                    a composição também exige cuidado.
+                </p>
+
+                <h2>9. Limites da volatilidade</h2>
+
+                <ul>
+                    <li>
+                        <strong>Considera movimentos nas duas direções:</strong>
+                        desvios positivos e negativos entram ao quadrado.
+                    </li>
+
+                    <li>
+                        <strong>Depende dos dados e do modelo:</strong>
+                        mudar o intervalo histórico pode alterar a estimativa.
+                    </li>
+
+                    <li>
+                        <strong>Não revela sozinha as perdas extremas:</strong>
+                        distribuições diferentes podem ter o mesmo
+                        desvio-padrão.
+                    </li>
+
+                    <li>
+                        <strong>Não resume todos os riscos:</strong>
+                        crédito, liquidez, fraude e outros fatores
+                        precisam de análise própria.
+                    </li>
+
+                    <li>
+                        <strong>Preços pouco atualizados podem enganar:</strong>
+                        baixa oscilação registrada não garante
+                        que um ativo seja seguro ou fácil de vender.
+                    </li>
+                </ul>
+
+                <p>
+                    A volatilidade é uma ferramenta de análise.
+                    Sua interpretação precisa considerar o objetivo,
+                    o horizonte e as características do investimento.
+                </p>
+
+                <h2>10. Atividade de reflexão</h2>
+
+                <p>
+                    Um investimento possui dois cenários anuais:
+                </p>
+
+                <ul>
+                    <li>50% de probabilidade de retorno de −5%.</li>
+                    <li>50% de probabilidade de retorno de +15%.</li>
+                </ul>
+
+                <ol>
+                    <li>Calcule o retorno esperado.</li>
+                    <li>Calcule os desvios em relação à média.</li>
+                    <li>Calcule a variância utilizando retornos decimais.</li>
+                    <li>Calcule o desvio-padrão.</li>
+                    <li>Qual é a probabilidade de perda nesse modelo?</li>
+                    <li>O desvio-padrão é igual à probabilidade de perda?</li>
+                </ol>
+
+                <details>
+                    <summary>Conferir o raciocínio</summary>
+
+                    <p>
+                        <strong>Retorno esperado:</strong><br>
+                        μ = 0,50 × (−0,05) + 0,50 × 0,15<br>
+                        μ = 0,05 = 5%.
+                    </p>
+
+                    <p>
+                        <strong>Desvios:</strong><br>
+                        −0,05 − 0,05 = −0,10.<br>
+                        0,15 − 0,05 = 0,10.
+                    </p>
+
+                    <p>
+                        <strong>Variância:</strong><br>
+                        σ² = 0,50 × (−0,10)² + 0,50 × 0,10²<br>
+                        σ² = 0,01.
+                    </p>
+
+                    <p>
+                        <strong>Desvio-padrão:</strong><br>
+                        σ = √0,01 = 0,10 = 10%.
+                    </p>
+
+                    <p>
+                        <strong>Probabilidade de perda:</strong>
+                        50%, correspondente ao cenário de −5%.
+                        Essa probabilidade é diferente
+                        do desvio-padrão de 10%.
+                    </p>
+                </details>
+
+                <h2>Resumo da aula</h2>
+
+                <ul>
+                    <li>A variância utiliza desvios elevados ao quadrado.</li>
+                    <li>O desvio-padrão é a raiz quadrada da variância.</li>
+                    <li>Cenários são ponderados por suas probabilidades.</li>
+                    <li>A variância amostral usual utiliza o divisor n − 1.</li>
+                    <li>Volatilidade não é probabilidade nem limite de perda.</li>
+                </ul>
+
+                <p>
+                    Na próxima aula, estudaremos
+                    <strong>risco sistemático e não sistemático</strong>.
+                </p>
+
+                <h2>Referências para aprofundamento</h2>
+
+                <ul>
+                    <li>
+                        ASSAF NETO, Alexandre.
+                        <cite>Mercado Financeiro</cite>. Atlas.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/portfolio-mathematics"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            CFA Institute — Portfolio Mathematics
+                        </a>.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/portfolio-risk-return-part-1"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            CFA Institute — Portfolio Risk and Return: Part I
+                        </a>.
+                    </li>
+                </ul>
+            </div>
+
+            <button
+                class="auth-submit"
+                type="button"
+                data-complete-lesson
+                disabled
+            >
+                Verificando progresso...
+            </button>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-button"
+                    href="/aulas/avancado/03-risco-e-retorno-avancado/02-probabilidades-e-cenarios.html"
+                >
+                    Aula anterior
+                </a>
+
+                <a
+                    class="primary-button"
+                    href="/aulas.html?moduloId=9"
+                    data-lesson-back
+                >
+                    Voltar às aulas
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

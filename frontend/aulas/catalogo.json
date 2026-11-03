@@ -553,5 +553,130 @@
     "id": 111,
     "moduloId": 1009,
     "arquivo": "/aulas/intermediario/09-etica-regulamentacao-e-seguranca/10-fintechs-instituicoes-e-meios-de-pagamento.html"
+  },
+  {
+  "id": 112,
+  "moduloId": 7,
+  "arquivo": "/aulas/avancado/01-avaliacao-de-renda-fixa/01-precificacao-de-titulos-e-fluxos-de-caixa.html"
+  },
+  {
+    "id": 113,
+    "moduloId": 7,
+    "arquivo": "/aulas/avancado/01-avaliacao-de-renda-fixa/02-yield-e-retorno-ate-o-vencimento.html"
+  },
+  {
+    "id": 114,
+    "moduloId": 7,
+    "arquivo": "/aulas/avancado/01-avaliacao-de-renda-fixa/03-relacao-entre-preco-e-taxa-de-juros.html"
+  },
+  {
+  "id": 115,
+  "moduloId": 7,
+  "arquivo": "/aulas/avancado/01-avaliacao-de-renda-fixa/04-estrutura-a-termo-das-taxas-de-juros.html"
+  },
+  {
+    "id": 116,
+    "moduloId": 7,
+    "arquivo": "/aulas/avancado/01-avaliacao-de-renda-fixa/05-duration-de-macaulay.html"
+  },
+  {
+  "id": 117,
+  "moduloId": 7,
+  "arquivo": "/aulas/avancado/01-avaliacao-de-renda-fixa/06-duration-modificada.html"
+  },
+  {
+  "id": 118,
+  "moduloId": 7,
+  "arquivo": "/aulas/avancado/01-avaliacao-de-renda-fixa/07-convexidade.html"
+  },
+  {
+  "id": 119,
+  "moduloId": 7,
+  "arquivo": "/aulas/avancado/01-avaliacao-de-renda-fixa/08-spread-e-risco-de-credito.html"
+  },
+  {
+  "id": 120,
+  "moduloId": 8,
+  "arquivo": "/aulas/avancado/02-avaliacao-de-acoes/01-preco-valor-e-fundamentos-da-avaliacao.html"
+  },
+  {
+  "id": 121,
+  "moduloId": 8,
+  "arquivo": "/aulas/avancado/02-avaliacao-de-acoes/02-receita-lucro-e-geracao-de-caixa.html"
+  },
+  {
+  "id": 122,
+  "moduloId": 8,
+  "arquivo": "/aulas/avancado/02-avaliacao-de-acoes/03-indicadores-financeiros.html"
+  },
+  {
+  "id": 123,
+  "moduloId": 8,
+  "arquivo": "/aulas/avancado/02-avaliacao-de-acoes/04-dividendos-reinvestimento-e-crescimento.html"
+  },
+  {
+  "id": 124,
+  "moduloId": 8,
+  "arquivo": "/aulas/avancado/02-avaliacao-de-acoes/05-avaliacao-relativa-e-multiplos.html"
+  },
+  {
+  "id": 125,
+  "moduloId": 8,
+  "arquivo": "/aulas/avancado/02-avaliacao-de-acoes/06-fluxo-de-caixa-descontado.html"
+  },
+  {
+  "id": 126,
+  "moduloId": 8,
+  "arquivo": "/aulas/avancado/02-avaliacao-de-acoes/07-modelo-de-desconto-de-dividendos.html"
+  },
+  {
+  "id": 127,
+  "moduloId": 8,
+  "arquivo": "/aulas/avancado/02-avaliacao-de-acoes/08-premissas-cenarios-e-sensibilidade.html"
+  },
+  {
+  "id": 128,
+  "moduloId": 8,
+  "arquivo": "/aulas/avancado/02-avaliacao-de-acoes/09-estudo-de-caso-de-analise-fundamentalista.html"
+  },
+  {
+  "id": 129,
+  "moduloId": 9,
+  "arquivo": "/aulas/avancado/03-risco-e-retorno-avancado/01-retorno-observado-e-retorno-esperado.html"
+  },
+  {
+  "id": 130,
+  "moduloId": 9,
+  "arquivo": "/aulas/avancado/03-risco-e-retorno-avancado/02-probabilidades-e-cenarios.html"
+  },
+  {
+  "id": 131,
+  "moduloId": 9,
+  "arquivo": "/aulas/avancado/03-risco-e-retorno-avancado/03-variancia-desvio-padrao-e-volatilidade.html"
+  },
+  {
+  "id": 132,
+  "moduloId": 9,
+  "arquivo": "/aulas/avancado/03-risco-e-retorno-avancado/04-risco-sistematico-e-nao-sistematico.html"
+  },
+  {
+  "id": 133,
+  "moduloId": 9,
+  "arquivo": "/aulas/avancado/03-risco-e-retorno-avancado/05-covariancia-entre-ativos.html"
+  },
+  {
+  "id": 134,
+  "moduloId": 9,
+  "arquivo": "/aulas/avancado/03-risco-e-retorno-avancado/06-correlacao-e-seus-limites.html"
+  },
+  {
+  "id": 135,
+  "moduloId": 9,
+  "arquivo": "/aulas/avancado/03-risco-e-retorno-avancado/07-value-at-risk-var.html"
+  },
+  {
+  "id": 136,
+  "moduloId": 9,
+  "arquivo": "/aulas/avancado/03-risco-e-retorno-avancado/08-testes-de-estresse.html"
   }
 ]

@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Precificação de títulos e fluxos de caixa | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html?trilhaId=3">
+            Trilha avançada
+        </a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="112"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    Avaliação de renda fixa
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Precificação de títulos e fluxos de caixa
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> Avaliação de renda fixa ·
+                    <strong>Aula:</strong> 1 de 8.
+                </p>
+
+                <p>
+                    Um título representa o direito de receber determinados
+                    pagamentos. Para avaliar quanto esses recebimentos valem
+                    hoje, precisamos conhecer seus valores, suas datas e
+                    as taxas utilizadas para descontá-los.
+                </p>
+
+                <h2>Objetivos da aula</h2>
+
+                <ul>
+                    <li>Identificar os pagamentos que compõem um título.</li>
+                    <li>Organizar os fluxos de caixa em uma linha do tempo.</li>
+                    <li>Calcular o preço de títulos com e sem cupons.</li>
+                    <li>Distinguir valor nominal, cupom e preço.</li>
+                    <li>Reconhecer as hipóteses e limitações dos cálculos.</li>
+                </ul>
+
+                <h2>1. O que significa precificar um título?</h2>
+
+                <p>
+                    Precificar é estimar o valor atual dos pagamentos futuros.
+                    Na abordagem de valor presente, cada pagamento é descontado
+                    pelo prazo entre sua data e a data da avaliação.
+                </p>
+
+                <p>
+                    Para começar, trabalharemos com títulos hipotéticos,
+                    pagamentos anuais e taxa efetiva anual constante.
+                    Os exemplos desconsideram impostos, custos e inadimplência.
+                </p>
+
+                <blockquote>
+                    O preço calculado depende das hipóteses utilizadas.
+                    Ele não garante que o título possa ser negociado
+                    exatamente por esse valor.
+                </blockquote>
+
+                <h2>2. Identificando os componentes do título</h2>
+
+                <ul>
+                    <li>
+                        <strong>Valor nominal:</strong> valor de referência
+                        definido no contrato. Nos exemplos, será também
+                        o principal devolvido no vencimento.
+                    </li>
+                    <li>
+                        <strong>Cupom:</strong> pagamento periódico de juros,
+                        quando previsto.
+                    </li>
+                    <li>
+                        <strong>Vencimento:</strong> data final contratual.
+                    </li>
+                    <li>
+                        <strong>Fluxo de caixa:</strong> conjunto dos valores
+                        e das datas dos pagamentos.
+                    </li>
+                    <li>
+                        <strong>Preço:</strong> valor pago na aquisição
+                        ou estimado na avaliação.
+                    </li>
+                    <li>
+                        <strong>Taxa de desconto:</strong> taxa utilizada
+                        para converter pagamentos futuros em valores presentes.
+                    </li>
+                </ul>
+
+                <p>
+                    Valor nominal e preço podem ser diferentes.
+                    Também não devemos confundir a taxa do cupom com
+                    a taxa de retorno de quem compra o título.
+                </p>
+
+                <h2>3. Linha do tempo e perspectiva do investidor</h2>
+
+                <p>
+                    Na perspectiva do comprador, o pagamento pela aquisição
+                    é uma saída de caixa hoje. Os pagamentos recebidos
+                    posteriormente são entradas.
+                </p>
+
+                <p>
+                    Considere um título sem pagamentos intermediários
+                    que promete R$ 1.210 ao final de dois anos.
+                </p>
+
+                <div
+                    class="lesson-table lesson-table--text"
+                    role="region"
+                    aria-label="Linha do tempo do título sem cupom"
+                    tabindex="0"
+                >
+                    <table>
+                        <caption>
+                            Fluxos do investidor em um título sem cupom
+                        </caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Momento</th>
+                                <th scope="col">Fluxo</th>
+                                <th scope="col">Interpretação</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Hoje — t = 0</th>
+                                <td>− P</td>
+                                <td>Preço pago pelo título.</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Final do ano 1</th>
+                                <td>R$ 0,00</td>
+                                <td>Sem pagamento intermediário.</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Final do ano 2</th>
+                                <td>+ R$ 1.210,00</td>
+                                <td>Recebimento no vencimento.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h2>4. Precificação de um título sem cupom</h2>
+
+                <p>
+                    Quando existe apenas um recebimento futuro,
+                    utilizamos:
+                </p>
+
+                <p>
+                    <strong>
+                        P = VF ÷ (1 + i)<sup>n</sup>
+                    </strong>
+                </p>
+
+                <ul>
+                    <li><strong>P:</strong> preço equivalente hoje.</li>
+                    <li><strong>VF:</strong> pagamento futuro.</li>
+                    <li><strong>i:</strong> taxa de desconto por período.</li>
+                    <li><strong>n:</strong> quantidade de períodos.</li>
+                </ul>
+
+                <p>
+                    Para receber R$ 1.210 daqui a dois anos, utilizando
+                    taxa de desconto hipotética de 10% ao ano:
+                </p>
+
+                <p>
+                    P = 1.210 ÷ 1,10<sup>2</sup><br>
+                    P = 1.210 ÷ 1,21<br>
+                    <strong>P = R$ 1.000,00.</strong>
+                </p>
+
+                <p>
+                    Como conferência, R$ 1.000 capitalizados a 10% ao ano
+                    por dois anos resultam em R$ 1.210.
+                </p>
+
+                <p>
+                    O título não paga cupons intermediários, mas isso não
+                    significa ausência de remuneração. Neste exemplo,
+                    ela decorre da diferença entre o preço pago
+                    e o recebimento final.
+                </p>
+
+                <h2>5. Precificação de um título com cupons</h2>
+
+                <p>
+                    Quando há vários pagamentos, cada um precisa ser
+                    descontado pelo seu próprio prazo.
+                    Depois somamos os valores presentes:
+                </p>
+
+                <p>
+                    <strong>
+                        P = Σ [FC<sub>t</sub> ÷ (1 + i)<sup>t</sup>]
+                    </strong>
+                </p>
+
+                <p>
+                    O símbolo Σ representa a soma.
+                    FC<sub>t</sub> é o pagamento na data t.
+                    Neste modelo, i é uma taxa constante por período.
+                </p>
+
+                <h3>Exemplo resolvido</h3>
+
+                <p>
+                    Considere um título com valor nominal de R$ 1.000,
+                    vencimento em três anos e cupom anual de 10%
+                    sobre o valor nominal, sem amortizações intermediárias.
+                </p>
+
+                <p>
+                    O cupom anual é:
+                    <strong>R$ 1.000 × 10% = R$ 100.</strong>
+                    No terceiro ano, o investidor recebe o último cupom
+                    e o principal, totalizando R$ 1.100.
+                </p>
+
+                <p>
+                    Adotando taxa de desconto de 10% ao ano:
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Cálculo do preço do título com cupons"
+                    tabindex="0"
+                >
+                    <table>
+                        <caption>
+                            Valores presentes dos pagamentos anuais
+                        </caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Recebimento</th>
+                                <th scope="col">Fluxo</th>
+                                <th scope="col">Cálculo</th>
+                                <th scope="col">Valor presente</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Final do ano 1</th>
+                                <td>R$ 100,00</td>
+                                <td>100 ÷ 1,10</td>
+                                <td>R$ 90,91</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Final do ano 2</th>
+                                <td>R$ 100,00</td>
+                                <td>100 ÷ 1,10²</td>
+                                <td>R$ 82,64</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Final do ano 3</th>
+                                <td>R$ 1.100,00</td>
+                                <td>1.100 ÷ 1,10³</td>
+                                <td>R$ 826,45</td>
+                            </tr>
+                        </tbody>
+
+                        <tfoot>
+                            <tr>
+                                <th scope="row" colspan="3">
+                                    Preço do título
+                                </th>
+                                <td><strong>R$ 1.000,00</strong></td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+
+                <p>
+                    A soma dos pagamentos futuros é R$ 1.300,
+                    mas seu valor presente é R$ 1.000 na taxa adotada.
+                    Somar valores de datas diferentes sem descontá-los
+                    não produz o preço equivalente hoje.
+                </p>
+
+                <p>
+                    Os valores da tabela estão arredondados para exibição.
+                    Nos cálculos, mantenha mais casas decimais e
+                    arredonde o resultado final.
+                </p>
+
+                <h2>6. Cupom e taxa de desconto cumprem funções diferentes</h2>
+
+                <p>
+                    O cupom define os pagamentos contratuais de juros.
+                    A taxa de desconto é utilizada para avaliar
+                    esses pagamentos na data de referência.
+                </p>
+
+                <p>
+                    No exemplo, ambas são 10% ao ano, e o preço coincide
+                    com o valor nominal. Isso ocorre nas condições
+                    simplificadas apresentadas, na data inicial,
+                    com períodos completos e sem custos.
+                </p>
+
+                <p>
+                    Se a taxa de desconto mudar, o preço calculado muda,
+                    mesmo que os pagamentos contratuais permaneçam iguais.
+                    Essa relação será aprofundada nas próximas aulas.
+                </p>
+
+                <h2>7. Cuidados para aplicar o modelo</h2>
+
+                <ul>
+                    <li>
+                        <strong>Compatibilidade:</strong> uma taxa anual
+                        precisa ser aplicada a prazos expressos
+                        na mesma convenção.
+                    </li>
+                    <li>
+                        <strong>Datas:</strong> pagamentos em datas
+                        diferentes exigem fatores de desconto próprios.
+                    </li>
+                    <li>
+                        <strong>Principal:</strong> inclua sua devolução
+                        conforme o contrato, sem contá-la duas vezes.
+                    </li>
+                    <li>
+                        <strong>Risco:</strong> um pagamento prometido
+                        não é necessariamente um pagamento garantido.
+                    </li>
+                    <li>
+                        <strong>Custos:</strong> o preço calculado aqui
+                        não representa automaticamente o resultado
+                        líquido do investidor.
+                    </li>
+                </ul>
+
+                <p>
+                    Nas operações reais, as regras do instrumento podem
+                    envolver dias úteis, datas de liquidação, pagamentos
+                    semestrais e atualização por indexadores.
+                    A metodologia da B3 para títulos públicos, por exemplo,
+                    apresenta fórmulas com prazos em dias úteis
+                    e base de 252 dias úteis.
+                </p>
+
+                <p>
+                    Também pode ser necessário utilizar taxas diferentes
+                    para cada vencimento. Por isso, a taxa constante
+                    desta aula é uma simplificação didática,
+                    não uma regra para todos os títulos.
+                </p>
+
+                <h2>Conceitos importantes</h2>
+
+                <ul>
+                    <li>
+                        <strong>Desconto:</strong> transformação de
+                        um valor futuro em valor presente.
+                    </li>
+                    <li>
+                        <strong>Data de referência:</strong> data
+                        para a qual os pagamentos são avaliados.
+                    </li>
+                    <li>
+                        <strong>Cupom:</strong> pagamento periódico
+                        de juros previsto no contrato.
+                    </li>
+                    <li>
+                        <strong>Principal:</strong> valor do capital
+                        a ser devolvido conforme o contrato.
+                    </li>
+                    <li>
+                        <strong>Preço unitário:</strong> valor
+                        atribuído a uma unidade do título.
+                    </li>
+                </ul>
+
+                <h2>Atividade de reflexão</h2>
+
+                <p>
+                    Um título hipotético tem principal de R$ 1.000,
+                    paga cupom anual de R$ 80 e vence em dois anos.
+                    O principal será devolvido integralmente
+                    junto com o último cupom.
+                </p>
+
+                <p>
+                    Utilizando taxa de desconto de 10% ao ano:
+                    quais são os recebimentos de cada ano
+                    e qual é o preço calculado hoje?
+                </p>
+
+                <details>
+                    <summary>Conferir a resolução</summary>
+
+                    <p>
+                        No primeiro ano, o recebimento é R$ 80.
+                        No segundo, são R$ 1.080:
+                        R$ 80 de cupom e R$ 1.000 de principal.
+                    </p>
+
+                    <p>
+                        P = 80 ÷ 1,10 + 1.080 ÷ 1,10²<br>
+                        P ≈ 72,727273 + 892,561983<br>
+                        <strong>P ≈ R$ 965,29.</strong>
+                    </p>
+
+                    <p>
+                        O preço ficou abaixo do valor nominal.
+                        Neste exemplo, o cupom corresponde a 8%
+                        do nominal por ano, enquanto a taxa usada
+                        para descontar os pagamentos é 10% ao ano.
+                    </p>
+
+                    <p>
+                        O cálculo mantém as hipóteses da aula:
+                        pagamentos anuais, taxa constante e
+                        ausência de custos, impostos e inadimplência.
+                    </p>
+                </details>
+
+                <h2>Resumo</h2>
+
+                <p>
+                    Para avaliar um título, identifique os valores
+                    e as datas de todos os pagamentos.
+                    Traga cada fluxo a valor presente com uma taxa
+                    e uma convenção de prazo coerentes.
+                    A soma desses valores fornece o preço
+                    nas condições adotadas.
+                </p>
+
+                <p>
+                    Na próxima aula, estudaremos
+                    <strong>yield e retorno até o vencimento</strong>,
+                    relacionando o preço pago aos fluxos recebidos.
+                </p>
+
+                <h2>Referências e leitura complementar</h2>
+
+                <ul>
+                    <li>
+                        ASSAF NETO, Alexandre.
+                        <cite>Mercado Financeiro</cite>. Atlas.
+                    </li>
+
+                    <li>
+                        B3.
+                        <a href="https://b3.com.br/data/files/0E/43/E2/24/ED7998101DBF7498AC094EA8/Metodologia%20de%20Apre%C3%A7amento%20-%20Titulos%20Publicos.pdf">
+                            Metodologia de Apreçamento de Títulos Públicos.
+                        </a>
+                    </li>
+
+                    <li>
+                        TESOURO NACIONAL.
+                        <a href="https://www.tesourodireto.com.br/produtos/titulos/prefixado">
+                            Tesouro Prefixado.
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="diagnostic-actions">
+                <button
+                    class="auth-submit"
+                    type="button"
+                    data-complete-lesson
+                    disabled
+                >
+                    Verificando progresso...
+                </button>
+            </div>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-action"
+                    href="/aulas.html?moduloId=7"
+                    data-lesson-back
+                >
+                    Voltar às aulas do módulo
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="description"
+        content="Aprenda a calcular P/L, P/VP e EV/EBITDA e a utilizar empresas comparáveis em uma avaliação relativa."
+    >
+
+    <title>Avaliação relativa e múltiplos | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html?trilhaId=3">
+            Trilha avançada
+        </a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="124"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    Avaliação de ações
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Avaliação relativa e múltiplos
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> Avaliação de ações ·
+                    <strong>Aula:</strong> 5 de 9.
+                </p>
+
+                <p>
+                    A avaliação relativa compara o preço ou o valor
+                    de uma empresa com uma medida de seus fundamentos.
+                    Os múltiplos ajudam a organizar essa comparação,
+                    mas dependem da qualidade dos dados
+                    e da escolha das referências.
+                </p>
+
+                <h2>Objetivos da aula</h2>
+
+                <ul>
+                    <li>Calcular P/L, P/VP e EV/EBITDA.</li>
+                    <li>Distinguir valor do capital próprio e enterprise value.</li>
+                    <li>Selecionar empresas comparáveis com critérios explícitos.</li>
+                    <li>Estimar valores implícitos por múltiplos.</li>
+                    <li>Reconhecer limitações e erros frequentes.</li>
+                </ul>
+
+                <p>
+                    Todos os exemplos são hipotéticos.
+                    Consideramos uma única classe de ações,
+                    direitos econômicos iguais e quantidade
+                    de ações constante.
+                    Lucro e EBITDA correspondem ao mesmo ano.
+                </p>
+
+                <h2>1. O que é um múltiplo?</h2>
+
+                <p>
+                    Um múltiplo relaciona uma medida de preço
+                    ou valor com uma medida financeira.
+                    O resultado costuma ser apresentado em vezes.
+                </p>
+
+                <p>
+                    Por exemplo, dizer que uma empresa negocia
+                    a 10 vezes o lucro significa que
+                    seu valor de mercado considerado
+                    corresponde a dez vezes esse lucro.
+                </p>
+
+                <blockquote>
+                    Um múltiplo baixo é um ponto de investigação.
+                    Ele não comprova, sozinho,
+                    que um investimento está barato.
+                </blockquote>
+
+                <p>
+                    Crescimento esperado, riscos, rentabilidade,
+                    endividamento e critérios contábeis
+                    podem explicar diferenças entre múltiplos.
+                </p>
+
+                <h2>2. Dados do exemplo</h2>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Dados utilizados nos exemplos de múltiplos"
+                    tabindex="0"
+                >
+                    <table>
+                        <caption>
+                            Empresa hipotética utilizada na aula
+                        </caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Informação</th>
+                                <th scope="col">Valor</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Preço por ação</th>
+                                <td>R$ 20,00</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Quantidade de ações</th>
+                                <td>10 milhões</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Lucro líquido anual dos acionistas considerados</th>
+                                <td>R$ 20 milhões</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Patrimônio líquido correspondente</th>
+                                <td>R$ 100 milhões</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Dívida financeira considerada</th>
+                                <td>R$ 80 milhões</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Caixa excedente disponível</th>
+                                <td>R$ 20 milhões</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">EBITDA anual</th>
+                                <td>R$ 40 milhões</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    A capitalização de mercado é:
+                </p>
+
+                <p>
+                    R$ 20 × 10 milhões de ações.<br>
+                    <strong>
+                        Valor de mercado das ações = R$ 200 milhões.
+                    </strong>
+                </p>
+
+                <h2>3. P/L — Preço sobre lucro</h2>
+
+                <p>
+                    O P/L relaciona o preço da ação
+                    ao lucro por ação correspondente:
+                </p>
+
+                <p>
+                    <strong>P/L = preço por ação ÷ lucro por ação</strong>
+                </p>
+
+                <p>
+                    No exemplo, com quantidade de ações constante:
+                </p>
+
+                <p>
+                    Lucro por ação =
+                    20 milhões ÷ 10 milhões.<br>
+                    <strong>LPA = R$ 2,00.</strong>
+                </p>
+
+                <p>
+                    P/L = 20 ÷ 2.<br>
+                    <strong>P/L = 10 vezes.</strong>
+                </p>
+
+                <p>
+                    Também podemos calcular,
+                    com bases correspondentes:
+                </p>
+
+                <p>
+                    P/L = valor de mercado das ações
+                    ÷ lucro líquido.<br>
+                    P/L = 200 milhões ÷ 20 milhões = 10 vezes.
+                </p>
+
+                <p>
+                    Esse indicador não garante recuperação
+                    do investimento em dez anos.
+                    Os lucros podem mudar e não são
+                    necessariamente distribuídos integralmente.
+                </p>
+
+                <h3>Histórico e projetado</h3>
+
+                <p>
+                    Um P/L histórico pode utilizar
+                    o lucro dos últimos 12 meses.
+                    Um P/L projetado utiliza uma estimativa
+                    de lucro futuro.
+                    Não compare os dois sem identificar
+                    essa diferença.
+                </p>
+
+                <p>
+                    Alterações no número de ações,
+                    diluição e diferentes direitos econômicos
+                    também exigem consistência no LPA.
+                </p>
+
+                <h2>4. P/VP — Preço sobre valor patrimonial</h2>
+
+                <p>
+                    Também chamado de P/VPA,
+                    relaciona preço e valor patrimonial por ação:
+                </p>
+
+                <p>
+                    <strong>P/VP = preço por ação ÷ VPA</strong>
+                </p>
+
+                <p>
+                    VPA = patrimônio líquido correspondente
+                    ÷ quantidade de ações.<br>
+                    VPA = 100 milhões ÷ 10 milhões.<br>
+                    <strong>VPA = R$ 10,00.</strong>
+                </p>
+
+                <p>
+                    P/VP = 20 ÷ 10.<br>
+                    <strong>P/VP = 2 vezes.</strong>
+                </p>
+
+                <p>
+                    O mercado atribui às ações
+                    valor equivalente a duas vezes
+                    o patrimônio contábil considerado.
+                    Isso não comprova sobreavaliação.
+                </p>
+
+                <p>
+                    Retorno sobre o patrimônio,
+                    perspectivas e critérios de reconhecimento
+                    dos ativos podem influenciar a relação.
+                    Da mesma forma, negociar abaixo de uma vez
+                    o patrimônio não garante oportunidade.
+                </p>
+
+                <p>
+                    Patrimônio negativo ou muito pequeno
+                    pode tornar a comparação inadequada.
+                    Valor patrimonial também não equivale
+                    automaticamente a valor de liquidação.
+                </p>
+
+                <h2>5. Enterprise value — EV</h2>
+
+                <p>
+                    O EV busca representar o valor do negócio
+                    considerando as fontes de capital,
+                    com os ajustes pertinentes.
+                    No exemplo simplificado:
+                </p>
+
+                <p>
+                    <strong>
+                        EV = valor de mercado das ações
+                        + dívida financeira
+                        − caixa excedente
+                    </strong>
+                </p>
+
+                <p>
+                    EV = 200 + 80 − 20.<br>
+                    <strong>EV = R$ 260 milhões.</strong>
+                </p>
+
+                <p>
+                    Estamos supondo dívida e caixa
+                    adequados à avaliação,
+                    sem outros ajustes.
+                    Casos reais podem exigir considerar
+                    participações de não controladores,
+                    ações preferenciais, arrendamentos
+                    e ativos não operacionais.
+                </p>
+
+                <p>
+                    A composição do EV deve ser consistente
+                    com o resultado utilizado no denominador.
+                    Não misture automaticamente
+                    um EBITDA consolidado com um valor
+                    que exclua parte dos direitos
+                    sobre esse mesmo negócio.
+                </p>
+
+                <h2>6. EV/EBITDA</h2>
+
+                <p>
+                    O indicador relaciona o EV
+                    ao EBITDA correspondente:
+                </p>
+
+                <p>
+                    <strong>EV/EBITDA = EV ÷ EBITDA</strong>
+                </p>
+
+                <p>
+                    EV/EBITDA = 260 milhões ÷ 40 milhões.<br>
+                    <strong>EV/EBITDA = 6,5 vezes.</strong>
+                </p>
+
+                <p>
+                    O EBITDA é anterior aos efeitos
+                    de juros e tributos sobre o lucro,
+                    além de depreciação e amortização.
+                    Por isso, sua combinação usual
+                    é com uma medida do negócio
+                    que considere os financiadores,
+                    como o EV.
+                </p>
+
+                <p>
+                    Não substitua EV por capitalização de mercado
+                    sem reconhecer que mudou o indicador.
+                    Também não trate EBITDA como caixa livre
+                    disponível para todos os pagamentos.
+                </p>
+
+                <p>
+                    EV/EBITDA de 6,5 vezes não significa
+                    que o comprador recuperará
+                    o investimento exatamente em 6,5 anos.
+                    Investimentos, capital de giro,
+                    tributos e outros compromissos
+                    continuam relevantes.
+                </p>
+
+                <h2>7. Escolhendo empresas comparáveis</h2>
+
+                <p>
+                    Estar no mesmo setor é um ponto de partida,
+                    mas não basta.
+                    Examine também:
+                </p>
+
+                <ul>
+                    <li>Modelo de negócio e mercados atendidos.</li>
+                    <li>Perspectivas de crescimento.</li>
+                    <li>Margens e retorno sobre o capital.</li>
+                    <li>Necessidade de investimentos e capital de giro.</li>
+                    <li>Endividamento, riscos e exposição geográfica.</li>
+                    <li>Critérios contábeis e ajustes nos resultados.</li>
+                </ul>
+
+                <p>
+                    Utilize dados disponíveis na data da avaliação.
+                    Confira se os resultados são históricos
+                    ou projetados e se possuem
+                    períodos e definições compatíveis.
+                </p>
+
+                <p>
+                    Um lucro elevado por evento não recorrente
+                    pode reduzir artificialmente o P/L.
+                    Um EBITDA ajustado que exclua despesas
+                    relevantes pode reduzir o EV/EBITDA.
+                    Investigue os ajustes antes de comparar.
+                </p>
+
+                <h2>8. Aplicando múltiplos de referência</h2>
+
+                <p>
+                    Suponha que uma análise tenha selecionado
+                    estas três empresas hipotéticas,
+                    usando bases comparáveis:
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Múltiplos das empresas comparáveis"
+                    tabindex="0"
+                >
+                    <table>
+                        <caption>
+                            Grupo de referência ilustrativo
+                        </caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Empresa</th>
+                                <th scope="col">P/L</th>
+                                <th scope="col">EV/EBITDA</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Comparável A</th>
+                                <td>10 vezes</td>
+                                <td>6 vezes</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Comparável B</th>
+                                <td>12 vezes</td>
+                                <td>7 vezes</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Comparável C</th>
+                                <td>15 vezes</td>
+                                <td>8 vezes</td>
+                            </tr>
+                        </tbody>
+
+                        <tfoot>
+                            <tr>
+                                <th scope="row">Mediana</th>
+                                <td>12 vezes</td>
+                                <td>7 vezes</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+
+                <p>
+                    A mediana é o valor central
+                    da série ordenada.
+                    Ela pode reduzir a influência
+                    de valores extremos,
+                    mas não corrige a escolha
+                    de empresas inadequadas.
+                </p>
+
+                <h3>Estimativa pelo P/L</h3>
+
+                <p>
+                    Aplicando P/L de referência de 12 vezes
+                    ao lucro por ação de R$ 2:
+                </p>
+
+                <p>
+                    Preço implícito = 12 × 2.<br>
+                    <strong>Preço implícito = R$ 24,00.</strong>
+                </p>
+
+                <p>
+                    Essa é uma estimativa condicionada
+                    ao múltiplo selecionado
+                    e ao lucro utilizado.
+                    Não é garantia de negociação
+                    futura por R$ 24.
+                </p>
+
+                <h3>Estimativa pelo EV/EBITDA</h3>
+
+                <p>
+                    Aplicando sete vezes
+                    ao EBITDA de R$ 40 milhões:
+                </p>
+
+                <p>
+                    EV implícito = 7 × 40 milhões.<br>
+                    <strong>EV implícito = R$ 280 milhões.</strong>
+                </p>
+
+                <p>
+                    Antes de dividir pelas ações,
+                    precisamos chegar ao capital próprio:
+                </p>
+
+                <p>
+                    Capital próprio = EV − dívida + caixa excedente.<br>
+                    Capital próprio = 280 − 80 + 20.<br>
+                    <strong>
+                        Capital próprio implícito = R$ 220 milhões.
+                    </strong>
+                </p>
+
+                <p>
+                    Preço implícito =
+                    220 milhões ÷ 10 milhões de ações.<br>
+                    <strong>Preço implícito = R$ 22,00.</strong>
+                </p>
+
+                <p>
+                    Os métodos produziram R$ 24 e R$ 22.
+                    A diferença deve ser investigada,
+                    não eliminada automaticamente por uma média.
+                    Cada múltiplo relaciona fundamentos diferentes.
+                </p>
+
+                <h2>9. Limitações e erros comuns</h2>
+
+                <ul>
+                    <li>
+                        <strong>Denominadores negativos:</strong>
+                        P/L com prejuízo ou EV/EBITDA
+                        com EBITDA negativo não devem ser ordenados
+                        como se fossem múltiplos positivos usuais.
+                    </li>
+                    <li>
+                        <strong>Períodos diferentes:</strong>
+                        não misture lucro anual,
+                        EBITDA trimestral e projeções
+                        sem ajustes explícitos.
+                    </li>
+                    <li>
+                        <strong>Valor incorreto:</strong>
+                        EV não deve ser dividido diretamente
+                        pelas ações sem a ponte
+                        para o capital próprio.
+                    </li>
+                    <li>
+                        <strong>Comparáveis inadequados:</strong>
+                        diferenças econômicas podem justificar
+                        múltiplos diferentes.
+                    </li>
+                    <li>
+                        <strong>Referência de mercado:</strong>
+                        todo o grupo pode estar
+                        excessivamente otimista ou pessimista.
+                    </li>
+                </ul>
+
+                <p>
+                    Avaliação relativa indica como uma empresa
+                    se posiciona diante de referências.
+                    Ela não comprova, sozinha,
+                    que os preços dessas referências
+                    representam valores econômicos adequados.
+                </p>
+
+                <h2>Conceitos importantes</h2>
+
+                <ul>
+                    <li>
+                        <strong>P/L:</strong>
+                        preço em relação ao lucro
+                        atribuível às ações consideradas.
+                    </li>
+                    <li>
+                        <strong>P/VP:</strong>
+                        preço em relação ao valor
+                        patrimonial correspondente.
+                    </li>
+                    <li>
+                        <strong>EV:</strong>
+                        medida do valor do negócio
+                        com os ajustes definidos.
+                    </li>
+                    <li>
+                        <strong>Comparáveis:</strong>
+                        empresas selecionadas
+                        por características pertinentes.
+                    </li>
+                    <li>
+                        <strong>Valor implícito:</strong>
+                        resultado obtido ao aplicar
+                        uma referência a um fundamento.
+                    </li>
+                </ul>
+
+                <h2>Atividade de reflexão</h2>
+
+                <p>
+                    Uma empresa apresenta EBITDA anual
+                    de R$ 30 milhões,
+                    dívida financeira de R$ 50 milhões,
+                    caixa excedente de R$ 10 milhões
+                    e 10 milhões de ações.
+                </p>
+
+                <p>
+                    Suponha que a análise tenha escolhido
+                    EV/EBITDA de referência de seis vezes.
+                    Calcule o EV implícito,
+                    o capital próprio e o valor por ação.
+                    Considere ausência de outros ajustes.
+                </p>
+
+                <details>
+                    <summary>Conferir a resolução</summary>
+
+                    <p>
+                        EV implícito = 6 × 30 milhões.<br>
+                        <strong>EV = R$ 180 milhões.</strong>
+                    </p>
+
+                    <p>
+                        Capital próprio = 180 − 50 + 10.<br>
+                        <strong>
+                            Capital próprio = R$ 140 milhões.
+                        </strong>
+                    </p>
+
+                    <p>
+                        Valor por ação =
+                        140 milhões ÷ 10 milhões.<br>
+                        <strong>Valor implícito = R$ 14,00.</strong>
+                    </p>
+
+                    <p>
+                        Dividir diretamente R$ 180 milhões
+                        pelas ações produziria R$ 18,
+                        mas ignoraria a dívida e o caixa
+                        considerados na ponte.
+                    </p>
+
+                    <p>
+                        O valor de R$ 14 depende
+                        do múltiplo escolhido,
+                        dos dados e das simplificações.
+                        Ele não constitui uma garantia
+                        de preço futuro.
+                    </p>
+                </details>
+
+                <h2>Resumo</h2>
+
+                <p>
+                    P/L e P/VP relacionam o capital próprio
+                    aos seus fundamentos.
+                    EV/EBITDA utiliza uma medida do negócio
+                    em relação ao resultado correspondente.
+                </p>
+
+                <p>
+                    Confira definições, períodos e ajustes.
+                    Escolha comparáveis com critérios explícitos
+                    e interprete os valores implícitos
+                    como estimativas condicionais.
+                </p>
+
+                <p>
+                    Na próxima aula, estudaremos
+                    <strong>fluxo de caixa descontado</strong>,
+                    conectando projeções,
+                    taxas de desconto e valor estimado.
+                </p>
+
+                <h2>Referências e leitura complementar</h2>
+
+                <ul>
+                    <li>
+                        ASSAF NETO, Alexandre.
+                        <cite>Mercado Financeiro</cite>. Atlas.
+                    </li>
+
+                    <li>
+                        CFA INSTITUTE.
+                        <a href="https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/market-based-valuation-price-enterprise-value-multiples">
+                            Market-Based Valuation:
+                            Price and Enterprise Value Multiples.
+                        </a>
+                        Em inglês.
+                    </li>
+
+                    <li>
+                        B3 — Bora Investir.
+                        <a href="https://borainvestir.b3.com.br/objetivos-financeiros/investir-melhor/como-analisar-uma-empresa-antes-de-investir/">
+                            Como analisar uma empresa
+                            antes de investir?
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="diagnostic-actions">
+                <button
+                    class="auth-submit"
+                    type="button"
+                    data-complete-lesson
+                    disabled
+                >
+                    Verificando progresso...
+                </button>
+            </div>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-action"
+                    href="/aulas/avancado/02-avaliacao-de-acoes/04-dividendos-reinvestimento-e-crescimento.html"
+                >
+                    Aula anterior
+                </a>
+
+                <a
+                    class="secondary-action"
+                    href="/aulas.html?moduloId=8"
+                    data-lesson-back
+                >
+                    Voltar às aulas do módulo
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

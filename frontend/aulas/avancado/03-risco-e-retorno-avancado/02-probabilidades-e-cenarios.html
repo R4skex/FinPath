@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="description"
+        content="Aprenda a organizar cenários, calcular retorno esperado, probabilidade de perda e probabilidades condicionais."
+    >
+
+    <title>Probabilidades e cenários | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html?trilhaId=3">
+            Trilha avançada
+        </a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="130"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    Risco e retorno avançado
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Probabilidades e cenários
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> Risco e retorno avançado ·
+                    <strong>Aula:</strong> 2 de 8.
+                </p>
+
+                <p>
+                    Na aula anterior, calculamos retorno esperado
+                    utilizando probabilidades.
+                    Agora vamos examinar como organizar
+                    os resultados possíveis
+                    e interpretar as chances associadas a eles.
+                </p>
+
+                <h2>Objetivos da aula</h2>
+
+                <ul>
+                    <li>Construir uma distribuição simples de cenários.</li>
+                    <li>Verificar a consistência das probabilidades.</li>
+                    <li>Calcular retorno esperado e probabilidade de perda.</li>
+                    <li>Distinguir probabilidade conjunta e condicional.</li>
+                    <li>Reconhecer os limites do modelo utilizado.</li>
+                </ul>
+
+                <p>
+                    Os exemplos utilizam retornos nominais
+                    de um mesmo período de um ano.
+                    Desconsideramos custos, tributos,
+                    aportes e retiradas intermediárias.
+                    Todas as probabilidades são hipóteses didáticas.
+                </p>
+
+                <h2>1. Regras básicas de probabilidade</h2>
+
+                <p>
+                    Uma probabilidade varia entre zero e um,
+                    ou entre 0% e 100%.
+                    Ela representa a chance atribuída
+                    a um evento dentro do modelo.
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>0:</strong>
+                        evento considerado impossível no modelo.
+                    </li>
+                    <li>
+                        <strong>1:</strong>
+                        evento considerado certo no modelo.
+                    </li>
+                    <li>
+                        <strong>Valores intermediários:</strong>
+                        eventos com diferentes chances atribuídas.
+                    </li>
+                </ul>
+
+                <p>
+                    Se um conjunto de cenários representa
+                    todas as alternativas do modelo,
+                    sem sobreposição entre elas,
+                    suas probabilidades devem somar 100%.
+                </p>
+
+                <p>
+                    Uma probabilidade de 30%
+                    não significa que o evento ocorrerá
+                    exatamente três vezes
+                    nas próximas dez observações.
+                    Resultados de uma sequência curta
+                    podem diferir bastante das proporções esperadas.
+                </p>
+
+                <h2>2. Cenários sem sobreposição</h2>
+
+                <p>
+                    Para somar probabilidades diretamente,
+                    precisamos verificar se os eventos
+                    são mutuamente exclusivos:
+                    a ocorrência de um impede
+                    a ocorrência do outro
+                    na mesma observação.
+                </p>
+
+                <p>
+                    Por exemplo, em um período,
+                    o retorno de um investimento
+                    não pode ser simultaneamente
+                    menor que zero e maior ou igual a zero.
+                </p>
+
+                <p>
+                    Já eventos como inflação elevada
+                    e crescimento econômico fraco
+                    podem ocorrer juntos.
+                    Somar suas probabilidades
+                    sem considerar a interseção
+                    pode contar situações duas vezes.
+                </p>
+
+                <blockquote>
+                    Antes de calcular,
+                    defina o evento, o horizonte
+                    e quais situações estão incluídas.
+                </blockquote>
+
+                <h2>3. Uma distribuição de retornos</h2>
+
+                <p>
+                    Considere R$ 10.000 aplicados
+                    por um ano e a seguinte distribuição
+                    hipotética de resultados:
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Cenários hipotéticos de retorno"
+                    tabindex="0"
+                >
+                    <table>
+                        <caption>
+                            Resultados alternativos para o mesmo investimento
+                        </caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Cenário</th>
+                                <th scope="col">Probabilidade</th>
+                                <th scope="col">Retorno anual</th>
+                                <th scope="col">Valor final</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Crise intensa</th>
+                                <td>10%</td>
+                                <td>−30%</td>
+                                <td>R$ 7.000</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Desempenho fraco</th>
+                                <td>20%</td>
+                                <td>−10%</td>
+                                <td>R$ 9.000</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Intermediário</th>
+                                <td>50%</td>
+                                <td>8%</td>
+                                <td>R$ 10.800</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Favorável</th>
+                                <td>20%</td>
+                                <td>20%</td>
+                                <td>R$ 12.000</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    As probabilidades somam:
+                    10% + 20% + 50% + 20% = 100%.
+                    Para o exercício, cada cenário
+                    representa um resultado distinto
+                    e o conjunto cobre todas
+                    as alternativas modeladas.
+                </p>
+
+                <h2>4. Retorno e patrimônio esperados</h2>
+
+                <p>
+                    O retorno esperado é:
+                </p>
+
+                <p>
+                    <strong>
+                        E[R] = Σ (p<sub>i</sub> × R<sub>i</sub>)
+                    </strong>
+                </p>
+
+                <p>
+                    E[R] =
+                    0,10 × (−0,30)
+                    + 0,20 × (−0,10)
+                    + 0,50 × 0,08
+                    + 0,20 × 0,20.
+                </p>
+
+                <p>
+                    E[R] = −0,03 − 0,02 + 0,04 + 0,04.<br>
+                    <strong>Retorno esperado = 3%.</strong>
+                </p>
+
+                <p>
+                    O valor final esperado é:
+                </p>
+
+                <p>
+                    E[V<sub>final</sub>] =
+                    10.000 × (1 + 0,03).<br>
+                    <strong>
+                        Valor final esperado = R$ 10.300.
+                    </strong>
+                </p>
+
+                <p>
+                    O ganho esperado é R$ 300,
+                    mas nenhum cenário da tabela
+                    apresenta exatamente esse ganho.
+                    O resultado é uma média ponderada,
+                    não um pagamento previsto com certeza.
+                </p>
+
+                <p>
+                    O cenário mais provável apresenta
+                    retorno de 8%, enquanto a média é 3%.
+                    As perdas dos cenários adversos
+                    reduzem o retorno esperado.
+                </p>
+
+                <h2>5. Probabilidade de perda</h2>
+
+                <p>
+                    Definiremos perda como retorno nominal
+                    menor que zero no ano:
+                </p>
+
+                <p>
+                    <strong>
+                        P(R &lt; 0) =
+                        soma das probabilidades
+                        dos resultados negativos
+                    </strong>
+                </p>
+
+                <p>
+                    Na tabela, existem dois resultados negativos:
+                    −30% e −10%.
+                </p>
+
+                <p>
+                    P(R &lt; 0) = 10% + 20%.<br>
+                    <strong>
+                        Probabilidade de perda = 30%.
+                    </strong>
+                </p>
+
+                <p>
+                    Essa probabilidade não informa,
+                    sozinha, quanto pode ser perdido.
+                    No cenário de crise,
+                    a perda é de R$ 3.000;
+                    no cenário fraco,
+                    a perda é de R$ 1.000.
+                </p>
+
+                <p>
+                    Também estamos medindo perda nominal.
+                    Perder poder de compra
+                    ou não atingir uma meta
+                    são eventos diferentes
+                    e exigem definições próprias.
+                </p>
+
+                <h3>Probabilidade de atingir um retorno mínimo</h3>
+
+                <p>
+                    Para retorno de pelo menos 10%:
+                </p>
+
+                <p>
+                    <strong>P(R ≥ 10%) = 20%.</strong>
+                </p>
+
+                <p>
+                    Apenas o cenário favorável,
+                    com retorno de 20%,
+                    atende ao limite estabelecido.
+                    O cenário intermediário de 8%
+                    não deve ser incluído.
+                </p>
+
+                <h2>6. Probabilidade condicional</h2>
+
+                <p>
+                    Uma probabilidade condicional
+                    considera a chance de um evento
+                    quando outra informação é conhecida.
+                </p>
+
+                <p>
+                    A notação P(L | A) significa:
+                    probabilidade de L,
+                    dado que A ocorreu.
+                </p>
+
+                <p>
+                    Quando P(A) é maior que zero:
+                </p>
+
+                <p>
+                    <strong>
+                        P(L | A) =
+                        P(L e A) ÷ P(A)
+                    </strong>
+                </p>
+
+                <h3>Segundo exemplo: condições econômicas e perda</h3>
+
+                <p>
+                    Agora considere um novo conjunto
+                    de hipóteses:
+                </p>
+
+                <ul>
+                    <li>Probabilidade de economia fraca: 30%.</li>
+                    <li>Probabilidade de economia normal: 70%.</li>
+                    <li>Probabilidade de perda se a economia estiver fraca: 60%.</li>
+                    <li>Probabilidade de perda se a economia estiver normal: 10%.</li>
+                </ul>
+
+                <p>
+                    A probabilidade conjunta
+                    de economia fraca e perda é:
+                </p>
+
+                <p>
+                    P(fraca e perda) =
+                    P(fraca) × P(perda | fraca).<br>
+                    P(fraca e perda) = 0,30 × 0,60.<br>
+                    <strong>Resultado = 18%.</strong>
+                </p>
+
+                <p>
+                    Os 60% representam a chance
+                    dentro da condição de economia fraca.
+                    Os 18% representam a chance
+                    de ocorrerem os dois eventos juntos.
+                </p>
+
+                <h2>7. Probabilidade total</h2>
+
+                <p>
+                    Para encontrar a probabilidade de perda
+                    nesse segundo modelo,
+                    reunimos os caminhos possíveis:
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Probabilidade de perda por condição econômica"
+                    tabindex="0"
+                >
+                    <table>
+                        <caption>
+                            Somando caminhos sem sobreposição
+                        </caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Caminho</th>
+                                <th scope="col">Cálculo</th>
+                                <th scope="col">Probabilidade conjunta</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Economia fraca e perda</th>
+                                <td>30% × 60%</td>
+                                <td>18%</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Economia normal e perda</th>
+                                <td>70% × 10%</td>
+                                <td>7%</td>
+                            </tr>
+                        </tbody>
+
+                        <tfoot>
+                            <tr>
+                                <th scope="row" colspan="2">
+                                    Probabilidade total de perda
+                                </th>
+                                <td><strong>25%</strong></td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+
+                <p>
+                    Economia fraca e economia normal
+                    são as duas condições alternativas
+                    desse novo modelo.
+                    A perda pode ocorrer em qualquer uma.
+                </p>
+
+                <p>
+                    Não seria correto considerar apenas
+                    os 18% do primeiro caminho
+                    como a probabilidade total de perda.
+                </p>
+
+                <h3>Atenção à independência</h3>
+
+                <p>
+                    Eventos independentes não alteram
+                    a probabilidade um do outro.
+                    Nessa situação,
+                    P(L | A) é igual a P(L).
+                </p>
+
+                <p>
+                    No exemplo, a probabilidade de perda
+                    depende da condição econômica.
+                    Por isso, utilizamos as probabilidades
+                    condicionais fornecidas,
+                    sem presumir independência.
+                </p>
+
+                <h2>8. Construindo cenários úteis</h2>
+
+                <ol>
+                    <li>
+                        <strong>Defina o horizonte.</strong>
+                        Todos os resultados precisam
+                        se referir ao período escolhido.
+                    </li>
+                    <li>
+                        <strong>Defina a medida.</strong>
+                        Identifique retorno nominal ou real,
+                        bruto ou líquido.
+                    </li>
+                    <li>
+                        <strong>Descreva os resultados.</strong>
+                        Explique quais condições
+                        estão representadas.
+                    </li>
+                    <li>
+                        <strong>Justifique as probabilidades.</strong>
+                        Utilize dados, modelos
+                        ou julgamento fundamentado.
+                    </li>
+                    <li>
+                        <strong>Confira a estrutura.</strong>
+                        Verifique sobreposições,
+                        alternativas omitidas
+                        e soma das probabilidades.
+                    </li>
+                    <li>
+                        <strong>Examine as perdas.</strong>
+                        Considere chance e tamanho,
+                        além da média.
+                    </li>
+                </ol>
+
+                <p>
+                    Frequências históricas podem ajudar
+                    na estimativa, mas sua utilização
+                    para o futuro exige avaliar
+                    a representatividade dos dados.
+                </p>
+
+                <p>
+                    Um cenário com pequena probabilidade
+                    pode ter efeito importante
+                    se a perda associada for grande.
+                    Não o descarte apenas
+                    por ser menos provável.
+                </p>
+
+                <h2>9. Limites da análise</h2>
+
+                <p>
+                    Um conjunto de cenários
+                    é uma representação simplificada.
+                    A soma de 100% demonstra
+                    consistência aritmética,
+                    mas não comprova
+                    que a realidade foi bem descrita.
+                </p>
+
+                <p>
+                    A perda de 30% do primeiro exemplo
+                    é o pior resultado daquela tabela.
+                    Ela não estabelece um limite
+                    universal de perda do investimento.
+                </p>
+
+                <p>
+                    As probabilidades podem mudar
+                    com novas informações.
+                    A atualização deve considerar
+                    o significado das evidências,
+                    sem ajustar os números
+                    apenas para confirmar
+                    uma conclusão desejada.
+                </p>
+
+                <p>
+                    Retorno esperado e probabilidade de perda
+                    também não resumem toda a distribuição.
+                    Na próxima aula,
+                    estudaremos medidas de dispersão.
+                </p>
+
+                <h2>Conceitos importantes</h2>
+
+                <ul>
+                    <li>
+                        <strong>Evento:</strong>
+                        situação cuja ocorrência
+                        desejamos analisar.
+                    </li>
+                    <li>
+                        <strong>Probabilidade conjunta:</strong>
+                        chance de dois eventos
+                        ocorrerem juntos.
+                    </li>
+                    <li>
+                        <strong>Probabilidade condicional:</strong>
+                        chance de um evento
+                        dada uma condição.
+                    </li>
+                    <li>
+                        <strong>Probabilidade total:</strong>
+                        combinação das chances
+                        nos caminhos pertinentes.
+                    </li>
+                    <li>
+                        <strong>Distribuição discreta:</strong>
+                        conjunto de resultados específicos
+                        com probabilidades associadas.
+                    </li>
+                </ul>
+
+                <h2>Atividade de reflexão</h2>
+
+                <p>
+                    Um modelo para o retorno de um ano
+                    apresenta três resultados alternativos:
+                </p>
+
+                <ul>
+                    <li>20% de probabilidade de retorno de −15%.</li>
+                    <li>50% de probabilidade de retorno de 5%.</li>
+                    <li>30% de probabilidade de retorno de 20%.</li>
+                </ul>
+
+                <p>
+                    Calcule:
+                </p>
+
+                <ol>
+                    <li>O retorno esperado.</li>
+                    <li>A probabilidade de perda nominal.</li>
+                    <li>A probabilidade de retorno de pelo menos 10%.</li>
+                </ol>
+
+                <details>
+                    <summary>Conferir a resolução</summary>
+
+                    <p>
+                        E[R] =
+                        0,20 × (−0,15)
+                        + 0,50 × 0,05
+                        + 0,30 × 0,20.<br>
+                        E[R] = −0,03 + 0,025 + 0,06.<br>
+                        <strong>
+                            Retorno esperado = 5,5%.
+                        </strong>
+                    </p>
+
+                    <p>
+                        Apenas o primeiro resultado
+                        é negativo.<br>
+                        <strong>
+                            Probabilidade de perda = 20%.
+                        </strong>
+                    </p>
+
+                    <p>
+                        Apenas o resultado de 20%
+                        atende ao limite de pelo menos 10%.<br>
+                        <strong>
+                            P(R ≥ 10%) = 30%.
+                        </strong>
+                    </p>
+
+                    <p>
+                        A média de 5,5% não é
+                        um rendimento garantido.
+                        A probabilidade de perda
+                        também precisa ser interpretada
+                        junto à perda de 15%
+                        prevista naquele cenário.
+                    </p>
+                </details>
+
+                <h2>Resumo</h2>
+
+                <p>
+                    Organize os resultados possíveis,
+                    defina probabilidades consistentes
+                    e calcule as medidas
+                    de acordo com a pergunta.
+                </p>
+
+                <p>
+                    Diferencie média esperada,
+                    probabilidade de perda,
+                    chance conjunta e chance condicional.
+                    Examine as hipóteses
+                    e a gravidade dos resultados,
+                    além dos percentuais.
+                </p>
+
+                <p>
+                    Na próxima aula, estudaremos
+                    <strong>
+                        variância, desvio-padrão e volatilidade
+                    </strong>.
+                </p>
+
+                <h2>Referências e leitura complementar</h2>
+
+                <ul>
+                    <li>
+                        ASSAF NETO, Alexandre.
+                        <cite>Mercado Financeiro</cite>. Atlas.
+                    </li>
+
+                    <li>
+                        CFA INSTITUTE.
+                        <a href="https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/probability-trees-and-conditional-expectations">
+                            Probability Trees
+                            and Conditional Expectations.
+                        </a>
+                        Em inglês.
+                    </li>
+
+                    <li>
+                        CFA INSTITUTE.
+                        <a href="https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/equity-valuation-applications-and-processes">
+                            Equity Valuation:
+                            Applications and Processes.
+                        </a>
+                        Em inglês.
+                    </li>
+                </ul>
+            </div>
+
+            <div class="diagnostic-actions">
+                <button
+                    class="auth-submit"
+                    type="button"
+                    data-complete-lesson
+                    disabled
+                >
+                    Verificando progresso...
+                </button>
+            </div>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-action"
+                    href="/aulas/avancado/03-risco-e-retorno-avancado/01-retorno-observado-e-retorno-esperado.html"
+                >
+                    Aula anterior
+                </a>
+
+                <a
+                    class="secondary-action"
+                    href="/aulas.html?moduloId=9"
+                    data-lesson-back
+                >
+                    Voltar às aulas do módulo
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

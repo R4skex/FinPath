@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Entenda yield, taxa do cupom, current yield e retorno até o vencimento, com cálculos e exemplos de reinvestimento.">
+
+    <title>Yield e retorno até o vencimento | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">FIN<span>PATH</span></a>
+
+        <a class="login-link" href="/trilha.html?trilhaId=3">
+            Trilha avançada
+        </a>
+
+        <button type="button" class="login-link" data-logout>Sair</button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="113"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>Avaliação de renda fixa</span>
+                <h1 id="lesson-title" data-lesson-title>Yield e retorno até o vencimento</h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> Avaliação de renda fixa ·
+                    <strong>Aula:</strong> 2 de 8.
+                </p>
+
+                <p>
+                    Na aula anterior, partimos de uma taxa para calcular o preço de um título.
+                    Agora faremos a pergunta inversa: conhecendo o preço e os pagamentos,
+                    qual taxa torna esses valores equivalentes?
+                </p>
+
+                <h2>Objetivos da aula</h2>
+                <ul>
+                    <li>Distinguir taxa do cupom, current yield e yield to maturity.</li>
+                    <li>Relacionar a YTM à taxa interna de retorno dos fluxos.</li>
+                    <li>Calcular o retorno de um título sem cupons.</li>
+                    <li>Interpretar o efeito do reinvestimento e da venda antecipada.</li>
+                    <li>Comparar taxas com prazos e convenções consistentes.</li>
+                </ul>
+
+                <p>
+                    Todos os exemplos são hipotéticos, com valores nominais,
+                    períodos anuais completos e taxas efetivas anuais.
+                    Desconsideramos custos, impostos e inadimplência nos cálculos.
+                </p>
+
+                <h2>1. Yield: qual rendimento estamos medindo?</h2>
+                <p>
+                    Yield é um termo utilizado para diferentes medidas de rendimento.
+                    Antes de comparar dois números, identifique sua definição, o preço
+                    utilizado, o prazo e a periodicidade da taxa.
+                </p>
+
+                <div class="lesson-table lesson-table--text" role="region"
+                     aria-label="Comparação das medidas de rendimento" tabindex="0">
+                    <table>
+                        <caption>Medidas que respondem a perguntas diferentes</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Medida</th>
+                                <th scope="col">Cálculo ou interpretação</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Taxa do cupom</th>
+                                <td>Juros contratuais em relação ao valor nominal de referência.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Current yield</th>
+                                <td>Cupons de um ano divididos pelo preço considerado.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Yield to maturity — YTM</th>
+                                <td>Taxa que iguala o preço ao valor presente dos fluxos até o vencimento.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Retorno realizado</th>
+                                <td>Resultado efetivamente obtido com os fluxos, preços e reinvestimentos ocorridos.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h2>2. Taxa do cupom e current yield</h2>
+                <p>
+                    Considere o título da atividade anterior: valor nominal de R$ 1.000,
+                    cupom anual de R$ 80, vencimento em dois anos e preço de R$ 965,29.
+                    O último recebimento inclui o principal e o cupom: R$ 1.080.
+                </p>
+                <p>
+                    <strong>Taxa do cupom = 80 ÷ 1.000 = 8% ao ano.</strong><br>
+                    <strong>Current yield = 80 ÷ 965,29 ≈ 8,29% ao ano.</strong>
+                </p>
+                <p>
+                    O current yield relaciona os cupons anuais ao preço, mas não incorpora
+                    a diferença entre preço e principal devolvido, nem trata todas as datas
+                    dos fluxos como a YTM. Por isso, não descreve sozinho o retorno total.
+                </p>
+
+                <h2>3. YTM como taxa interna de retorno</h2>
+                <p>
+                    A <strong>yield to maturity</strong>, ou retorno até o vencimento,
+                    é a taxa interna de retorno — TIR — dos fluxos contratuais do título,
+                    tomando o preço pago como saída inicial.
+                </p>
+                <p>
+                    Em períodos regulares, procuramos a taxa <strong>y</strong> que resolve:
+                </p>
+                <p><strong>P = Σ [FC<sub>t</sub> ÷ (1 + y)<sup>t</sup>]</strong></p>
+                <ul>
+                    <li><strong>P:</strong> preço utilizado na avaliação.</li>
+                    <li><strong>FC<sub>t</sub>:</strong> recebimento na data t.</li>
+                    <li><strong>y:</strong> YTM por período.</li>
+                    <li><strong>t:</strong> número de períodos até cada pagamento.</li>
+                </ul>
+                <p>
+                    No título de R$ 965,29, a taxa que desconta R$ 80 em um ano e
+                    R$ 1.080 em dois anos é aproximadamente <strong>10% ao ano</strong>.
+                    A pequena aproximação decorre do arredondamento do preço.
+                    Cupom de 8%, current yield de 8,29% e YTM de 10% são medidas distintas.
+                </p>
+                <blockquote>
+                    A YTM resume preço e fluxos em uma taxa. Seu cálculo não comprova
+                    que o emissor pagará os valores prometidos.
+                </blockquote>
+
+                <h2>4. Título sem cupons: cálculo direto</h2>
+                <p>
+                    Quando há apenas um pagamento no vencimento, podemos isolar a taxa:
+                </p>
+                <p><strong>y = (VF ÷ P)<sup>1/n</sup> − 1</strong></p>
+                <p>
+                    Um título adquirido por R$ 1.000 paga R$ 1.210 em dois anos:
+                </p>
+                <p>
+                    y = (1.210 ÷ 1.000)<sup>1/2</sup> − 1<br>
+                    y = 1,10 − 1<br>
+                    <strong>y = 10% ao ano.</strong>
+                </p>
+                <p>
+                    O ganho total é de 21% em dois anos. Dividir 21% por dois produziria
+                    10,5%, que não é a taxa anual composta equivalente.
+                    Como não há cupons intermediários, não existe reinvestimento de cupons
+                    nesse exemplo. Ainda permanecem os riscos do título.
+                </p>
+
+                <h2>5. Título com cupons: encontrar a taxa</h2>
+                <p>
+                    Considere preço de R$ 1.000, cupom de R$ 100 ao final do primeiro ano
+                    e recebimento de R$ 1.100 ao final do segundo ano.
+                </p>
+                <p><strong>1.000 = 100 ÷ (1 + y) + 1.100 ÷ (1 + y)<sup>2</sup></strong></p>
+                <p>
+                    Testando taxas e calculando o valor presente dos pagamentos:
+                </p>
+
+                <div class="lesson-table" role="region"
+                     aria-label="Busca da taxa de retorno até o vencimento" tabindex="0">
+                    <table>
+                        <caption>Encontrando a taxa compatível com o preço de R$ 1.000</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Taxa anual testada</th>
+                                <th scope="col">Valor presente dos fluxos</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">9%</th><td>R$ 1.017,59</td></tr>
+                            <tr><th scope="row">10%</th><td>R$ 1.000,00</td></tr>
+                            <tr><th scope="row">11%</th><td>R$ 982,87</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    A YTM é <strong>10% ao ano</strong>, pois essa taxa iguala os fluxos
+                    descontados ao preço. Em títulos com muitos pagamentos, calculadoras
+                    e planilhas podem encontrar a TIR numericamente. É necessário informar
+                    o preço inicial com sinal negativo e os recebimentos com sinal positivo.
+                </p>
+
+                <h2>6. Reinvestimento e patrimônio no vencimento</h2>
+                <p>
+                    Não precisamos escolher uma taxa de reinvestimento para resolver
+                    a equação da YTM. Entretanto, para transformar os fluxos em um
+                    <strong>patrimônio final com a mesma taxa composta anual</strong>,
+                    os cupons intermediários precisam ser reinvestidos à YTM,
+                    com os demais pagamentos ocorrendo integralmente nas datas previstas.
+                </p>
+                <p>
+                    No exemplo de R$ 1.000 e YTM de 10%, o cupom de R$ 100 do primeiro
+                    ano pode ser reinvestido por mais um ano. Os R$ 1.100 do segundo ano
+                    já incluem o último cupom e o principal.
+                </p>
+
+                <div class="lesson-table" role="region"
+                     aria-label="Efeito do reinvestimento do primeiro cupom" tabindex="0">
+                    <table>
+                        <caption>Patrimônio final conforme o destino do primeiro cupom</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Taxa de reinvestimento</th>
+                                <th scope="col">Valor do primeiro cupom no final</th>
+                                <th scope="col">Patrimônio final</th>
+                                <th scope="col">Taxa composta anual do patrimônio</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">10% ao ano</th><td>R$ 110,00</td><td>R$ 1.210,00</td><td>10,00%</td></tr>
+                            <tr><th scope="row">5% ao ano</th><td>R$ 105,00</td><td>R$ 1.205,00</td><td>9,77%</td></tr>
+                            <tr><th scope="row">0% — guardado sem render</th><td>R$ 100,00</td><td>R$ 1.200,00</td><td>9,54%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    Calculamos a última coluna por (patrimônio final ÷ 1.000)<sup>1/2</sup> − 1.
+                    A TIR dos fluxos originais do título continua sendo 10%.
+                    O que varia na tabela é o resultado acumulado da estratégia de
+                    título mais reinvestimento do cupom. Essa distinção evita confundir
+                    a YTM calculada para os fluxos com uma promessa de patrimônio futuro.
+                </p>
+
+                <h2>7. Venda antecipada e retorno realizado</h2>
+                <p>
+                    Se houver venda antes do vencimento, o preço de venda substitui
+                    os recebimentos posteriores na análise do investidor.
+                    A YTM da compra não determina esse preço futuro.
+                </p>
+                <p>
+                    Suponha compra por R$ 1.000 e venda por R$ 980 exatamente um ano
+                    depois, logo após receber o cupom de R$ 100. O preço de venda
+                    considerado já é posterior ao pagamento do cupom.
+                </p>
+                <p>
+                    Retorno no ano = (cupom + preço de venda − preço pago) ÷ preço pago<br>
+                    Retorno = (100 + 980 − 1.000) ÷ 1.000<br>
+                    <strong>Retorno realizado = 8% no ano, antes de custos e impostos.</strong>
+                </p>
+                <p>
+                    Esse resultado difere da YTM inicial de 10% porque o horizonte
+                    e os fluxos efetivos foram diferentes. Os R$ 1.100 do vencimento
+                    não são somados novamente: o investidor já vendeu o título.
+                </p>
+
+                <h2>8. Comparação e limites</h2>
+                <ul>
+                    <li><strong>Periodicidade:</strong> uma TIR mensal ou semestral não é automaticamente uma taxa anual efetiva.</li>
+                    <li><strong>Conversão:</strong> para uma taxa periódica r e m períodos por ano, a taxa anual efetiva é (1 + r)<sup>m</sup> − 1.</li>
+                    <li><strong>Datas:</strong> a TIR com períodos iguais difere de um cálculo com datas irregulares e convenções específicas.</li>
+                    <li><strong>Pagamentos:</strong> atraso, inadimplência ou alteração dos fluxos afetam o retorno realizado.</li>
+                    <li><strong>Indexadores:</strong> títulos pós-fixados e indexados exigem hipóteses próprias; não aplique os fluxos fixos desta aula mecanicamente.</li>
+                    <li><strong>Resgate antecipado pelo emissor:</strong> se previsto no contrato, pode exigir analisar outros cenários além do vencimento original.</li>
+                    <li><strong>Comparabilidade:</strong> risco, prazo, liquidez, custos e tributação também precisam ser considerados.</li>
+                </ul>
+
+                <h2>Conceitos importantes</h2>
+                <ul>
+                    <li><strong>YTM:</strong> TIR dos pagamentos até o vencimento, dado um preço.</li>
+                    <li><strong>Current yield:</strong> cupons anuais em relação ao preço considerado.</li>
+                    <li><strong>Risco de reinvestimento:</strong> incerteza sobre o rendimento disponível para aplicar os recebimentos intermediários.</li>
+                    <li><strong>Horizonte:</strong> período durante o qual o investidor mantém a posição.</li>
+                    <li><strong>Retorno realizado:</strong> resultado apurado com os fluxos efetivamente ocorridos.</li>
+                </ul>
+
+                <h2>Atividade de reflexão</h2>
+                <p>
+                    Um título sem cupons custa R$ 1.000 e paga R$ 1.157,625 em três anos.
+                    Qual é a YTM anual composta? Por que não dividir simplesmente
+                    o ganho percentual total por três?
+                </p>
+                <details>
+                    <summary>Conferir a resolução</summary>
+                    <p>
+                        y = (1.157,625 ÷ 1.000)<sup>1/3</sup> − 1<br>
+                        y = 1,05 − 1<br>
+                        <strong>YTM = 5% ao ano.</strong>
+                    </p>
+                    <p>
+                        Conferência: 1.000 × 1,05<sup>3</sup> = 1.157,625.
+                        O pagamento foi definido com três casas decimais apenas para
+                        tornar a conta exata; arredondado a centavos, seria R$ 1.157,63,
+                        e a taxa ficaria aproximadamente 5% ao ano.
+                    </p>
+                    <p>
+                        O ganho total é 15,7625% em três anos. Dividi-lo por três
+                        não inverte a capitalização composta. O cálculo também pressupõe
+                        que o pagamento seja recebido integralmente no prazo previsto.
+                    </p>
+                </details>
+
+                <h2>Resumo</h2>
+                <p>
+                    A taxa do cupom descreve os juros contratuais; o current yield
+                    relaciona esses juros ao preço; a YTM considera o calendário
+                    completo dos fluxos até o vencimento. O retorno realizado depende
+                    dos pagamentos, do reinvestimento, do horizonte e de eventuais vendas.
+                </p>
+                <p>
+                    Na próxima aula, aprofundaremos a <strong>relação entre preço
+                    e taxa de juros</strong>, incluindo ágio, deságio e marcação a mercado.
+                </p>
+
+                <h2>Referências e leitura complementar</h2>
+                <ul>
+                    <li>ASSAF NETO, Alexandre. <cite>Mercado Financeiro</cite>. Atlas.</li>
+                    <li>SEC — Investor.gov. <a href="https://www.investor.gov/introduction-investing/investing-basics/glossary/current-yield">Current Yield</a> (em inglês).</li>
+                    <li>CFA INSTITUTE. <a href="https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/interest-rate-risk-and-return">Interest Rate Risk and Return</a> (em inglês).</li>
+                    <li>ROBERTS, Michael R. Wharton, University of Pennsylvania. <a href="https://finance.wharton.upenn.edu/~mrrobert/resources/FDM/fdm.pdf">Financial Decision Making</a>, capítulo sobre renda fixa (em inglês).</li>
+                </ul>
+            </div>
+
+            <div class="diagnostic-actions">
+                <button class="auth-submit" type="button" data-complete-lesson disabled>
+                    Verificando progresso...
+                </button>
+            </div>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a class="secondary-action" href="/aulas/avancado/01-avaliacao-de-renda-fixa/01-precificacao-de-titulos-e-fluxos-de-caixa.html">
+                    Aula anterior
+                </a>
+                <a class="secondary-action" href="/aulas.html?moduloId=7" data-lesson-back>
+                    Voltar às aulas do módulo
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

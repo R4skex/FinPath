@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="description"
+        content="Entenda spread, risco de crédito, ratings, garantias e perda esperada, com exemplos de avaliação de títulos."
+    >
+
+    <title>Spread e risco de crédito | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html?trilhaId=3">
+            Trilha avançada
+        </a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="119"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    Avaliação de renda fixa
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Spread e risco de crédito
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> Avaliação de renda fixa ·
+                    <strong>Aula:</strong> 8 de 8.
+                </p>
+
+                <p>
+                    Nas aulas anteriores, estudamos os fluxos dos títulos
+                    e sua sensibilidade às taxas. Agora vamos analisar
+                    por que emissores diferentes podem precisar oferecer
+                    remunerações diferentes, mesmo para prazos semelhantes.
+                </p>
+
+                <h2>Objetivos da aula</h2>
+
+                <ul>
+                    <li>Identificar diferentes manifestações do risco de crédito.</li>
+                    <li>Calcular e interpretar um spread simples.</li>
+                    <li>Relacionar abertura de spread e preço do título.</li>
+                    <li>Compreender PD, LGD, EAD e perda esperada.</li>
+                    <li>Avaliar o papel de ratings, garantias e condições contratuais.</li>
+                </ul>
+
+                <p>
+                    Os números utilizados são hipotéticos.
+                    Nos exemplos de precificação, consideramos
+                    pagamentos nominais fixos e taxas efetivas anuais,
+                    sem custos ou impostos.
+                </p>
+
+                <h2>1. O que é risco de crédito?</h2>
+
+                <p>
+                    Risco de crédito envolve a possibilidade de
+                    o responsável pela dívida não cumprir
+                    suas obrigações conforme o contrato.
+                    Isso pode incluir atraso, pagamento parcial
+                    ou falta de pagamento.
+                </p>
+
+                <p>
+                    O investidor também pode sofrer desvalorização
+                    antes de ocorrer uma inadimplência.
+                    Uma piora na percepção sobre o emissor
+                    pode aumentar a taxa exigida pelos compradores
+                    e reduzir o preço do título.
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>Inadimplência:</strong>
+                        descumprimento das obrigações.
+                    </li>
+                    <li>
+                        <strong>Deterioração da qualidade de crédito:</strong>
+                        aumento da percepção de risco, mesmo sem
+                        descumprimento já ocorrido.
+                    </li>
+                    <li>
+                        <strong>Recuperação insuficiente:</strong>
+                        recebimento de apenas parte da exposição
+                        após um evento de inadimplência.
+                    </li>
+                </ul>
+
+                <blockquote>
+                    Renda fixa define condições de remuneração.
+                    Ela não significa que todos os pagamentos
+                    serão necessariamente realizados.
+                </blockquote>
+
+                <h2>2. O que é spread?</h2>
+
+                <p>
+                    Neste contexto, spread é a diferença entre
+                    a taxa do título e uma taxa de referência comparável.
+                    No cálculo simples:
+                </p>
+
+                <p>
+                    <strong>
+                        Spread = taxa do título − taxa de referência
+                    </strong>
+                </p>
+
+                <p>
+                    Se um título apresenta taxa de 13% ao ano
+                    e a referência comparável é 10% ao ano:
+                </p>
+
+                <p>
+                    Spread = 13% − 10%.<br>
+                    <strong>
+                        Spread = 3 pontos percentuais,
+                        equivalentes a 300 pontos-base.
+                    </strong>
+                </p>
+
+                <p>
+                    Isso não significa que a probabilidade
+                    de inadimplência seja 3%.
+                    A diferença pode incorporar prêmio de crédito,
+                    liquidez e outras características do instrumento.
+                </p>
+
+                <p>
+                    O spread de rendimento também não é
+                    a mesma coisa que o spread entre preços
+                    de compra e venda, chamado de bid-ask spread.
+                    Identifique sempre qual diferença está sendo medida.
+                </p>
+
+                <h3>Comparações precisam ser consistentes</h3>
+
+                <ul>
+                    <li>Mesma moeda e convenções compatíveis.</li>
+                    <li>Prazos e distribuição dos pagamentos comparáveis.</li>
+                    <li>Mesmo tipo de taxa ou indexador.</li>
+                    <li>Atenção às diferenças de liquidez, tributação e opções contratuais.</li>
+                </ul>
+
+                <p>
+                    Não compare diretamente uma taxa prefixada
+                    com um percentual do CDI como se fossem
+                    medidas idênticas. A referência escolhida
+                    também não deve ser tratada automaticamente
+                    como livre de todos os riscos.
+                </p>
+
+                <h2>3. Como o spread afeta o preço?</h2>
+
+                <p>
+                    Vamos utilizar uma decomposição didática,
+                    com taxas anuais comparáveis:
+                </p>
+
+                <p>
+                    <strong>
+                        Taxa exigida = taxa de referência + spread
+                    </strong>
+                </p>
+
+                <p>
+                    Considere um título que paga R$ 100
+                    ao final do primeiro ano, R$ 100 no segundo
+                    e R$ 1.100 no terceiro.
+                </p>
+
+                <p>
+                    O preço calculado com uma taxa constante y é:
+                </p>
+
+                <p>
+                    <strong>
+                        P = 100 ÷ (1 + y)
+                        + 100 ÷ (1 + y)²
+                        + 1.100 ÷ (1 + y)³
+                    </strong>
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Efeito das mudanças na referência e no spread"
+                    tabindex="0"
+                >
+                    <table>
+                        <caption>
+                            Mesmos pagamentos e mesma data de avaliação
+                        </caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Cenário</th>
+                                <th scope="col">Referência</th>
+                                <th scope="col">Spread</th>
+                                <th scope="col">Taxa total</th>
+                                <th scope="col">Preço calculado</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Inicial</th>
+                                <td>10%</td>
+                                <td>3 p.p.</td>
+                                <td>13%</td>
+                                <td>R$ 929,17</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Abertura do spread</th>
+                                <td>10%</td>
+                                <td>5 p.p.</td>
+                                <td>15%</td>
+                                <td>R$ 885,84</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Fechamento do spread</th>
+                                <td>10%</td>
+                                <td>2 p.p.</td>
+                                <td>12%</td>
+                                <td>R$ 951,96</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Alta da referência</th>
+                                <td>12%</td>
+                                <td>3 p.p.</td>
+                                <td>15%</td>
+                                <td>R$ 885,84</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    Quando o spread passa de 3 para 5 pontos percentuais,
+                    mantendo a referência em 10%, a taxa total
+                    aumenta de 13% para 15%.
+                    O preço cai aproximadamente 4,66%.
+                </p>
+
+                <p>
+                    A última linha mostra que o preço também pode cair
+                    por aumento da referência, sem mudança do spread.
+                    Por isso, observar somente a queda do preço
+                    não permite concluir qual componente mudou.
+                </p>
+
+                <p>
+                    A tabela mantém os pagamentos contratuais fixos
+                    e ajusta a taxa exigida.
+                    Ela não simula os fluxos efetivos de um evento
+                    de inadimplência. Modelos mais completos
+                    precisam tratar a incerteza dos pagamentos
+                    de forma consistente.
+                </p>
+
+                <h2>4. Perda esperada: PD, LGD e EAD</h2>
+
+                <p>
+                    Uma representação simplificada da perda esperada
+                    de crédito, para um horizonte definido, é:
+                </p>
+
+                <p>
+                    <strong>
+                        Perda esperada = PD × LGD × EAD
+                    </strong>
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>PD — Probability of Default:</strong>
+                        probabilidade estimada de inadimplência
+                        no horizonte considerado.
+                    </li>
+                    <li>
+                        <strong>LGD — Loss Given Default:</strong>
+                        proporção da exposição perdida
+                        se a inadimplência ocorrer.
+                    </li>
+                    <li>
+                        <strong>EAD — Exposure at Default:</strong>
+                        valor da exposição no momento
+                        da inadimplência.
+                    </li>
+                </ul>
+
+                <h3>Exemplo resolvido</h3>
+
+                <p>
+                    Considere exposição de R$ 1.000,
+                    PD estimada de 2% para um ano
+                    e LGD de 60%.
+                </p>
+
+                <p>
+                    Perda esperada = 0,02 × 0,60 × 1.000.<br>
+                    <strong>Perda esperada = R$ 12,00.</strong>
+                </p>
+
+                <p>
+                    Isso corresponde a 1,2% da exposição.
+                    A LGD de 60% equivale, neste exemplo simplificado,
+                    a uma recuperação de 40% se houver inadimplência.
+                </p>
+
+                <p>
+                    A perda esperada não significa que o investidor
+                    perderá exatamente R$ 12.
+                    É uma média estimada de possíveis resultados.
+                    A perda em um evento específico pode ser
+                    muito maior ou não ocorrer.
+                </p>
+
+                <p>
+                    PD, LGD e EAD devem ser compatíveis
+                    com o horizonte e com as hipóteses utilizadas.
+                    Estimativas, condições de recuperação
+                    e dependência entre os componentes
+                    afetam o resultado.
+                </p>
+
+                <h2>5. Spread não é igual à perda esperada</h2>
+
+                <p>
+                    O spread observado não precisa coincidir
+                    com PD × LGD.
+                    Além das perdas estimadas, investidores
+                    podem exigir remuneração pela incerteza,
+                    pela dificuldade de negociação
+                    e por outras características.
+                </p>
+
+                <p>
+                    Também existem diferenças entre probabilidades
+                    estimadas com dados históricos e parâmetros
+                    implícitos nos preços de mercado.
+                    Não transforme um spread diretamente
+                    em uma probabilidade de inadimplência
+                    sem um modelo apropriado.
+                </p>
+
+                <p>
+                    Da mesma forma, não desconte automaticamente
+                    a perda esperada do rendimento anunciado
+                    para declarar um retorno líquido garantido.
+                    Os conceitos descrevem aspectos diferentes
+                    e dependem de hipóteses.
+                </p>
+
+                <h2>6. Ratings e análise do emissor</h2>
+
+                <p>
+                    Rating é uma avaliação de risco de crédito
+                    elaborada segundo uma metodologia.
+                    Pode se referir ao emissor
+                    ou a uma emissão específica.
+                </p>
+
+                <p>
+                    Emissões do mesmo emissor podem apresentar
+                    avaliações diferentes por causa de garantias,
+                    prioridade de pagamento ou outras condições.
+                    Ratings também podem ser revisados.
+                </p>
+
+                <p>
+                    Uma nota não é garantia de pagamento
+                    nem recomendação automática de compra.
+                    Ela também não resume todos os riscos
+                    de mercado e liquidez.
+                </p>
+
+                <h3>Informações que complementam o rating</h3>
+
+                <ul>
+                    <li>Capacidade de geração de caixa.</li>
+                    <li>Endividamento e calendário das dívidas.</li>
+                    <li>Recursos disponíveis para os pagamentos próximos.</li>
+                    <li>Exposição a juros, câmbio e condições do setor.</li>
+                    <li>Qualidade e atualização das informações divulgadas.</li>
+                    <li>Condições específicas da emissão.</li>
+                </ul>
+
+                <p>
+                    Uma taxa maior não demonstra, sozinha,
+                    que o risco está adequadamente remunerado.
+                    É necessário avaliar o que pode comprometer
+                    os pagamentos e quais perdas seriam possíveis.
+                </p>
+
+                <h2>7. Garantias, prioridade e condições contratuais</h2>
+
+                <p>
+                    A análise não termina no nome do emissor.
+                    Examine os documentos da emissão
+                    e as condições que influenciam
+                    o recebimento e a recuperação dos valores.
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>Garantias:</strong>
+                        identifique o bem, direito ou responsável,
+                        seu valor, sua disponibilidade
+                        e as condições de execução.
+                    </li>
+                    <li>
+                        <strong>Prioridade:</strong>
+                        verifique a posição contratual
+                        em relação a outros credores.
+                    </li>
+                    <li>
+                        <strong>Subordinação:</strong>
+                        créditos subordinados podem suportar
+                        perdas antes de créditos prioritários,
+                        conforme a estrutura aplicável.
+                    </li>
+                    <li>
+                        <strong>Covenants:</strong>
+                        compromissos e restrições contratuais
+                        que podem exigir acompanhamento.
+                    </li>
+                    <li>
+                        <strong>Concentração:</strong>
+                        exposições ao mesmo emissor, grupo
+                        ou fator de risco podem estar relacionadas.
+                    </li>
+                </ul>
+
+                <p>
+                    Ter garantia não assegura recuperação
+                    integral ou imediata.
+                    Valor de venda, custos, prazo
+                    e condições de execução importam.
+                    Confirme as regras aplicáveis
+                    ao instrumento concreto.
+                </p>
+
+                <h2>8. Comparando dois títulos</h2>
+
+                <p>
+                    Antes de escolher entre duas remunerações,
+                    organize as características em conjunto:
+                </p>
+
+                <div
+                    class="lesson-table lesson-table--text"
+                    role="region"
+                    aria-label="Perguntas para comparar títulos de crédito"
+                    tabindex="0"
+                >
+                    <table>
+                        <caption>
+                            Roteiro de comparação
+                        </caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Aspecto</th>
+                                <th scope="col">Pergunta principal</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Emissor</th>
+                                <td>
+                                    Quem deve pagar e qual é
+                                    sua capacidade de cumprir a obrigação?
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Fluxos</th>
+                                <td>
+                                    Quando ocorrem os juros
+                                    e a devolução do principal?
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Referência e spread</th>
+                                <td>
+                                    As taxas foram comparadas
+                                    com prazos e convenções compatíveis?
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Liquidez</th>
+                                <td>
+                                    Há possibilidade de negociação
+                                    antes do vencimento e a que custo?
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Proteções</th>
+                                <td>
+                                    Quais garantias e condições
+                                    estão efetivamente previstas?
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Resultado</th>
+                                <td>
+                                    Como custos, impostos e cenários
+                                    de perda afetam a comparação?
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h2>Conceitos importantes</h2>
+
+                <ul>
+                    <li>
+                        <strong>Spread:</strong>
+                        diferença de rendimento em relação
+                        a uma referência definida.
+                    </li>
+                    <li>
+                        <strong>Abertura de spread:</strong>
+                        aumento dessa diferença.
+                    </li>
+                    <li>
+                        <strong>Fechamento de spread:</strong>
+                        redução dessa diferença.
+                    </li>
+                    <li>
+                        <strong>Rating:</strong>
+                        avaliação de risco de crédito.
+                    </li>
+                    <li>
+                        <strong>Perda esperada:</strong>
+                        média estimada das perdas,
+                        conforme horizonte e hipóteses.
+                    </li>
+                </ul>
+
+                <h2>Atividade de reflexão</h2>
+
+                <p>
+                    Um título apresenta taxa de 12,5% ao ano,
+                    enquanto uma referência comparável
+                    apresenta 9% ao ano.
+                    Qual é o spread em pontos percentuais
+                    e em pontos-base?
+                </p>
+
+                <p>
+                    Separadamente, uma exposição de R$ 2.000
+                    possui PD estimada de 3% para um ano
+                    e LGD de 50%.
+                    Qual é sua perda esperada?
+                </p>
+
+                <p>
+                    O spread calculado representa diretamente
+                    uma probabilidade de inadimplência?
+                </p>
+
+                <details>
+                    <summary>Conferir a resolução</summary>
+
+                    <p>
+                        Spread = 12,5% − 9%.<br>
+                        <strong>
+                            Spread = 3,5 pontos percentuais
+                            ou 350 pontos-base.
+                        </strong>
+                    </p>
+
+                    <p>
+                        Perda esperada = 0,03 × 0,50 × 2.000.<br>
+                        <strong>
+                            Perda esperada = R$ 30,00,
+                            equivalentes a 1,5% da exposição.
+                        </strong>
+                    </p>
+
+                    <p>
+                        O spread não é uma probabilidade
+                        de inadimplência.
+                        A perda esperada também não é
+                        uma perda certa de R$ 30.
+                        Cada medida possui significado
+                        e hipóteses próprios.
+                    </p>
+                </details>
+
+                <h2>Resumo</h2>
+
+                <p>
+                    O risco de crédito envolve a possibilidade
+                    de descumprimento dos pagamentos
+                    e a incerteza sobre a recuperação.
+                    A percepção desse risco pode afetar
+                    o spread e o preço antes de uma inadimplência.
+                </p>
+
+                <p>
+                    Compare referências compatíveis,
+                    examine emissor e emissão
+                    e utilize ratings e perda esperada
+                    como partes da análise,
+                    sem transformá-los em garantias.
+                </p>
+
+                <h2>Encerramento do módulo</h2>
+
+                <p>
+                    Neste módulo, você estudou precificação,
+                    YTM, relação entre preço e taxa,
+                    curva de juros, Duration de Macaulay,
+                    duration modificada, convexidade
+                    e risco de crédito.
+                </p>
+
+                <p>
+                    Esses conceitos se complementam:
+                    os fluxos indicam o que se espera receber;
+                    as taxas permitem avaliá-los;
+                    as medidas de sensibilidade descrevem
+                    efeitos de alterações nas taxas;
+                    e a análise de crédito examina
+                    a possibilidade de cumprimento das obrigações.
+                </p>
+
+                <h2>Referências e leitura complementar</h2>
+
+                <ul>
+                    <li>
+                        ASSAF NETO, Alexandre.
+                        <cite>Mercado Financeiro</cite>. Atlas.
+                    </li>
+
+                    <li>
+                        CFA INSTITUTE.
+                        <a href="https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/credit-risk">
+                            Credit Risk.
+                        </a>
+                        Em inglês.
+                    </li>
+
+                    <li>
+                        SEC — Investor.gov.
+                        <a href="https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/updated-8">
+                            Updated Investor Bulletin:
+                            The ABCs of Credit Ratings.
+                        </a>
+                        Em inglês.
+                    </li>
+
+                    <li>
+                        BANK FOR INTERNATIONAL SETTLEMENTS.
+                        <a href="https://www.bis.org/publ/work1101.pdf">
+                            Insights into credit loss rates:
+                            a global database.
+                        </a>
+                        BIS Working Papers nº 1101.
+                        Em inglês.
+                    </li>
+                </ul>
+            </div>
+
+            <div class="diagnostic-actions">
+                <button
+                    class="auth-submit"
+                    type="button"
+                    data-complete-lesson
+                    disabled
+                >
+                    Verificando progresso...
+                </button>
+            </div>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-action"
+                    href="/aulas/avancado/01-avaliacao-de-renda-fixa/07-convexidade.html"
+                >
+                    Aula anterior
+                </a>
+
+                <a
+                    class="secondary-action"
+                    href="/aulas.html?moduloId=7"
+                    data-lesson-back
+                >
+                    Voltar às aulas do módulo
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

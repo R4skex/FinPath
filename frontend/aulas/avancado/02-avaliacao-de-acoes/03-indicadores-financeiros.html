@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="description"
+        content="Aprenda a calcular e interpretar margens, ROE, ROA, liquidez, endividamento e cobertura de juros."
+    >
+
+    <title>Indicadores financeiros | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html?trilhaId=3">
+            Trilha avançada
+        </a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="122"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    Avaliação de ações
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Indicadores financeiros
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> Avaliação de ações ·
+                    <strong>Aula:</strong> 3 de 9.
+                </p>
+
+                <p>
+                    Indicadores relacionam informações das demonstrações
+                    financeiras para facilitar comparações.
+                    Eles ajudam a investigar desempenho e riscos,
+                    mas não substituem a compreensão do negócio.
+                </p>
+
+                <h2>Objetivos da aula</h2>
+
+                <ul>
+                    <li>Calcular margens de resultado.</li>
+                    <li>Distinguir margem e rentabilidade do capital.</li>
+                    <li>Calcular ROE e ROA com saldos médios.</li>
+                    <li>Interpretar liquidez, dívida e cobertura de juros.</li>
+                    <li>Reconhecer limitações e diferenças de definição.</li>
+                </ul>
+
+                <p>
+                    Usaremos uma empresa não financeira hipotética.
+                    Todos os resultados de receita, lucro,
+                    EBITDA e juros correspondem ao mesmo ano.
+                    Os saldos patrimoniais adicionais são ilustrativos
+                    e não constituem um balanço completo.
+                </p>
+
+                <h2>1. Dados utilizados nos exemplos</h2>
+
+                <p>
+                    Os resultados anuais utilizam os mesmos números
+                    do exemplo da aula anterior.
+                    Acrescentaremos saldos para calcular
+                    rentabilidade, dívida e liquidez.
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Dados financeiros utilizados na aula"
+                    tabindex="0"
+                >
+                    <table>
+                        <caption>
+                            Valores hipotéticos para os cálculos
+                        </caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Informação</th>
+                                <th scope="col">Valor</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Receita líquida anual</th>
+                                <td>R$ 100.000</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Lucro bruto anual</th>
+                                <td>R$ 40.000</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">EBIT anual do exemplo</th>
+                                <td>R$ 15.000</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">EBITDA anual do exemplo</th>
+                                <td>R$ 20.000</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Lucro líquido anual</th>
+                                <td>R$ 9.000</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Despesa anual de juros</th>
+                                <td>R$ 2.000</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Patrimônio líquido médio</th>
+                                <td>R$ 60.000</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Ativo total médio</th>
+                                <td>R$ 150.000</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Ativo circulante na data final</th>
+                                <td>R$ 75.000</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Passivo circulante na data final</th>
+                                <td>R$ 50.000</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Estoques na data final</th>
+                                <td>R$ 25.000</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Contas a receber na data final</th>
+                                <td>R$ 35.000</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Caixa disponível na data final</th>
+                                <td>R$ 15.000</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Dívida financeira bruta na data final</th>
+                                <td>R$ 70.000</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    Neste exemplo, o ativo circulante contém apenas
+                    caixa, contas a receber e estoques.
+                    O caixa considerado está disponível,
+                    sem restrições de utilização.
+                </p>
+
+                <h2>2. Margens: resultado em relação à receita</h2>
+
+                <p>
+                    As margens mostram quanto de determinado resultado
+                    corresponde a cada unidade de receita.
+                    Nesta aula, utilizaremos a receita líquida
+                    como denominador.
+                </p>
+
+                <p>
+                    <strong>
+                        Margem = resultado considerado
+                        ÷ receita líquida × 100
+                    </strong>
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Cálculo das margens"
+                    tabindex="0"
+                >
+                    <table>
+                        <caption>
+                            Diferentes níveis de resultado
+                        </caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Indicador</th>
+                                <th scope="col">Cálculo</th>
+                                <th scope="col">Resultado</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Margem bruta</th>
+                                <td>40.000 ÷ 100.000</td>
+                                <td>40%</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Margem EBIT</th>
+                                <td>15.000 ÷ 100.000</td>
+                                <td>15%</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Margem EBITDA</th>
+                                <td>20.000 ÷ 100.000</td>
+                                <td>20%</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Margem líquida</th>
+                                <td>9.000 ÷ 100.000</td>
+                                <td>9%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    A margem líquida de 9% significa que,
+                    para cada R$ 100 de receita líquida,
+                    a empresa reconheceu R$ 9 de lucro líquido.
+                    Não significa que recebeu R$ 9 de caixa disponível.
+                </p>
+
+                <p>
+                    Compare margens de empresas com atividades
+                    e critérios compatíveis.
+                    Setores diferentes podem apresentar
+                    estruturas de custos e necessidades
+                    de capital muito distintas.
+                </p>
+
+                <h2>3. ROE: retorno sobre o patrimônio líquido</h2>
+
+                <p>
+                    O ROE relaciona o lucro dos acionistas
+                    ao patrimônio líquido correspondente.
+                    No exemplo simplificado:
+                </p>
+
+                <p>
+                    <strong>
+                        ROE = lucro líquido
+                        ÷ patrimônio líquido médio × 100
+                    </strong>
+                </p>
+
+                <p>
+                    ROE = 9.000 ÷ 60.000 × 100.<br>
+                    <strong>ROE = 15% no ano.</strong>
+                </p>
+
+                <p>
+                    O lucro é um fluxo acumulado durante o ano.
+                    Por isso, utilizamos um saldo médio
+                    de patrimônio líquido associado ao período,
+                    em vez de combinar automaticamente
+                    o lucro anual com um único saldo final.
+                </p>
+
+                <p>
+                    Uma média simples pode usar os saldos
+                    inicial e final. Quando existem mudanças
+                    relevantes durante o período,
+                    médias mais detalhadas podem ser necessárias.
+                </p>
+
+                <p>
+                    Um ROE alto não comprova eficiência sozinho.
+                    Patrimônio muito pequeno, endividamento,
+                    recompras e resultados não recorrentes
+                    podem influenciar o indicador.
+                    Patrimônio negativo ou próximo de zero
+                    exige atenção especial à interpretação.
+                </p>
+
+                <h2>4. ROA: retorno sobre os ativos</h2>
+
+                <p>
+                    Existem diferentes definições de retorno
+                    sobre ativos. Nesta aula, adotaremos:
+                </p>
+
+                <p>
+                    <strong>
+                        ROA = lucro líquido
+                        ÷ ativo total médio × 100
+                    </strong>
+                </p>
+
+                <p>
+                    ROA = 9.000 ÷ 150.000 × 100.<br>
+                    <strong>ROA = 6% no ano.</strong>
+                </p>
+
+                <p>
+                    Essa definição utiliza lucro líquido,
+                    que já incorpora efeitos do financiamento
+                    e dos tributos.
+                    Não a confunda com versões que utilizam
+                    resultado operacional no numerador.
+                </p>
+
+                <h3>Uma leitura conjunta: decomposição do ROE</h3>
+
+                <p>
+                    Com definições consistentes,
+                    podemos decompor o ROE:
+                </p>
+
+                <p>
+                    <strong>
+                        ROE = margem líquida
+                        × giro dos ativos
+                        × multiplicador do patrimônio
+                    </strong>
+                </p>
+
+                <ul>
+                    <li>
+                        Margem líquida:
+                        9.000 ÷ 100.000 = 0,09.
+                    </li>
+                    <li>
+                        Giro dos ativos:
+                        100.000 ÷ 150.000 ≈ 0,6667.
+                    </li>
+                    <li>
+                        Multiplicador:
+                        150.000 ÷ 60.000 = 2,5.
+                    </li>
+                </ul>
+
+                <p>
+                    Usando os valores sem arredondar:
+                    <strong>ROE = 15%.</strong>
+                    Essa decomposição ajuda a investigar
+                    se o retorno está associado a margem,
+                    utilização dos ativos ou estrutura de capital.
+                </p>
+
+                <h2>5. Liquidez corrente</h2>
+
+                <p>
+                    A liquidez corrente relaciona os ativos
+                    e passivos classificados como circulantes:
+                </p>
+
+                <p>
+                    <strong>
+                        Liquidez corrente =
+                        ativo circulante ÷ passivo circulante
+                    </strong>
+                </p>
+
+                <p>
+                    Liquidez corrente = 75.000 ÷ 50.000.<br>
+                    <strong>Liquidez corrente = 1,5.</strong>
+                </p>
+
+                <p>
+                    Há R$ 1,50 de ativo circulante
+                    para cada R$ 1 de passivo circulante.
+                    Isso não significa que todos os ativos
+                    estejam disponíveis em dinheiro
+                    antes dos vencimentos das obrigações.
+                </p>
+
+                <p>
+                    Estoques podem demorar para ser vendidos,
+                    clientes podem atrasar e os pagamentos
+                    podem ocorrer antes dos recebimentos.
+                    A composição e o calendário importam.
+                </p>
+
+                <h3>Liquidez seca</h3>
+
+                <p>
+                    Para reduzir a influência dos estoques,
+                    utilizaremos, neste exemplo:
+                </p>
+
+                <p>
+                    <strong>
+                        Liquidez seca =
+                        (caixa + aplicações líquidas
+                        + recebíveis considerados)
+                        ÷ passivo circulante
+                    </strong>
+                </p>
+
+                <p>
+                    Não há aplicações no exemplo:
+                    (15.000 + 35.000) ÷ 50.000.<br>
+                    <strong>Liquidez seca = 1,0.</strong>
+                </p>
+
+                <p>
+                    A qualidade dos recebíveis continua relevante.
+                    Verifique também a definição usada pela fonte,
+                    pois composições e exclusões podem variar.
+                </p>
+
+                <h2>6. Dívida bruta e dívida líquida</h2>
+
+                <p>
+                    Dívida financeira bruta reúne
+                    as obrigações financeiras incluídas
+                    na definição adotada.
+                    Não é necessariamente igual
+                    ao passivo total da empresa.
+                </p>
+
+                <p>
+                    Fornecedores, tributos e outras obrigações
+                    não devem ser automaticamente tratados
+                    como empréstimos financeiros.
+                    Confira também o tratamento de arrendamentos
+                    e outros instrumentos.
+                </p>
+
+                <p>
+                    Para o exemplo:
+                </p>
+
+                <p>
+                    <strong>
+                        Dívida líquida =
+                        dívida financeira bruta
+                        − caixa disponível considerado
+                    </strong>
+                </p>
+
+                <p>
+                    Dívida líquida = 70.000 − 15.000.<br>
+                    <strong>Dívida líquida = R$ 55.000.</strong>
+                </p>
+
+                <p>
+                    Em análises reais, observe
+                    quais aplicações são deduzidas
+                    e se existem recursos restritos.
+                    Não desconte valores indisponíveis
+                    como se pudessem quitar a dívida imediatamente.
+                </p>
+
+                <h2>7. Dívida líquida sobre EBITDA</h2>
+
+                <p>
+                    Uma medida comum de alavancagem é:
+                </p>
+
+                <p>
+                    <strong>
+                        Dívida líquida/EBITDA =
+                        dívida líquida ÷ EBITDA
+                    </strong>
+                </p>
+
+                <p>
+                    Dívida líquida/EBITDA =
+                    55.000 ÷ 20.000.<br>
+                    <strong>Resultado = 2,75 vezes.</strong>
+                </p>
+
+                <p>
+                    Aqui, o EBITDA representa um ano completo.
+                    Não compare diretamente esse resultado
+                    com um índice calculado usando apenas
+                    o EBITDA de um trimestre.
+                </p>
+
+                <blockquote>
+                    Um índice de 2,75 vezes não significa
+                    que a empresa quitará a dívida
+                    exatamente em 2,75 anos.
+                </blockquote>
+
+                <p>
+                    EBITDA não é caixa livre para pagamento
+                    de dívida. Ainda existem necessidades
+                    de capital de giro, investimentos,
+                    juros, tributos e outros compromissos.
+                </p>
+
+                <p>
+                    EBITDA zero ou negativo pode tornar
+                    a razão inadequada para comparações usuais.
+                    Dívida líquida negativa indica excesso
+                    do caixa considerado sobre a dívida,
+                    não ausência de todos os riscos.
+                </p>
+
+                <h2>8. Cobertura de juros</h2>
+
+                <p>
+                    Utilizaremos a seguinte definição:
+                </p>
+
+                <p>
+                    <strong>
+                        Cobertura de juros =
+                        EBIT ÷ despesa de juros
+                    </strong>
+                </p>
+
+                <p>
+                    Cobertura = 15.000 ÷ 2.000.<br>
+                    <strong>Cobertura = 7,5 vezes.</strong>
+                </p>
+
+                <p>
+                    O EBIT corresponde a 7,5 vezes
+                    a despesa de juros do ano.
+                    O indicador relaciona resultados contábeis;
+                    não demonstra sozinho a disponibilidade
+                    de caixa nas datas de pagamento.
+                </p>
+
+                <p>
+                    Existem versões que usam EBITDA
+                    ou outros componentes.
+                    Identifique a fórmula antes de comparar
+                    empresas ou limites contratuais.
+                </p>
+
+                <h2>9. Como interpretar em conjunto?</h2>
+
+                <ul>
+                    <li>
+                        Compare a empresa com seu histórico
+                        e com negócios realmente comparáveis.
+                    </li>
+                    <li>
+                        Utilize períodos, moedas e critérios
+                        contábeis consistentes.
+                    </li>
+                    <li>
+                        Diferencie resultados recorrentes
+                        de eventos pontuais.
+                    </li>
+                    <li>
+                        Leia as notas e as definições
+                        dos indicadores ajustados.
+                    </li>
+                    <li>
+                        Observe vencimentos, geração de caixa
+                        e necessidades de investimento.
+                    </li>
+                    <li>
+                        Evite aplicar os mesmos índices
+                        e referências a bancos, seguradoras
+                        e empresas industriais sem adaptações.
+                    </li>
+                </ul>
+
+                <p>
+                    Não existe um limite universal
+                    que transforme qualquer indicador
+                    em uma decisão automática de compra.
+                    Margem, rentabilidade, dívida e liquidez
+                    precisam ser interpretadas no contexto.
+                </p>
+
+                <h2>Conceitos importantes</h2>
+
+                <ul>
+                    <li>
+                        <strong>Margem:</strong>
+                        resultado em relação à receita.
+                    </li>
+                    <li>
+                        <strong>Rentabilidade:</strong>
+                        resultado em relação ao capital
+                        ou aos ativos considerados.
+                    </li>
+                    <li>
+                        <strong>Liquidez:</strong>
+                        relação entre recursos e obrigações,
+                        considerando também sua realização no tempo.
+                    </li>
+                    <li>
+                        <strong>Alavancagem:</strong>
+                        utilização de financiamento
+                        na estrutura de capital.
+                    </li>
+                    <li>
+                        <strong>Cobertura:</strong>
+                        relação entre uma medida de resultado
+                        e determinado encargo.
+                    </li>
+                </ul>
+
+                <h2>Atividade de reflexão</h2>
+
+                <p>
+                    Outra empresa apresenta estes dados:
+                </p>
+
+                <ul>
+                    <li>Receita líquida anual: R$ 200.000.</li>
+                    <li>Lucro líquido anual: R$ 24.000.</li>
+                    <li>Patrimônio líquido médio: R$ 120.000.</li>
+                    <li>Ativo circulante: R$ 90.000.</li>
+                    <li>Passivo circulante: R$ 60.000.</li>
+                    <li>Dívida financeira bruta: R$ 100.000.</li>
+                    <li>Caixa disponível: R$ 20.000.</li>
+                    <li>EBITDA anual: R$ 40.000.</li>
+                </ul>
+
+                <p>
+                    Calcule margem líquida, ROE,
+                    liquidez corrente e dívida líquida/EBITDA.
+                    Esses resultados, sozinhos,
+                    permitem recomendar a ação?
+                </p>
+
+                <details>
+                    <summary>Conferir a resolução</summary>
+
+                    <p>
+                        Margem líquida =
+                        24.000 ÷ 200.000 × 100.<br>
+                        <strong>Margem líquida = 12%.</strong>
+                    </p>
+
+                    <p>
+                        ROE =
+                        24.000 ÷ 120.000 × 100.<br>
+                        <strong>ROE = 20% no ano.</strong>
+                    </p>
+
+                    <p>
+                        Liquidez corrente =
+                        90.000 ÷ 60.000.<br>
+                        <strong>Liquidez corrente = 1,5.</strong>
+                    </p>
+
+                    <p>
+                        Dívida líquida =
+                        100.000 − 20.000 = R$ 80.000.<br>
+                        Dívida líquida/EBITDA =
+                        80.000 ÷ 40.000.<br>
+                        <strong>Resultado = 2 vezes.</strong>
+                    </p>
+
+                    <p>
+                        Os índices ajudam a organizar a análise,
+                        mas não justificam uma recomendação isolada.
+                        Ainda faltam informações sobre preço,
+                        perspectivas, qualidade dos resultados,
+                        riscos e condições do negócio.
+                    </p>
+                </details>
+
+                <h2>Resumo</h2>
+
+                <p>
+                    Margens relacionam resultado e receita.
+                    ROE e ROA relacionam resultado
+                    ao patrimônio e aos ativos.
+                    Liquidez, dívida e cobertura
+                    ajudam a investigar a estrutura financeira.
+                </p>
+
+                <p>
+                    Confira a fórmula, o período
+                    e a composição de cada indicador.
+                    Um número correto pode levar
+                    a uma conclusão inadequada
+                    se for interpretado fora do contexto.
+                </p>
+
+                <p>
+                    Na próxima aula, estudaremos
+                    <strong>
+                        dividendos, reinvestimento e crescimento
+                    </strong>.
+                </p>
+
+                <h2>Referências e leitura complementar</h2>
+
+                <ul>
+                    <li>
+                        ASSAF NETO, Alexandre.
+                        <cite>Mercado Financeiro</cite>. Atlas.
+                    </li>
+
+                    <li>
+                        CFA INSTITUTE.
+                        <a href="https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques">
+                            Financial Analysis Techniques.
+                        </a>
+                        Em inglês.
+                    </li>
+
+                    <li>
+                        CFA INSTITUTE.
+                        <a href="https://www.cfainstitute.org/sites/default/files/-/media/documents/support/programs/cfa/cfa_program_level_ii_financial_ratio_list.pdf">
+                            Financial Ratio List.
+                        </a>
+                        Em inglês.
+                    </li>
+
+                    <li>
+                        CFA INSTITUTE.
+                        <a href="https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-financial-statement-analysis">
+                            Introduction to Financial Statement Analysis.
+                        </a>
+                        Em inglês.
+                    </li>
+                </ul>
+            </div>
+
+            <div class="diagnostic-actions">
+                <button
+                    class="auth-submit"
+                    type="button"
+                    data-complete-lesson
+                    disabled
+                >
+                    Verificando progresso...
+                </button>
+            </div>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-action"
+                    href="/aulas/avancado/02-avaliacao-de-acoes/02-receita-lucro-e-geracao-de-caixa.html"
+                >
+                    Aula anterior
+                </a>
+
+                <a
+                    class="secondary-action"
+                    href="/aulas.html?moduloId=8"
+                    data-lesson-back
+                >
+                    Voltar às aulas do módulo
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

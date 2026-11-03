@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Entenda a relação entre preço e taxa de juros em renda fixa, ágio, deságio e marcação a mercado, com exemplos resolvidos.">
+
+    <title>Relação entre preço e taxa de juros | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">FIN<span>PATH</span></a>
+        <a class="login-link" href="/trilha.html?trilhaId=3">Trilha avançada</a>
+        <button type="button" class="login-link" data-logout>Sair</button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="114"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>Avaliação de renda fixa</span>
+                <h1 id="lesson-title" data-lesson-title>Relação entre preço e taxa de juros</h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> Avaliação de renda fixa ·
+                    <strong>Aula:</strong> 3 de 8.
+                </p>
+
+                <p>
+                    Um título com pagamentos fixos pode apresentar preços diferentes
+                    ao longo do tempo. A taxa exigida para adquirir seus fluxos muda
+                    conforme as condições de mercado, mesmo que o contrato permaneça igual.
+                </p>
+
+                <h2>Objetivos da aula</h2>
+                <ul>
+                    <li>Explicar a relação inversa entre taxa de desconto e preço de fluxos fixos.</li>
+                    <li>Identificar títulos negociados ao par, com ágio ou com deságio.</li>
+                    <li>Distinguir marcação a mercado e evolução na curva.</li>
+                    <li>Separar mudança de taxa, passagem do tempo e pagamento de cupom.</li>
+                    <li>Calcular o resultado de uma venda antecipada.</li>
+                </ul>
+
+                <p>
+                    Usaremos títulos hipotéticos, fluxos nominais fixos, períodos anuais
+                    completos e taxa efetiva anual constante em cada cenário.
+                    Os cálculos não incluem custos, impostos ou inadimplência.
+                </p>
+
+                <h2>1. Por que a taxa maior reduz o preço?</h2>
+                <p>
+                    Para os mesmos fluxos futuros positivos, avaliados na mesma data,
+                    o preço é obtido descontando cada pagamento:
+                </p>
+                <p><strong>P = Σ [FC<sub>t</sub> ÷ (1 + y)<sup>t</sup>]</strong></p>
+                <p>
+                    Se a taxa y aumenta, os fatores de desconto ficam maiores e
+                    os valores presentes diminuem. Se y diminui, ocorre o contrário.
+                    Essa comparação mantém os pagamentos e os prazos inalterados.
+                </p>
+                <blockquote>
+                    Mantidos os mesmos fluxos e a mesma data de avaliação:
+                    taxa exigida maior, preço menor; taxa exigida menor, preço maior.
+                </blockquote>
+                <p>
+                    Pense em um título cujo cupom é menor que a remuneração exigida
+                    para investimentos comparáveis. Para que um novo comprador obtenha
+                    a taxa exigida com aqueles mesmos pagamentos, o preço precisa ser menor.
+                    A taxa do cupom não é reajustada apenas porque a taxa de mercado mudou.
+                </p>
+
+                <h2>2. O mesmo título em três cenários</h2>
+                <p>
+                    Considere valor nominal de R$ 1.000, cupom anual de R$ 100 e
+                    vencimento em dois anos. Os recebimentos são R$ 100 no primeiro ano
+                    e R$ 1.100 no segundo, incluindo a devolução do principal.
+                </p>
+                <p><strong>P = 100 ÷ (1 + y) + 1.100 ÷ (1 + y)<sup>2</sup></strong></p>
+
+                <div class="lesson-table" role="region"
+                     aria-label="Preço do mesmo título em diferentes taxas de desconto" tabindex="0">
+                    <table>
+                        <caption>Três taxas, mesmos pagamentos e mesma data de referência</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Taxa anual exigida</th>
+                                <th scope="col">Preço calculado</th>
+                                <th scope="col">Comparação com R$ 1.000</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">8%</th><td>R$ 1.035,67</td><td>Ágio</td></tr>
+                            <tr><th scope="row">10%</th><td>R$ 1.000,00</td><td>Ao par</td></tr>
+                            <tr><th scope="row">12%</th><td>R$ 966,20</td><td>Deságio</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    Por exemplo, a 12%: P = 100 ÷ 1,12 + 1.100 ÷ 1,12² ≈
+                    <strong>R$ 966,20</strong>. Calculamos com precisão e arredondamos
+                    o resultado final para centavos.
+                </p>
+                <p>
+                    A passagem de 10% para 12% é um aumento de <strong>dois pontos
+                    percentuais</strong>. O preço cai aproximadamente 3,38%.
+                    A passagem de 10% para 8% eleva o preço aproximadamente 3,57%.
+                    Alterações simétricas de taxa não precisam produzir variações
+                    percentuais simétricas de preço; estudaremos essa curvatura em convexidade.
+                </p>
+
+                <h2>3. Ágio, deságio e negociação ao par</h2>
+                <ul>
+                    <li><strong>Ao par:</strong> preço igual ao valor nominal de referência.</li>
+                    <li><strong>Com ágio:</strong> preço superior ao valor nominal de referência.</li>
+                    <li><strong>Com deságio:</strong> preço inferior ao valor nominal de referência.</li>
+                </ul>
+                <p>
+                    No exemplo, os pagamentos começam um período completo após a avaliação
+                    e não há juros corridos na data inicial. Nessas condições, com principal
+                    devolvido integralmente no vencimento, cupom e YTM iguais resultam
+                    em preço ao par; YTM maior que o cupom resulta em deságio, e menor, em ágio.
+                </p>
+                <p>
+                    Entre datas de cupom, é necessário distinguir preço com e sem juros
+                    corridos e observar a convenção do instrumento. Não classifique
+                    automaticamente todo preço acima do nominal como efeito exclusivo da taxa.
+                </p>
+                <p>
+                    Deságio, isoladamente, não indica uma oportunidade de ganho garantido.
+                    O preço pode refletir taxa exigida mais alta, risco de crédito,
+                    baixa liquidez ou outras características.
+                </p>
+
+                <h2>4. Marcação a mercado e evolução na curva</h2>
+                <p>
+                    <strong>Marcação a mercado</strong> é a avaliação do ativo com base
+                    nas condições correntes, por preços observados ou metodologias adequadas.
+                    Alterações nas taxas exigidas podem aumentar ou reduzir o valor apresentado.
+                </p>
+                <p>
+                    A <strong>evolução na curva</strong> acompanha a apropriação da
+                    remuneração conforme as condições da aquisição. Ela serve de referência,
+                    mas não é necessariamente o preço disponível para vender naquele momento.
+                </p>
+                <p>
+                    Uma desvalorização antes da venda já representa redução no valor de
+                    mercado da posição. A venda define o resultado realizado da negociação.
+                    Evite tratar toda oscilação como irrelevante apenas porque ainda não houve venda.
+                </p>
+                <p>
+                    O valor de avaliação também não garante execução imediata pelo mesmo
+                    preço. Condições de negociação, diferença entre compra e venda,
+                    custos e disponibilidade de compradores podem afetar o valor recebido.
+                </p>
+
+                <h2>5. Passagem do tempo e pagamento de cupom</h2>
+                <p>
+                    A tabela anterior compara taxas na mesma data. Agora avançaremos um ano:
+                    o investidor comprou por R$ 1.000 e acaba de receber o primeiro cupom de
+                    R$ 100. Resta somente R$ 1.100 a receber daqui a um ano.
+                </p>
+                <p>
+                    Se a taxa exigida continuar em 10%, o preço logo após o cupom será
+                    1.100 ÷ 1,10 = R$ 1.000. Se a taxa passar para 15%, será:
+                </p>
+                <p><strong>P = 1.100 ÷ 1,15 ≈ R$ 956,52.</strong></p>
+                <p>
+                    Não desconte novamente os R$ 100 já recebidos como se ainda fizessem
+                    parte do título. Na avaliação após um pagamento, entram somente os fluxos restantes.
+                </p>
+
+                <h3>Resultado se houver venda nesse momento</h3>
+                <p>
+                    Suponha venda pelo preço calculado, logo após o recebimento do cupom:
+                </p>
+                <p>
+                    Retorno no ano = (cupom recebido + preço de venda − preço pago) ÷ preço pago<br>
+                    Retorno = (100 + 956,521739… − 1.000) ÷ 1.000<br>
+                    <strong>Retorno ≈ 5,65% no ano, antes de custos e impostos.</strong>
+                </p>
+                <p>
+                    O preço de venda ficou abaixo do preço de compra, mas o resultado
+                    combinado com o cupom foi positivo. Examinar apenas a variação do preço
+                    não mostra todo o retorno da posição.
+                </p>
+
+                <h2>6. O que acontece se o título for mantido?</h2>
+                <p>
+                    Em um título prefixado com pagamentos contratuais fixos, uma mudança
+                    da taxa de mercado não altera, por si só, esses pagamentos.
+                    O recebimento continua condicionado ao cumprimento das obrigações
+                    pelo emissor e às demais condições contratuais.
+                </p>
+                <p>
+                    No exemplo, se não houver venda e o contrato for integralmente cumprido,
+                    o investidor ainda receberá os R$ 1.100 previstos ao final do segundo ano.
+                    O resultado acumulado também depende do destino dado ao cupom anterior,
+                    como estudamos na aula de YTM.
+                </p>
+                <p>
+                    Manter até o vencimento não elimina risco de crédito, inflação ou
+                    necessidade de dinheiro antes do prazo. Também não garante que o
+                    principal devolvido seja igual ao preço pago: um comprador com ágio
+                    pode ter desembolsado mais que o nominal.
+                </p>
+
+                <h2>7. A taxa relevante não é somente a Selic</h2>
+                <p>
+                    A taxa utilizada para avaliar um título depende do prazo, do risco,
+                    da liquidez e das condições do instrumento. A Selic é uma referência
+                    importante, mas não deve substituir automaticamente a taxa de todos os fluxos.
+                </p>
+                <p>
+                    Uma piora na percepção de crédito do emissor pode elevar o prêmio
+                    exigido mesmo sem alteração da Selic. Além disso, taxas para prazos
+                    diferentes não precisam mudar na mesma proporção.
+                </p>
+                <p>
+                    As conclusões numéricas desta aula isolam fluxos nominais fixos.
+                    Títulos pós-fixados, indexados à inflação ou com opções contratuais
+                    exigem examinar também como seus pagamentos podem mudar.
+                </p>
+
+                <h2>Erros comuns</h2>
+                <ul>
+                    <li>Comparar preços de datas diferentes sem considerar o prazo restante e os pagamentos ocorridos.</li>
+                    <li>Confundir aumento de dois pontos percentuais da taxa com variação de 2% no preço.</li>
+                    <li>Interpretar preço abaixo do nominal como garantia de investimento barato.</li>
+                    <li>Somar novamente cupons já recebidos ao preço dos fluxos restantes.</li>
+                    <li>Aplicar a relação de fluxos fixos a todos os produtos sem examinar o contrato.</li>
+                </ul>
+
+                <h2>Atividade de reflexão</h2>
+                <p>
+                    Um título sem cupons paga R$ 1.100 daqui a um ano. Na mesma data de
+                    avaliação, quanto vale com taxa de desconto de 8% ao ano? E com 12%?
+                    O valor prometido no vencimento muda apenas por causa dessa comparação?
+                </p>
+                <details>
+                    <summary>Conferir a resolução</summary>
+                    <p>
+                        A 8%: P = 1.100 ÷ 1,08 ≈ <strong>R$ 1.018,52</strong>.<br>
+                        A 12%: P = 1.100 ÷ 1,12 ≈ <strong>R$ 982,14</strong>.
+                    </p>
+                    <p>
+                        A taxa maior reduz o valor presente. O fluxo contratual continua
+                        sendo R$ 1.100 no vencimento; o que mudou foi a taxa da avaliação.
+                        Isso não é garantia de recebimento nem de negociação pelo preço calculado.
+                    </p>
+                </details>
+
+                <h2>Resumo</h2>
+                <p>
+                    Para fluxos fixos e prazos iguais, preço e taxa de desconto se movem
+                    em sentidos opostos. Ágio e deságio comparam preço e valor nominal;
+                    marcação a mercado reflete condições correntes. Para avaliar o retorno,
+                    considere os cupons, o preço de venda, o horizonte e os custos aplicáveis.
+                </p>
+                <p>
+                    Na próxima aula, estudaremos a <strong>estrutura a termo das taxas
+                    de juros</strong>, relacionando as taxas aos diferentes vencimentos.
+                </p>
+
+                <h2>Referências e leitura complementar</h2>
+                <ul>
+                    <li>ASSAF NETO, Alexandre. <cite>Mercado Financeiro</cite>. Atlas.</li>
+                    <li>SEC — Investor.gov. <a href="https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-86">Fixed Income Investments — When Interest Rates Go Up, Prices of Fixed-Rate Bonds Fall</a> (em inglês).</li>
+                    <li>TESOURO NACIONAL. <a href="https://www.tesourodireto.com.br/sobre-o-tesouro/regras-e-regulamento">Tesouro Direto: regras e regulamento</a>, seções sobre preços e venda antecipada.</li>
+                    <li>B3. <a href="https://b3.com.br/data/files/0E/43/E2/24/ED7998101DBF7498AC094EA8/Metodologia%20de%20Apre%C3%A7amento%20-%20Titulos%20Publicos.pdf">Metodologia de Apreçamento de Títulos Públicos</a>.</li>
+                </ul>
+            </div>
+
+            <div class="diagnostic-actions">
+                <button class="auth-submit" type="button" data-complete-lesson disabled>
+                    Verificando progresso...
+                </button>
+            </div>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a class="secondary-action" href="/aulas/avancado/01-avaliacao-de-renda-fixa/02-yield-e-retorno-ate-o-vencimento.html">
+                    Aula anterior
+                </a>
+                <a class="secondary-action" href="/aulas.html?moduloId=7" data-lesson-back>
+                    Voltar às aulas do módulo
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

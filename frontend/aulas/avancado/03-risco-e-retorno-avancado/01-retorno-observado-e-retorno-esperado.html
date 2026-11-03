@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="description"
+        content="Entenda retorno observado, retorno esperado, capitalização, retorno líquido e retorno real, com exemplos resolvidos."
+    >
+
+    <title>Retorno observado e retorno esperado | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html?trilhaId=3">
+            Trilha avançada
+        </a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="129"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    Risco e retorno avançado
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Retorno observado e retorno esperado
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> Risco e retorno avançado ·
+                    <strong>Aula:</strong> 1 de 8.
+                </p>
+
+                <p>
+                    Antes de medir risco, precisamos definir
+                    o retorno que estamos analisando.
+                    Um resultado observado no passado
+                    e uma estimativa para o futuro
+                    possuem significados diferentes.
+                </p>
+
+                <h2>Objetivos da aula</h2>
+
+                <ul>
+                    <li>Calcular o retorno total de um período.</li>
+                    <li>Distinguir retorno bruto, líquido e real.</li>
+                    <li>Acumular retornos e interpretar médias.</li>
+                    <li>Calcular retorno esperado com probabilidades.</li>
+                    <li>Comparar medidas com horizontes e bases consistentes.</li>
+                </ul>
+
+                <p>
+                    Os exemplos são hipotéticos.
+                    Quando utilizarmos uma fórmula simples
+                    de retorno do período, não haverá
+                    aportes ou retiradas intermediárias.
+                    As distribuições do primeiro exemplo
+                    ocorrem no final do período.
+                </p>
+
+                <h2>1. Retorno observado</h2>
+
+                <p>
+                    Retorno observado é o resultado calculado
+                    com os preços e fluxos de um período
+                    que já ocorreu.
+                    Ele pode incluir valorização,
+                    desvalorização e distribuições.
+                </p>
+
+                <p>
+                    Para uma unidade de um ativo:
+                </p>
+
+                <p>
+                    <strong>
+                        R = (P<sub>1</sub> − P<sub>0</sub> + D)
+                        ÷ P<sub>0</sub>
+                    </strong>
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>P<sub>0</sub>:</strong>
+                        preço inicial.
+                    </li>
+                    <li>
+                        <strong>P<sub>1</sub>:</strong>
+                        preço final.
+                    </li>
+                    <li>
+                        <strong>D:</strong>
+                        distribuição considerada no período.
+                    </li>
+                    <li>
+                        <strong>R:</strong>
+                        retorno em formato decimal.
+                    </li>
+                </ul>
+
+                <h3>Exemplo resolvido</h3>
+
+                <p>
+                    Uma ação foi adquirida por R$ 100.
+                    Ao final de um ano, seu preço é R$ 110
+                    e ela paga R$ 5 por ação.
+                </p>
+
+                <p>
+                    R = (110 − 100 + 5) ÷ 100.<br>
+                    R = 15 ÷ 100 = 0,15.<br>
+                    <strong>Retorno bruto = 15% no ano.</strong>
+                </p>
+
+                <p>
+                    A variação do preço foi de 10%.
+                    Os outros cinco pontos percentuais
+                    vieram da distribuição.
+                    Olhar apenas para a cotação
+                    deixaria parte do retorno de fora.
+                </p>
+
+                <p>
+                    Se o preço final for apenas uma cotação,
+                    a medida inclui uma variação de valor
+                    que pode ainda não ter sido realizada
+                    por uma venda.
+                    Quando houver venda, utilize
+                    o preço efetivamente obtido.
+                </p>
+
+                <h2>2. Retorno bruto, líquido e real</h2>
+
+                <p>
+                    Considere dez ações do exemplo anterior:
+                    investimento inicial de R$ 1.000
+                    e valor final bruto de R$ 1.150,
+                    incluindo a distribuição.
+                </p>
+
+                <p>
+                    Agora suponha custos e tributos
+                    de R$ 30, pagos no encerramento.
+                    Esse valor é apenas uma hipótese
+                    do exercício.
+                </p>
+
+                <p>
+                    Valor final líquido =
+                    1.150 − 30 = R$ 1.120.
+                </p>
+
+                <p>
+                    Retorno líquido =
+                    (1.120 − 1.000) ÷ 1.000.<br>
+                    <strong>Retorno líquido = 12%.</strong>
+                </p>
+
+                <h3>Ajustando pela inflação</h3>
+
+                <p>
+                    Para avaliar a mudança no poder de compra,
+                    utilizamos a inflação do mesmo período:
+                </p>
+
+                <p>
+                    <strong>
+                        R<sub>real</sub> =
+                        (1 + R<sub>nominal</sub>)
+                        ÷ (1 + inflação) − 1
+                    </strong>
+                </p>
+
+                <p>
+                    Com retorno líquido nominal de 12%
+                    e inflação de 5%:
+                </p>
+
+                <p>
+                    R<sub>real</sub> = 1,12 ÷ 1,05 − 1.<br>
+                    <strong>
+                        Retorno líquido real ≈ 6,67%.
+                    </strong>
+                </p>
+
+                <p>
+                    Subtrair 5% de 12% produziria 7%,
+                    uma aproximação que difere
+                    do cálculo composto.
+                </p>
+
+                <div
+                    class="lesson-table lesson-table--text"
+                    role="region"
+                    aria-label="Comparação entre medidas de retorno"
+                    tabindex="0"
+                >
+                    <table>
+                        <caption>
+                            Diferentes leituras do mesmo investimento
+                        </caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Medida</th>
+                                <th scope="col">O que considera</th>
+                                <th scope="col">Resultado</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Bruto nominal</th>
+                                <td>
+                                    Preço e distribuição,
+                                    antes dos descontos do exemplo.
+                                </td>
+                                <td>15%</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Líquido nominal</th>
+                                <td>
+                                    Os custos e tributos
+                                    hipotéticos de R$ 30.
+                                </td>
+                                <td>12%</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Líquido real</th>
+                                <td>
+                                    O retorno líquido
+                                    ajustado pela inflação de 5%.
+                                </td>
+                                <td>6,67%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h2>3. Retornos de vários períodos</h2>
+
+                <p>
+                    Para encadear retornos,
+                    multiplicamos os fatores de crescimento:
+                </p>
+
+                <p>
+                    <strong>
+                        R<sub>acumulado</sub> =
+                        (1 + R<sub>1</sub>)
+                        × (1 + R<sub>2</sub>)
+                        × … × (1 + R<sub>n</sub>) − 1
+                    </strong>
+                </p>
+
+                <p>
+                    Essa expressão pressupõe
+                    uma sequência de retornos compatíveis,
+                    com os efeitos das distribuições
+                    e do reinvestimento tratados
+                    na definição de cada período.
+                </p>
+
+                <h3>Exemplo: alta de 20% e queda de 20%</h3>
+
+                <p>
+                    Em outro investimento,
+                    R$ 100 passam a R$ 120 após uma alta de 20%.
+                    Uma queda de 20% sobre R$ 120
+                    leva o valor a R$ 96.
+                </p>
+
+                <p>
+                    R<sub>acumulado</sub> =
+                    1,20 × 0,80 − 1.<br>
+                    <strong>Retorno acumulado = −4%.</strong>
+                </p>
+
+                <p>
+                    Somar 20% e −20% não reproduz
+                    a evolução do patrimônio.
+                    Os percentuais foram aplicados
+                    sobre bases diferentes.
+                </p>
+
+                <h2>4. Média aritmética e média geométrica</h2>
+
+                <p>
+                    A média aritmética soma os retornos
+                    e divide pela quantidade de períodos:
+                </p>
+
+                <p>
+                    <strong>
+                        Média aritmética =
+                        (R<sub>1</sub> + … + R<sub>n</sub>) ÷ n
+                    </strong>
+                </p>
+
+                <p>
+                    Para +20% e −20%:
+                    <strong>média aritmética = 0%.</strong>
+                </p>
+
+                <p>
+                    A média geométrica representa
+                    a taxa composta constante equivalente
+                    para períodos de igual duração:
+                </p>
+
+                <p>
+                    <strong>
+                        Média geométrica =
+                        [(1 + R<sub>1</sub>)
+                        × … × (1 + R<sub>n</sub>)]
+                        <sup>1/n</sup> − 1
+                    </strong>
+                </p>
+
+                <p>
+                    Para dois períodos anuais
+                    com +20% e −20%:
+                </p>
+
+                <p>
+                    Média geométrica =
+                    (1,20 × 0,80)<sup>1/2</sup> − 1.<br>
+                    <strong>
+                        Média geométrica ≈ −2,02% ao ano.
+                    </strong>
+                </p>
+
+                <p>
+                    A média aritmética resume os números
+                    observados em cada período.
+                    A geométrica reproduz
+                    o crescimento composto da sequência.
+                    Elas respondem a perguntas diferentes.
+                </p>
+
+                <p>
+                    Uma média histórica também não se torna
+                    uma previsão apenas por ter sido calculada.
+                    Utilizá-la como estimativa futura
+                    exige hipóteses sobre
+                    a representatividade dos dados.
+                </p>
+
+                <h2>5. Comparando horizontes</h2>
+
+                <p>
+                    Um retorno de 21% em dois anos
+                    não é diretamente comparável
+                    a um retorno de 21% em um ano.
+                </p>
+
+                <p>
+                    Para uma variação acumulada,
+                    sem movimentações intermediárias,
+                    a taxa anual composta equivalente é:
+                </p>
+
+                <p>
+                    <strong>
+                        R<sub>anual</sub> =
+                        (1 + R<sub>acumulado</sub>)
+                        <sup>1/n</sup> − 1
+                    </strong>
+                </p>
+
+                <p>
+                    Aqui, n é o prazo em anos.
+                    Para 21% em dois anos:
+                </p>
+
+                <p>
+                    R<sub>anual</sub> =
+                    1,21<sup>1/2</sup> − 1.<br>
+                    <strong>Taxa equivalente = 10% ao ano.</strong>
+                </p>
+
+                <p>
+                    Essa conversão descreve
+                    o resultado do intervalo.
+                    Ela não garante que o investimento
+                    renderá 10% no próximo ano.
+                </p>
+
+                <h2>6. Retorno esperado</h2>
+
+                <p>
+                    Retorno esperado é uma estimativa
+                    baseada nos resultados possíveis
+                    e nas probabilidades atribuídas a eles.
+                    Em um modelo discreto:
+                </p>
+
+                <p>
+                    <strong>
+                        E[R] = Σ (p<sub>i</sub> × R<sub>i</sub>)
+                    </strong>
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>p<sub>i</sub>:</strong>
+                        probabilidade do resultado i.
+                    </li>
+                    <li>
+                        <strong>R<sub>i</sub>:</strong>
+                        retorno associado a esse resultado.
+                    </li>
+                    <li>
+                        <strong>E[R]:</strong>
+                        média ponderada pelas probabilidades.
+                    </li>
+                </ul>
+
+                <p>
+                    As probabilidades precisam estar
+                    entre zero e um e somar um.
+                    No exemplo, os resultados representam
+                    situações alternativas
+                    para o mesmo período de um ano.
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Cálculo do retorno esperado"
+                    tabindex="0"
+                >
+                    <table>
+                        <caption>
+                            Distribuição hipotética de retornos anuais
+                        </caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Resultado</th>
+                                <th scope="col">Probabilidade</th>
+                                <th scope="col">Retorno</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Adverso</th>
+                                <td>25%</td>
+                                <td>−10%</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Intermediário</th>
+                                <td>50%</td>
+                                <td>8%</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Favorável</th>
+                                <td>25%</td>
+                                <td>20%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    Em formato decimal:
+                </p>
+
+                <p>
+                    E[R] =
+                    0,25 × (−0,10)
+                    + 0,50 × 0,08
+                    + 0,25 × 0,20.<br>
+                    E[R] = −0,025 + 0,04 + 0,05.<br>
+                    <strong>Retorno esperado = 6,5% ao ano.</strong>
+                </p>
+
+                <p>
+                    O resultado mais provável do exemplo
+                    é 8%, com probabilidade de 50%.
+                    O retorno esperado é 6,5%.
+                    Portanto, média esperada
+                    e resultado mais provável
+                    não são necessariamente iguais.
+                </p>
+
+                <blockquote>
+                    Retorno esperado não é retorno garantido.
+                    Ele pode até ser diferente
+                    de todos os resultados individuais
+                    previstos no modelo.
+                </blockquote>
+
+                <h2>7. De onde vêm as probabilidades?</h2>
+
+                <p>
+                    Elas podem ser estimadas com dados,
+                    modelos ou julgamentos fundamentados.
+                    Em qualquer caso,
+                    precisam de justificativa.
+                </p>
+
+                <p>
+                    O fato de os percentuais somarem 100%
+                    não comprova que foram bem estimados
+                    nem que o modelo capturou
+                    todos os riscos relevantes.
+                </p>
+
+                <p>
+                    Mudanças no ambiente econômico,
+                    no negócio ou no comportamento dos ativos
+                    podem reduzir a utilidade
+                    de relações observadas no passado.
+                </p>
+
+                <p>
+                    Na próxima aula, aprofundaremos
+                    a construção e a interpretação
+                    de probabilidades e cenários.
+                </p>
+
+                <h2>8. Retorno esperado precisa ser acompanhado de risco</h2>
+
+                <p>
+                    Dois investimentos podem ter
+                    o mesmo retorno esperado,
+                    mas resultados possíveis muito diferentes.
+                    Examinar apenas a média
+                    não mostra a dispersão
+                    nem a gravidade das perdas.
+                </p>
+
+                <p>
+                    Uma estimativa maior de retorno
+                    também não garante
+                    um resultado realizado maior.
+                    O resultado observado
+                    pode ficar abaixo da expectativa
+                    ou ser negativo.
+                </p>
+
+                <p>
+                    Nas próximas aulas,
+                    utilizaremos medidas
+                    como variância e desvio-padrão
+                    para investigar parte dessa incerteza.
+                </p>
+
+                <h2>9. Cuidados na comparação</h2>
+
+                <ul>
+                    <li>
+                        Compare retornos referentes
+                        ao mesmo horizonte.
+                    </li>
+                    <li>
+                        Identifique se os números
+                        são brutos ou líquidos.
+                    </li>
+                    <li>
+                        Diferencie valores nominais
+                        e ajustados pela inflação.
+                    </li>
+                    <li>
+                        Confira se as distribuições
+                        foram incluídas
+                        e como foram reinvestidas.
+                    </li>
+                    <li>
+                        Separe resultados observados
+                        de estimativas futuras.
+                    </li>
+                    <li>
+                        Considere os aportes,
+                        retiradas e suas datas.
+                    </li>
+                </ul>
+
+                <p>
+                    Se houver movimentações intermediárias,
+                    dividir simplesmente o saldo final
+                    pelo inicial pode distorcer
+                    a avaliação do desempenho.
+                    São necessários métodos
+                    que tratem os fluxos adequadamente.
+                </p>
+
+                <h2>Conceitos importantes</h2>
+
+                <ul>
+                    <li>
+                        <strong>Retorno observado:</strong>
+                        resultado calculado
+                        com dados do período ocorrido.
+                    </li>
+                    <li>
+                        <strong>Retorno esperado:</strong>
+                        média dos resultados possíveis,
+                        ponderada pelas probabilidades.
+                    </li>
+                    <li>
+                        <strong>Retorno real:</strong>
+                        retorno ajustado
+                        pela inflação do período.
+                    </li>
+                    <li>
+                        <strong>Capitalização:</strong>
+                        encadeamento dos fatores
+                        de crescimento.
+                    </li>
+                    <li>
+                        <strong>Horizonte:</strong>
+                        período ao qual
+                        o retorno se refere.
+                    </li>
+                </ul>
+
+                <h2>Atividade de reflexão</h2>
+
+                <p>
+                    Uma ação foi comprada por R$ 50
+                    e terminou um período de um ano
+                    a R$ 52, pagando R$ 1
+                    de dividendo no final.
+                    Desconsidere custos e tributos.
+                </p>
+
+                <p>
+                    Qual foi o retorno observado?
+                </p>
+
+                <p>
+                    Separadamente, um modelo
+                    para o próximo ano considera:
+                </p>
+
+                <ul>
+                    <li>20% de probabilidade de retorno de −5%.</li>
+                    <li>50% de probabilidade de retorno de 6%.</li>
+                    <li>30% de probabilidade de retorno de 15%.</li>
+                </ul>
+
+                <p>
+                    Qual é o retorno esperado?
+                    Esses dois resultados
+                    possuem o mesmo significado?
+                </p>
+
+                <details>
+                    <summary>Conferir a resolução</summary>
+
+                    <p>
+                        Retorno observado =
+                        (52 − 50 + 1) ÷ 50.<br>
+                        <strong>Retorno observado = 6%.</strong>
+                    </p>
+
+                    <p>
+                        E[R] =
+                        0,20 × (−0,05)
+                        + 0,50 × 0,06
+                        + 0,30 × 0,15.<br>
+                        E[R] = −0,01 + 0,03 + 0,045.<br>
+                        <strong>Retorno esperado = 6,5%.</strong>
+                    </p>
+
+                    <p>
+                        Os 6% descrevem
+                        o período já ocorrido.
+                        Os 6,5% resumem
+                        uma distribuição estimada
+                        para o próximo período.
+                    </p>
+
+                    <p>
+                        A diferença não permite concluir,
+                        sozinha, que um modelo
+                        esteja correto ou incorreto.
+                        É necessário avaliar
+                        as premissas, os dados
+                        e o comportamento das previsões.
+                    </p>
+                </details>
+
+                <h2>Resumo</h2>
+
+                <p>
+                    Defina o retorno antes de compará-lo.
+                    Inclua preços e distribuições,
+                    trate custos e inflação
+                    e utilize períodos compatíveis.
+                </p>
+
+                <p>
+                    Para sequências de resultados,
+                    considere a capitalização.
+                    Para expectativas,
+                    explicite resultados possíveis
+                    e probabilidades.
+                    A média esperada não substitui
+                    a análise dos riscos.
+                </p>
+
+                <p>
+                    Na próxima aula, estudaremos
+                    <strong>probabilidades e cenários</strong>.
+                </p>
+
+                <h2>Referências e leitura complementar</h2>
+
+                <ul>
+                    <li>
+                        ASSAF NETO, Alexandre.
+                        <cite>Mercado Financeiro</cite>. Atlas.
+                    </li>
+
+                    <li>
+                        FINRA.
+                        <a href="https://syndication.finra.org/content/key-concepts-return-and-rate-return">
+                            Key Concepts:
+                            Return and Rate of Return.
+                        </a>
+                        Em inglês.
+                    </li>
+
+                    <li>
+                        BERKIN, Andrew L.
+                        <a href="https://www.cfala.org/files/ABerkin_Quant_Methods_26.pdf">
+                            CFA Level I — Quantitative Methods.
+                        </a>
+                        Material disponibilizado pela
+                        CFA Society Los Angeles, 2026.
+                        Em inglês.
+                    </li>
+
+                    <li>
+                        CLARKE, Roger G.;
+                        DE SILVA, Harindra;
+                        THORLEY, Steven.
+                        <a href="https://www.cfainstitute.org/sites/default/files/-/media/documents/book/rf-publication/2013/rf-v2013-n3-1-pdf.pdf">
+                            Fundamentals of Futures and Options.
+                        </a>
+                        Research Foundation of CFA Institute,
+                        2013. Em inglês.
+                    </li>
+                </ul>
+            </div>
+
+            <div class="diagnostic-actions">
+                <button
+                    class="auth-submit"
+                    type="button"
+                    data-complete-lesson
+                    disabled
+                >
+                    Verificando progresso...
+                </button>
+            </div>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-action"
+                    href="/trilha.html?trilhaId=3"
+                >
+                    Ver módulos da trilha
+                </a>
+
+                <a
+                    class="secondary-action"
+                    href="/aulas.html?moduloId=9"
+                    data-lesson-back
+                >
+                    Voltar às aulas do módulo
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

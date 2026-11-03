@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="description"
+        content="Entenda a estrutura a termo dos juros, taxas spot e forward e o desconto de pagamentos em diferentes vencimentos."
+    >
+
+    <title>Estrutura a termo das taxas de juros | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html?trilhaId=3">
+            Trilha avançada
+        </a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="115"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    Avaliação de renda fixa
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Estrutura a termo das taxas de juros
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> Avaliação de renda fixa ·
+                    <strong>Aula:</strong> 4 de 8.
+                </p>
+
+                <p>
+                    Nas aulas anteriores, utilizamos uma única taxa para
+                    descontar os pagamentos de um título. No mercado,
+                    diferentes vencimentos podem exigir taxas diferentes.
+                    Para trabalhar com essa relação, precisamos compreender
+                    a estrutura a termo das taxas de juros.
+                </p>
+
+                <h2>Objetivos da aula</h2>
+
+                <ul>
+                    <li>Interpretar uma curva de juros.</li>
+                    <li>Distinguir taxas spot, forward e YTM.</li>
+                    <li>Calcular uma taxa forward implícita.</li>
+                    <li>Descontar pagamentos com taxas específicas por prazo.</li>
+                    <li>Reconhecer os limites das interpretações da curva.</li>
+                </ul>
+
+                <p>
+                    Os exemplos utilizam taxas nominais efetivas anuais,
+                    capitalização composta e prazos em anos.
+                    Desconsideramos impostos, custos e inadimplência.
+                    Nenhuma das taxas apresentadas representa uma cotação atual.
+                </p>
+
+                <h2>1. O que é a estrutura a termo?</h2>
+
+                <p>
+                    A estrutura a termo relaciona taxas de juros e prazos
+                    em uma mesma data de referência. Sua representação
+                    é chamada de <strong>curva de juros</strong>.
+                </p>
+
+                <p>
+                    Para que a comparação faça sentido, precisamos manter
+                    referências consistentes: moeda, indexador, risco de crédito
+                    e convenções de cálculo. Misturar produtos muito diferentes
+                    pode confundir efeitos de prazo com diferenças de risco.
+                </p>
+
+                <p>
+                    Considere esta curva spot hipotética:
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Exemplo de curva spot hipotética"
+                    tabindex="0"
+                >
+                    <table>
+                        <caption>
+                            Taxas observadas hoje para diferentes vencimentos
+                        </caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Prazo a partir de hoje</th>
+                                <th scope="col">Taxa spot efetiva anual</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">1 ano</th>
+                                <td>10%</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">2 anos</th>
+                                <td>12%</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">3 anos</th>
+                                <td>13%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    A taxa de dois anos descreve uma equivalência
+                    entre hoje e o final do segundo ano. Ela não significa
+                    que o segundo ano, isoladamente, tenha taxa de 12%.
+                </p>
+
+                <h2>2. Taxa spot: de hoje até um vencimento</h2>
+
+                <p>
+                    A taxa spot, ou taxa à vista para determinado prazo,
+                    permite avaliar um pagamento único naquele vencimento.
+                    Também é associada à taxa zero-cupom.
+                </p>
+
+                <p>
+                    Se z<sub>n</sub> é a taxa spot anual para o prazo
+                    de n anos, o valor presente de um pagamento FC é:
+                </p>
+
+                <p>
+                    <strong>
+                        VP = FC ÷ (1 + z<sub>n</sub>)<sup>n</sup>
+                    </strong>
+                </p>
+
+                <p>
+                    Para um pagamento em dois anos, à taxa spot de 12%
+                    ao ano, o fator de acumulação é:
+                </p>
+
+                <p>
+                    <strong>1,12² = 1,2544.</strong>
+                </p>
+
+                <p>
+                    Isso corresponde a 25,44% acumulados nos dois anos.
+                    Não devemos substituir a capitalização composta
+                    por uma soma simples de 12% com 12%.
+                </p>
+
+                <h2>3. Formatos da curva</h2>
+
+                <ul>
+                    <li>
+                        <strong>Crescente:</strong> taxas maiores
+                        para prazos mais longos.
+                    </li>
+                    <li>
+                        <strong>Decrescente ou invertida:</strong>
+                        taxas menores para prazos mais longos.
+                    </li>
+                    <li>
+                        <strong>Aproximadamente plana:</strong>
+                        taxas semelhantes nos prazos considerados.
+                    </li>
+                    <li>
+                        <strong>Com curvaturas:</strong>
+                        taxas podem subir em alguns trechos e cair em outros.
+                    </li>
+                </ul>
+
+                <p>
+                    A inclinação pode refletir expectativas sobre juros
+                    futuros, prêmios de prazo e condições de mercado.
+                    Ela não oferece uma previsão exata da Selic futura.
+                </p>
+
+                <blockquote>
+                    Uma curva crescente não prova, sozinha, que os juros
+                    de curto prazo subirão exatamente até as taxas
+                    indicadas nos vencimentos mais longos.
+                </blockquote>
+
+                <h2>4. Taxa forward: um intervalo futuro</h2>
+
+                <p>
+                    A taxa forward, ou taxa a termo implícita,
+                    corresponde a um intervalo que começa no futuro.
+                    Ela pode ser calculada a partir das taxas spot.
+                </p>
+
+                <p>
+                    Compare duas estratégias matematicamente equivalentes,
+                    sob condições consistentes e sem custos:
+                </p>
+
+                <ol>
+                    <li>Aplicar de hoje até o final do segundo ano.</li>
+                    <li>
+                        Aplicar pelo primeiro ano e depois pelo intervalo
+                        entre o primeiro e o segundo ano.
+                    </li>
+                </ol>
+
+                <p>
+                    Para taxas anuais efetivas:
+                </p>
+
+                <p>
+                    <strong>
+                        (1 + z<sub>2</sub>)² =
+                        (1 + z<sub>1</sub>) ×
+                        (1 + f<sub>1,2</sub>)
+                    </strong>
+                </p>
+
+                <p>
+                    Logo:
+                </p>
+
+                <p>
+                    <strong>
+                        f<sub>1,2</sub> =
+                        (1 + z<sub>2</sub>)² ÷
+                        (1 + z<sub>1</sub>) − 1
+                    </strong>
+                </p>
+
+                <h3>Exemplo resolvido</h3>
+
+                <p>
+                    Com spot de 10% ao ano para um ano
+                    e 12% ao ano para dois anos:
+                </p>
+
+                <p>
+                    f<sub>1,2</sub> = 1,12² ÷ 1,10 − 1<br>
+                    f<sub>1,2</sub> = 1,2544 ÷ 1,10 − 1<br>
+                    <strong>
+                        f<sub>1,2</sub> ≈ 14,04% para o segundo ano.
+                    </strong>
+                </p>
+
+                <p>
+                    Conferência com R$ 1.000:
+                    aplicar por dois anos a 12% ao ano resulta
+                    em R$ 1.254,40. Aplicar a 10% no primeiro ano
+                    e à forward implícita, sem arredondá-la,
+                    no segundo ano produz o mesmo valor.
+                </p>
+
+                <p>
+                    O cálculo é multiplicativo. Usar
+                    2 × 12% − 10% = 14% seria apenas uma aproximação,
+                    não o resultado exato no regime composto.
+                </p>
+
+                <h3>Fórmula para outros intervalos</h3>
+
+                <p>
+                    Para prazos m e n, com m menor que n,
+                    expressos em anos e com taxas anuais efetivas:
+                </p>
+
+                <p>
+                    <strong>
+                        f<sub>m,n</sub> =
+                        [(1 + z<sub>n</sub>)<sup>n</sup> ÷
+                        (1 + z<sub>m</sub>)<sup>m</sup>]
+                        <sup>1/(n − m)</sup> − 1
+                    </strong>
+                </p>
+
+                <p>
+                    Essa fórmula fornece uma taxa anual equivalente
+                    para o intervalo entre m e n.
+                    Outros regimes e convenções exigem ajustes.
+                </p>
+
+                <h2>5. Forward implícita não é taxa futura garantida</h2>
+
+                <p>
+                    A forward é calculada com os preços e taxas disponíveis
+                    na data da avaliação. A taxa spot efetivamente observada
+                    no futuro pode ser diferente.
+                </p>
+
+                <p>
+                    Se você esperar um ano para decidir onde reinvestir,
+                    não terá automaticamente acesso à forward calculada hoje.
+                    Fixar condições futuras exige uma operação contratada
+                    que efetivamente estabeleça essas condições.
+                </p>
+
+                <p>
+                    Também é necessário considerar acesso aos instrumentos,
+                    garantias, custos e riscos das operações.
+                    A equivalência matemática não garante a execução
+                    de uma estratégia sem restrições.
+                </p>
+
+                <h2>6. Descontando cada fluxo pela sua taxa spot</h2>
+
+                <p>
+                    Considere um título que paga R$ 100 em um ano
+                    e R$ 1.100 em dois anos. Usaremos spot de 10%
+                    para um ano e 12% para dois anos,
+                    consideradas adequadas ao exemplo.
+                </p>
+
+                <p>
+                    <strong>
+                        P = 100 ÷ 1,10 + 1.100 ÷ 1,12²
+                    </strong>
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Desconto dos fluxos usando a curva spot"
+                    tabindex="0"
+                >
+                    <table>
+                        <caption>
+                            Cada pagamento utiliza a taxa do seu vencimento
+                        </caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Prazo</th>
+                                <th scope="col">Pagamento</th>
+                                <th scope="col">Spot anual</th>
+                                <th scope="col">Valor presente</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">1 ano</th>
+                                <td>R$ 100,00</td>
+                                <td>10%</td>
+                                <td>R$ 90,91</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">2 anos</th>
+                                <td>R$ 1.100,00</td>
+                                <td>12%</td>
+                                <td>R$ 876,91</td>
+                            </tr>
+                        </tbody>
+
+                        <tfoot>
+                            <tr>
+                                <th scope="row" colspan="3">
+                                    Preço calculado
+                                </th>
+                                <td><strong>R$ 967,82</strong></td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+
+                <p>
+                    Os cálculos mantêm mais casas decimais;
+                    os valores apresentados foram arredondados.
+                    Usar 12% para todos os pagamentos ignoraria
+                    a taxa específica do primeiro vencimento.
+                </p>
+
+                <h2>7. Curva spot e YTM não são a mesma coisa</h2>
+
+                <p>
+                    A YTM resume o preço e os pagamentos de um título
+                    em uma única taxa interna de retorno.
+                    A curva spot oferece taxas para pagamentos
+                    em diferentes prazos.
+                </p>
+
+                <p>
+                    Mesmo quando uma YTM reproduz o preço total de um título,
+                    ela não precisa coincidir com todas as taxas spot
+                    utilizadas na avaliação dos pagamentos.
+                </p>
+
+                <p>
+                    Por isso, não devemos tratar automaticamente as YTMs
+                    de títulos com cupons como pontos de uma curva zero-cupom.
+                    Seus pagamentos intermediários também influenciam a taxa.
+                </p>
+
+                <h3>Como se obtêm os pontos da curva?</h3>
+
+                <p>
+                    A construção pode utilizar preços de instrumentos
+                    observados no mercado para extrair fatores de desconto.
+                    No procedimento chamado bootstrap, os fluxos mais curtos
+                    ajudam a determinar os fatores dos vencimentos seguintes.
+                </p>
+
+                <p>
+                    Interpolação permite estimar pontos entre vencimentos
+                    disponíveis. Extrapolação trata prazos além dos dados
+                    observados e exige atenção adicional às hipóteses.
+                    Essas etapas dependem da metodologia adotada.
+                </p>
+
+                <h2>8. Movimentos da curva</h2>
+
+                <ul>
+                    <li>
+                        <strong>Deslocamento aproximadamente paralelo:</strong>
+                        vários prazos mudam em magnitude semelhante.
+                    </li>
+                    <li>
+                        <strong>Mudança de inclinação:</strong>
+                        taxas curtas e longas mudam de formas diferentes.
+                    </li>
+                    <li>
+                        <strong>Mudança de curvatura:</strong>
+                        os prazos intermediários apresentam movimento
+                        diferente dos extremos.
+                    </li>
+                </ul>
+
+                <p>
+                    Dois títulos podem reagir de maneiras distintas
+                    porque seus pagamentos estão distribuídos
+                    em vencimentos diferentes.
+                    Não é suficiente olhar somente para a Selic atual
+                    ou para uma única taxa longa.
+                </p>
+
+                <h2>Conceitos importantes</h2>
+
+                <ul>
+                    <li>
+                        <strong>ETTJ:</strong>
+                        estrutura a termo das taxas de juros.
+                    </li>
+                    <li>
+                        <strong>Spot:</strong>
+                        taxa entre hoje e um vencimento.
+                    </li>
+                    <li>
+                        <strong>Forward:</strong>
+                        taxa implícita para um intervalo futuro.
+                    </li>
+                    <li>
+                        <strong>Fator de desconto:</strong>
+                        multiplicador que transforma um pagamento
+                        futuro em valor presente.
+                    </li>
+                    <li>
+                        <strong>Prêmio de prazo:</strong>
+                        componente da remuneração associado
+                        à exposição ao prazo e aos riscos correspondentes.
+                    </li>
+                </ul>
+
+                <h2>Atividade de reflexão</h2>
+
+                <p>
+                    Em uma curva hipotética, a spot de um ano é 8%
+                    ao ano e a spot de dois anos é 10% ao ano.
+                    Qual é a forward implícita entre o primeiro
+                    e o segundo ano?
+                </p>
+
+                <p>
+                    Essa forward garante a taxa disponível para quem
+                    esperar um ano antes de contratar uma aplicação?
+                </p>
+
+                <details>
+                    <summary>Conferir a resolução</summary>
+
+                    <p>
+                        f<sub>1,2</sub> = 1,10² ÷ 1,08 − 1<br>
+                        f<sub>1,2</sub> = 1,21 ÷ 1,08 − 1<br>
+                        <strong>
+                            f<sub>1,2</sub> ≈ 12,04% para o segundo ano.
+                        </strong>
+                    </p>
+
+                    <p>
+                        Não há garantia de que essa será a taxa spot
+                        observada no futuro. A forward foi calculada
+                        com a curva de hoje. Fixar uma condição futura
+                        exige uma contratação apropriada.
+                    </p>
+                </details>
+
+                <h2>Resumo</h2>
+
+                <p>
+                    A curva de juros relaciona taxas e vencimentos
+                    em uma mesma data. Taxas spot avaliam pagamentos
+                    a partir de hoje; taxas forward descrevem
+                    intervalos futuros implícitos.
+                </p>
+
+                <p>
+                    Utilize convenções consistentes, diferencie
+                    a curva spot da YTM dos títulos com cupons
+                    e não interprete a forward como previsão garantida.
+                </p>
+
+                <p>
+                    Na próxima aula, estudaremos
+                    <strong>Duration de Macaulay</strong>,
+                    relacionando o prazo dos pagamentos
+                    aos seus valores presentes.
+                </p>
+
+                <h2>Referências e leitura complementar</h2>
+
+                <ul>
+                    <li>
+                        ASSAF NETO, Alexandre.
+                        <cite>Mercado Financeiro</cite>. Atlas.
+                    </li>
+
+                    <li>
+                        B3.
+                        <a href="https://www.b3.com.br/data/files/46/82/9A/9B/78C3491029BEEC39AC094EA8/Manual%20de%20Curvas_V16_20250106.pdf">
+                            Manual de Curvas.
+                        </a>
+                    </li>
+
+                    <li>
+                        BRITO, Ricardo D.; DUARTE, Angelo José
+                        Mont’Alverne; GUILLÉN, Osmani Teixeira de Carvalho.
+                        <a href="https://www.bcb.gov.br/pec/wps/port/wps72.pdf">
+                            O Prêmio pela Maturidade na Estrutura
+                            a Termo das Taxas de Juros Brasileiras.
+                        </a>
+                        Trabalhos para Discussão nº 72, 2003.
+                        Estudo publicado pelo Banco Central do Brasil.
+                    </li>
+                </ul>
+            </div>
+
+            <div class="diagnostic-actions">
+                <button
+                    class="auth-submit"
+                    type="button"
+                    data-complete-lesson
+                    disabled
+                >
+                    Verificando progresso...
+                </button>
+            </div>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-action"
+                    href="/aulas/avancado/01-avaliacao-de-renda-fixa/03-relacao-entre-preco-e-taxa-de-juros.html"
+                >
+                    Aula anterior
+                </a>
+
+                <a
+                    class="secondary-action"
+                    href="/aulas.html?moduloId=7"
+                    data-lesson-back
+                >
+                    Voltar às aulas do módulo
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

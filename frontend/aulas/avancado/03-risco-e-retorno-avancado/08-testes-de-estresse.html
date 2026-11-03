@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Aprenda a construir testes de estresse, calcular impactos na carteira e identificar vulnerabilidades."
+    >
+
+    <title>Testes de estresse | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html?trilhaId=3">
+            Trilha avançada
+        </a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="136"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    Risco e retorno avançado
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Testes de estresse
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> Risco e retorno avançado ·
+                    <strong>Aula:</strong> 8 de 8.
+                </p>
+
+                <p>
+                    O VaR resume um ponto da distribuição de perdas.
+                    Nesta aula, vamos examinar o que aconteceria
+                    com uma carteira sob condições adversas
+                    especificamente definidas.
+                </p>
+
+                <h2>Objetivos da aula</h2>
+
+                <ul>
+                    <li>Distinguir sensibilidade e análise de cenários.</li>
+                    <li>Calcular perdas em um cenário de estresse.</li>
+                    <li>Entender o teste de estresse reverso.</li>
+                    <li>Separar perdas de mercado e necessidades de caixa.</li>
+                    <li>Reconhecer as limitações do exercício.</li>
+                </ul>
+
+                <p>
+                    Todos os exemplos são hipotéticos.
+                    Os choques representam hipóteses didáticas,
+                    sem previsão de ocorrência ou recomendação
+                    de investimento.
+                </p>
+
+                <h2>1. O que é um teste de estresse?</h2>
+
+                <p>
+                    É uma avaliação dos efeitos de condições
+                    adversas sobre uma carteira ou instituição.
+                    O exercício explicita vulnerabilidades
+                    e ajuda a examinar possíveis respostas.
+                </p>
+
+                <p>
+                    Um cenário pode combinar queda das ações,
+                    alta das taxas de juros e dificuldade
+                    para vender determinados ativos.
+                    As hipóteses precisam ser relevantes
+                    para a carteira analisada.
+                </p>
+
+                <p>
+                    O resultado é condicional:
+                    se os choques definidos ocorrerem,
+                    qual seria o impacto segundo o modelo?
+                </p>
+
+                <h2>2. Sensibilidade e cenário</h2>
+
+                <h3>Análise de sensibilidade</h3>
+
+                <p>
+                    Isola a mudança de um fator ou de um pequeno
+                    conjunto de fatores para examinar seu efeito.
+                </p>
+
+                <p>
+                    Exemplo: avaliar um título com taxas de juros
+                    um ponto percentual acima das atuais,
+                    mantendo as demais hipóteses constantes.
+                </p>
+
+                <h3>Análise de cenário</h3>
+
+                <p>
+                    Combina movimentos de vários fatores
+                    em uma situação coerente.
+                </p>
+
+                <p>
+                    Exemplo: queda da atividade econômica,
+                    deterioração do crédito e redução
+                    dos preços de determinados ativos.
+                </p>
+
+                <p>
+                    A combinação exige uma justificativa:
+                    não basta reunir os maiores choques
+                    de situações incompatíveis.
+                </p>
+
+                <h2>3. Cenários históricos e hipotéticos</h2>
+
+                <ul>
+                    <li>
+                        <strong>Históricos:</strong>
+                        utilizam movimentos observados
+                        em episódios passados para reavaliar
+                        a carteira atual.
+                    </li>
+
+                    <li>
+                        <strong>Hipotéticos:</strong>
+                        constroem combinações de choques
+                        que podem não ter ocorrido daquela forma.
+                    </li>
+                </ul>
+
+                <p>
+                    Reaplicar um episódio histórico não significa
+                    copiar a perda de uma carteira antiga.
+                    É necessário considerar as posições,
+                    os preços e as exposições de hoje.
+                </p>
+
+                <h2>4. Exemplo de carteira</h2>
+
+                <p>
+                    Considere uma carteira inicial de R$ 100.000:
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Composição inicial da carteira de exemplo"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Componente</th>
+                                <th scope="col">Valor inicial</th>
+                                <th scope="col">Peso</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Ações</th>
+                                <td>R$ 40.000</td>
+                                <td>40%</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Títulos prefixados</th>
+                                <td>R$ 40.000</td>
+                                <td>40%</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Caixa disponível</th>
+                                <td>R$ 20.000</td>
+                                <td>20%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    Definimos um cenário de reprecificação imediata:
+                </p>
+
+                <ul>
+                    <li>Queda de 30% no valor das ações.</li>
+                    <li>Queda de 8% no valor dos títulos prefixados.</li>
+                    <li>Valor do caixa inalterado.</li>
+                </ul>
+
+                <p>
+                    A queda de 8% dos títulos é uma hipótese
+                    de variação de preço neste exercício.
+                    Ela não significa aumento de oito pontos
+                    percentuais na taxa de juros.
+                </p>
+
+                <p>
+                    Em uma aplicação real, os preços dos títulos
+                    seriam recalculados a partir dos fluxos
+                    e das taxas do cenário.
+                    Desconsideramos aqui custos, tributos,
+                    rendimentos durante o choque e negociação.
+                </p>
+
+                <h2>5. Cálculo do impacto</h2>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Resultado da carteira no cenário de estresse"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Componente</th>
+                                <th scope="col">Variação</th>
+                                <th scope="col">Resultado em reais</th>
+                                <th scope="col">Valor após o choque</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Ações</th>
+                                <td>−30%</td>
+                                <td>−R$ 12.000</td>
+                                <td>R$ 28.000</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Títulos prefixados</th>
+                                <td>−8%</td>
+                                <td>−R$ 3.200</td>
+                                <td>R$ 36.800</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Caixa</th>
+                                <td>0%</td>
+                                <td>R$ 0</td>
+                                <td>R$ 20.000</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    <strong>Resultado total:</strong><br>
+                    −R$ 12.000 − R$ 3.200 = −R$ 15.200.
+                </p>
+
+                <p>
+                    <strong>Patrimônio após o choque:</strong><br>
+                    R$ 100.000 − R$ 15.200 = R$ 84.800.
+                </p>
+
+                <p>
+                    <strong>Retorno da carteira:</strong><br>
+                    −R$ 15.200 ÷ R$ 100.000 = −15,2%.
+                </p>
+
+                <p>
+                    As ações respondem por R$ 12.000 da perda.
+                    Essa decomposição ajuda a identificar
+                    onde o impacto se concentra.
+                </p>
+
+                <h2>6. Teste de estresse reverso</h2>
+
+                <p>
+                    No teste reverso, começamos por um resultado
+                    crítico e investigamos quais condições
+                    poderiam produzi-lo.
+                </p>
+
+                <p>
+                    Para a carteira do exemplo, considere
+                    uma perda patrimonial de 20% como ponto
+                    a investigar. Isso corresponde a R$ 20.000.
+                </p>
+
+                <p>
+                    Mantendo a perda dos títulos em R$ 3.200
+                    e o caixa estável, qual queda das ações
+                    levaria a essa perda total?
+                </p>
+
+                <p>
+                    <strong>Perda necessária nas ações:</strong><br>
+                    R$ 20.000 − R$ 3.200 = R$ 16.800.
+                </p>
+
+                <p>
+                    <strong>Queda correspondente:</strong><br>
+                    R$ 16.800 ÷ R$ 40.000 = 42%.
+                </p>
+
+                <p>
+                    Assim, uma queda de 42% das ações,
+                    combinada à queda de 8% dos títulos,
+                    levaria à perda de 20% da carteira,
+                    sob essas hipóteses.
+                </p>
+
+                <p>
+                    Essa é uma combinação possível dentro
+                    do exercício. Outras combinações também
+                    poderiam produzir o mesmo resultado.
+                    O cálculo não informa a probabilidade
+                    de nenhuma delas.
+                </p>
+
+                <h2>7. Perda de mercado e necessidade de caixa</h2>
+
+                <p>
+                    Depois do choque inicial, a carteira possui
+                    R$ 84.800 em valor total, mas apenas
+                    R$ 20.000 de caixa imediatamente disponível.
+                </p>
+
+                <p>
+                    Suponha uma obrigação de R$ 25.000
+                    com vencimento no dia seguinte.
+                    Se não houver outras entradas:
+                </p>
+
+                <p>
+                    <strong>Necessidade adicional de caixa:</strong><br>
+                    R$ 25.000 − R$ 20.000 = R$ 5.000.
+                </p>
+
+                <p>
+                    Será necessário obter R$ 5.000 por venda
+                    de ativos ou outra fonte disponível.
+                    O prazo de liquidação e as condições
+                    de negociação passam a importar.
+                </p>
+
+                <p>
+                    Essa necessidade de R$ 5.000 não é,
+                    por si só, uma nova perda de mercado.
+                    Eventuais descontos de venda, custos
+                    e efeitos da obrigação sobre o patrimônio
+                    precisam ser registrados separadamente.
+                </p>
+
+                <h2>8. Comparação com o VaR</h2>
+
+                <p>
+                    O VaR utiliza um nível de confiança
+                    e um horizonte definidos.
+                    O teste de estresse examina o resultado
+                    de choques especificados.
+                </p>
+
+                <p>
+                    Uma perda de estresse não recebe
+                    automaticamente uma probabilidade.
+                    Ela também não representa
+                    a maior perda possível.
+                </p>
+
+                <p>
+                    Se um VaR e um teste de estresse apresentarem
+                    resultados diferentes, examine suas bases
+                    antes de compará-los: horizonte, posições,
+                    fatores, preços e hipóteses podem diferir.
+                </p>
+
+                <h2>9. Como documentar o exercício</h2>
+
+                <ol>
+                    <li>
+                        Defina a data, as posições
+                        e os valores iniciais.
+                    </li>
+
+                    <li>
+                        Informe o horizonte e o objetivo
+                        do teste.
+                    </li>
+
+                    <li>
+                        Descreva os choques e explique
+                        por que são relevantes.
+                    </li>
+
+                    <li>
+                        Reavalie os ativos com um método
+                        adequado às suas características.
+                    </li>
+
+                    <li>
+                        Separe resultado de mercado,
+                        fluxos de caixa e custos adicionais.
+                    </li>
+
+                    <li>
+                        Registre limitações e possíveis
+                        respostas, incluindo seus custos.
+                    </li>
+                </ol>
+
+                <p>
+                    As respostas também precisam ser examinadas.
+                    Vender posições durante o choque, por exemplo,
+                    pode envolver descontos ou não ser possível
+                    no prazo necessário.
+                </p>
+
+                <h2>10. Limitações dos testes</h2>
+
+                <ul>
+                    <li>
+                        Um cenário pode deixar de fora
+                        uma exposição relevante.
+                    </li>
+
+                    <li>
+                        As relações entre ativos podem
+                        mudar durante a crise.
+                    </li>
+
+                    <li>
+                        Aproximações lineares podem falhar
+                        para movimentos grandes ou instrumentos
+                        com comportamento não linear.
+                    </li>
+
+                    <li>
+                        Preços estimados podem não representar
+                        valores realizáveis em uma venda.
+                    </li>
+
+                    <li>
+                        Um resultado favorável depende
+                        das hipóteses testadas e não garante
+                        resistência a qualquer situação.
+                    </li>
+                </ul>
+
+                <h2>11. Atividade de reflexão</h2>
+
+                <p>
+                    Uma carteira de R$ 60.000 possui:
+                </p>
+
+                <ul>
+                    <li>R$ 30.000 em ações.</li>
+                    <li>R$ 20.000 em títulos.</li>
+                    <li>R$ 10.000 em caixa.</li>
+                </ul>
+
+                <p>
+                    No cenário, as ações caem 20%,
+                    os títulos caem 5% e o caixa permanece estável.
+                    Desconsidere outros efeitos.
+                </p>
+
+                <ol>
+                    <li>Calcule a perda de cada componente.</li>
+                    <li>Calcule a perda total e o patrimônio final.</li>
+                    <li>Qual é o retorno percentual da carteira?</li>
+                    <li>
+                        O resultado informa a probabilidade
+                        de ocorrência desse cenário?
+                    </li>
+                </ol>
+
+                <details>
+                    <summary>Conferir o raciocínio</summary>
+
+                    <p>
+                        <strong>Ações:</strong><br>
+                        R$ 30.000 × 20% = R$ 6.000 de perda.
+                    </p>
+
+                    <p>
+                        <strong>Títulos:</strong><br>
+                        R$ 20.000 × 5% = R$ 1.000 de perda.
+                    </p>
+
+                    <p>
+                        <strong>Perda total:</strong><br>
+                        R$ 6.000 + R$ 1.000 = R$ 7.000.
+                    </p>
+
+                    <p>
+                        <strong>Patrimônio final:</strong><br>
+                        R$ 60.000 − R$ 7.000 = R$ 53.000.
+                    </p>
+
+                    <p>
+                        <strong>Retorno:</strong><br>
+                        −R$ 7.000 ÷ R$ 60.000 ≈ −11,67%.
+                    </p>
+
+                    <p>
+                        O cálculo mostra o impacto
+                        condicionado aos choques.
+                        Nenhuma probabilidade de ocorrência
+                        foi atribuída ao cenário.
+                    </p>
+                </details>
+
+                <h2>Encerramento do módulo</h2>
+
+                <p>
+                    Neste módulo, você estudou:
+                </p>
+
+                <ul>
+                    <li>Retorno observado e retorno esperado.</li>
+                    <li>Probabilidades e cenários.</li>
+                    <li>Variância, desvio-padrão e volatilidade.</li>
+                    <li>Risco sistemático e não sistemático.</li>
+                    <li>Covariância e correlação.</li>
+                    <li>VaR e testes de estresse.</li>
+                </ul>
+
+                <p>
+                    No próximo módulo,
+                    <strong>Teoria de carteiras</strong>,
+                    combinaremos esses conceitos para analisar
+                    pesos, diversificação e escolhas de alocação.
+                </p>
+
+                <h2>Referências para aprofundamento</h2>
+
+                <ul>
+                    <li>
+                        ASSAF NETO, Alexandre.
+                        <cite>Mercado Financeiro</cite>. Atlas.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.bis.org/bcbs/publ/d450.pdf"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Basel Committee on Banking Supervision —
+                            Stress testing principles
+                        </a>.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/measuring-managing-market-risk"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            CFA Institute —
+                            Measuring and Managing Market Risk
+                        </a>.
+                    </li>
+                </ul>
+            </div>
+
+            <button
+                class="auth-submit"
+                type="button"
+                data-complete-lesson
+                disabled
+            >
+                Verificando progresso...
+            </button>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-button"
+                    href="/aulas/avancado/03-risco-e-retorno-avancado/07-value-at-risk-var.html"
+                >
+                    Aula anterior
+                </a>
+
+                <a
+                    class="primary-button"
+                    href="/aulas.html?moduloId=9"
+                    data-lesson-back
+                >
+                    Voltar às aulas
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

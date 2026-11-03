@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="description"
+        content="Aprenda os fundamentos do fluxo de caixa descontado, distinguindo FCFF, FCFE, valor terminal e valor por ação."
+    >
+
+    <title>Fluxo de caixa descontado | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html?trilhaId=3">
+            Trilha avançada
+        </a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="125"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    Avaliação de ações
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Fluxo de caixa descontado
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> Avaliação de ações ·
+                    <strong>Aula:</strong> 6 de 9.
+                </p>
+
+                <p>
+                    Na avaliação por múltiplos, utilizamos
+                    referências de mercado.
+                    No fluxo de caixa descontado,
+                    estimamos o valor a partir
+                    dos recursos que o negócio poderá gerar,
+                    considerando prazo e risco.
+                </p>
+
+                <h2>Objetivos da aula</h2>
+
+                <ul>
+                    <li>Distinguir FCFF e FCFE.</li>
+                    <li>Associar cada fluxo à taxa de desconto adequada.</li>
+                    <li>Calcular valores presentes e valor terminal.</li>
+                    <li>Converter o valor das operações em valor por ação.</li>
+                    <li>Reconhecer as principais hipóteses do modelo.</li>
+                </ul>
+
+                <p>
+                    Os exemplos são hipotéticos.
+                    Os fluxos ocorrem ao final de cada ano.
+                    Valores e taxas são nominais,
+                    expressos na mesma moeda.
+                    As taxas são fornecidas para os cálculos.
+                </p>
+
+                <h2>1. Ideia central do modelo</h2>
+
+                <p>
+                    Um recebimento esperado no futuro
+                    é transportado para a data de avaliação
+                    por uma taxa de desconto.
+                    Para vários pagamentos:
+                </p>
+
+                <p>
+                    <strong>
+                        Valor presente =
+                        Σ [fluxo esperado no período t
+                        ÷ (1 + taxa)<sup>t</sup>]
+                    </strong>
+                </p>
+
+                <p>
+                    Os fluxos de uma empresa são projeções,
+                    não pagamentos previamente conhecidos.
+                    Receita, margens, investimentos e riscos
+                    precisam ser considerados de forma consistente.
+                </p>
+
+                <blockquote>
+                    Um modelo pode produzir uma conta exata
+                    a partir de premissas incertas.
+                    A precisão do cálculo não elimina
+                    a incerteza da avaliação.
+                </blockquote>
+
+                <h2>2. FCFF e FCFE</h2>
+
+                <div
+                    class="lesson-table lesson-table--text"
+                    role="region"
+                    aria-label="Comparação entre FCFF e FCFE"
+                    tabindex="0"
+                >
+                    <table>
+                        <caption>
+                            O fluxo deve corresponder
+                            ao valor que se deseja estimar
+                        </caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Fluxo</th>
+                                <th scope="col">Perspectiva</th>
+                                <th scope="col">Taxa de desconto</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">FCFF</th>
+                                <td>
+                                    Fluxo de caixa livre
+                                    para os financiadores do negócio,
+                                    antes dos fluxos de financiamento.
+                                </td>
+                                <td>
+                                    Custo médio ponderado
+                                    de capital — WACC.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">FCFE</th>
+                                <td>
+                                    Fluxo de caixa livre
+                                    para os acionistas,
+                                    considerando os efeitos
+                                    pertinentes do financiamento.
+                                </td>
+                                <td>
+                                    Custo do capital próprio — Ke.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    Descontar FCFF pelo WACC permite estimar
+                    o valor das operações incluídas no modelo.
+                    Depois são feitos os ajustes
+                    para chegar ao capital próprio.
+                </p>
+
+                <p>
+                    Descontar FCFE pelo custo do capital próprio
+                    fornece o valor dos fluxos dos acionistas.
+                    Não devemos subtrair novamente uma dívida
+                    cujos efeitos já foram considerados nesses fluxos.
+                </p>
+
+                <p>
+                    Ativos ou direitos não incluídos nas projeções
+                    podem exigir ajustes em qualquer abordagem.
+                    Identifique o que o modelo efetivamente avaliou.
+                </p>
+
+                <h2>3. Construindo o FCFF</h2>
+
+                <p>
+                    Uma expressão simplificada é:
+                </p>
+
+                <p>
+                    <strong>
+                        FCFF = EBIT × (1 − T)
+                        + depreciação e amortização
+                        − CAPEX
+                        − aumento do capital de giro operacional
+                    </strong>
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>EBIT:</strong>
+                        resultado antes de juros
+                        e tributos sobre o lucro.
+                    </li>
+                    <li>
+                        <strong>T:</strong>
+                        hipótese de tributação operacional
+                        compatível com o modelo.
+                    </li>
+                    <li>
+                        <strong>CAPEX:</strong>
+                        investimentos em ativos de longo prazo
+                        considerados na projeção.
+                    </li>
+                    <li>
+                        <strong>Capital de giro operacional:</strong>
+                        recursos ligados às operações,
+                        sem confundir caixa excedente
+                        e dívida financeira com essas contas.
+                    </li>
+                </ul>
+
+                <p>
+                    Considere, em milhões de reais:
+                </p>
+
+                <ul>
+                    <li>EBIT: 20.</li>
+                    <li>Hipótese de T: 25%.</li>
+                    <li>Depreciação e amortização já deduzidas no EBIT: 4.</li>
+                    <li>CAPEX: 7.</li>
+                    <li>Aumento do capital de giro operacional: 2.</li>
+                </ul>
+
+                <p>
+                    FCFF = 20 × (1 − 0,25) + 4 − 7 − 2.<br>
+                    FCFF = 15 + 4 − 7 − 2.<br>
+                    <strong>FCFF = R$ 10 milhões.</strong>
+                </p>
+
+                <p>
+                    Os 25% são uma hipótese didática,
+                    não uma alíquota aplicável
+                    indistintamente às empresas.
+                    Projeções reais precisam tratar
+                    adequadamente os tributos e seus efeitos.
+                </p>
+
+                <p>
+                    Não subtraímos juros nem amortizações
+                    de empréstimos nessa construção do FCFF.
+                    Misturar pagamentos de dívida nesse fluxo
+                    e usar WACC pode gerar inconsistências.
+                </p>
+
+                <h2>4. Projeções explícitas</h2>
+
+                <p>
+                    Suponha que a análise tenha projetado
+                    os seguintes FCFFs:
+                </p>
+
+                <ul>
+                    <li>Final do ano 1: R$ 10 milhões.</li>
+                    <li>Final do ano 2: R$ 12 milhões.</li>
+                    <li>Final do ano 3: R$ 14 milhões.</li>
+                </ul>
+
+                <p>
+                    Adotaremos WACC constante
+                    de 10% ao ano.
+                    Essa taxa é uma premissa fornecida;
+                    sua construção será aprofundada
+                    ao estudar custo de capital.
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Valores presentes dos fluxos explícitos"
+                    tabindex="0"
+                >
+                    <table>
+                        <caption>
+                            Fluxos explícitos — valores em R$ milhões
+                        </caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Ano</th>
+                                <th scope="col">FCFF</th>
+                                <th scope="col">Cálculo</th>
+                                <th scope="col">Valor presente</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">1</th>
+                                <td>10,00</td>
+                                <td>10 ÷ 1,10</td>
+                                <td>9,09</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">2</th>
+                                <td>12,00</td>
+                                <td>12 ÷ 1,10²</td>
+                                <td>9,92</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">3</th>
+                                <td>14,00</td>
+                                <td>14 ÷ 1,10³</td>
+                                <td>10,52</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    Se a empresa continuar operando
+                    após o terceiro ano,
+                    não podemos simplesmente ignorar
+                    os fluxos posteriores.
+                </p>
+
+                <h2>5. Valor terminal</h2>
+
+                <p>
+                    O valor terminal representa,
+                    na data final da projeção explícita,
+                    o valor atribuído aos fluxos posteriores.
+                </p>
+
+                <p>
+                    Suponha que, após o terceiro ano,
+                    o negócio entre em uma fase estável,
+                    com crescimento do FCFF de 3% ao ano.
+                    No modelo de crescimento constante:
+                </p>
+
+                <p>
+                    <strong>
+                        VT<sub>3</sub> =
+                        FCFF<sub>4</sub> ÷ (WACC − g)
+                    </strong>
+                </p>
+
+                <p>
+                    Primeiro, projetamos o fluxo do ano seguinte:
+                </p>
+
+                <p>
+                    FCFF<sub>4</sub> = 14 × 1,03.<br>
+                    <strong>FCFF<sub>4</sub> = 14,42 milhões.</strong>
+                </p>
+
+                <p>
+                    VT<sub>3</sub> =
+                    14,42 ÷ (0,10 − 0,03).<br>
+                    <strong>VT<sub>3</sub> = R$ 206 milhões.</strong>
+                </p>
+
+                <p>
+                    Esse valor está no final do ano 3,
+                    não na data de hoje.
+                    Precisamos descontá-lo:
+                </p>
+
+                <p>
+                    VP do valor terminal =
+                    206 ÷ 1,10³.<br>
+                    <strong>
+                        VP do valor terminal ≈ R$ 154,77 milhões.
+                    </strong>
+                </p>
+
+                <p>
+                    O FCFF do ano 3 entra separadamente
+                    na projeção explícita.
+                    O valor terminal começa nos fluxos
+                    do ano 4, evitando contá-los duas vezes.
+                </p>
+
+                <h3>Condições da perpetuidade</h3>
+
+                <ul>
+                    <li>WACC deve ser maior que g nessa fórmula.</li>
+                    <li>Taxas e fluxos precisam usar bases compatíveis.</li>
+                    <li>O crescimento deve ser economicamente sustentável.</li>
+                    <li>Os fluxos devem incluir o reinvestimento necessário para sustentar esse crescimento.</li>
+                </ul>
+
+                <p>
+                    Escolher qualquer g abaixo do WACC
+                    não torna a projeção adequada.
+                    Maturidade, concorrência,
+                    necessidades de investimento
+                    e condições econômicas também importam.
+                </p>
+
+                <h2>6. Valor das operações</h2>
+
+                <p>
+                    Somamos os valores presentes
+                    dos fluxos explícitos e do valor terminal:
+                </p>
+
+                <p>
+                    <strong>
+                        Valor das operações =
+                        Σ [FCFF<sub>t</sub> ÷ (1 + WACC)<sup>t</sup>]
+                        + VT<sub>N</sub> ÷ (1 + WACC)<sup>N</sup>
+                    </strong>
+                </p>
+
+                <p>
+                    No exemplo, usando os valores
+                    com precisão antes do arredondamento:
+                </p>
+
+                <p>
+                    Valor das operações ≈
+                    9,09 + 9,92 + 10,52 + 154,77.<br>
+                    <strong>
+                        Valor das operações ≈ R$ 184,30 milhões.
+                    </strong>
+                </p>
+
+                <p>
+                    Aproximadamente 83,98% desse valor
+                    vem do valor presente do terminal.
+                    Isso mostra por que as hipóteses
+                    de longo prazo merecem atenção.
+                </p>
+
+                <h2>7. Do valor das operações ao valor por ação</h2>
+
+                <p>
+                    Considere agora:
+                </p>
+
+                <ul>
+                    <li>Dívida financeira considerada na avaliação: R$ 40 milhões.</li>
+                    <li>Caixa excedente não incluído nas operações projetadas: R$ 10 milhões.</li>
+                    <li>Quantidade constante de ações com direitos iguais: 10 milhões.</li>
+                    <li>Ausência de outros ajustes.</li>
+                </ul>
+
+                <p>
+                    Capital próprio =
+                    valor das operações − dívida + caixa excedente.
+                </p>
+
+                <p>
+                    Capital próprio ≈ 184,30 − 40 + 10.<br>
+                    <strong>
+                        Capital próprio ≈ R$ 154,30 milhões.
+                    </strong>
+                </p>
+
+                <p>
+                    Valor por ação =
+                    capital próprio ÷ quantidade de ações.<br>
+                    <strong>
+                        Valor estimado por ação ≈ R$ 15,43.
+                    </strong>
+                </p>
+
+                <p>
+                    O cálculo mantém mais casas decimais
+                    e arredonda apenas a apresentação.
+                    Esse valor depende integralmente
+                    das hipóteses utilizadas.
+                </p>
+
+                <p>
+                    Empresas reais podem exigir ajustes
+                    por participações de não controladores,
+                    outros direitos, ativos não operacionais
+                    e instrumentos potencialmente dilutivos.
+                </p>
+
+                <h2>8. Consistência e erros comuns</h2>
+
+                <ul>
+                    <li>
+                        <strong>Fluxo e taxa:</strong>
+                        não descontar FCFF pelo custo
+                        do capital próprio nem FCFE pelo WACC.
+                    </li>
+                    <li>
+                        <strong>Dupla contagem:</strong>
+                        não subtrair novamente obrigações
+                        já incorporadas ao fluxo avaliado.
+                    </li>
+                    <li>
+                        <strong>Valor terminal:</strong>
+                        não somar diretamente o terminal futuro
+                        aos valores presentes.
+                    </li>
+                    <li>
+                        <strong>Inflação e moeda:</strong>
+                        combinar fluxos nominais com taxas nominais
+                        e manter a mesma moeda de avaliação.
+                    </li>
+                    <li>
+                        <strong>Caixa excedente:</strong>
+                        não adicionar novamente um ativo
+                        que já foi incluído no valor projetado.
+                    </li>
+                    <li>
+                        <strong>Crescimento:</strong>
+                        não projetar expansão sem considerar
+                        os investimentos necessários.
+                    </li>
+                </ul>
+
+                <p>
+                    O fluxo de caixa operacional publicado na DFC
+                    também não deve ser tratado automaticamente
+                    como FCFF ou FCFE.
+                    Classificações, investimentos e financiamento
+                    podem exigir ajustes.
+                </p>
+
+                <h2>9. Interpretando o resultado</h2>
+
+                <p>
+                    Um valor estimado superior à cotação
+                    pode motivar investigação,
+                    mas não demonstra uma oportunidade garantida.
+                    O modelo pode conter erros de projeção,
+                    taxas inadequadas ou riscos omitidos.
+                </p>
+
+                <p>
+                    Examine cenários e teste premissas.
+                    Pequenas alterações no WACC
+                    ou no crescimento terminal
+                    podem produzir mudanças relevantes
+                    no resultado.
+                </p>
+
+                <p>
+                    Também não é adequado projetar
+                    uma taxa elevada de crescimento
+                    indefinidamente apenas para justificar
+                    um preço desejado.
+                </p>
+
+                <h2>Conceitos importantes</h2>
+
+                <ul>
+                    <li>
+                        <strong>FCFF:</strong>
+                        fluxo livre para os financiadores do negócio.
+                    </li>
+                    <li>
+                        <strong>FCFE:</strong>
+                        fluxo livre para os acionistas.
+                    </li>
+                    <li>
+                        <strong>WACC:</strong>
+                        custo médio ponderado de capital.
+                    </li>
+                    <li>
+                        <strong>Ke:</strong>
+                        custo do capital próprio.
+                    </li>
+                    <li>
+                        <strong>Valor terminal:</strong>
+                        valor dos fluxos posteriores
+                        ao horizonte explícito,
+                        calculado na data desse horizonte.
+                    </li>
+                    <li>
+                        <strong>Data de avaliação:</strong>
+                        referência para a qual
+                        os valores são descontados.
+                    </li>
+                </ul>
+
+                <h2>Atividade de reflexão</h2>
+
+                <p>
+                    Uma empresa hipotética encerrará suas operações
+                    ao final do segundo ano.
+                    Todos os recebimentos líquidos
+                    destinados aos acionistas,
+                    incluindo a liquidação final,
+                    já estão nestes FCFE:
+                </p>
+
+                <ul>
+                    <li>Final do ano 1: R$ 11 milhões.</li>
+                    <li>Final do ano 2: R$ 12,1 milhões.</li>
+                </ul>
+
+                <p>
+                    Não há recebimentos adicionais,
+                    ativos fora do modelo ou outros ajustes.
+                    Com custo do capital próprio de 10% ao ano,
+                    qual é o valor presente desses fluxos?
+                    É necessário adicionar uma perpetuidade?
+                </p>
+
+                <details>
+                    <summary>Conferir a resolução</summary>
+
+                    <p>
+                        Valor = 11 ÷ 1,10 + 12,1 ÷ 1,10².<br>
+                        Valor = 10 + 10.<br>
+                        <strong>
+                            Valor do capital próprio = R$ 20 milhões.
+                        </strong>
+                    </p>
+
+                    <p>
+                        Não acrescentamos perpetuidade:
+                        o enunciado informa que todos os fluxos
+                        da operação e da liquidação
+                        já estão considerados.
+                    </p>
+
+                    <p>
+                        Como os fluxos são FCFE,
+                        utilizamos o custo do capital próprio.
+                        Não subtraímos novamente uma dívida
+                        já considerada na formação desses fluxos.
+                    </p>
+                </details>
+
+                <h2>Resumo</h2>
+
+                <p>
+                    Identifique o fluxo que será avaliado,
+                    projete valores consistentes,
+                    escolha a taxa correspondente
+                    e desconte cada recebimento
+                    até a data de avaliação.
+                </p>
+
+                <p>
+                    Quando houver continuidade após o horizonte
+                    explícito, trate os fluxos posteriores
+                    de forma coerente.
+                    Depois faça os ajustes necessários
+                    para chegar ao valor dos acionistas.
+                </p>
+
+                <p>
+                    Na próxima aula, estudaremos
+                    <strong>o modelo de desconto de dividendos</strong>,
+                    outra abordagem de avaliação
+                    do capital próprio.
+                </p>
+
+                <h2>Referências e leitura complementar</h2>
+
+                <ul>
+                    <li>
+                        ASSAF NETO, Alexandre.
+                        <cite>Mercado Financeiro</cite>. Atlas.
+                    </li>
+
+                    <li>
+                        CFA INSTITUTE.
+                        <a href="https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/free-cash-flow-valuation">
+                            Free Cash Flow Valuation.
+                        </a>
+                        Em inglês.
+                    </li>
+
+                    <li>
+                        DAMODARAN, Aswath.
+                        <a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/lectures/val.html">
+                            Valuation — materiais de aula.
+                        </a>
+                        NYU Stern. Em inglês.
+                    </li>
+
+                    <li>
+                        DAMODARAN, Aswath.
+                        <a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/valquestions/stablegrowthrate.htm">
+                            The Stable Growth Rate.
+                        </a>
+                        NYU Stern. Em inglês.
+                    </li>
+                </ul>
+            </div>
+
+            <div class="diagnostic-actions">
+                <button
+                    class="auth-submit"
+                    type="button"
+                    data-complete-lesson
+                    disabled
+                >
+                    Verificando progresso...
+                </button>
+            </div>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-action"
+                    href="/aulas/avancado/02-avaliacao-de-acoes/05-avaliacao-relativa-e-multiplos.html"
+                >
+                    Aula anterior
+                </a>
+
+                <a
+                    class="secondary-action"
+                    href="/aulas.html?moduloId=8"
+                    data-lesson-back
+                >
+                    Voltar às aulas do módulo
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

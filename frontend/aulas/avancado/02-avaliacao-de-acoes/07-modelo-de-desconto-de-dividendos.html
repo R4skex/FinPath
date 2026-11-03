@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="description"
+        content="Aprenda a avaliar ações pelo desconto de dividendos, utilizando dividendos constantes, crescimento de Gordon e modelos em duas etapas."
+    >
+
+    <title>Modelo de desconto de dividendos | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html?trilhaId=3">
+            Trilha avançada
+        </a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="126"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    Avaliação de ações
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Modelo de desconto de dividendos
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> Avaliação de ações ·
+                    <strong>Aula:</strong> 7 de 9.
+                </p>
+
+                <p>
+                    Na aula anterior, avaliamos fluxos de caixa
+                    livres. Agora utilizaremos os dividendos
+                    esperados para estimar o valor de uma ação.
+                    A lógica permanece: projetar recebimentos
+                    e trazê-los a valor presente.
+                </p>
+
+                <h2>Objetivos da aula</h2>
+
+                <ul>
+                    <li>Compreender a lógica do desconto de dividendos.</li>
+                    <li>Distinguir dividendo passado e próximo dividendo esperado.</li>
+                    <li>Aplicar os modelos constante e de Gordon.</li>
+                    <li>Calcular uma avaliação em duas etapas.</li>
+                    <li>Reconhecer hipóteses e limitações.</li>
+                </ul>
+
+                <p>
+                    Os exemplos são hipotéticos.
+                    Todos os dividendos apresentados
+                    são anuais e por ação.
+                    Os pagamentos ocorrem ao final de cada ano.
+                    Desconsideramos custos e efeitos tributários.
+                </p>
+
+                <h2>1. Ideia central do modelo</h2>
+
+                <p>
+                    O modelo de desconto de dividendos,
+                    conhecido como DDM,
+                    estima o valor de uma ação
+                    pelo valor presente de seus dividendos futuros.
+                </p>
+
+                <p>
+                    <strong>
+                        V<sub>0</sub> =
+                        Σ [D<sub>t</sub> ÷ (1 + Ke)<sup>t</sup>]
+                    </strong>
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>V<sub>0</sub>:</strong>
+                        valor estimado por ação hoje.
+                    </li>
+                    <li>
+                        <strong>D<sub>t</sub>:</strong>
+                        dividendo esperado por ação no período t.
+                    </li>
+                    <li>
+                        <strong>Ke:</strong>
+                        custo do capital próprio,
+                        compatível com os fluxos.
+                    </li>
+                    <li>
+                        <strong>t:</strong>
+                        prazo até cada pagamento.
+                    </li>
+                </ul>
+
+                <p>
+                    Como os recebimentos pertencem aos acionistas,
+                    utilizamos o custo do capital próprio.
+                    Não substituímos essa taxa pelo WACC,
+                    empregado na avaliação de FCFF.
+                </p>
+
+                <blockquote>
+                    O modelo depende dos dividendos
+                    que se espera receber.
+                    O último pagamento realizado,
+                    sozinho, não descreve todo o valor da ação.
+                </blockquote>
+
+                <h2>2. Dividendo passado e dividendo futuro</h2>
+
+                <p>
+                    É importante distinguir:
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>D<sub>0</sub>:</strong>
+                        dividendo de referência já pago.
+                    </li>
+                    <li>
+                        <strong>D<sub>1</sub>:</strong>
+                        próximo dividendo esperado.
+                    </li>
+                </ul>
+
+                <p>
+                    Se a avaliação ocorre após o pagamento
+                    de D<sub>0</sub>, esse valor não deve
+                    ser somado novamente aos recebimentos futuros.
+                </p>
+
+                <p>
+                    Com crescimento esperado g
+                    entre esses pagamentos:
+                </p>
+
+                <p>
+                    <strong>
+                        D<sub>1</sub> =
+                        D<sub>0</sub> × (1 + g)
+                    </strong>
+                </p>
+
+                <p>
+                    Essa projeção é uma hipótese.
+                    O pagamento futuro pode ser diferente
+                    do valor estimado.
+                </p>
+
+                <h2>3. Dividendos constantes</h2>
+
+                <p>
+                    Se a ação pagar um dividendo constante D
+                    ao final de cada ano, indefinidamente,
+                    com Ke constante e positivo:
+                </p>
+
+                <p>
+                    <strong>V<sub>0</sub> = D ÷ Ke</strong>
+                </p>
+
+                <p>
+                    Para dividendos esperados de R$ 2 por ano
+                    e Ke de 12% ao ano:
+                </p>
+
+                <p>
+                    V<sub>0</sub> = 2 ÷ 0,12.<br>
+                    <strong>V<sub>0</sub> ≈ R$ 16,67.</strong>
+                </p>
+
+                <p>
+                    O resultado pressupõe uma sequência
+                    indefinida de pagamentos constantes.
+                    Não seria adequado usar essa fórmula
+                    para uma empresa que encerrará
+                    as atividades em poucos anos,
+                    sem ajustar os fluxos e a liquidação.
+                </p>
+
+                <h2>4. Modelo de Gordon</h2>
+
+                <p>
+                    O modelo de Gordon considera dividendos
+                    crescendo a uma taxa constante g,
+                    indefinidamente:
+                </p>
+
+                <p>
+                    <strong>
+                        V<sub>0</sub> =
+                        D<sub>1</sub> ÷ (Ke − g)
+                    </strong>
+                </p>
+
+                <p>
+                    Essa expressão exige
+                    <strong>Ke maior que g</strong>
+                    e premissas consistentes de crescimento,
+                    reinvestimento e risco.
+                </p>
+
+                <h3>Exemplo resolvido</h3>
+
+                <p>
+                    Considere:
+                </p>
+
+                <ul>
+                    <li>D<sub>0</sub> já pago: R$ 2,00.</li>
+                    <li>Crescimento esperado: 4% ao ano.</li>
+                    <li>Custo do capital próprio: 12% ao ano.</li>
+                </ul>
+
+                <p>
+                    Primeiro, calculamos o próximo dividendo:
+                </p>
+
+                <p>
+                    D<sub>1</sub> = 2 × 1,04.<br>
+                    <strong>D<sub>1</sub> = R$ 2,08.</strong>
+                </p>
+
+                <p>
+                    Depois, aplicamos a fórmula:
+                </p>
+
+                <p>
+                    V<sub>0</sub> = 2,08 ÷ (0,12 − 0,04).<br>
+                    V<sub>0</sub> = 2,08 ÷ 0,08.<br>
+                    <strong>V<sub>0</sub> = R$ 26,00.</strong>
+                </p>
+
+                <p>
+                    Utilizar D<sub>0</sub> diretamente produziria
+                    R$ 25, mas não seguiria a sequência
+                    de dividendos especificada.
+                    O numerador precisa representar
+                    o próximo pagamento.
+                </p>
+
+                <h3>Quando a fórmula não deve ser aplicada diretamente?</h3>
+
+                <p>
+                    Se g for igual ou superior a Ke,
+                    a expressão não fornece
+                    um valor finito adequado nessa estrutura.
+                    Um resultado negativo obtido nessas condições
+                    não deve ser interpretado
+                    como valor econômico válido da ação.
+                </p>
+
+                <p>
+                    Também não basta escolher g menor que Ke.
+                    O crescimento de longo prazo precisa
+                    ser compatível com o negócio
+                    e com os recursos necessários
+                    para sustentá-lo.
+                </p>
+
+                <h2>5. Modelo em duas etapas</h2>
+
+                <p>
+                    Nem toda empresa está imediatamente
+                    em crescimento estável.
+                    Podemos projetar alguns dividendos
+                    individualmente e depois utilizar
+                    uma fase de crescimento constante.
+                </p>
+
+                <p>
+                    Considere outro cenário,
+                    com Ke constante de 12% ao ano:
+                </p>
+
+                <ul>
+                    <li>Dividendo no ano 1: R$ 2,00.</li>
+                    <li>Dividendo no ano 2: R$ 2,20.</li>
+                    <li>Dividendo no ano 3: R$ 2,42.</li>
+                    <li>Crescimento estável após o ano 3: 3% ao ano.</li>
+                </ul>
+
+                <p>
+                    O primeiro dividendo da fase estável
+                    será o do ano 4:
+                </p>
+
+                <p>
+                    D<sub>4</sub> = 2,42 × 1,03.<br>
+                    <strong>D<sub>4</sub> = R$ 2,4926.</strong>
+                </p>
+
+                <p>
+                    Aplicamos Gordon no final do ano 3:
+                </p>
+
+                <p>
+                    V<sub>3</sub> =
+                    2,4926 ÷ (0,12 − 0,03).<br>
+                    <strong>V<sub>3</sub> ≈ R$ 27,695556.</strong>
+                </p>
+
+                <p>
+                    V<sub>3</sub> representa o valor,
+                    naquela data, dos dividendos
+                    do ano 4 em diante.
+                    Não é uma cotação futura garantida.
+                </p>
+
+                <h3>Transportando os valores para hoje</h3>
+
+                <p>
+                    <strong>
+                        V<sub>0</sub> =
+                        D<sub>1</sub> ÷ (1 + Ke)
+                        + D<sub>2</sub> ÷ (1 + Ke)²
+                        + D<sub>3</sub> ÷ (1 + Ke)³
+                        + V<sub>3</sub> ÷ (1 + Ke)³
+                    </strong>
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Valores presentes do modelo em duas etapas"
+                    tabindex="0"
+                >
+                    <table>
+                        <caption>
+                            Valores em reais por ação,
+                            com casas adicionais para o cálculo
+                        </caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Componente</th>
+                                <th scope="col">Cálculo</th>
+                                <th scope="col">Valor presente</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Dividendo do ano 1</th>
+                                <td>2,00 ÷ 1,12</td>
+                                <td>1,785714</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Dividendo do ano 2</th>
+                                <td>2,20 ÷ 1,12²</td>
+                                <td>1,753827</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Dividendo do ano 3</th>
+                                <td>2,42 ÷ 1,12³</td>
+                                <td>1,722508</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Valor terminal no ano 3</th>
+                                <td>27,695556… ÷ 1,12³</td>
+                                <td>19,713149</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    Somando os valores com precisão:
+                </p>
+
+                <p>
+                    V<sub>0</sub> ≈ 24,975198.<br>
+                    <strong>
+                        Valor estimado por ação ≈ R$ 24,98.
+                    </strong>
+                </p>
+
+                <p>
+                    Arredonde apenas o resultado final.
+                    Somar parcelas previamente arredondadas
+                    para centavos pode alterar
+                    o último centavo da resposta.
+                </p>
+
+                <h2>6. Evitando a dupla contagem</h2>
+
+                <p>
+                    O dividendo do ano 3
+                    e o valor terminal no ano 3
+                    são componentes diferentes:
+                </p>
+
+                <ul>
+                    <li>
+                        D<sub>3</sub> corresponde
+                        ao pagamento daquele ano.
+                    </li>
+                    <li>
+                        V<sub>3</sub> representa
+                        os dividendos do ano 4 em diante.
+                    </li>
+                </ul>
+
+                <p>
+                    Ambos são descontados por três anos.
+                    O fato de o terminal usar D<sub>4</sub>
+                    no numerador não significa
+                    que deva ser descontado por quatro anos.
+                </p>
+
+                <p>
+                    Se utilizarmos um valor de venda
+                    no fim do horizonte para representar
+                    os direitos posteriores,
+                    não devemos adicionar novamente
+                    os mesmos dividendos futuros.
+                </p>
+
+                <p>
+                    Como todos os cálculos desta aula
+                    já são por ação,
+                    não dividimos o resultado
+                    pela quantidade de ações novamente.
+                </p>
+
+                <h2>7. Quando o modelo é mais útil?</h2>
+
+                <p>
+                    A abordagem tende a ser mais informativa
+                    quando a política de distribuição
+                    pode ser projetada com razoável fundamento
+                    e possui relação consistente
+                    com os recursos gerados para os acionistas.
+                </p>
+
+                <p>
+                    Dividendos atuais muito baixos
+                    ou nulos não significam,
+                    automaticamente, valor zero.
+                    É possível projetar fases sem distribuição
+                    seguidas de pagamentos futuros,
+                    desde que as hipóteses sejam justificadas.
+                </p>
+
+                <p>
+                    Quando os pagamentos atuais
+                    representam mal a capacidade
+                    de distribuição do negócio,
+                    a comparação com modelos de FCFE
+                    pode ajudar a investigar as diferenças.
+                </p>
+
+                <p>
+                    Crescimento, retenção e rentabilidade
+                    devem ser compatíveis.
+                    Não projete dividendos crescentes
+                    sem considerar os investimentos
+                    e o financiamento necessários.
+                </p>
+
+                <h2>8. Sensibilidade às premissas</h2>
+
+                <p>
+                    No exemplo de Gordon,
+                    com D<sub>0</sub> de R$ 2
+                    e crescimento de 4%,
+                    elevar Ke de 12% para 13%
+                    reduz o valor estimado:
+                </p>
+
+                <p>
+                    V<sub>0</sub> = 2,08 ÷ (0,13 − 0,04).<br>
+                    <strong>V<sub>0</sub> ≈ R$ 23,11.</strong>
+                </p>
+
+                <p>
+                    Em outro cenário,
+                    mantendo Ke em 12%
+                    e alterando o crescimento para 5%,
+                    precisamos atualizar também D<sub>1</sub>:
+                </p>
+
+                <p>
+                    D<sub>1</sub> = 2 × 1,05 = R$ 2,10.<br>
+                    V<sub>0</sub> = 2,10 ÷ (0,12 − 0,05).<br>
+                    <strong>V<sub>0</sub> = R$ 30,00.</strong>
+                </p>
+
+                <p>
+                    Os valores mudaram com as premissas.
+                    Isso não significa que um cenário
+                    seja automaticamente mais correto.
+                    Na próxima aula,
+                    aprofundaremos cenários e sensibilidade.
+                </p>
+
+                <h2>Erros comuns</h2>
+
+                <ul>
+                    <li>
+                        Usar o último dividendo pago
+                        no lugar do próximo dividendo esperado.
+                    </li>
+                    <li>
+                        Descontar dividendos pelo WACC
+                        sem reconhecer a diferença
+                        entre empresa e capital próprio.
+                    </li>
+                    <li>
+                        Utilizar crescimento perpétuo
+                        incompatível com Ke e com o negócio.
+                    </li>
+                    <li>
+                        Somar o terminal futuro
+                        sem trazê-lo a valor presente.
+                    </li>
+                    <li>
+                        Confundir valor terminal estimado
+                        com preço de venda garantido.
+                    </li>
+                    <li>
+                        Tratar dividendos históricos
+                        como pagamentos futuros certos.
+                    </li>
+                </ul>
+
+                <h2>Conceitos importantes</h2>
+
+                <ul>
+                    <li>
+                        <strong>DDM:</strong>
+                        modelo de desconto de dividendos.
+                    </li>
+                    <li>
+                        <strong>D<sub>0</sub>:</strong>
+                        dividendo de referência já pago.
+                    </li>
+                    <li>
+                        <strong>D<sub>1</sub>:</strong>
+                        próximo dividendo esperado.
+                    </li>
+                    <li>
+                        <strong>Ke:</strong>
+                        custo do capital próprio.
+                    </li>
+                    <li>
+                        <strong>Gordon:</strong>
+                        modelo de crescimento
+                        constante dos dividendos.
+                    </li>
+                    <li>
+                        <strong>Modelo em etapas:</strong>
+                        combinação de fases
+                        com hipóteses diferentes.
+                    </li>
+                </ul>
+
+                <h2>Atividade de reflexão</h2>
+
+                <p>
+                    Uma ação acabou de pagar
+                    dividendo anual de R$ 1,50.
+                    O crescimento esperado dos dividendos
+                    é de 4% ao ano,
+                    e o custo do capital próprio
+                    é de 10% ao ano.
+                </p>
+
+                <p>
+                    Sob as hipóteses de Gordon,
+                    qual é o próximo dividendo esperado
+                    e qual é o valor estimado por ação?
+                </p>
+
+                <details>
+                    <summary>Conferir a resolução</summary>
+
+                    <p>
+                        D<sub>1</sub> = 1,50 × 1,04.<br>
+                        <strong>D<sub>1</sub> = R$ 1,56.</strong>
+                    </p>
+
+                    <p>
+                        V<sub>0</sub> =
+                        1,56 ÷ (0,10 − 0,04).<br>
+                        V<sub>0</sub> = 1,56 ÷ 0,06.<br>
+                        <strong>
+                            Valor estimado por ação = R$ 26,00.
+                        </strong>
+                    </p>
+
+                    <p>
+                        O resultado depende de crescimento
+                        e Ke constantes,
+                        com pagamentos futuros
+                        compatíveis com o modelo.
+                        Não representa garantia
+                        de cotação ou recebimento.
+                    </p>
+                </details>
+
+                <h2>Resumo</h2>
+
+                <p>
+                    O DDM avalia recebimentos
+                    esperados pelos acionistas.
+                    Dividendos constantes permitem
+                    uma perpetuidade simples;
+                    crescimento constante
+                    permite o modelo de Gordon.
+                </p>
+
+                <p>
+                    Quando existem fases diferentes,
+                    projete os primeiros pagamentos
+                    e calcule o terminal
+                    na data de transição.
+                    Desconte todos os componentes
+                    para a mesma data de avaliação.
+                </p>
+
+                <p>
+                    Na próxima aula, estudaremos
+                    <strong>
+                        premissas, cenários e sensibilidade
+                    </strong>.
+                </p>
+
+                <h2>Referências e leitura complementar</h2>
+
+                <ul>
+                    <li>
+                        ASSAF NETO, Alexandre.
+                        <cite>Mercado Financeiro</cite>. Atlas.
+                    </li>
+
+                    <li>
+                        CFA INSTITUTE.
+                        <a href="https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/discounted-dividend-valuation">
+                            Discounted Dividend Valuation.
+                        </a>
+                        Em inglês.
+                    </li>
+
+                    <li>
+                        DAMODARAN, Aswath.
+                        <a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/lectures/ddm.html">
+                            Dividend Discount Models.
+                        </a>
+                        NYU Stern. Em inglês.
+                    </li>
+
+                    <li>
+                        DAMODARAN, Aswath.
+                        <a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/valquestions/termvalueexreturns.htm">
+                            Excess Returns and Terminal Value.
+                        </a>
+                        NYU Stern. Em inglês.
+                    </li>
+                </ul>
+            </div>
+
+            <div class="diagnostic-actions">
+                <button
+                    class="auth-submit"
+                    type="button"
+                    data-complete-lesson
+                    disabled
+                >
+                    Verificando progresso...
+                </button>
+            </div>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-action"
+                    href="/aulas/avancado/02-avaliacao-de-acoes/06-fluxo-de-caixa-descontado.html"
+                >
+                    Aula anterior
+                </a>
+
+                <a
+                    class="secondary-action"
+                    href="/aulas.html?moduloId=8"
+                    data-lesson-back
+                >
+                    Voltar às aulas do módulo
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

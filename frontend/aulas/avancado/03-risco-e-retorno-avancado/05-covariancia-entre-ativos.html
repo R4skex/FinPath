@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Aprenda a calcular e interpretar a covariância entre retornos e sua participação no risco de uma carteira."
+    >
+
+    <title>Covariância entre ativos | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html?trilhaId=3">
+            Trilha avançada
+        </a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="133"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    Risco e retorno avançado
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Covariância entre ativos
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> Risco e retorno avançado ·
+                    <strong>Aula:</strong> 5 de 8.
+                </p>
+
+                <p>
+                    Nas aulas anteriores, analisamos a dispersão dos
+                    retornos e as origens do risco.
+                    Agora vamos observar dois ativos em conjunto:
+                    quando um apresenta retorno acima da própria média,
+                    o que acontece com o outro?
+                </p>
+
+                <h2>Objetivos da aula</h2>
+
+                <ul>
+                    <li>Entender o significado da covariância.</li>
+                    <li>Calcular a covariância de cenários conjuntos.</li>
+                    <li>Distinguir cenários de amostras históricas.</li>
+                    <li>Relacionar covariância e risco da carteira.</li>
+                    <li>Reconhecer os limites dessa medida.</li>
+                </ul>
+
+                <p>
+                    Os exemplos são hipotéticos, com retornos anuais
+                    nominais e sem custos, tributos ou movimentações
+                    intermediárias.
+                </p>
+
+                <h2>1. O que a covariância mede?</h2>
+
+                <p>
+                    A covariância resume como dois retornos variam
+                    conjuntamente em relação às suas próprias médias.
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>Positiva:</strong>
+                        predominam produtos de desvios com o mesmo sinal.
+                    </li>
+
+                    <li>
+                        <strong>Negativa:</strong>
+                        predominam produtos de desvios com sinais opostos.
+                    </li>
+
+                    <li>
+                        <strong>Zero:</strong>
+                        os produtos dos desvios se compensam na média.
+                        Isso não garante independência.
+                    </li>
+                </ul>
+
+                <p>
+                    A comparação é com a média de cada ativo.
+                    Dois retornos podem ser positivos e, ainda assim,
+                    um estar acima da própria média e o outro abaixo.
+                </p>
+
+                <h2>2. Covariância de cenários conjuntos</h2>
+
+                <p>
+                    Quando conhecemos as probabilidades dos cenários:
+                </p>
+
+                <p>
+                    <strong>
+                        Cov(A, B) =
+                        Σ pᵢ × (Rₐᵢ − μₐ) × (Rᵦᵢ − μᵦ).
+                    </strong>
+                </p>
+
+                <ul>
+                    <li><strong>pᵢ:</strong> probabilidade do cenário.</li>
+                    <li><strong>Rₐᵢ:</strong> retorno de A nesse cenário.</li>
+                    <li><strong>Rᵦᵢ:</strong> retorno de B no mesmo cenário.</li>
+                    <li><strong>μₐ:</strong> retorno esperado de A.</li>
+                    <li><strong>μᵦ:</strong> retorno esperado de B.</li>
+                </ul>
+
+                <p>
+                    Precisamos conhecer quais retornos ocorrem juntos.
+                    Duas listas separadas de resultados possíveis,
+                    sem informação sobre sua combinação, não bastam.
+                </p>
+
+                <h2>3. Exemplo com dois ativos</h2>
+
+                <p>
+                    Considere a seguinte distribuição conjunta:
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Cenários conjuntos dos ativos A e B"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Cenário</th>
+                                <th scope="col">Probabilidade</th>
+                                <th scope="col">Retorno de A</th>
+                                <th scope="col">Retorno de B</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">1</th>
+                                <td>25%</td>
+                                <td>−10%</td>
+                                <td>12%</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">2</th>
+                                <td>50%</td>
+                                <td>5%</td>
+                                <td>4%</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">3</th>
+                                <td>25%</td>
+                                <td>20%</td>
+                                <td>−4%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    <strong>Retorno esperado de A:</strong><br>
+                    μₐ = 0,25 × (−0,10)
+                    + 0,50 × 0,05
+                    + 0,25 × 0,20<br>
+                    μₐ = 0,05 = 5%.
+                </p>
+
+                <p>
+                    <strong>Retorno esperado de B:</strong><br>
+                    μᵦ = 0,25 × 0,12
+                    + 0,50 × 0,04
+                    + 0,25 × (−0,04)<br>
+                    μᵦ = 0,04 = 4%.
+                </p>
+
+                <h2>4. Calcule os produtos dos desvios</h2>
+
+                <p>
+                    Utilizando retornos decimais:
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Cálculo dos produtos ponderados dos desvios"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Cenário</th>
+                                <th scope="col">Desvio de A</th>
+                                <th scope="col">Desvio de B</th>
+                                <th scope="col">Produto</th>
+                                <th scope="col">Produto × probabilidade</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">1</th>
+                                <td>−0,15</td>
+                                <td>0,08</td>
+                                <td>−0,012</td>
+                                <td>−0,003</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">2</th>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>0</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">3</th>
+                                <td>0,15</td>
+                                <td>−0,08</td>
+                                <td>−0,012</td>
+                                <td>−0,003</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    <strong>Covariância:</strong><br>
+                    Cov(A, B) = −0,003 + 0 − 0,003<br>
+                    Cov(A, B) = <strong>−0,006</strong>.
+                </p>
+
+                <p>
+                    Nos cenários 1 e 3, os desvios possuem sinais opostos.
+                    Por isso, suas contribuições são negativas.
+                    O cenário 2 não contribui porque ambos os retornos
+                    são iguais às respectivas médias.
+                </p>
+
+                <p>
+                    Esse resultado não significa perda de 0,6%,
+                    probabilidade negativa ou retorno da carteira.
+                    Trata-se de uma medida de variação conjunta.
+                </p>
+
+                <h2>5. Como isso aparece em uma carteira?</h2>
+
+                <p>
+                    Suponha uma carteira com 50% em A e 50% em B.
+                    Em cada cenário, seu retorno é a média ponderada
+                    dos retornos dos dois ativos.
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Retornos da carteira com pesos iguais"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Cenário</th>
+                                <th scope="col">Cálculo</th>
+                                <th scope="col">Retorno da carteira</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">1</th>
+                                <td>0,50 × (−10%) + 0,50 × 12%</td>
+                                <td>1%</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">2</th>
+                                <td>0,50 × 5% + 0,50 × 4%</td>
+                                <td>4,5%</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">3</th>
+                                <td>0,50 × 20% + 0,50 × (−4%)</td>
+                                <td>8%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    O retorno esperado da carteira é:
+                </p>
+
+                <p>
+                    <strong>
+                        μₚ = 0,50 × 5% + 0,50 × 4% = 4,5%.
+                    </strong>
+                </p>
+
+                <p>
+                    Neste modelo, os movimentos de A e B se compensam
+                    parcialmente. O resultado depende dos pesos
+                    e da distribuição conjunta escolhida.
+                </p>
+
+                <h2>6. A covariância na fórmula do risco</h2>
+
+                <p>
+                    Para uma carteira de dois ativos com pesos fixados
+                    no início do período:
+                </p>
+
+                <p>
+                    <strong>
+                        σₚ² = wₐ²σₐ² + wᵦ²σᵦ²
+                        + 2wₐwᵦCov(A, B).
+                    </strong>
+                </p>
+
+                <p>
+                    No exemplo, as variâncias individuais,
+                    calculadas com as probabilidades dos cenários, são:
+                </p>
+
+                <ul>
+                    <li><strong>Ativo A:</strong> σₐ² = 0,01125.</li>
+                    <li><strong>Ativo B:</strong> σᵦ² = 0,00320.</li>
+                </ul>
+
+                <p>
+                    Com pesos iguais:
+                </p>
+
+                <p>
+                    σₚ² = 0,50² × 0,01125
+                    + 0,50² × 0,00320
+                    + 2 × 0,50 × 0,50 × (−0,006)<br>
+                    σₚ² = 0,0028125 + 0,0008 − 0,003<br>
+                    σₚ² = 0,0006125.
+                </p>
+
+                <p>
+                    <strong>Desvio-padrão da carteira:</strong><br>
+                    σₚ = √0,0006125 ≈ 0,02475 = 2,47%.
+                </p>
+
+                <p>
+                    Podemos conferir diretamente pelos retornos
+                    da carteira:
+                </p>
+
+                <p>
+                    σₚ² = 0,25 × (0,01 − 0,045)²
+                    + 0,50 × (0,045 − 0,045)²
+                    + 0,25 × (0,08 − 0,045)²<br>
+                    σₚ² = 0,0006125.
+                </p>
+
+                <p>
+                    Para posições compradas, com pesos positivos,
+                    uma covariância negativa reduz o termo conjunto.
+                    Uma covariância positiva também pode ser compatível
+                    com benefícios de diversificação; a análise depende
+                    das variâncias, dos pesos e da intensidade
+                    da relação entre os retornos.
+                </p>
+
+                <h2>7. Covariância de uma amostra histórica</h2>
+
+                <p>
+                    Se utilizarmos observações históricas pareadas,
+                    a fórmula amostral usual é:
+                </p>
+
+                <p>
+                    <strong>
+                        sₐᵦ =
+                        Σ[(Rₐₜ − R̄ₐ) × (Rᵦₜ − R̄ᵦ)]
+                        ÷ (n − 1).
+                    </strong>
+                </p>
+
+                <p>
+                    Cada observação de A precisa corresponder
+                    ao mesmo período da observação de B.
+                    Não misture, por exemplo, janeiro de A com fevereiro de B.
+                </p>
+
+                <p>
+                    Como exercício separado, suponha três anos
+                    observados com os pares:
+                    (−10%, 12%), (5%, 4%) e (20%, −4%).
+                    Aqui cada ano é uma observação, sem os pesos
+                    de probabilidade do exemplo anterior.
+                </p>
+
+                <p>
+                    As médias amostrais são 5% e 4%.
+                    Os produtos dos desvios são
+                    −0,012, 0 e −0,012.
+                </p>
+
+                <p>
+                    <strong>Covariância amostral:</strong><br>
+                    sₐᵦ = (−0,012 + 0 − 0,012) ÷ (3 − 1)<br>
+                    sₐᵦ = <strong>−0,012</strong>.
+                </p>
+
+                <p>
+                    O resultado difere do modelo de cenários
+                    porque mudaram a interpretação dos dados,
+                    a ponderação e o divisor.
+                    Três observações servem apenas para ilustrar
+                    a conta, não para produzir uma estimativa robusta.
+                </p>
+
+                <h2>8. Escala e limitações</h2>
+
+                <ul>
+                    <li>
+                        <strong>A escala importa:</strong>
+                        usar 10 no lugar de 0,10 multiplica cada retorno
+                        por 100 e a covariância por 10.000.
+                    </li>
+
+                    <li>
+                        <strong>O valor não fica limitado a −1 e +1:</strong>
+                        esse intervalo está associado à correlação,
+                        que estudaremos na próxima aula.
+                    </li>
+
+                    <li>
+                        <strong>Zero não garante independência:</strong>
+                        pode existir uma relação não linear
+                        que a covariância não capture.
+                    </li>
+
+                    <li>
+                        <strong>O sinal não demonstra causalidade:</strong>
+                        um fator externo pode afetar os dois retornos.
+                    </li>
+
+                    <li>
+                        <strong>Estimativas podem mudar:</strong>
+                        relações históricas não precisam permanecer
+                        iguais no futuro ou durante crises.
+                    </li>
+                </ul>
+
+                <h2>9. Atividade de reflexão</h2>
+
+                <p>
+                    Considere dois cenários igualmente prováveis:
+                </p>
+
+                <ul>
+                    <li>Cenário 1: A retorna 0% e B retorna 10%.</li>
+                    <li>Cenário 2: A retorna 10% e B retorna 0%.</li>
+                </ul>
+
+                <ol>
+                    <li>Calcule o retorno esperado de cada ativo.</li>
+                    <li>Calcule os desvios em cada cenário.</li>
+                    <li>Calcule a covariância com retornos decimais.</li>
+                    <li>
+                        Qual é o retorno de uma carteira com
+                        50% em cada ativo em cada cenário?
+                    </li>
+                    <li>
+                        Esse resultado garante que a carteira
+                        terá o mesmo comportamento fora desse modelo?
+                    </li>
+                </ol>
+
+                <details>
+                    <summary>Conferir o raciocínio</summary>
+
+                    <p>
+                        <strong>Médias:</strong>
+                        ambos os ativos apresentam retorno esperado de 5%.
+                    </p>
+
+                    <p>
+                        <strong>Desvios:</strong><br>
+                        Cenário 1: A = −0,05 e B = 0,05.<br>
+                        Cenário 2: A = 0,05 e B = −0,05.
+                    </p>
+
+                    <p>
+                        <strong>Covariância:</strong><br>
+                        Cov(A, B) =
+                        0,50 × (−0,05) × 0,05
+                        + 0,50 × 0,05 × (−0,05)<br>
+                        Cov(A, B) = −0,0025.
+                    </p>
+
+                    <p>
+                        A carteira retorna 5% nos dois cenários.
+                        Sua variância é zero dentro dessa distribuição.
+                    </p>
+
+                    <p>
+                        Essa conclusão depende integralmente
+                        dos cenários e probabilidades definidos.
+                        Não constitui garantia de retorno no mundo real.
+                    </p>
+                </details>
+
+                <h2>Resumo da aula</h2>
+
+                <ul>
+                    <li>A covariância utiliza produtos de desvios.</li>
+                    <li>Os retornos precisam estar corretamente pareados.</li>
+                    <li>Seu sinal ajuda a interpretar a variação conjunta.</li>
+                    <li>Ela participa do cálculo da variância da carteira.</li>
+                    <li>Sua magnitude depende da escala utilizada.</li>
+                </ul>
+
+                <p>
+                    Na próxima aula, estudaremos
+                    <strong>correlação e seus limites</strong>.
+                </p>
+
+                <h2>Referências para aprofundamento</h2>
+
+                <ul>
+                    <li>
+                        ASSAF NETO, Alexandre.
+                        <cite>Mercado Financeiro</cite>. Atlas.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/portfolio-mathematics"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            CFA Institute — Portfolio Mathematics
+                        </a>.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/portfolio-risk-return-part-1"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            CFA Institute — Portfolio Risk and Return: Part I
+                        </a>.
+                    </li>
+                </ul>
+            </div>
+
+            <button
+                class="auth-submit"
+                type="button"
+                data-complete-lesson
+                disabled
+            >
+                Verificando progresso...
+            </button>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-button"
+                    href="/aulas/avancado/03-risco-e-retorno-avancado/04-risco-sistematico-e-nao-sistematico.html"
+                >
+                    Aula anterior
+                </a>
+
+                <a
+                    class="primary-button"
+                    href="/aulas.html?moduloId=9"
+                    data-lesson-back
+                >
+                    Voltar às aulas
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

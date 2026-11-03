@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="description"
+        content="Entenda a convexidade dos títulos de renda fixa e combine essa medida com a duration modificada para estimar mudanças no preço."
+    >
+
+    <title>Convexidade | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html?trilhaId=3">
+            Trilha avançada
+        </a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="118"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    Avaliação de renda fixa
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Convexidade
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> Avaliação de renda fixa ·
+                    <strong>Aula:</strong> 7 de 8.
+                </p>
+
+                <p>
+                    Na aula anterior, estimamos mudanças de preço
+                    utilizando a duration modificada.
+                    A aproximação foi útil, mas não coincidiu
+                    exatamente com a reprecificação dos pagamentos.
+                    A convexidade ajuda a explicar e reduzir essa diferença.
+                </p>
+
+                <h2>Objetivos da aula</h2>
+
+                <ul>
+                    <li>Entender a curvatura da relação entre preço e taxa.</li>
+                    <li>Calcular a convexidade no modelo anual apresentado.</li>
+                    <li>Combinar duration e convexidade em uma estimativa.</li>
+                    <li>Comparar a estimativa com a reprecificação dos fluxos.</li>
+                    <li>Reconhecer os limites da aproximação.</li>
+                </ul>
+
+                <p>
+                    Os exemplos são hipotéticos e utilizam pagamentos
+                    nominais fixos, períodos anuais completos e
+                    YTM efetiva anual. Mantemos a mesma data
+                    de avaliação e desconsideramos custos,
+                    impostos e inadimplência.
+                </p>
+
+                <h2>1. Por que a duration não fornece o preço exato?</h2>
+
+                <p>
+                    A duration modificada utiliza uma aproximação
+                    linear da relação entre preço e taxa.
+                    Ela descreve a inclinação dessa relação
+                    em torno da taxa utilizada no cálculo.
+                </p>
+
+                <p>
+                    Entretanto, o preço é uma soma de pagamentos
+                    descontados por potências de 1 + y.
+                    Sua relação com a taxa não é uma linha reta.
+                </p>
+
+                <p>
+                    A convexidade mede essa curvatura.
+                    Ao incluí-la, acrescentamos um ajuste de
+                    segunda ordem à estimativa feita pela duration.
+                </p>
+
+                <blockquote>
+                    Duration representa a inclinação local.
+                    Convexidade acrescenta informação sobre a curvatura.
+                    A combinação continua sendo uma aproximação.
+                </blockquote>
+
+                <h2>2. Fórmula da convexidade</h2>
+
+                <p>
+                    Para pagamentos anuais e YTM anual efetiva y,
+                    utilizaremos a convexidade normalizada:
+                </p>
+
+                <p>
+                    <strong>
+                        C = Σ [t × (t + 1) × FC<sub>t</sub>
+                        ÷ (1 + y)<sup>t + 2</sup>] ÷ P
+                    </strong>
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>C:</strong>
+                        convexidade na convenção apresentada.
+                    </li>
+                    <li>
+                        <strong>t:</strong>
+                        prazo em anos até cada pagamento.
+                    </li>
+                    <li>
+                        <strong>FC<sub>t</sub>:</strong>
+                        pagamento previsto na data t.
+                    </li>
+                    <li>
+                        <strong>y:</strong>
+                        YTM anual efetiva, em decimal.
+                    </li>
+                    <li>
+                        <strong>P:</strong>
+                        preço calculado com os mesmos fluxos e taxa.
+                    </li>
+                </ul>
+
+                <p>
+                    Nesta definição, C corresponde à segunda derivada
+                    do preço em relação à taxa, dividida pelo preço.
+                    Não é uma porcentagem de retorno nem um prazo
+                    de recuperação do investimento.
+                </p>
+
+                <p>
+                    Convenções diferentes de taxa e periodicidade
+                    exigem ajustes. Utilize a convexidade calculada
+                    para a mesma variável de taxa empregada
+                    na duration e na variação Δy.
+                </p>
+
+                <h2>3. Exemplo: o mesmo título das aulas anteriores</h2>
+
+                <p>
+                    Considere nominal de R$ 1.000,
+                    cupom anual de R$ 100, vencimento em três anos
+                    e YTM de 10% ao ano.
+                </p>
+
+                <p>
+                    Os pagamentos são R$ 100 no primeiro ano,
+                    R$ 100 no segundo e R$ 1.100 no terceiro.
+                    Seu preço é R$ 1.000 e sua duration modificada
+                    é aproximadamente 2,486852.
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Cálculo da convexidade do título"
+                    tabindex="0"
+                >
+                    <table>
+                        <caption>
+                            Parcelas do numerador da convexidade
+                        </caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Prazo</th>
+                                <th scope="col">Pagamento</th>
+                                <th scope="col">Cálculo da parcela</th>
+                                <th scope="col">Resultado</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">1 ano</th>
+                                <td>R$ 100,00</td>
+                                <td>1 × 2 × 100 ÷ 1,10³</td>
+                                <td>150,262960</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">2 anos</th>
+                                <td>R$ 100,00</td>
+                                <td>2 × 3 × 100 ÷ 1,10⁴</td>
+                                <td>409,808073</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">3 anos</th>
+                                <td>R$ 1.100,00</td>
+                                <td>3 × 4 × 1.100 ÷ 1,10⁵</td>
+                                <td>8.196,161464</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    Somando as parcelas com precisão
+                    e dividindo pelo preço:
+                </p>
+
+                <p>
+                    C ≈ 8.756,232498 ÷ 1.000<br>
+                    <strong>C ≈ 8,756232.</strong>
+                </p>
+
+                <p>
+                    Os valores exibidos foram arredondados.
+                    Mantenha mais casas decimais durante os cálculos
+                    e arredonde os resultados finais.
+                </p>
+
+                <h2>4. Combinando duration e convexidade</h2>
+
+                <p>
+                    A estimativa da variação relativa do preço é:
+                </p>
+
+                <p>
+                    <strong>
+                        ΔP ÷ P ≈
+                        −D<sub>mod</sub> × Δy
+                        + ½ × C × (Δy)²
+                    </strong>
+                </p>
+
+                <p>
+                    O primeiro termo é o efeito da duration.
+                    O segundo é o ajuste de convexidade.
+                    Δy deve ser informado em decimal.
+                </p>
+
+                <p>
+                    Para estimar o novo preço:
+                </p>
+
+                <p>
+                    <strong>
+                        P<sub>novo</sub> ≈
+                        P × [1 − D<sub>mod</sub> × Δy
+                        + ½ × C × (Δy)²]
+                    </strong>
+                </p>
+
+                <h3>Exemplo: taxa sobe de 10% para 11% ao ano</h3>
+
+                <p>
+                    A mudança é de um ponto percentual,
+                    equivalente a 100 pontos-base:
+                    <strong>Δy = 0,01.</strong>
+                </p>
+
+                <p>
+                    Efeito da duration:<br>
+                    −2,486852 × 0,01 ≈ −0,02486852.
+                </p>
+
+                <p>
+                    Ajuste de convexidade:<br>
+                    ½ × 8,756232 × 0,01² ≈ 0,00043781.
+                </p>
+
+                <p>
+                    Variação relativa combinada:<br>
+                    −0,02486852 + 0,00043781 ≈ −0,02443071.<br>
+                    <strong>Variação aproximada: −2,4431%.</strong>
+                </p>
+
+                <p>
+                    P<sub>novo</sub> ≈
+                    1.000 × (1 − 0,02443071).<br>
+                    <strong>P<sub>novo</sub> ≈ R$ 975,57.</strong>
+                </p>
+
+                <p>
+                    A duration isolada estimava R$ 975,13.
+                    A reprecificação completa a 11% resulta
+                    em aproximadamente R$ 975,56.
+                    Neste exemplo, a convexidade aproxima
+                    a estimativa do valor reprecificado.
+                </p>
+
+                <h2>5. Comparando diferentes mudanças de taxa</h2>
+
+                <p>
+                    Todas as linhas abaixo partem do mesmo preço
+                    inicial de R$ 1.000 e da YTM de 10%.
+                    Não há passagem do tempo nem pagamento
+                    intermediário durante a comparação.
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Comparação das estimativas com e sem convexidade"
+                    tabindex="0"
+                >
+                    <table>
+                        <caption>
+                            Duration, ajuste de convexidade e reprecificação
+                        </caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Nova YTM</th>
+                                <th scope="col">Só duration</th>
+                                <th scope="col">Duration + convexidade</th>
+                                <th scope="col">Reprecificação completa</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">8%</th>
+                                <td>R$ 1.049,74</td>
+                                <td>R$ 1.051,49</td>
+                                <td>R$ 1.051,54</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">9%</th>
+                                <td>R$ 1.024,87</td>
+                                <td>R$ 1.025,31</td>
+                                <td>R$ 1.025,31</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">11%</th>
+                                <td>R$ 975,13</td>
+                                <td>R$ 975,57</td>
+                                <td>R$ 975,56</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">12%</th>
+                                <td>R$ 950,26</td>
+                                <td>R$ 952,01</td>
+                                <td>R$ 951,96</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    A reprecificação utiliza:
+                </p>
+
+                <p>
+                    <strong>
+                        P(y) = 100 ÷ (1 + y)
+                        + 100 ÷ (1 + y)²
+                        + 1.100 ÷ (1 + y)³
+                    </strong>
+                </p>
+
+                <p>
+                    Na linha de 9%, os dois últimos valores
+                    coincidem após o arredondamento para centavos.
+                    Os resultados com mais casas decimais
+                    ainda apresentam uma pequena diferença.
+                </p>
+
+                <h2>6. Por que o ajuste é positivo nos dois sentidos?</h2>
+
+                <p>
+                    Quando a convexidade é positiva,
+                    o termo ½ × C × (Δy)² é positivo
+                    tanto para uma alta quanto para uma queda da taxa.
+                    Isso acontece porque a mudança da taxa
+                    é elevada ao quadrado.
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>Na alta da taxa:</strong>
+                        o ajuste reduz a queda estimada
+                        pela duration isolada.
+                    </li>
+                    <li>
+                        <strong>Na queda da taxa:</strong>
+                        o ajuste aumenta a valorização estimada
+                        pela duration isolada.
+                    </li>
+                </ul>
+
+                <p>
+                    Isso não significa que uma alta de juros
+                    faça o preço subir. No exemplo de 10% para 11%,
+                    o resultado combinado continua negativo.
+                    O ajuste apenas modifica a estimativa linear.
+                </p>
+
+                <p>
+                    Para os fluxos positivos fixos deste exemplo,
+                    a curva apresenta convexidade positiva.
+                    A vantagem em relação à aproximação linear
+                    não elimina os demais riscos do investimento.
+                </p>
+
+                <h2>7. Hipóteses e limitações</h2>
+
+                <ul>
+                    <li>
+                        <strong>Aproximação local:</strong>
+                        mesmo com convexidade, mudanças muito grandes
+                        podem produzir erro relevante.
+                    </li>
+                    <li>
+                        <strong>Fluxos mantidos:</strong>
+                        o cálculo apresentado não altera os pagamentos
+                        quando a taxa muda.
+                    </li>
+                    <li>
+                        <strong>Mesma convenção:</strong>
+                        preço, duration, convexidade e Δy
+                        devem utilizar referências compatíveis.
+                    </li>
+                    <li>
+                        <strong>Curva de juros:</strong>
+                        uma mudança na YTM não descreve
+                        todos os movimentos possíveis
+                        nos diferentes vencimentos.
+                    </li>
+                    <li>
+                        <strong>Outros riscos:</strong>
+                        crédito, liquidez e custos
+                        precisam de análise própria.
+                    </li>
+                </ul>
+
+                <p>
+                    Se o contrato permitir alterações nos fluxos,
+                    como resgate antecipado pelo emissor,
+                    é necessário avaliar esses efeitos.
+                    Não aplique automaticamente a fórmula
+                    de pagamentos fixos a qualquer produto.
+                </p>
+
+                <p>
+                    Uma convexidade maior, isoladamente,
+                    também não determina qual título é melhor.
+                    Compare preço, rendimento, duration,
+                    risco e condições contratuais.
+                </p>
+
+                <h2>Conceitos importantes</h2>
+
+                <ul>
+                    <li>
+                        <strong>Convexidade:</strong>
+                        medida da curvatura da relação
+                        entre preço e taxa.
+                    </li>
+                    <li>
+                        <strong>Primeira ordem:</strong>
+                        aproximação linear associada à duration.
+                    </li>
+                    <li>
+                        <strong>Segunda ordem:</strong>
+                        ajuste associado à convexidade.
+                    </li>
+                    <li>
+                        <strong>Reprecificação:</strong>
+                        novo cálculo do preço
+                        com os fluxos e taxas do cenário.
+                    </li>
+                    <li>
+                        <strong>Δy:</strong>
+                        diferença entre taxas
+                        expressa em formato decimal.
+                    </li>
+                </ul>
+
+                <h2>Atividade de reflexão</h2>
+
+                <p>
+                    Uma posição hipotética vale R$ 1.000,
+                    possui duration modificada de 4
+                    e convexidade de 20, ambas compatíveis
+                    com a taxa utilizada.
+                </p>
+
+                <p>
+                    Estime o novo valor após uma alta
+                    de 100 pontos-base e após uma queda
+                    de 100 pontos-base, sempre partindo
+                    da mesma posição inicial.
+                </p>
+
+                <details>
+                    <summary>Conferir a resolução</summary>
+
+                    <p>
+                        <strong>Alta de 100 pontos-base:</strong><br>
+                        Δy = +0,01.<br>
+                        ΔP ÷ P ≈ −4 × 0,01
+                        + ½ × 20 × 0,01².<br>
+                        ΔP ÷ P ≈ −0,04 + 0,001 = −0,039.<br>
+                        Variação aproximada: −3,9%.<br>
+                        <strong>
+                            Novo valor ≈ R$ 961,00.
+                        </strong>
+                    </p>
+
+                    <p>
+                        <strong>Queda de 100 pontos-base:</strong><br>
+                        Δy = −0,01.<br>
+                        ΔP ÷ P ≈ −4 × (−0,01)
+                        + ½ × 20 × (−0,01)².<br>
+                        ΔP ÷ P ≈ 0,04 + 0,001 = 0,041.<br>
+                        Variação aproximada: +4,1%.<br>
+                        <strong>
+                            Novo valor ≈ R$ 1.041,00.
+                        </strong>
+                    </p>
+
+                    <p>
+                        A duration isolada produziria −4% e +4%.
+                        A convexidade acrescentou 0,1 ponto percentual
+                        à variação estimada em cada cenário.
+                        Os resultados continuam sendo aproximações.
+                    </p>
+                </details>
+
+                <h2>Resumo</h2>
+
+                <p>
+                    A duration modificada fornece uma estimativa linear.
+                    A convexidade acrescenta um ajuste de segunda ordem
+                    para representar melhor a curvatura
+                    da relação entre preço e taxa.
+                </p>
+
+                <p>
+                    Utilize a variação da taxa em decimal,
+                    mantenha convenções consistentes
+                    e compare a aproximação com a reprecificação
+                    quando precisar de maior precisão.
+                </p>
+
+                <p>
+                    Na próxima aula, estudaremos
+                    <strong>spread e risco de crédito</strong>,
+                    relacionando a qualidade do emissor
+                    às taxas exigidas e à avaliação dos títulos.
+                </p>
+
+                <h2>Referências e leitura complementar</h2>
+
+                <ul>
+                    <li>
+                        ASSAF NETO, Alexandre.
+                        <cite>Mercado Financeiro</cite>. Atlas.
+                    </li>
+
+                    <li>
+                        CFA INSTITUTE.
+                        <a href="https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/yield-based-bond-convexity-and-portfolio-properties">
+                            Yield-Based Bond Convexity
+                            and Portfolio Properties.
+                        </a>
+                        Em inglês.
+                    </li>
+
+                    <li>
+                        CLARKE, Roger G.; DE SILVA, Harindra;
+                        THORLEY, Steven.
+                        <a href="https://www.cfainstitute.org/sites/default/files/-/media/documents/book/rf-publication/2013/rf-v2013-n3-1-pdf.pdf">
+                            Fundamentals of Futures and Options.
+                        </a>
+                        Research Foundation of CFA Institute,
+                        2013. Apêndice sobre conceitos de juros.
+                        Em inglês.
+                    </li>
+                </ul>
+            </div>
+
+            <div class="diagnostic-actions">
+                <button
+                    class="auth-submit"
+                    type="button"
+                    data-complete-lesson
+                    disabled
+                >
+                    Verificando progresso...
+                </button>
+            </div>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-action"
+                    href="/aulas/avancado/01-avaliacao-de-renda-fixa/06-duration-modificada.html"
+                >
+                    Aula anterior
+                </a>
+
+                <a
+                    class="secondary-action"
+                    href="/aulas.html?moduloId=7"
+                    data-lesson-back
+                >
+                    Voltar às aulas do módulo
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

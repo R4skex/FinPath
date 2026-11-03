@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="description"
+        content="Aprenda a organizar premissas, comparar cenários e interpretar uma tabela de sensibilidade em avaliações de empresas."
+    >
+
+    <title>Premissas, cenários e sensibilidade | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html?trilhaId=3">
+            Trilha avançada
+        </a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="127"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    Avaliação de ações
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Premissas, cenários e sensibilidade
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> Avaliação de ações ·
+                    <strong>Aula:</strong> 8 de 9.
+                </p>
+
+                <p>
+                    Uma avaliação depende de hipóteses sobre resultados,
+                    investimentos, riscos e crescimento.
+                    Nesta aula, investigaremos como essas hipóteses
+                    afetam o valor calculado.
+                </p>
+
+                <h2>Objetivos da aula</h2>
+
+                <ul>
+                    <li>Distinguir informação observada e premissa de projeção.</li>
+                    <li>Diferenciar cenários e análise de sensibilidade.</li>
+                    <li>Interpretar uma matriz de WACC e crescimento terminal.</li>
+                    <li>Construir cenários com coerência econômica.</li>
+                    <li>Comunicar resultados sem falsa precisão.</li>
+                </ul>
+
+                <p>
+                    Todos os números são hipotéticos.
+                    Utilizaremos valores nominais na mesma moeda,
+                    fluxos ao final de cada ano
+                    e taxas anuais compatíveis.
+                </p>
+
+                <h2>1. O que é uma premissa?</h2>
+
+                <p>
+                    Uma premissa é uma hipótese utilizada
+                    para transformar informações disponíveis
+                    em uma projeção.
+                    Ela deve possuir justificativa,
+                    referência temporal e definição clara.
+                </p>
+
+                <p>
+                    A receita divulgada no último exercício
+                    é um dado histórico.
+                    A receita esperada para o próximo ano
+                    é uma estimativa.
+                    Mesmo quando uma projeção parte de dados reais,
+                    ela continua sujeita a incerteza.
+                </p>
+
+                <h3>Premissas que podem afetar uma avaliação</h3>
+
+                <ul>
+                    <li>Crescimento das vendas e participação de mercado.</li>
+                    <li>Custos, despesas e margens.</li>
+                    <li>Investimentos necessários à operação.</li>
+                    <li>Necessidade de capital de giro.</li>
+                    <li>Taxas de desconto e estrutura de financiamento.</li>
+                    <li>Crescimento e rentabilidade na fase estável.</li>
+                </ul>
+
+                <blockquote>
+                    Não escolha premissas apenas para produzir
+                    um valor próximo do preço que deseja justificar.
+                    Primeiro construa uma explicação econômica;
+                    depois examine o resultado.
+                </blockquote>
+
+                <h2>2. Retomando o exemplo de fluxo de caixa descontado</h2>
+
+                <p>
+                    Na aula 6, utilizamos:
+                </p>
+
+                <ul>
+                    <li>FCFF do ano 1: R$ 10 milhões.</li>
+                    <li>FCFF do ano 2: R$ 12 milhões.</li>
+                    <li>FCFF do ano 3: R$ 14 milhões.</li>
+                    <li>WACC: 10% ao ano.</li>
+                    <li>Crescimento terminal: 3% ao ano.</li>
+                    <li>Dívida financeira considerada: R$ 40 milhões.</li>
+                    <li>Caixa excedente fora das operações: R$ 10 milhões.</li>
+                    <li>Quantidade de ações com direitos iguais: 10 milhões.</li>
+                </ul>
+
+                <p>
+                    Mantendo essas condições e sem outros ajustes,
+                    obtivemos:
+                </p>
+
+                <p>
+                    <strong>
+                        Valor das operações ≈ R$ 184,30 milhões.
+                    </strong><br>
+                    <strong>
+                        Valor do capital próprio ≈ R$ 154,30 milhões.
+                    </strong><br>
+                    <strong>
+                        Valor estimado por ação ≈ R$ 15,43.
+                    </strong>
+                </p>
+
+                <p>
+                    Esse é o resultado do cenário-base,
+                    não uma garantia de preço.
+                    Agora vamos modificar algumas premissas.
+                </p>
+
+                <h2>3. Análise de sensibilidade</h2>
+
+                <p>
+                    A análise de sensibilidade investiga
+                    como o resultado responde à mudança
+                    de uma ou mais variáveis selecionadas,
+                    mantendo as demais condições definidas.
+                </p>
+
+                <p>
+                    Primeiro, podemos alterar apenas o WACC.
+                    Depois, apenas o crescimento terminal.
+                    Uma matriz permite combinar
+                    as duas alterações.
+                </p>
+
+                <h3>Fórmulas utilizadas</h3>
+
+                <p>
+                    Para cada combinação:
+                </p>
+
+                <p>
+                    <strong>
+                        FCFF<sub>4</sub> = 14 × (1 + g)
+                    </strong>
+                </p>
+
+                <p>
+                    <strong>
+                        VT<sub>3</sub> =
+                        FCFF<sub>4</sub> ÷ (WACC − g)
+                    </strong>
+                </p>
+
+                <p>
+                    <strong>
+                        Valor das operações =
+                        10 ÷ (1 + WACC)
+                        + 12 ÷ (1 + WACC)²
+                        + 14 ÷ (1 + WACC)³
+                        + VT<sub>3</sub> ÷ (1 + WACC)³
+                    </strong>
+                </p>
+
+                <p>
+                    Os valores dessa fórmula estão
+                    em milhões de reais.
+                    Para chegar ao valor por ação:
+                </p>
+
+                <p>
+                    <strong>
+                        Valor por ação =
+                        (valor das operações − 40 + 10) ÷ 10
+                    </strong>
+                </p>
+
+                <p>
+                    O último divisor corresponde
+                    a dez milhões de ações.
+                    Mantemos dívida, caixa e quantidade
+                    de ações constantes neste exercício.
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Sensibilidade do valor por ação ao WACC e ao crescimento terminal"
+                    tabindex="0"
+                >
+                    <table>
+                        <caption>
+                            Valor estimado por ação em reais —
+                            FCFFs dos anos 1 a 3 mantidos
+                        </caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">WACC anual</th>
+                                <th scope="col">g = 2%</th>
+                                <th scope="col">g = 3%</th>
+                                <th scope="col">g = 4%</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">9%</th>
+                                <td>R$ 15,76</td>
+                                <td>R$ 18,57</td>
+                                <td>R$ 22,49</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">10%</th>
+                                <td>R$ 13,36</td>
+                                <td><strong>R$ 15,43</strong></td>
+                                <td>R$ 18,18</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">11%</th>
+                                <td>R$ 11,50</td>
+                                <td>R$ 13,08</td>
+                                <td>R$ 15,11</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3>Como ler a matriz?</h3>
+
+                <ul>
+                    <li>
+                        Na mesma coluna, compare diferentes WACCs,
+                        mantendo g constante.
+                    </li>
+                    <li>
+                        Na mesma linha, compare diferentes taxas g,
+                        mantendo WACC constante.
+                    </li>
+                    <li>
+                        A célula com WACC de 10% e g de 3%
+                        reproduz o cenário-base.
+                    </li>
+                </ul>
+
+                <p>
+                    Com g em 3%, elevar o WACC
+                    de 10% para 11% reduz o valor
+                    de aproximadamente R$ 15,43 para R$ 13,08.
+                    Usando os valores antes do arredondamento,
+                    a redução é de aproximadamente 15,24%.
+                </p>
+
+                <p>
+                    A matriz demonstra a resposta matemática
+                    do modelo. Ela não comprova
+                    que todas as combinações sejam
+                    igualmente plausíveis.
+                </p>
+
+                <h2>4. Cenários alteram conjuntos de premissas</h2>
+
+                <p>
+                    Um cenário descreve uma situação econômica
+                    e modifica, de forma coerente,
+                    as variáveis relacionadas a ela.
+                </p>
+
+                <p>
+                    Por exemplo, demanda mais fraca
+                    pode afetar vendas, margens,
+                    investimentos e capital de giro.
+                    O efeito líquido deve aparecer
+                    nos fluxos projetados.
+                </p>
+
+                <p>
+                    Considere estes cenários ilustrativos.
+                    Os FCFFs estão em milhões de reais
+                    e já representam os efeitos líquidos
+                    das hipóteses operacionais:
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Comparação dos cenários de avaliação"
+                    tabindex="0"
+                >
+                    <table>
+                        <caption>
+                            Conjuntos hipotéticos de premissas
+                        </caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Cenário</th>
+                                <th scope="col">FCFF anos 1, 2 e 3</th>
+                                <th scope="col">WACC</th>
+                                <th scope="col">g terminal</th>
+                                <th scope="col">Valor por ação</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Adverso</th>
+                                <td>8; 9; 10</td>
+                                <td>12%</td>
+                                <td>2%</td>
+                                <td>R$ 6,40</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Base</th>
+                                <td>10; 12; 14</td>
+                                <td>10%</td>
+                                <td>3%</td>
+                                <td>R$ 15,43</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Favorável</th>
+                                <td>12; 15; 18</td>
+                                <td>9%</td>
+                                <td>3,5%</td>
+                                <td>R$ 26,91</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    Os valores foram calculados
+                    com as mesmas fórmulas de desconto
+                    e com os ajustes de dívida e caixa
+                    definidos no exemplo.
+                </p>
+
+                <p>
+                    No cenário adverso, supomos menor geração
+                    de caixa e maior taxa exigida.
+                    No favorável, supomos maior geração
+                    de caixa e menor taxa exigida.
+                </p>
+
+                <p>
+                    Essas associações são hipóteses do exercício,
+                    não relações obrigatórias.
+                    Um cenário real precisa justificar
+                    cada mudança e suas conexões.
+                </p>
+
+                <p>
+                    Também não devemos elevar o crescimento
+                    sem considerar os investimentos necessários.
+                    Os FCFFs e a fase terminal precisam
+                    refletir esse financiamento da expansão.
+                </p>
+
+                <h2>5. Sensibilidade e cenário não são sinônimos</h2>
+
+                <div
+                    class="lesson-table lesson-table--text"
+                    role="region"
+                    aria-label="Diferenças entre sensibilidade e cenários"
+                    tabindex="0"
+                >
+                    <table>
+                        <caption>
+                            Ferramentas complementares
+                        </caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Ferramenta</th>
+                                <th scope="col">Pergunta principal</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Sensibilidade</th>
+                                <td>
+                                    Quanto o resultado muda
+                                    quando alteramos
+                                    determinadas variáveis?
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Cenário</th>
+                                <td>
+                                    Como o negócio e a avaliação
+                                    poderiam se comportar
+                                    sob um conjunto de condições?
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    A sensibilidade ajuda a localizar
+                    as variáveis mais influentes.
+                    Os cenários ajudam a investigar
+                    combinações de eventos e hipóteses.
+                </p>
+
+                <p>
+                    Alterar apenas uma célula pode ser
+                    um teste útil de sensibilidade,
+                    mas não constitui necessariamente
+                    uma descrição completa de um cenário.
+                </p>
+
+                <h2>6. Um intervalo de valores não é uma garantia</h2>
+
+                <p>
+                    Os cenários produziram valores
+                    entre R$ 6,40 e R$ 26,91.
+                    Isso não significa que a cotação
+                    ficará dentro desse intervalo.
+                </p>
+
+                <p>
+                    O intervalo também não é,
+                    automaticamente, um intervalo estatístico
+                    de confiança. Não atribuímos probabilidades
+                    aos cenários nem demonstramos
+                    uma distribuição de resultados.
+                </p>
+
+                <blockquote>
+                    Um cenário adverso é um cenário escolhido.
+                    Ele não representa necessariamente
+                    a pior situação possível.
+                </blockquote>
+
+                <p>
+                    Também não há razão para considerar
+                    a média simples dos cenários
+                    como o valor correto da ação.
+                    Uma ponderação por probabilidades
+                    exige hipóteses justificadas
+                    e continua sujeita a erro.
+                </p>
+
+                <h2>7. Como organizar premissas verificáveis?</h2>
+
+                <ol>
+                    <li>
+                        <strong>Defina a data da avaliação.</strong>
+                        Identifique quais informações
+                        estavam disponíveis naquele momento.
+                    </li>
+                    <li>
+                        <strong>Separe histórico e projeção.</strong>
+                        Marque claramente os valores realizados
+                        e os valores estimados.
+                    </li>
+                    <li>
+                        <strong>Registre a justificativa.</strong>
+                        Explique a ligação entre os dados,
+                        a hipótese e o negócio.
+                    </li>
+                    <li>
+                        <strong>Confira a consistência.</strong>
+                        Alinhe moeda, inflação,
+                        periodicidade, tributos e financiamento.
+                    </li>
+                    <li>
+                        <strong>Teste variáveis relevantes.</strong>
+                        Inclua fatores capazes
+                        de alterar a conclusão.
+                    </li>
+                    <li>
+                        <strong>Revise quando necessário.</strong>
+                        Atualize o modelo quando
+                        informações importantes mudarem.
+                    </li>
+                </ol>
+
+                <p>
+                    Escolher uma taxa maior para compensar
+                    um fluxo excessivamente otimista
+                    não corrige automaticamente o modelo.
+                    Fluxos e riscos precisam ser tratados
+                    de forma consistente.
+                </p>
+
+                <p>
+                    Evite também contar o mesmo efeito
+                    repetidamente, reduzindo fluxos
+                    e acrescentando ajustes de risco
+                    sem explicar o que cada um representa.
+                </p>
+
+                <h2>8. Como comunicar o resultado?</h2>
+
+                <p>
+                    Em vez de apresentar apenas
+                    “a ação vale R$ 15,43”,
+                    informe que esse valor foi obtido
+                    com determinado conjunto de premissas.
+                </p>
+
+                <ul>
+                    <li>Qual método foi utilizado?</li>
+                    <li>Quais fluxos e taxas foram considerados?</li>
+                    <li>Quais variáveis mais influenciam o resultado?</li>
+                    <li>O que poderia invalidar a projeção?</li>
+                    <li>Quais limitações não foram capturadas?</li>
+                </ul>
+
+                <p>
+                    Casas decimais ajudam a conferir
+                    a execução dos cálculos.
+                    Elas não demonstram que a estimativa
+                    econômica possui a mesma precisão.
+                </p>
+
+                <h2>Conceitos importantes</h2>
+
+                <ul>
+                    <li>
+                        <strong>Premissa:</strong>
+                        hipótese utilizada na projeção.
+                    </li>
+                    <li>
+                        <strong>Cenário-base:</strong>
+                        conjunto de hipóteses adotado
+                        como referência de comparação.
+                    </li>
+                    <li>
+                        <strong>Sensibilidade:</strong>
+                        resposta do resultado
+                        às variáveis selecionadas.
+                    </li>
+                    <li>
+                        <strong>Coerência:</strong>
+                        compatibilidade econômica
+                        entre as hipóteses.
+                    </li>
+                    <li>
+                        <strong>Incerteza:</strong>
+                        possibilidade de os resultados
+                        diferirem das projeções.
+                    </li>
+                </ul>
+
+                <h2>Atividade de reflexão</h2>
+
+                <p>
+                    Retome os FCFFs de R$ 10, R$ 12
+                    e R$ 14 milhões.
+                    Mantenha g em 3%,
+                    mas utilize WACC de 11%.
+                </p>
+
+                <p>
+                    Considere dívida de R$ 40 milhões,
+                    caixa excedente de R$ 10 milhões
+                    e 10 milhões de ações,
+                    sem outros ajustes.
+                </p>
+
+                <p>
+                    Calcule o valor terminal no ano 3
+                    e o valor estimado por ação.
+                    Essa alteração isolada descreve
+                    um cenário econômico completo?
+                </p>
+
+                <details>
+                    <summary>Conferir a resolução</summary>
+
+                    <p>
+                        FCFF<sub>4</sub> =
+                        14 × 1,03 = 14,42 milhões.
+                    </p>
+
+                    <p>
+                        VT<sub>3</sub> =
+                        14,42 ÷ (0,11 − 0,03).<br>
+                        <strong>
+                            VT<sub>3</sub> = R$ 180,25 milhões.
+                        </strong>
+                    </p>
+
+                    <p>
+                        Valor das operações =
+                        10 ÷ 1,11
+                        + 12 ÷ 1,11²
+                        + 14 ÷ 1,11³
+                        + 180,25 ÷ 1,11³.
+                    </p>
+
+                    <p>
+                        <strong>
+                            Valor das operações
+                            ≈ R$ 160,78 milhões.
+                        </strong>
+                    </p>
+
+                    <p>
+                        Capital próprio ≈
+                        160,78 − 40 + 10
+                        = R$ 130,78 milhões.
+                    </p>
+
+                    <p>
+                        Valor por ação ≈
+                        130,78 milhões ÷ 10 milhões.<br>
+                        <strong>
+                            Valor estimado por ação ≈ R$ 13,08.
+                        </strong>
+                    </p>
+
+                    <p>
+                        Os cálculos mantêm precisão
+                        antes do arredondamento.
+                        A mudança isolada do WACC
+                        é um teste de sensibilidade.
+                        Para um cenário completo,
+                        precisaríamos explicar
+                        as condições econômicas
+                        e seus outros efeitos relevantes.
+                    </p>
+                </details>
+
+                <h2>Resumo</h2>
+
+                <p>
+                    Premissas precisam de justificativa.
+                    Sensibilidade mostra a resposta matemática
+                    às mudanças selecionadas.
+                    Cenários combinam hipóteses
+                    para representar condições possíveis.
+                </p>
+
+                <p>
+                    Utilize essas ferramentas para compreender
+                    a dependência do modelo,
+                    sem transformar intervalos,
+                    médias ou resultados pontuais
+                    em garantias.
+                </p>
+
+                <p>
+                    Na próxima aula, reuniremos os conceitos
+                    em um <strong>
+                        estudo de caso de análise fundamentalista
+                    </strong>.
+                </p>
+
+                <h2>Referências e leitura complementar</h2>
+
+                <ul>
+                    <li>
+                        ASSAF NETO, Alexandre.
+                        <cite>Mercado Financeiro</cite>. Atlas.
+                    </li>
+
+                    <li>
+                        CFA INSTITUTE.
+                        <a href="https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/equity-valuation-applications-and-processes">
+                            Equity Valuation:
+                            Applications and Processes.
+                        </a>
+                        Em inglês.
+                    </li>
+
+                    <li>
+                        CFA INSTITUTE.
+                        <a href="https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules/financial-modelling">
+                            Financial Modeling.
+                        </a>
+                        Em inglês.
+                    </li>
+
+                    <li>
+                        DAMODARAN, Aswath.
+                        <a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/valquestions/stablegrowthrate.htm">
+                            The Stable Growth Rate.
+                        </a>
+                        NYU Stern. Em inglês.
+                    </li>
+                </ul>
+            </div>
+
+            <div class="diagnostic-actions">
+                <button
+                    class="auth-submit"
+                    type="button"
+                    data-complete-lesson
+                    disabled
+                >
+                    Verificando progresso...
+                </button>
+            </div>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-action"
+                    href="/aulas/avancado/02-avaliacao-de-acoes/07-modelo-de-desconto-de-dividendos.html"
+                >
+                    Aula anterior
+                </a>
+
+                <a
+                    class="secondary-action"
+                    href="/aulas.html?moduloId=8"
+                    data-lesson-back
+                >
+                    Voltar às aulas do módulo
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

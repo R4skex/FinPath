@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="description"
+        content="Aprenda a calcular a duration modificada e estimar a sensibilidade do preço de títulos às mudanças nas taxas de juros."
+    >
+
+    <title>Duration modificada | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html?trilhaId=3">
+            Trilha avançada
+        </a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="117"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    Avaliação de renda fixa
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Duration modificada
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> Avaliação de renda fixa ·
+                    <strong>Aula:</strong> 6 de 8.
+                </p>
+
+                <p>
+                    Na aula anterior, calculamos o prazo médio ponderado
+                    dos pagamentos. Agora utilizaremos essa informação
+                    para estimar como o preço de um título reage
+                    a pequenas mudanças na taxa de retorno exigida.
+                </p>
+
+                <h2>Objetivos da aula</h2>
+
+                <ul>
+                    <li>Calcular a duration modificada.</li>
+                    <li>Estimar variações percentuais e monetárias do preço.</li>
+                    <li>Distinguir porcentagens, pontos percentuais e pontos-base.</li>
+                    <li>Comparar a aproximação com a reprecificação dos fluxos.</li>
+                    <li>Reconhecer as hipóteses e limitações da medida.</li>
+                </ul>
+
+                <p>
+                    Os exemplos utilizam títulos hipotéticos com pagamentos
+                    nominais fixos, períodos anuais completos e YTM efetiva
+                    anual. Mantemos a mesma data de avaliação e
+                    desconsideramos custos, impostos e inadimplência.
+                </p>
+
+                <h2>1. De prazo médio para sensibilidade</h2>
+
+                <p>
+                    A Duration de Macaulay resume os prazos dos pagamentos,
+                    ponderados pelos seus valores presentes.
+                    A duration modificada ajusta essa medida para
+                    expressar a sensibilidade do preço à YTM.
+                </p>
+
+                <p>
+                    Para a convenção de taxa anual efetiva utilizada
+                    nesta aula:
+                </p>
+
+                <p>
+                    <strong>
+                        D<sub>mod</sub> =
+                        D<sub>Mac</sub> ÷ (1 + y)
+                    </strong>
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>D<sub>mod</sub>:</strong>
+                        duration modificada.
+                    </li>
+                    <li>
+                        <strong>D<sub>Mac</sub>:</strong>
+                        Duration de Macaulay em anos.
+                    </li>
+                    <li>
+                        <strong>y:</strong>
+                        YTM anual efetiva em formato decimal.
+                    </li>
+                </ul>
+
+                <p>
+                    Uma duration modificada de 4 significa que uma alta
+                    de um ponto percentual na YTM está associada
+                    a uma queda aproximada de 4% no preço,
+                    mantidas as hipóteses do modelo.
+                </p>
+
+                <blockquote>
+                    Duration modificada é uma medida de sensibilidade.
+                    Ela não representa, sozinha, uma previsão
+                    do preço futuro ou uma garantia de perda máxima.
+                </blockquote>
+
+                <h2>2. Calculando com o título da aula anterior</h2>
+
+                <p>
+                    Retome o título com nominal de R$ 1.000,
+                    cupom anual de R$ 100, vencimento em três anos
+                    e YTM de 10% ao ano.
+                </p>
+
+                <p>
+                    Seu preço é R$ 1.000 e sua Duration de Macaulay,
+                    calculada com precisão, é aproximadamente
+                    2,735537 anos.
+                </p>
+
+                <p>
+                    D<sub>mod</sub> = 2,735537… ÷ 1,10<br>
+                    <strong>D<sub>mod</sub> ≈ 2,486852.</strong>
+                </p>
+
+                <p>
+                    O resultado significa uma variação aproximada
+                    de 2,486852% no preço para uma mudança
+                    de um ponto percentual na YTM,
+                    em sentido contrário.
+                </p>
+
+                <h2>3. Estimando a mudança no preço</h2>
+
+                <p>
+                    A aproximação de primeira ordem é:
+                </p>
+
+                <p>
+                    <strong>
+                        ΔP ÷ P ≈ −D<sub>mod</sub> × Δy
+                    </strong>
+                </p>
+
+                <p>
+                    O símbolo Δ indica variação.
+                    ΔP ÷ P é a variação relativa do preço,
+                    e Δy é a diferença entre as taxas,
+                    em formato decimal.
+                </p>
+
+                <p>
+                    O sinal negativo representa a relação inversa
+                    entre preço e taxa para os fluxos fixos
+                    considerados nesta aula.
+                </p>
+
+                <h3>Exemplo: alta de 10% para 10,5% ao ano</h3>
+
+                <p>
+                    A mudança da taxa é:
+                    <strong>Δy = 0,105 − 0,10 = 0,005.</strong>
+                </p>
+
+                <p>
+                    ΔP ÷ P ≈ −2,486852 × 0,005<br>
+                    ΔP ÷ P ≈ −0,01243426<br>
+                    <strong>Variação aproximada: −1,2434%.</strong>
+                </p>
+
+                <p>
+                    Para obter o preço estimado:
+                </p>
+
+                <p>
+                    P<sub>novo</sub> ≈ P ×
+                    (1 − D<sub>mod</sub> × Δy)<br>
+                    P<sub>novo</sub> ≈ 1.000 ×
+                    (1 − 2,486852 × 0,005)<br>
+                    <strong>P<sub>novo</sub> ≈ R$ 987,57.</strong>
+                </p>
+
+                <h2>4. Pontos percentuais e pontos-base</h2>
+
+                <p>
+                    Um ponto-base corresponde a
+                    <strong>0,01 ponto percentual</strong>,
+                    ou 0,0001 em formato decimal.
+                    A abreviação em inglês é bp ou bps.
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Conversão de mudanças na taxa"
+                    tabindex="0"
+                >
+                    <table>
+                        <caption>
+                            Valores que podem entrar como Δy na fórmula
+                        </caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Mudança em pontos-base</th>
+                                <th scope="col">Pontos percentuais</th>
+                                <th scope="col">Δy decimal</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">1 bp</th>
+                                <td>0,01</td>
+                                <td>0,0001</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">25 bps</th>
+                                <td>0,25</td>
+                                <td>0,0025</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">50 bps</th>
+                                <td>0,50</td>
+                                <td>0,0050</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">100 bps</th>
+                                <td>1,00</td>
+                                <td>0,0100</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    Passar de 10% para 10,5% significa alta
+                    de 0,5 ponto percentual ou 50 pontos-base.
+                    Embora a taxa tenha aumentado 5% em relação
+                    ao seu valor inicial, esse aumento relativo
+                    não é o Δy utilizado na fórmula.
+                </p>
+
+                <p>
+                    Também não utilize 0,5 como Δy nesse exemplo:
+                    esse número representaria 50 pontos percentuais.
+                    Para uma queda de 50 pontos-base,
+                    utilize Δy = −0,005.
+                </p>
+
+                <h2>5. Aproximação versus reprecificação</h2>
+
+                <p>
+                    Podemos conferir o preço descontando novamente
+                    os mesmos pagamentos pela nova YTM:
+                </p>
+
+                <p>
+                    <strong>
+                        P(y) = 100 ÷ (1 + y) +
+                        100 ÷ (1 + y)² +
+                        1.100 ÷ (1 + y)³
+                    </strong>
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Comparação entre duration e reprecificação"
+                    tabindex="0"
+                >
+                    <table>
+                        <caption>
+                            Estimativas a partir da posição inicial:
+                            preço R$ 1.000 e YTM 10%
+                        </caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Nova YTM anual</th>
+                                <th scope="col">Δy</th>
+                                <th scope="col">Preço pela duration</th>
+                                <th scope="col">Preço reprecificado</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">9,5%</th>
+                                <td>−0,005</td>
+                                <td>R$ 1.012,43</td>
+                                <td>R$ 1.012,54</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">10,5%</th>
+                                <td>+0,005</td>
+                                <td>R$ 987,57</td>
+                                <td>R$ 987,67</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">11%</th>
+                                <td>+0,010</td>
+                                <td>R$ 975,13</td>
+                                <td>R$ 975,56</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    As contas utilizam mais casas decimais;
+                    a tabela apresenta os resultados em centavos.
+                    Cada linha parte da mesma posição inicial,
+                    sem passagem do tempo nem pagamento de cupom.
+                </p>
+
+                <p>
+                    A duration descreve uma aproximação linear local.
+                    A relação real entre preço e taxa é curva,
+                    por isso os resultados não coincidem exatamente.
+                    Neste exemplo, a diferença aumenta
+                    quando ampliamos a mudança da taxa.
+                </p>
+
+                <p>
+                    Na próxima aula, estudaremos a
+                    <strong>convexidade</strong>,
+                    que permite acrescentar um ajuste de segunda ordem.
+                </p>
+
+                <h2>6. Sensibilidade em reais e DV01</h2>
+
+                <p>
+                    Para converter a variação relativa
+                    em uma estimativa monetária:
+                </p>
+
+                <p>
+                    <strong>
+                        ΔP ≈ −P × D<sub>mod</sub> × Δy
+                    </strong>
+                </p>
+
+                <p>
+                    Uma medida relacionada é a magnitude aproximada
+                    da mudança no valor para um ponto-base:
+                </p>
+
+                <p>
+                    <strong>
+                        DV01 ≈ P × D<sub>mod</sub> × 0,0001
+                    </strong>
+                </p>
+
+                <p>
+                    Para uma unidade do título de R$ 1.000:
+                </p>
+
+                <p>
+                    DV01 ≈ 1.000 × 2,486852 × 0,0001<br>
+                    <strong>DV01 ≈ R$ 0,248685 por ponto-base.</strong>
+                </p>
+
+                <p>
+                    Nesta aula, apresentamos a DV01 como magnitude positiva.
+                    Uma alta de um ponto-base implica queda aproximada
+                    desse valor; uma redução implica alta aproximada.
+                    Em uma posição com várias unidades,
+                    considere o valor total da posição.
+                </p>
+
+                <h2>7. A convenção da taxa importa</h2>
+
+                <p>
+                    Nos exemplos, y é uma taxa anual efetiva.
+                    Não substitua essa convenção por uma cotação
+                    nominal anual sem ajustar o cálculo.
+                </p>
+
+                <p>
+                    Se a taxa for cotada como nominal anual j,
+                    com m capitalizações por ano, a relação usual
+                    para a sensibilidade em relação a j é:
+                </p>
+
+                <p>
+                    <strong>
+                        D<sub>mod</sub> =
+                        D<sub>Mac</sub> ÷ (1 + j/m)
+                    </strong>
+                </p>
+
+                <p>
+                    Nessa expressão, a Duration de Macaulay deve estar
+                    em anos e a variação utilizada deve ser a da
+                    mesma taxa nominal anual j.
+                </p>
+
+                <p>
+                    Por exemplo, 12% nominais ao ano com capitalização
+                    semestral correspondem a 6% por semestre,
+                    equivalentes a 12,36% efetivos ao ano.
+                    Dividir uma taxa anual efetiva por dois
+                    não produz, em geral, sua taxa semestral equivalente.
+                </p>
+
+                <h2>8. Hipóteses e limites</h2>
+
+                <ul>
+                    <li>
+                        <strong>Mudança pequena:</strong>
+                        a estimativa é local; variações maiores
+                        podem ampliar o erro.
+                    </li>
+                    <li>
+                        <strong>Fluxos fixos:</strong>
+                        o cálculo apresentado mantém os pagamentos
+                        contratuais inalterados.
+                    </li>
+                    <li>
+                        <strong>Mesma data:</strong>
+                        a aproximação isola a alteração da taxa,
+                        sem incorporar automaticamente a passagem
+                        do tempo ou novos cupons recebidos.
+                    </li>
+                    <li>
+                        <strong>Uma medida de yield:</strong>
+                        mudanças diferentes nos vários trechos
+                        da curva exigem análise adicional.
+                    </li>
+                    <li>
+                        <strong>Riscos adicionais:</strong>
+                        crédito, liquidez e opções contratuais
+                        não são resumidos integralmente por esse número.
+                    </li>
+                </ul>
+
+                <p>
+                    A medida também precisa ser recalculada
+                    quando preço, taxa, prazo restante ou fluxos mudam.
+                    Uma duration calculada hoje não fica
+                    permanentemente válida para a posição.
+                </p>
+
+                <h2>Atividade de reflexão</h2>
+
+                <p>
+                    Uma posição vale R$ 2.000 e possui duration modificada
+                    de 4,2, medida em relação à YTM anual considerada.
+                    Estime o preço após uma alta de 25 pontos-base.
+                    Depois estime o preço após uma queda
+                    de 25 pontos-base, partindo da mesma posição inicial.
+                </p>
+
+                <details>
+                    <summary>Conferir a resolução</summary>
+
+                    <p>
+                        <strong>Alta de 25 pontos-base:</strong><br>
+                        Δy = +0,0025.<br>
+                        ΔP ÷ P ≈ −4,2 × 0,0025 = −0,0105.<br>
+                        Variação aproximada: −1,05%.<br>
+                        P<sub>novo</sub> ≈ 2.000 × 0,9895.<br>
+                        <strong>P<sub>novo</sub> ≈ R$ 1.979,00.</strong>
+                    </p>
+
+                    <p>
+                        <strong>Queda de 25 pontos-base:</strong><br>
+                        Δy = −0,0025.<br>
+                        ΔP ÷ P ≈ +0,0105.<br>
+                        Variação aproximada: +1,05%.<br>
+                        P<sub>novo</sub> ≈ 2.000 × 1,0105.<br>
+                        <strong>P<sub>novo</sub> ≈ R$ 2.021,00.</strong>
+                    </p>
+
+                    <p>
+                        A simetria desses resultados decorre
+                        da aproximação linear. A reprecificação
+                        completa pode apresentar valores diferentes.
+                    </p>
+                </details>
+
+                <h2>Resumo</h2>
+
+                <p>
+                    A duration modificada transforma informações
+                    sobre o prazo dos fluxos em uma medida de
+                    sensibilidade à taxa utilizada.
+                    Multiplique-a pela mudança da taxa em decimal,
+                    com sinal negativo, para estimar
+                    a variação relativa do preço.
+                </p>
+
+                <p>
+                    Verifique a convenção de capitalização,
+                    diferencie pontos percentuais de porcentagens
+                    e lembre-se de que a medida fornece
+                    uma aproximação, não um preço garantido.
+                </p>
+
+                <h2>Referências e leitura complementar</h2>
+
+                <ul>
+                    <li>
+                        ASSAF NETO, Alexandre.
+                        <cite>Mercado Financeiro</cite>. Atlas.
+                    </li>
+
+                    <li>
+                        CFA INSTITUTE.
+                        <a href="https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/yield-based-bond-duration-measures-and-properties">
+                            Yield-Based Bond Duration Measures and Properties.
+                        </a>
+                        Em inglês.
+                    </li>
+
+                    <li>
+                        CFA INSTITUTE.
+                        <a href="https://www.cfainstitute.org/sites/default/files/-/media/documents/book/curriculum-update/rrv-2017-n1-1.pdf">
+                            Yield Curve Strategies.
+                        </a>
+                        Em inglês.
+                    </li>
+
+                    <li>
+                        CME GROUP.
+                        <a href="https://www.cmegroup.com/education/courses/introduction-to-treasuries/how-can-you-measure-risk-in-treasuries">
+                            How Can You Measure Risk in Treasuries?
+                        </a>
+                        Em inglês.
+                    </li>
+                </ul>
+            </div>
+
+            <div class="diagnostic-actions">
+                <button
+                    class="auth-submit"
+                    type="button"
+                    data-complete-lesson
+                    disabled
+                >
+                    Verificando progresso...
+                </button>
+            </div>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-action"
+                    href="/aulas/avancado/01-avaliacao-de-renda-fixa/05-duration-de-macaulay.html"
+                >
+                    Aula anterior
+                </a>
+
+                <a
+                    class="secondary-action"
+                    href="/aulas.html?moduloId=7"
+                    data-lesson-back
+                >
+                    Voltar às aulas do módulo
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>
