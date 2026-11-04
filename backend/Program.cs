@@ -279,6 +279,71 @@ app.MapGet("/api/auth/me", (HttpContext context) =>
     });
 }).RequireAuthorization();
 
+app.MapPut("/api/auth/me", async (
+    EditarContaRequest request,
+    UsuarioRepository repository,
+    HttpContext context,
+    IAntiforgery antiforgery,
+    CancellationToken cancellationToken) =>
+{
+    if (!int.TryParse(context.User.FindFirstValue(ClaimTypes.NameIdentifier), out var usuarioId))
+        return Results.Unauthorized();
+
+    try
+    {
+        await antiforgery.ValidateRequestAsync(context);
+    }
+    catch (AntiforgeryValidationException)
+    {
+        return Results.BadRequest(new { mensagem = "Atualize a página e tente novamente." });
+    }
+
+    var dados = new EditarContaRequest(
+        request.Nome?.Trim() ?? "",
+        request.Email?.Trim().ToLowerInvariant() ?? "");
+    var validacoes = new List<ValidationResult>();
+    if (!Validator.TryValidateObject(dados, new ValidationContext(dados), validacoes, true))
+    {
+        return Results.BadRequest(new
+        {
+            mensagem = string.Join(" ", validacoes.Select(v => v.ErrorMessage))
+        });
+    }
+
+    try
+    {
+        var existente = await repository.BuscarPorEmailAsync(dados.Email);
+        if (existente is not null && existente.Id != usuarioId)
+            return Results.Conflict(new { mensagem = "Este e-mail já está cadastrado em outra conta." });
+
+        if (!await repository.AtualizarAsync(usuarioId, dados.Nome, dados.Email, cancellationToken))
+        {
+            await context.SignOutAsync(CookieAuthenticationDefaults.AuthenticationScheme);
+            return Results.Unauthorized();
+        }
+    }
+    catch (SqlException exception) when (exception.Number is 2601 or 2627)
+    {
+        return Results.Conflict(new { mensagem = "Este e-mail já está cadastrado em outra conta." });
+    }
+    catch (SqlException)
+    {
+        return Results.Problem(title: "Não foi possível salvar seus dados. Tente novamente.", statusCode: 503);
+    }
+
+    // Renova os dados da sessão sem mudar sua validade original.
+    var autenticacao = await context.AuthenticateAsync(CookieAuthenticationDefaults.AuthenticationScheme);
+    var identidade = new ClaimsIdentity(context.User.Claims, CookieAuthenticationDefaults.AuthenticationScheme);
+    foreach (var claim in identidade.FindAll(ClaimTypes.Name).Concat(identidade.FindAll(ClaimTypes.Email)).ToList())
+        identidade.RemoveClaim(claim);
+    identidade.AddClaim(new Claim(ClaimTypes.Name, dados.Nome));
+    identidade.AddClaim(new Claim(ClaimTypes.Email, dados.Email));
+    await context.SignInAsync(CookieAuthenticationDefaults.AuthenticationScheme,
+        new ClaimsPrincipal(identidade), autenticacao.Properties);
+    context.Response.Headers.CacheControl = "no-store";
+    return Results.Ok(new { id = usuarioId, nome = dados.Nome, email = dados.Email });
+}).RequireAuthorization();
+
 app.MapGet("/api/auth/csrf", (
     HttpContext context,
     IAntiforgery antiforgery) =>

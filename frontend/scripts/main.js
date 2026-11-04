@@ -8,8 +8,8 @@ var __awaiter = (this && this.__awaiter) || function (thisArg, _arguments, P, ge
         step((generator = generator.apply(thisArg, _arguments || [])).next());
     });
 };
-var _a;
-var _b;
+var _a, _b;
+var _c;
 function verificarSessao() {
     return __awaiter(this, void 0, void 0, function* () {
         const paginaProtegida = document.querySelector("[data-diagnostic], [data-result-page]");
@@ -83,6 +83,155 @@ function atualizarHome() {
     });
 }
 void atualizarHome();
+const accountToggle = document.querySelector("[data-account-toggle]");
+const accountOptions = document.querySelector("#account-options");
+if (accountToggle && accountOptions) {
+    const closeAccountOptions = () => {
+        accountOptions.hidden = true;
+        accountToggle.setAttribute("aria-expanded", "false");
+    };
+    accountToggle.addEventListener("click", () => {
+        accountOptions.hidden = !accountOptions.hidden;
+        accountToggle.setAttribute("aria-expanded", String(!accountOptions.hidden));
+    });
+    document.addEventListener("click", event => {
+        var _a;
+        if (event.target instanceof Node &&
+            !((_a = accountToggle.parentElement) === null || _a === void 0 ? void 0 : _a.contains(event.target)))
+            closeAccountOptions();
+    });
+    document.addEventListener("keydown", event => {
+        if (event.key === "Escape" && !accountOptions.hidden) {
+            closeAccountOptions();
+            accountToggle.focus();
+        }
+    });
+    (_a = accountToggle.parentElement) === null || _a === void 0 ? void 0 : _a.addEventListener("focusout", event => {
+        var _a;
+        if (!(event.relatedTarget instanceof Node) ||
+            !((_a = accountToggle.parentElement) === null || _a === void 0 ? void 0 : _a.contains(event.relatedTarget)))
+            closeAccountOptions();
+    });
+}
+function carregarConta() {
+    return __awaiter(this, void 0, void 0, function* () {
+        const page = document.querySelector("[data-account-page]");
+        const message = page === null || page === void 0 ? void 0 : page.querySelector("[data-account-message]");
+        const details = page === null || page === void 0 ? void 0 : page.querySelector("[data-account-details]");
+        const name = page === null || page === void 0 ? void 0 : page.querySelector("[data-account-name]");
+        const email = page === null || page === void 0 ? void 0 : page.querySelector("[data-account-email]");
+        if (!page || !message || !details || !name || !email)
+            return;
+        try {
+            const response = yield fetch("/api/auth/me", {
+                credentials: "same-origin", cache: "no-store"
+            });
+            if (response.status === 401) {
+                window.location.replace("/login.html");
+                return;
+            }
+            if (!response.ok)
+                throw new Error("Não foi possível carregar sua conta. Atualize a página para tentar novamente.");
+            const usuario = yield response.json();
+            if (typeof usuario.nome !== "string" || typeof usuario.email !== "string") {
+                throw new Error("Não foi possível carregar os dados da sua conta.");
+            }
+            name.textContent = usuario.nome;
+            email.textContent = usuario.email;
+            details.hidden = false;
+            message.textContent = "";
+            const form = page.querySelector("[data-account-form]");
+            const edit = page.querySelector("[data-account-edit]");
+            const cancel = page.querySelector("[data-account-cancel]");
+            const feedback = page.querySelector("[data-account-feedback]");
+            const nameInput = form === null || form === void 0 ? void 0 : form.querySelector("[name='nome']");
+            const emailInput = form === null || form === void 0 ? void 0 : form.querySelector("[name='email']");
+            const save = form === null || form === void 0 ? void 0 : form.querySelector("[type='submit']");
+            if (!form || !edit || !cancel || !feedback || !nameInput || !emailInput || !save)
+                return;
+            let saving = false;
+            const closeEditor = () => {
+                form.hidden = true;
+                edit.hidden = false;
+                edit.setAttribute("aria-expanded", "false");
+                edit.focus();
+            };
+            edit.addEventListener("click", () => {
+                var _a, _b;
+                nameInput.value = (_a = name.textContent) !== null && _a !== void 0 ? _a : "";
+                emailInput.value = (_b = email.textContent) !== null && _b !== void 0 ? _b : "";
+                feedback.textContent = "";
+                feedback.classList.remove("error");
+                form.hidden = false;
+                edit.hidden = true;
+                edit.setAttribute("aria-expanded", "true");
+                nameInput.focus();
+            });
+            cancel.addEventListener("click", () => {
+                if (saving)
+                    return;
+                feedback.textContent = "";
+                closeEditor();
+            });
+            form.addEventListener("submit", (event) => __awaiter(this, void 0, void 0, function* () {
+                event.preventDefault();
+                if (saving)
+                    return;
+                nameInput.value = nameInput.value.trim();
+                emailInput.value = emailInput.value.trim();
+                if (!form.reportValidity())
+                    return;
+                saving = true;
+                save.disabled = cancel.disabled = true;
+                nameInput.readOnly = emailInput.readOnly = true;
+                feedback.classList.remove("error");
+                feedback.textContent = "Salvando alterações...";
+                try {
+                    const tokenResponse = yield fetch("/api/auth/csrf", {
+                        credentials: "same-origin", cache: "no-store"
+                    });
+                    if (tokenResponse.status === 401) {
+                        window.location.replace("/login.html");
+                        return;
+                    }
+                    if (!tokenResponse.ok)
+                        throw new Error("Não foi possível preparar o salvamento. Tente novamente.");
+                    const { token } = yield tokenResponse.json();
+                    const response = yield fetch("/api/auth/me", {
+                        method: "PUT",
+                        credentials: "same-origin",
+                        headers: { "Content-Type": "application/json", "X-CSRF-TOKEN": token },
+                        body: JSON.stringify({ nome: nameInput.value, email: emailInput.value })
+                    });
+                    if (response.status === 401) {
+                        window.location.replace("/login.html");
+                        return;
+                    }
+                    const data = yield response.json().catch(() => null);
+                    if (!response.ok)
+                        throw new Error((data === null || data === void 0 ? void 0 : data.mensagem) || (data === null || data === void 0 ? void 0 : data.title) || "Não foi possível salvar seus dados.");
+                    name.textContent = data.nome;
+                    email.textContent = data.email;
+                    closeEditor();
+                    feedback.textContent = "Informações atualizadas com sucesso.";
+                }
+                catch (error) {
+                    feedback.classList.add("error");
+                    feedback.textContent = error instanceof Error ? error.message : "Não foi possível salvar seus dados. Tente novamente.";
+                }
+                finally {
+                    saving = false;
+                    save.disabled = cancel.disabled = false;
+                    nameInput.readOnly = emailInput.readOnly = false;
+                }
+            }));
+        }
+        catch (error) {
+            message.textContent = error instanceof Error ? error.message : "Não foi possível carregar sua conta.";
+        }
+    });
+}
+void carregarConta();
 /*
  * DADOS PROVISÓRIOS DO FRONTEND
  * Estas questões existem somente para demonstrar o fluxo enquanto a API não está pronta.
@@ -267,7 +416,7 @@ if (resultPage) {
         if (level)
             level.textContent = diagnosticResult.level;
         if (description) {
-            description.textContent = (_b = diagnosticResult.motivoRecomendacao) !== null && _b !== void 0 ? _b : descriptions[diagnosticResult.level];
+            description.textContent = (_c = diagnosticResult.motivoRecomendacao) !== null && _c !== void 0 ? _c : descriptions[diagnosticResult.level];
         }
         if (percentage)
             percentage.textContent = `${diagnosticResult.percentage}%`;
@@ -276,7 +425,7 @@ if (resultPage) {
         const blocks = resultPage.querySelector("[data-result-blocks]");
         if (blocks) {
             blocks.replaceChildren();
-            if ((_a = diagnosticResult.blocos) === null || _a === void 0 ? void 0 : _a.length) {
+            if ((_b = diagnosticResult.blocos) === null || _b === void 0 ? void 0 : _b.length) {
                 for (const bloco of diagnosticResult.blocos) {
                     const item = document.createElement("div");
                     item.className = "topic-result";
@@ -302,42 +451,43 @@ if (resultPage) {
         }
     }
 }
-const logoutButton = document.querySelector("[data-logout]");
-logoutButton === null || logoutButton === void 0 ? void 0 : logoutButton.addEventListener("click", () => __awaiter(void 0, void 0, void 0, function* () {
-    logoutButton.disabled = true;
-    try {
-        const tokenResponse = yield fetch("/api/auth/csrf", {
-            credentials: "same-origin",
-            cache: "no-store"
-        });
-        if (tokenResponse.status === 401) {
-            window.location.replace("/login.html");
-            return;
-        }
-        if (!tokenResponse.ok) {
-            throw new Error("Não foi possível preparar a saída.");
-        }
-        const { token } = yield tokenResponse.json();
-        const response = yield fetch("/api/auth/logout", {
-            method: "POST",
-            credentials: "same-origin",
-            headers: {
-                "X-CSRF-TOKEN": token
+document.querySelectorAll("[data-logout]").forEach(logoutButton => {
+    logoutButton.addEventListener("click", () => __awaiter(void 0, void 0, void 0, function* () {
+        logoutButton.disabled = true;
+        try {
+            const tokenResponse = yield fetch("/api/auth/csrf", {
+                credentials: "same-origin",
+                cache: "no-store"
+            });
+            if (tokenResponse.status === 401) {
+                window.location.replace("/login.html");
+                return;
             }
-        });
-        if (!response.ok && response.status !== 401) {
-            throw new Error("Não foi possível encerrar a sessão.");
+            if (!tokenResponse.ok) {
+                throw new Error("Não foi possível preparar a saída.");
+            }
+            const { token } = yield tokenResponse.json();
+            const response = yield fetch("/api/auth/logout", {
+                method: "POST",
+                credentials: "same-origin",
+                headers: {
+                    "X-CSRF-TOKEN": token
+                }
+            });
+            if (!response.ok && response.status !== 401) {
+                throw new Error("Não foi possível encerrar a sessão.");
+            }
+            sessionStorage.removeItem("finpathDiagnosticResult");
+            window.location.replace("/login.html");
         }
-        sessionStorage.removeItem("finpathDiagnosticResult");
-        window.location.replace("/login.html");
-    }
-    catch (_a) {
-        alert("Não foi possível sair. Tente novamente.");
-    }
-    finally {
-        logoutButton.disabled = false;
-    }
-}));
+        catch (_a) {
+            alert("Não foi possível sair. Tente novamente.");
+        }
+        finally {
+            logoutButton.disabled = false;
+        }
+    }));
+});
 function carregarHistorico() {
     return __awaiter(this, void 0, void 0, function* () {
         const page = document.querySelector("[data-history-page]");

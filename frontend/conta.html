@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha conta | FINPATH</title>
+    <link rel="stylesheet" href="./styles/main.css?v=conta-2">
+</head>
+<body class="result-page account-page">
+    <header class="navbar">
+        <a class="logo" href="./index.html" aria-label="FINPATH — início">FIN<span>PATH</span></a>
+        <a class="login-link" href="./index.html">Voltar ao início</a>
+    </header>
+    <main class="result-main">
+        <section class="result-card" data-account-page aria-labelledby="account-title">
+            <div class="result-header">
+                <span class="auth-eyebrow">SEU PERFIL</span>
+                <h1 id="account-title">Minha conta</h1>
+                <p>Seus dados e atalhos para continuar aprendendo.</p>
+            </div>
+            <p data-account-message role="status" aria-live="polite">Carregando sua conta...</p>
+            <div data-account-details hidden>
+                <dl class="account-details">
+                    <div><dt>Nome</dt><dd data-account-name></dd></div>
+                    <div><dt>E-mail</dt><dd data-account-email></dd></div>
+                </dl>
+                <button class="secondary-action" type="button" data-account-edit
+                        aria-expanded="false" aria-controls="account-edit-form">Editar informações</button>
+                <form class="account-edit-form" id="account-edit-form" data-account-form hidden>
+                    <h2>Editar informações</h2>
+                    <div>
+                        <label for="account-name">Nome completo</label>
+                        <input id="account-name" name="nome" type="text" required maxlength="150" autocomplete="name">
+                    </div>
+                    <div>
+                        <label for="account-email">E-mail</label>
+                        <input id="account-email" name="email" type="email" required maxlength="254" autocomplete="email">
+                        <p class="account-field-help">Este será o e-mail usado para entrar na sua conta.</p>
+                    </div>
+                    <div class="result-actions">
+                        <button class="primary-button" type="submit">Salvar alterações</button>
+                        <button class="secondary-action" type="button" data-account-cancel>Cancelar</button>
+                    </div>
+                </form>
+                <p class="account-feedback" data-account-feedback role="status" aria-live="polite"></p>
+                <div class="result-actions">
+                    <a class="primary-button" href="./trilha.html">Minha trilha</a>
+                    <a class="secondary-action" href="./historico-avaliacoes.html">Histórico de avaliações</a>
+                    <button class="secondary-action" type="button" data-logout>Sair da conta</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="./scripts/main.js?v=conta-2"></script>
+</body>
+</html>

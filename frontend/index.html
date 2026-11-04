@@ -6,7 +6,7 @@
 
     <title>FINPATH | Educação Financeira</title>
 
-    <link rel="stylesheet" href="./styles/main.css?v=home-reference-5">
+    <link rel="stylesheet" href="./styles/main.css?v=conta-1">
 </head>
 
 <body class="home-page">
@@ -47,11 +47,19 @@
                     <path d="M5 17h14l-2-3V9a5 5 0 0 0-10 0v5l-2 3Zm5 3a2 2 0 0 0 4 0M12 2v2"/>
                 </svg>
             </button>
-            <button type="button" class="home-account" disabled data-member-action hidden
-                    aria-label="Conta do usuário — em breve" title="Conta do usuário — em breve">
-                <span class="home-avatar" data-home-initials>EU</span>
-                <svg class="home-svg home-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
-            </button>
+            <div class="home-account-wrapper" data-member-action hidden>
+                <button type="button" class="home-account" data-account-toggle
+                        aria-label="Opções da minha conta" aria-expanded="false" aria-controls="account-options">
+                    <span class="home-avatar" data-home-initials>EU</span>
+                    <svg class="home-svg home-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
+                </button>
+                <nav class="account-options" id="account-options" aria-label="Minha conta" hidden>
+                    <a href="./conta.html">Minha conta</a>
+                    <a href="./trilha.html">Minha trilha</a>
+                    <a href="./historico-avaliacoes.html">Histórico de avaliações</a>
+                    <button type="button" data-logout>Sair da conta</button>
+                </nav>
+            </div>
         </div>
 
     </header>
@@ -374,7 +382,7 @@
     </footer>
 
 
-    <script src="./scripts/main.js?v=home-reference-5"></script>
+    <script src="./scripts/main.js?v=conta-2"></script>
 
 </body>
 </html>

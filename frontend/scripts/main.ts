@@ -77,6 +77,140 @@ async function atualizarHome(): Promise<void> {
 
 void atualizarHome();
 
+const accountToggle = document.querySelector<HTMLButtonElement>("[data-account-toggle]");
+const accountOptions = document.querySelector<HTMLElement>("#account-options");
+if (accountToggle && accountOptions) {
+    const closeAccountOptions = (): void => {
+        accountOptions.hidden = true;
+        accountToggle.setAttribute("aria-expanded", "false");
+    };
+    accountToggle.addEventListener("click", () => {
+        accountOptions.hidden = !accountOptions.hidden;
+        accountToggle.setAttribute("aria-expanded", String(!accountOptions.hidden));
+    });
+    document.addEventListener("click", event => {
+        if (event.target instanceof Node &&
+            !accountToggle.parentElement?.contains(event.target)) closeAccountOptions();
+    });
+    document.addEventListener("keydown", event => {
+        if (event.key === "Escape" && !accountOptions.hidden) {
+            closeAccountOptions();
+            accountToggle.focus();
+        }
+    });
+    accountToggle.parentElement?.addEventListener("focusout", event => {
+        if (!(event.relatedTarget instanceof Node) ||
+            !accountToggle.parentElement?.contains(event.relatedTarget)) closeAccountOptions();
+    });
+}
+
+async function carregarConta(): Promise<void> {
+    const page = document.querySelector<HTMLElement>("[data-account-page]");
+    const message = page?.querySelector<HTMLElement>("[data-account-message]");
+    const details = page?.querySelector<HTMLElement>("[data-account-details]");
+    const name = page?.querySelector<HTMLElement>("[data-account-name]");
+    const email = page?.querySelector<HTMLElement>("[data-account-email]");
+    if (!page || !message || !details || !name || !email) return;
+    try {
+        const response = await fetch("/api/auth/me", {
+            credentials: "same-origin", cache: "no-store"
+        });
+        if (response.status === 401) {
+            window.location.replace("/login.html");
+            return;
+        }
+        if (!response.ok) throw new Error("Não foi possível carregar sua conta. Atualize a página para tentar novamente.");
+        const usuario = await response.json();
+        if (typeof usuario.nome !== "string" || typeof usuario.email !== "string") {
+            throw new Error("Não foi possível carregar os dados da sua conta.");
+        }
+        name.textContent = usuario.nome;
+        email.textContent = usuario.email;
+        details.hidden = false;
+        message.textContent = "";
+
+        const form = page.querySelector<HTMLFormElement>("[data-account-form]");
+        const edit = page.querySelector<HTMLButtonElement>("[data-account-edit]");
+        const cancel = page.querySelector<HTMLButtonElement>("[data-account-cancel]");
+        const feedback = page.querySelector<HTMLElement>("[data-account-feedback]");
+        const nameInput = form?.querySelector<HTMLInputElement>("[name='nome']");
+        const emailInput = form?.querySelector<HTMLInputElement>("[name='email']");
+        const save = form?.querySelector<HTMLButtonElement>("[type='submit']");
+        if (!form || !edit || !cancel || !feedback || !nameInput || !emailInput || !save) return;
+        let saving = false;
+        const closeEditor = (): void => {
+            form.hidden = true;
+            edit.hidden = false;
+            edit.setAttribute("aria-expanded", "false");
+            edit.focus();
+        };
+        edit.addEventListener("click", () => {
+            nameInput.value = name.textContent ?? "";
+            emailInput.value = email.textContent ?? "";
+            feedback.textContent = "";
+            feedback.classList.remove("error");
+            form.hidden = false;
+            edit.hidden = true;
+            edit.setAttribute("aria-expanded", "true");
+            nameInput.focus();
+        });
+        cancel.addEventListener("click", () => {
+            if (saving) return;
+            feedback.textContent = "";
+            closeEditor();
+        });
+        form.addEventListener("submit", async event => {
+            event.preventDefault();
+            if (saving) return;
+            nameInput.value = nameInput.value.trim();
+            emailInput.value = emailInput.value.trim();
+            if (!form.reportValidity()) return;
+            saving = true;
+            save.disabled = cancel.disabled = true;
+            nameInput.readOnly = emailInput.readOnly = true;
+            feedback.classList.remove("error");
+            feedback.textContent = "Salvando alterações...";
+            try {
+                const tokenResponse = await fetch("/api/auth/csrf", {
+                    credentials: "same-origin", cache: "no-store"
+                });
+                if (tokenResponse.status === 401) {
+                    window.location.replace("/login.html");
+                    return;
+                }
+                if (!tokenResponse.ok) throw new Error("Não foi possível preparar o salvamento. Tente novamente.");
+                const { token } = await tokenResponse.json();
+                const response = await fetch("/api/auth/me", {
+                    method: "PUT",
+                    credentials: "same-origin",
+                    headers: { "Content-Type": "application/json", "X-CSRF-TOKEN": token },
+                    body: JSON.stringify({ nome: nameInput.value, email: emailInput.value })
+                });
+                if (response.status === 401) {
+                    window.location.replace("/login.html");
+                    return;
+                }
+                const data = await response.json().catch(() => null);
+                if (!response.ok) throw new Error(data?.mensagem || data?.title || "Não foi possível salvar seus dados.");
+                name.textContent = data.nome;
+                email.textContent = data.email;
+                closeEditor();
+                feedback.textContent = "Informações atualizadas com sucesso.";
+            } catch (error) {
+                feedback.classList.add("error");
+                feedback.textContent = error instanceof Error ? error.message : "Não foi possível salvar seus dados. Tente novamente.";
+            } finally {
+                saving = false;
+                save.disabled = cancel.disabled = false;
+                nameInput.readOnly = emailInput.readOnly = false;
+            }
+        });
+    } catch (error) {
+        message.textContent = error instanceof Error ? error.message : "Não foi possível carregar sua conta.";
+    }
+}
+void carregarConta();
+
 
 interface DiagnosticQuestion {
     id: number;
@@ -388,10 +522,9 @@ if (resultPage) {
     }
 }
 
-const logoutButton =
-    document.querySelector<HTMLButtonElement>("[data-logout]");
+document.querySelectorAll<HTMLButtonElement>("[data-logout]").forEach(logoutButton => {
 
-logoutButton?.addEventListener("click", async () => {
+logoutButton.addEventListener("click", async () => {
     logoutButton.disabled = true;
 
     try {
@@ -430,6 +563,7 @@ logoutButton?.addEventListener("click", async () => {
     } finally {
         logoutButton.disabled = false;
     }
+});
 });
 
 interface HistoricoDiagnostico {

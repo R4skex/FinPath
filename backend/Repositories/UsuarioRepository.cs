@@ -48,6 +48,23 @@ public class UsuarioRepository
         );
     }
 
+    public async Task<bool> AtualizarAsync(
+        int usuarioId, string nome, string email, CancellationToken cancellationToken)
+    {
+        await using var connection = new SqlConnection(_connectionString);
+        await connection.OpenAsync(cancellationToken);
+        await using var command = connection.CreateCommand();
+        command.CommandText = """
+            UPDATE dbo.Usuarios
+            SET Nome = @Nome, Email = @Email
+            WHERE Id = @UsuarioId;
+            """;
+        command.Parameters.Add("@UsuarioId", SqlDbType.Int).Value = usuarioId;
+        command.Parameters.Add("@Nome", SqlDbType.NVarChar, 150).Value = nome;
+        command.Parameters.Add("@Email", SqlDbType.NVarChar, 254).Value = email;
+        return await command.ExecuteNonQueryAsync(cancellationToken) == 1;
+    }
+
     public async Task<int> CriarAsync(
         string nome,
         string email,
