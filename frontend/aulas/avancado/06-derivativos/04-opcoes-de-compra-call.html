@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Entenda opções de compra, prêmio, preço de exercício, payoff e resultado do titular e do lançador."
+    >
+
+    <title>Opções de compra — call | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html?trilhaId=3">
+            Trilha avançada
+        </a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="154"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    Derivativos
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Opções de compra — call
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> Derivativos ·
+                    <strong>Aula:</strong> 4 de 9.
+                </p>
+
+                <p>
+                    Termos e futuros estabelecem compromissos.
+                    Uma opção introduz uma estrutura diferente:
+                    seu titular adquire um direito,
+                    enquanto o lançador assume
+                    a obrigação correspondente.
+                </p>
+
+                <h2>Objetivos da aula</h2>
+
+                <ul>
+                    <li>Entender o direito de uma call.</li>
+                    <li>Distinguir prêmio e preço de exercício.</li>
+                    <li>Calcular payoff e resultado no vencimento.</li>
+                    <li>Identificar o ponto de equilíbrio.</li>
+                    <li>Reconhecer os riscos do titular e do lançador.</li>
+                </ul>
+
+                <p>
+                    Os contratos são fictícios.
+                    Desconsideramos custos, tributos
+                    e o valor do dinheiro no tempo.
+                    Os resultados calculados referem-se
+                    ao vencimento, salvo indicação diferente.
+                </p>
+
+                <h2>1. O que é uma call?</h2>
+
+                <p>
+                    Uma opção de compra, ou call,
+                    confere ao titular o direito de comprar
+                    o subjacente por um preço de exercício,
+                    conforme as condições do contrato.
+                </p>
+
+                <p>
+                    Em contratos com liquidação financeira,
+                    o acerto ocorre pela diferença definida
+                    nas regras, sem necessariamente
+                    entregar o ativo.
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>Titular:</strong>
+                        compra o direito e paga o prêmio.
+                    </li>
+
+                    <li>
+                        <strong>Lançador:</strong>
+                        vende o direito, recebe o prêmio
+                        e assume a obrigação correspondente.
+                    </li>
+                </ul>
+
+                <p>
+                    O prêmio é o preço da opção.
+                    Ele não é o valor pago para comprar
+                    o próprio subjacente pelo exercício.
+                </p>
+
+                <h2>2. Condições do exemplo</h2>
+
+                <p>
+                    Considere uma call fictícia com:
+                </p>
+
+                <ul>
+                    <li>Exposição total a 100 unidades de uma ação.</li>
+                    <li>Preço de exercício: R$ 50 por unidade.</li>
+                    <li>Prêmio pago: R$ 3 por unidade.</li>
+                    <li>Exercício apenas no vencimento.</li>
+                    <li>Liquidação financeira pela diferença positiva.</li>
+                </ul>
+
+                <p>
+                    <strong>Prêmio total:</strong><br>
+                    100 × R$ 3 = R$ 300.
+                </p>
+
+                <p>
+                    A quantidade de 100 unidades é uma hipótese
+                    do exercício, não uma regra universal
+                    de tamanho dos contratos.
+                </p>
+
+                <h2>3. Payoff do titular</h2>
+
+                <p>
+                    Payoff é o valor recebido no vencimento
+                    pela estrutura da opção, antes
+                    de descontar o prêmio inicial.
+                </p>
+
+                <p>
+                    <strong>
+                        Payoff da call comprada =
+                        Q × máximo(Sₜ − K, 0).
+                    </strong>
+                </p>
+
+                <ul>
+                    <li><strong>Q:</strong> quantidade de unidades.</li>
+                    <li><strong>Sₜ:</strong> referência final do subjacente.</li>
+                    <li><strong>K:</strong> preço de exercício.</li>
+                </ul>
+
+                <p>
+                    Se a ação terminar a R$ 60:
+                </p>
+
+                <p>
+                    Payoff = 100 × máximo(60 − 50, 0)<br>
+                    Payoff = R$ 1.000.
+                </p>
+
+                <p>
+                    Se terminar a R$ 45:
+                </p>
+
+                <p>
+                    Payoff = 100 × máximo(45 − 50, 0)<br>
+                    Payoff = R$ 0.
+                </p>
+
+                <h2>4. Resultado após o prêmio</h2>
+
+                <p>
+                    O resultado da posição comprada
+                    considera o desembolso inicial:
+                </p>
+
+                <p>
+                    <strong>
+                        Resultado = payoff − prêmio total.
+                    </strong>
+                </p>
+
+                <p>
+                    Com referência final de R$ 60:
+                </p>
+
+                <p>
+                    Resultado = R$ 1.000 − R$ 300<br>
+                    Resultado = R$ 700.
+                </p>
+
+                <p>
+                    O recebimento de R$ 1.000
+                    não é integralmente lucro:
+                    R$ 300 foram pagos para adquirir a opção.
+                </p>
+
+                <h2>5. Comparando cenários</h2>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Payoff e resultado da call comprada no vencimento"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Preço final da ação</th>
+                                <th scope="col">Payoff total</th>
+                                <th scope="col">Prêmio pago</th>
+                                <th scope="col">Resultado do titular</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">R$ 45</th>
+                                <td>R$ 0</td>
+                                <td>R$ 300</td>
+                                <td>−R$ 300</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">R$ 50</th>
+                                <td>R$ 0</td>
+                                <td>R$ 300</td>
+                                <td>−R$ 300</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">R$ 52</th>
+                                <td>R$ 200</td>
+                                <td>R$ 300</td>
+                                <td>−R$ 100</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">R$ 53</th>
+                                <td>R$ 300</td>
+                                <td>R$ 300</td>
+                                <td>R$ 0</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">R$ 60</th>
+                                <td>R$ 1.000</td>
+                                <td>R$ 300</td>
+                                <td>+R$ 700</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h2>6. Exercício vantajoso não significa lucro total</h2>
+
+                <p>
+                    Com preço final de R$ 52,
+                    a call possui diferença positiva
+                    de R$ 2 por unidade.
+                    O payoff é de R$ 200.
+                </p>
+
+                <p>
+                    Entretanto, o prêmio total foi R$ 300.
+                    O resultado completo continua negativo
+                    em R$ 100.
+                </p>
+
+                <p>
+                    Não receber o payoff não recuperaria
+                    o prêmio já pago.
+                    Na análise econômica do vencimento,
+                    esse desembolso inicial já ocorreu.
+                </p>
+
+                <p>
+                    Procedimentos de exercício, comunicação
+                    e eventual exercício automático dependem
+                    das regras da opção e do intermediário.
+                </p>
+
+                <h2>7. Ponto de equilíbrio</h2>
+
+                <p>
+                    No vencimento, sem custos e sem considerar
+                    o valor do dinheiro no tempo:
+                </p>
+
+                <p>
+                    <strong>
+                        Ponto de equilíbrio da call comprada =
+                        preço de exercício + prêmio por unidade.
+                    </strong>
+                </p>
+
+                <p>
+                    R$ 50 + R$ 3 = R$ 53.
+                </p>
+
+                <ul>
+                    <li>Abaixo de R$ 53: resultado negativo.</li>
+                    <li>Em R$ 53: resultado zero.</li>
+                    <li>Acima de R$ 53: resultado positivo.</li>
+                </ul>
+
+                <p>
+                    Esse ponto de equilíbrio é do resultado
+                    no vencimento.
+                    Antes dele, o preço de negociação
+                    da opção pode incluir outros componentes.
+                </p>
+
+                <h2>8. Dentro, no e fora do dinheiro</h2>
+
+                <p>
+                    Para uma call:
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>Dentro do dinheiro:</strong>
+                        preço do subjacente acima
+                        do preço de exercício.
+                    </li>
+
+                    <li>
+                        <strong>No dinheiro:</strong>
+                        preço do subjacente igual
+                        ao preço de exercício.
+                    </li>
+
+                    <li>
+                        <strong>Fora do dinheiro:</strong>
+                        preço do subjacente abaixo
+                        do preço de exercício.
+                    </li>
+                </ul>
+
+                <p>
+                    Essas classificações comparam
+                    o subjacente com o exercício.
+                    Não descontam o prêmio pago.
+                    Por isso, estar dentro do dinheiro
+                    não garante lucro na operação.
+                </p>
+
+                <h2>9. Resultado do lançador</h2>
+
+                <p>
+                    Para a call vendida isoladamente,
+                    nas mesmas simplificações:
+                </p>
+
+                <p>
+                    <strong>
+                        Resultado do lançador =
+                        prêmio recebido − Q × máximo(Sₜ − K, 0).
+                    </strong>
+                </p>
+
+                <p>
+                    Se a referência final for R$ 60:
+                </p>
+
+                <p>
+                    Resultado = R$ 300 − R$ 1.000<br>
+                    Resultado = −R$ 700.
+                </p>
+
+                <p>
+                    Se for R$ 45, o payoff é zero
+                    e o lançador mantém os R$ 300
+                    de prêmio recebido, antes de custos.
+                </p>
+
+                <p>
+                    Para uma call de ação vendida a descoberto,
+                    a perda potencial não possui teto teórico
+                    se o preço da ação puder subir sem limite.
+                    O ganho máximo da opção vendida
+                    fica limitado ao prêmio.
+                </p>
+
+                <p>
+                    Uma posição coberta com ações
+                    tem resultado conjunto diferente.
+                    Não confunda o resultado da opção isolada
+                    com o da carteira que a acompanha.
+                </p>
+
+                <h2>10. Limite de perda do titular</h2>
+
+                <p>
+                    Na compra isolada da call do exemplo,
+                    mantida até a liquidação financeira,
+                    a perda máxima é o prêmio de R$ 300,
+                    antes de custos.
+                </p>
+
+                <p>
+                    Em uma opção com entrega física,
+                    o exercício pode criar uma posição
+                    no subjacente e exigir recursos
+                    para sua aquisição.
+                    As variações posteriores dessa posição
+                    constituem uma exposição adicional.
+                </p>
+
+                <p>
+                    Não estenda automaticamente o limite
+                    de perda da opção comprada
+                    a qualquer operação realizada depois
+                    de seu exercício.
+                </p>
+
+                <h2>11. Vencimento e negociação antecipada</h2>
+
+                <p>
+                    Uma opção de estilo europeu permite
+                    exercício no vencimento.
+                    Uma opção de estilo americano permite
+                    exercício nas datas admitidas
+                    ao longo de sua vigência.
+                </p>
+
+                <p>
+                    Estilo de exercício não é o mesmo
+                    que possibilidade de negociação.
+                    Uma opção europeia pode ser negociada
+                    antes do vencimento se houver mercado
+                    e as condições permitirem.
+                </p>
+
+                <p>
+                    Antes do vencimento, seu preço depende
+                    também de tempo restante, volatilidade,
+                    juros e outras características.
+                    Não utilize apenas o payoff final
+                    para avaliar uma venda antecipada.
+                </p>
+
+                <h2>12. Atividade de reflexão</h2>
+
+                <p>
+                    Considere uma call financeira com:
+                </p>
+
+                <ul>
+                    <li>Quantidade: 200 unidades.</li>
+                    <li>Preço de exercício: R$ 30.</li>
+                    <li>Prêmio pago: R$ 2 por unidade.</li>
+                    <li>Preço final do subjacente: R$ 35.</li>
+                </ul>
+
+                <ol>
+                    <li>Qual foi o prêmio total?</li>
+                    <li>Qual é o payoff?</li>
+                    <li>Qual é o resultado após o prêmio?</li>
+                    <li>Qual é o ponto de equilíbrio?</li>
+                    <li>
+                        Se o preço final fosse R$ 31,
+                        haveria lucro?
+                    </li>
+                </ol>
+
+                <details>
+                    <summary>Conferir o raciocínio</summary>
+
+                    <p>
+                        <strong>Prêmio total:</strong><br>
+                        200 × R$ 2 = R$ 400.
+                    </p>
+
+                    <p>
+                        <strong>Payoff a R$ 35:</strong><br>
+                        200 × (35 − 30) = R$ 1.000.
+                    </p>
+
+                    <p>
+                        <strong>Resultado:</strong><br>
+                        R$ 1.000 − R$ 400 = R$ 600.
+                    </p>
+
+                    <p>
+                        <strong>Ponto de equilíbrio:</strong><br>
+                        R$ 30 + R$ 2 = R$ 32.
+                    </p>
+
+                    <p>
+                        <strong>Se terminasse a R$ 31:</strong><br>
+                        Payoff = 200 × (31 − 30) = R$ 200.<br>
+                        Resultado = R$ 200 − R$ 400 = −R$ 200.
+                    </p>
+
+                    <p>
+                        A call estaria dentro do dinheiro,
+                        mas o payoff não cobriria
+                        o prêmio inicial.
+                    </p>
+                </details>
+
+                <h2>Resumo da aula</h2>
+
+                <ul>
+                    <li>A call confere um direito ao titular.</li>
+                    <li>O prêmio é o preço pago por esse direito.</li>
+                    <li>Payoff e lucro são medidas diferentes.</li>
+                    <li>O equilíbrio no vencimento considera o prêmio.</li>
+                    <li>Titular e lançador possuem riscos diferentes.</li>
+                </ul>
+
+                <p>
+                    Na próxima aula, estudaremos
+                    <strong>opções de venda — put</strong>.
+                </p>
+
+                <h2>Referências para aprofundamento</h2>
+
+                <ul>
+                    <li>
+                        ASSAF NETO, Alexandre.
+                        <cite>Mercado Financeiro</cite>. Atlas.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.gov.br/investidor/pt-br/investir/tipos-de-investimentos/derivativos/mercado-de-opcoes"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            CVM — Portal do Investidor:
+                            Mercado de Opções
+                        </a>.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://prd-web.optionseducation.org/strategies/all-strategies/long-call"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Options Industry Council — Long Call
+                        </a>.
+                    </li>
+                </ul>
+            </div>
+
+            <button
+                class="auth-submit"
+                type="button"
+                data-complete-lesson
+                disabled
+            >
+                Verificando progresso...
+            </button>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-button"
+                    href="/aulas/avancado/06-derivativos/03-ajuste-diario-margens-e-alavancagem.html"
+                >
+                    Aula anterior
+                </a>
+
+                <a
+                    class="primary-button"
+                    href="/aulas.html?moduloId=1013"
+                    data-lesson-back
+                >
+                    Voltar às aulas
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

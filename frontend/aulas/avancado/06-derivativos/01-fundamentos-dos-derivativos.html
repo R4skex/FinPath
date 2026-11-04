@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Conheça os fundamentos dos derivativos, seus principais contratos e suas aplicações na gestão de riscos."
+    >
+
+    <title>Fundamentos dos derivativos | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html?trilhaId=3">
+            Trilha avançada
+        </a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="151"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    Derivativos
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Fundamentos dos derivativos
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> Derivativos ·
+                    <strong>Aula:</strong> 1 de 9.
+                </p>
+
+                <p>
+                    Um contrato pode permitir que uma empresa
+                    reduza sua exposição ao câmbio ou que
+                    um participante assuma exposição a um índice.
+                    Para compreender essas operações,
+                    precisamos conhecer a estrutura dos derivativos.
+                </p>
+
+                <h2>Objetivos da aula</h2>
+
+                <ul>
+                    <li>Identificar o ativo ou fator subjacente.</li>
+                    <li>Reconhecer os principais tipos de contratos.</li>
+                    <li>Distinguir proteção e tomada de exposição.</li>
+                    <li>Interpretar um exemplo de proteção cambial.</li>
+                    <li>Separar valor nocional, valor do contrato e garantia.</li>
+                </ul>
+
+                <p>
+                    Os exemplos são didáticos.
+                    Desconsideramos tributos, custos,
+                    diferenças entre preços de compra e venda
+                    e efeitos de financiamento.
+                </p>
+
+                <h2>1. O que é um derivativo?</h2>
+
+                <p>
+                    É um contrato cujo valor depende
+                    de um ativo, índice, taxa ou outro
+                    fator de referência.
+                    Essa referência é chamada de subjacente.
+                </p>
+
+                <p>
+                    Entre os possíveis subjacentes estão:
+                </p>
+
+                <ul>
+                    <li>Ações e índices de ações.</li>
+                    <li>Taxas de juros.</li>
+                    <li>Taxas de câmbio.</li>
+                    <li>Mercadorias, como produtos agrícolas.</li>
+                </ul>
+
+                <p>
+                    Comprar um derivativo não significa
+                    necessariamente comprar o próprio subjacente.
+                    O contrato define os direitos, as obrigações
+                    e a forma de liquidação.
+                </p>
+
+                <h2>2. Informações essenciais do contrato</h2>
+
+                <ul>
+                    <li>
+                        <strong>Subjacente:</strong>
+                        o que determina a exposição.
+                    </li>
+
+                    <li>
+                        <strong>Quantidade ou nocional:</strong>
+                        a base de referência da operação.
+                    </li>
+
+                    <li>
+                        <strong>Preço ou taxa contratada:</strong>
+                        a condição financeira acordada.
+                    </li>
+
+                    <li>
+                        <strong>Vencimento:</strong>
+                        quando ocorre o encerramento previsto.
+                    </li>
+
+                    <li>
+                        <strong>Liquidação:</strong>
+                        como as obrigações serão cumpridas.
+                    </li>
+
+                    <li>
+                        <strong>Garantias e pagamentos:</strong>
+                        recursos exigidos ao longo da operação.
+                    </li>
+                </ul>
+
+                <p>
+                    Duas operações com o mesmo subjacente
+                    podem ter resultados diferentes
+                    por causa dessas condições.
+                </p>
+
+                <h2>3. Principais famílias de derivativos</h2>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Principais tipos de contratos derivativos"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Contrato</th>
+                                <th scope="col">Característica central</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Termo</th>
+                                <td>
+                                    Compromisso de negociar ou liquidar
+                                    uma exposição futura em condições
+                                    acordadas no contrato.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Futuro</th>
+                                <td>
+                                    Contrato padronizado de bolsa,
+                                    com ajustes financeiros diários.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Opção</th>
+                                <td>
+                                    Confere ao titular um direito;
+                                    a contraparte assume a obrigação
+                                    correspondente em caso de exercício.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Swap</th>
+                                <td>
+                                    Estabelece trocas de fluxos
+                                    calculados por referências
+                                    previamente definidas.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    Uma opção pode exigir o pagamento de um prêmio.
+                    Esse prêmio não deve ser confundido
+                    com uma margem de garantia.
+                </p>
+
+                <p>
+                    Nas próximas aulas, estudaremos os mecanismos
+                    e os resultados de cada família.
+                </p>
+
+                <h2>4. Para que podem ser utilizados?</h2>
+
+                <h3>Proteção, ou hedge</h3>
+
+                <p>
+                    Busca reduzir uma exposição já existente
+                    ou prevista.
+                    Um importador, por exemplo,
+                    pode procurar proteção contra a alta
+                    da moeda em que fará um pagamento.
+                </p>
+
+                <h3>Especulação</h3>
+
+                <p>
+                    Assume exposição buscando resultado
+                    com movimentos de mercado,
+                    sem necessariamente possuir
+                    uma obrigação original a proteger.
+                </p>
+
+                <h3>Arbitragem</h3>
+
+                <p>
+                    Combina operações para explorar
+                    inconsistências de preços.
+                    Na prática, execução, custos
+                    e financiamento precisam ser considerados.
+                </p>
+
+                <p>
+                    A finalidade depende da relação
+                    entre o contrato e as demais posições.
+                    O mesmo tipo de instrumento pode
+                    ser utilizado com objetivos diferentes.
+                </p>
+
+                <h2>5. Exemplo de exposição cambial</h2>
+
+                <p>
+                    Uma empresa precisará pagar US$ 10.000
+                    daqui a três meses.
+                    Sua preocupação é o aumento
+                    da quantidade de reais necessária.
+                </p>
+
+                <p>
+                    Para ilustrar, suponha um contrato a termo
+                    com liquidação financeira no vencimento,
+                    quantidade de US$ 10.000
+                    e taxa contratada de R$ 5,00 por dólar.
+                </p>
+
+                <p>
+                    O contrato paga à empresa
+                    a diferença entre a cotação final
+                    e a taxa contratada, multiplicada
+                    pela quantidade.
+                    Se a diferença for negativa,
+                    a empresa paga à contraparte.
+                </p>
+
+                <p>
+                    <strong>Resultado do derivativo para a empresa:</strong><br>
+                    Q × (Sₜ − K).
+                </p>
+
+                <ul>
+                    <li><strong>Q:</strong> quantidade de dólares.</li>
+                    <li><strong>Sₜ:</strong> cotação no vencimento.</li>
+                    <li><strong>K:</strong> taxa contratada.</li>
+                </ul>
+
+                <p>
+                    Admitimos que a cotação de liquidação
+                    seja a mesma usada para comprar os dólares,
+                    que as datas coincidam e que ambas
+                    as partes cumpram suas obrigações.
+                    Desconsideramos qualquer custo inicial.
+                </p>
+
+                <h2>6. Se o dólar subir para R$ 5,50</h2>
+
+                <p>
+                    <strong>Compra dos dólares para o pagamento:</strong><br>
+                    US$ 10.000 × R$ 5,50 = R$ 55.000.
+                </p>
+
+                <p>
+                    <strong>Resultado do derivativo:</strong><br>
+                    10.000 × (5,50 − 5,00) = R$ 5.000 recebidos.
+                </p>
+
+                <p>
+                    <strong>Desembolso líquido:</strong><br>
+                    R$ 55.000 − R$ 5.000 = R$ 50.000.
+                </p>
+
+                <p>
+                    O recebimento do contrato compensa
+                    o aumento do custo dos dólares
+                    nas condições do exemplo.
+                </p>
+
+                <h2>7. Se o dólar cair para R$ 4,50</h2>
+
+                <p>
+                    <strong>Compra dos dólares:</strong><br>
+                    US$ 10.000 × R$ 4,50 = R$ 45.000.
+                </p>
+
+                <p>
+                    <strong>Resultado do derivativo:</strong><br>
+                    10.000 × (4,50 − 5,00) = −R$ 5.000.
+                </p>
+
+                <p>
+                    A empresa paga R$ 5.000 à contraparte.
+                </p>
+
+                <p>
+                    <strong>Desembolso líquido:</strong><br>
+                    R$ 45.000 + R$ 5.000 = R$ 50.000.
+                </p>
+
+                <p>
+                    O derivativo teve resultado negativo,
+                    mas o custo da obrigação em dólares caiu.
+                    A proteção deve ser examinada
+                    em conjunto com a exposição original.
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Resultado conjunto da obrigação cambial e do derivativo"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Cotação final</th>
+                                <th scope="col">Custo dos dólares</th>
+                                <th scope="col">Resultado do contrato</th>
+                                <th scope="col">Desembolso líquido</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">R$ 5,50</th>
+                                <td>R$ 55.000</td>
+                                <td>+R$ 5.000</td>
+                                <td>R$ 50.000</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">R$ 4,50</th>
+                                <td>R$ 45.000</td>
+                                <td>−R$ 5.000</td>
+                                <td>R$ 50.000</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h2>8. Nocional, valor e garantia</h2>
+
+                <p>
+                    No exemplo, US$ 10.000 é a quantidade
+                    de referência do contrato.
+                    Ao câmbio contratado, ela corresponde
+                    a R$ 50.000.
+                </p>
+
+                <p>
+                    Essa referência não significa
+                    que o derivativo valha R$ 50.000
+                    ou que esse valor tenha sido pago
+                    para contratá-lo.
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>Nocional:</strong>
+                        base utilizada para calcular
+                        a exposição ou os pagamentos.
+                    </li>
+
+                    <li>
+                        <strong>Valor do contrato:</strong>
+                        valor econômico dos direitos
+                        e das obrigações em determinada data.
+                    </li>
+
+                    <li>
+                        <strong>Margem de garantia:</strong>
+                        recursos ou ativos exigidos
+                        para apoiar o cumprimento das obrigações.
+                    </li>
+                </ul>
+
+                <p>
+                    A existência e as condições de margem
+                    dependem do contrato.
+                    Uma garantia depositada não deve ser
+                    interpretada como limite automático
+                    da perda possível.
+                </p>
+
+                <h2>9. Liquidação física e financeira</h2>
+
+                <p>
+                    Na liquidação física, ocorre a entrega
+                    prevista no contrato.
+                    Na financeira, o acerto é realizado
+                    por pagamentos calculados
+                    conforme as regras acordadas.
+                </p>
+
+                <p>
+                    No exemplo, o contrato é liquidado
+                    pela diferença em reais.
+                    Ele não entrega os dólares.
+                    A empresa ainda precisa obtê-los
+                    para cumprir sua obrigação.
+                </p>
+
+                <p>
+                    Confundir essas formas de liquidação
+                    pode gerar falta de recursos
+                    ou falhas no planejamento.
+                </p>
+
+                <h2>10. Bolsa e balcão</h2>
+
+                <p>
+                    Contratos de bolsa costumam ter
+                    características padronizadas.
+                    Operações de balcão podem permitir
+                    maior adaptação às necessidades das partes.
+                </p>
+
+                <p>
+                    A negociação e a estrutura de compensação
+                    precisam ser analisadas separadamente.
+                    Registro, garantias e eventual contraparte
+                    central dependem da operação.
+                </p>
+
+                <p>
+                    Não conclua que todo contrato de balcão
+                    possui a mesma estrutura ou que
+                    a existência de garantias elimina
+                    qualquer risco de inadimplência.
+                </p>
+
+                <h2>11. Riscos que permanecem</h2>
+
+                <ul>
+                    <li>
+                        <strong>Mercado:</strong>
+                        a exposição pode produzir perdas
+                        quando os preços mudam.
+                    </li>
+
+                    <li>
+                        <strong>Contraparte:</strong>
+                        uma parte pode não cumprir suas obrigações.
+                    </li>
+
+                    <li>
+                        <strong>Liquidez:</strong>
+                        pode ser difícil encerrar a posição
+                        nas condições desejadas.
+                    </li>
+
+                    <li>
+                        <strong>Caixa:</strong>
+                        pagamentos e garantias podem exigir
+                        recursos antes do recebimento protegido.
+                    </li>
+
+                    <li>
+                        <strong>Descasamento:</strong>
+                        quantidade, data ou referência do contrato
+                        podem diferir da exposição original.
+                    </li>
+
+                    <li>
+                        <strong>Operacional:</strong>
+                        erros de contratação ou acompanhamento
+                        podem alterar o resultado pretendido.
+                    </li>
+                </ul>
+
+                <p>
+                    Se o pagamento em dólares do exemplo
+                    for cancelado, o derivativo não desaparece
+                    automaticamente.
+                    A posição precisa ser reavaliada.
+                </p>
+
+                <h2>12. Atividade de reflexão</h2>
+
+                <p>
+                    Uma empresa precisa pagar US$ 2.000.
+                    Ela contrata uma proteção financeira
+                    nos mesmos termos simplificados do exemplo,
+                    com taxa de R$ 5,10 por dólar.
+                    No vencimento, a cotação é R$ 5,60.
+                </p>
+
+                <ol>
+                    <li>Quanto custa comprar os dólares?</li>
+                    <li>Qual é o resultado do derivativo?</li>
+                    <li>Qual é o desembolso líquido?</li>
+                    <li>
+                        A empresa poderia considerar
+                        apenas o ganho do contrato?
+                    </li>
+                </ol>
+
+                <details>
+                    <summary>Conferir o raciocínio</summary>
+
+                    <p>
+                        <strong>Compra dos dólares:</strong><br>
+                        2.000 × R$ 5,60 = R$ 11.200.
+                    </p>
+
+                    <p>
+                        <strong>Resultado do derivativo:</strong><br>
+                        2.000 × (5,60 − 5,10) = R$ 1.000 recebidos.
+                    </p>
+
+                    <p>
+                        <strong>Desembolso líquido:</strong><br>
+                        R$ 11.200 − R$ 1.000 = R$ 10.200.
+                    </p>
+
+                    <p>
+                        O desembolso equivale a
+                        US$ 2.000 × R$ 5,10.
+                        É necessário analisar o contrato
+                        junto da obrigação protegida,
+                        não apenas seu ganho isolado.
+                    </p>
+                </details>
+
+                <h2>Resumo da aula</h2>
+
+                <ul>
+                    <li>Derivativos dependem de uma referência subjacente.</li>
+                    <li>O contrato define direitos e obrigações.</li>
+                    <li>A finalidade depende da exposição do participante.</li>
+                    <li>Hedge deve ser avaliado em conjunto com a obrigação.</li>
+                    <li>Nocional, valor e garantia são conceitos diferentes.</li>
+                </ul>
+
+                <p>
+                    Na próxima aula, estudaremos
+                    <strong>contratos a termo e futuros</strong>.
+                </p>
+
+                <h2>Referências para aprofundamento</h2>
+
+                <ul>
+                    <li>
+                        ASSAF NETO, Alexandre.
+                        <cite>Mercado Financeiro</cite>. Atlas.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.gov.br/investidor/pt-br/investir/tipos-de-investimentos/derivativos"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            CVM — Portal do Investidor: Derivativos
+                        </a>.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.gov.br/investidor/pt-br/investir/tipos-de-investimentos/derivativos/para-que-servem-os-derivativos"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            CVM — Para que servem os derivativos
+                        </a>.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/derivative-instrument-market-features"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            CFA Institute —
+                            Derivative Instrument and Derivative Market Features
+                        </a>.
+                    </li>
+                </ul>
+            </div>
+
+            <button
+                class="auth-submit"
+                type="button"
+                data-complete-lesson
+                disabled
+            >
+                Verificando progresso...
+            </button>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-button"
+                    href="/trilha.html?trilhaId=3"
+                >
+                    Voltar à trilha
+                </a>
+
+                <a
+                    class="primary-button"
+                    href="/aulas.html?moduloId=1013"
+                    data-lesson-back
+                >
+                    Voltar às aulas
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

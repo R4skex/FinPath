@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Entenda contratos a termo e futuros, posições compradas e vendidas e a diferença entre liquidação final e ajustes diários."
+    >
+
+    <title>Contratos a termo e futuros | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html?trilhaId=3">
+            Trilha avançada
+        </a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="152"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    Derivativos
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Contratos a termo e futuros
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> Derivativos ·
+                    <strong>Aula:</strong> 2 de 9.
+                </p>
+
+                <p>
+                    Termos e futuros estabelecem compromissos
+                    relacionados a uma negociação futura.
+                    A organização dos contratos e o momento
+                    dos pagamentos ajudam a distinguir
+                    essas operações.
+                </p>
+
+                <h2>Objetivos da aula</h2>
+
+                <ul>
+                    <li>Reconhecer compromissos de compra e venda.</li>
+                    <li>Calcular resultados de contratos lineares.</li>
+                    <li>Comparar liquidação final e ajustes diários.</li>
+                    <li>Distinguir liquidação física e financeira.</li>
+                    <li>Identificar necessidades de caixa.</li>
+                </ul>
+
+                <p>
+                    Os exemplos utilizam contratos fictícios
+                    cotados em reais por unidade.
+                    Desconsideramos custos, tributos,
+                    inadimplência e rendimentos ou custos
+                    associados aos pagamentos intermediários.
+                </p>
+
+                <h2>1. Contrato a termo</h2>
+
+                <p>
+                    Em um termo, as partes assumem
+                    um compromisso para uma data futura,
+                    com quantidade e preço acordados.
+                </p>
+
+                <p>
+                    Neste estudo, consideraremos um termo
+                    com acerto financeiro no vencimento
+                    e sem ajustes diários.
+                    Outras obrigações, como garantias,
+                    dependem das condições da operação.
+                </p>
+
+                <p>
+                    Termos podem permitir adaptação
+                    de quantidade, data e referência.
+                    Também existem operações a termo
+                    com características padronizadas.
+                </p>
+
+                <h2>2. Contrato futuro</h2>
+
+                <p>
+                    Futuros são contratos padronizados
+                    negociados em bolsa,
+                    com resultados ajustados diariamente.
+                </p>
+
+                <p>
+                    A especificação determina aspectos
+                    como tamanho, cotação, vencimentos
+                    e liquidação.
+                    O participante precisa consultar
+                    essas regras antes de calcular
+                    sua exposição.
+                </p>
+
+                <p>
+                    Uma posição pode ser encerrada
+                    por uma operação oposta compatível,
+                    conforme as regras e a liquidez do mercado.
+                    Não existe garantia de execução
+                    a qualquer preço desejado.
+                </p>
+
+                <h2>3. Posição comprada e posição vendida</h2>
+
+                <p>
+                    Para os contratos lineares dos exemplos:
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>Posição comprada:</strong>
+                        beneficia-se de aumento no preço
+                        de referência do contrato.
+                    </li>
+
+                    <li>
+                        <strong>Posição vendida:</strong>
+                        beneficia-se de redução nesse preço.
+                    </li>
+                </ul>
+
+                <p>
+                    São compromissos contratuais.
+                    Diferentemente do titular de uma opção,
+                    o participante não possui simplesmente
+                    a escolha de abandonar uma obrigação
+                    porque o resultado ficou desfavorável.
+                </p>
+
+                <h2>4. Resultado de um termo financeiro</h2>
+
+                <p>
+                    Considere um termo com:
+                </p>
+
+                <ul>
+                    <li>Quantidade: 100 unidades.</li>
+                    <li>Preço contratado: R$ 50 por unidade.</li>
+                    <li>Liquidação financeira no vencimento.</li>
+                </ul>
+
+                <p>
+                    Se Sₜ for a referência final
+                    e K o preço contratado:
+                </p>
+
+                <p>
+                    <strong>Resultado do comprado:</strong><br>
+                    Q × (Sₜ − K).
+                </p>
+
+                <p>
+                    <strong>Resultado do vendido:</strong><br>
+                    Q × (K − Sₜ).
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Resultados de comprado e vendido no termo"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Referência final</th>
+                                <th scope="col">Comprado</th>
+                                <th scope="col">Vendido</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">R$ 55</th>
+                                <td>+R$ 500</td>
+                                <td>−R$ 500</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">R$ 50</th>
+                                <td>R$ 0</td>
+                                <td>R$ 0</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">R$ 45</th>
+                                <td>−R$ 500</td>
+                                <td>+R$ 500</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    Para referência final de R$ 55:
+                </p>
+
+                <p>
+                    Resultado do comprado =
+                    100 × (55 − 50) = R$ 500.
+                </p>
+
+                <p>
+                    O resultado considera apenas o contrato
+                    e as simplificações informadas.
+                    Uma eventual posição protegida
+                    precisa ser analisada separadamente.
+                </p>
+
+                <h2>5. Se a liquidação fosse física</h2>
+
+                <p>
+                    Em um termo físico com a mesma quantidade
+                    e preço, o comprador pagaria R$ 5.000
+                    e receberia 100 unidades no vencimento.
+                </p>
+
+                <p>
+                    Se o preço à vista fosse R$ 55,
+                    as unidades recebidas teriam valor
+                    de mercado de R$ 5.500.
+                    A diferença econômica seria de R$ 500.
+                </p>
+
+                <p>
+                    Isso não significa receber R$ 500
+                    adicionais além das unidades.
+                    O modo de cumprimento é diferente
+                    da liquidação financeira pela diferença.
+                </p>
+
+                <h2>6. Exemplo de ajustes em um futuro</h2>
+
+                <p>
+                    Considere um futuro fictício com exposição
+                    total a 100 unidades.
+                    A posição comprada é aberta
+                    a R$ 50 por unidade.
+                </p>
+
+                <p>
+                    Para simplificar, suponha que a operação
+                    ocorra na referência inicial de ajuste
+                    e que os preços diários sejam:
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Ajustes diários da posição comprada no futuro"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Momento</th>
+                                <th scope="col">Preço de ajuste</th>
+                                <th scope="col">Variação por unidade</th>
+                                <th scope="col">Ajuste do comprado</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Abertura</th>
+                                <td>R$ 50</td>
+                                <td>—</td>
+                                <td>—</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Dia 1</th>
+                                <td>R$ 52</td>
+                                <td>+R$ 2</td>
+                                <td>+R$ 200</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Dia 2</th>
+                                <td>R$ 49</td>
+                                <td>−R$ 3</td>
+                                <td>−R$ 300</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Dia 3: encerramento</th>
+                                <td>R$ 55</td>
+                                <td>+R$ 6</td>
+                                <td>+R$ 600</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    <strong>Soma dos ajustes:</strong><br>
+                    R$ 200 − R$ 300 + R$ 600 = R$ 500.
+                </p>
+
+                <p>
+                    <strong>Conferência:</strong><br>
+                    100 × (55 − 50) = R$ 500.
+                </p>
+
+                <p>
+                    O cálculo é específico do contrato linear
+                    fictício. Contratos reais podem utilizar
+                    multiplicadores, fatores de atualização
+                    e convenções de cotação diferentes.
+                </p>
+
+                <h2>7. Resultado final igual não significa caixa igual</h2>
+
+                <p>
+                    O termo do exemplo, com referência final
+                    de R$ 55, gera R$ 500 no vencimento.
+                    O futuro gera pagamentos e recebimentos
+                    ao longo do caminho.
+                </p>
+
+                <p>
+                    No segundo dia, o comprado do futuro
+                    precisa pagar R$ 300,
+                    embora a soma final seja positiva.
+                    O recebimento anterior de R$ 200,
+                    isoladamente, não cobre esse pagamento.
+                </p>
+
+                <p>
+                    A necessidade de caixa pode obrigar
+                    o participante a obter recursos
+                    antes do encerramento.
+                </p>
+
+                <p>
+                    Neste exemplo, ignoramos o efeito financeiro
+                    das datas dos pagamentos.
+                    Com custos de financiamento ou rendimentos
+                    sobre recursos recebidos,
+                    a comparação econômica precisa incorporá-los.
+                </p>
+
+                <h2>8. Comparando termo e futuro</h2>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Comparação entre contratos a termo e futuros"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Aspecto</th>
+                                <th scope="col">Termo</th>
+                                <th scope="col">Futuro</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Condições</th>
+                                <td>
+                                    Podem ser adaptadas;
+                                    também existem modalidades padronizadas.
+                                </td>
+                                <td>
+                                    Definidas pela especificação
+                                    do contrato de bolsa.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Resultado financeiro</th>
+                                <td>
+                                    No exemplo estudado,
+                                    acertado no vencimento.
+                                </td>
+                                <td>
+                                    Ajustado diariamente.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Encerramento antecipado</th>
+                                <td>
+                                    Depende das condições
+                                    e dos mecanismos disponíveis.
+                                </td>
+                                <td>
+                                    Pode ocorrer por operação oposta,
+                                    conforme regras e liquidez.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Garantias</th>
+                                <td>
+                                    Dependem da estrutura da operação.
+                                </td>
+                                <td>
+                                    Integram os mecanismos
+                                    de gerenciamento de risco.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h2>9. Preço contratado não é previsão garantida</h2>
+
+                <p>
+                    Um preço futuro ou a termo de R$ 50
+                    não assegura que o preço à vista
+                    será R$ 50 no vencimento.
+                </p>
+
+                <p>
+                    Na formação do preço podem participar
+                    condições como financiamento,
+                    rendimentos do subjacente,
+                    armazenagem e outras características.
+                    A relação depende do produto.
+                </p>
+
+                <p>
+                    Também diferencie o preço de referência
+                    do contrato de seu valor econômico.
+                    Um contrato pode ter valor inicial próximo
+                    de zero e representar exposição relevante.
+                </p>
+
+                <h2>10. Cuidados antes de analisar uma operação</h2>
+
+                <ul>
+                    <li>Confira o tamanho de cada contrato.</li>
+                    <li>Identifique a unidade de cotação.</li>
+                    <li>Verifique vencimento e liquidação.</li>
+                    <li>Calcule a exposição total.</li>
+                    <li>Examine ajustes e necessidades de garantia.</li>
+                    <li>Considere liquidez e risco de contraparte.</li>
+                </ul>
+
+                <p>
+                    A margem não equivale ao pagamento integral
+                    do subjacente e não limita automaticamente
+                    as perdas ao valor depositado.
+                </p>
+
+                <p>
+                    Estudaremos margem, ajustes e alavancagem
+                    com mais detalhes na próxima aula.
+                </p>
+
+                <h2>11. Atividade de reflexão</h2>
+
+                <p>
+                    Considere uma posição comprada
+                    com exposição a 200 unidades,
+                    aberta a R$ 30 por unidade.
+                    Os preços de ajuste seguintes são
+                    R$ 31, R$ 29 e R$ 27.
+                    A posição é encerrada no último ajuste.
+                </p>
+
+                <ol>
+                    <li>Calcule os três ajustes.</li>
+                    <li>Qual é a soma dos ajustes do comprado?</li>
+                    <li>Qual seria a soma para o vendido?</li>
+                    <li>
+                        Um termo financeiro com preço R$ 30
+                        e referência final R$ 27 teria
+                        o mesmo calendário de pagamentos?
+                    </li>
+                </ol>
+
+                <details>
+                    <summary>Conferir o raciocínio</summary>
+
+                    <p>
+                        <strong>Primeiro ajuste:</strong><br>
+                        200 × (31 − 30) = +R$ 200.
+                    </p>
+
+                    <p>
+                        <strong>Segundo ajuste:</strong><br>
+                        200 × (29 − 31) = −R$ 400.
+                    </p>
+
+                    <p>
+                        <strong>Terceiro ajuste:</strong><br>
+                        200 × (27 − 29) = −R$ 400.
+                    </p>
+
+                    <p>
+                        <strong>Soma do comprado:</strong><br>
+                        R$ 200 − R$ 400 − R$ 400 = −R$ 600.
+                    </p>
+
+                    <p>
+                        Para o vendido, os sinais são opostos:
+                        a soma é +R$ 600,
+                        antes de custos.
+                    </p>
+
+                    <p>
+                        No termo financeiro sem ajustes diários,
+                        o comprado pagaria R$ 600
+                        no vencimento.
+                        O resultado numérico coincide
+                        nas simplificações do exercício,
+                        mas o calendário de pagamentos é diferente.
+                    </p>
+                </details>
+
+                <h2>Resumo da aula</h2>
+
+                <ul>
+                    <li>Termos e futuros estabelecem compromissos.</li>
+                    <li>Comprado e vendido têm resultados opostos.</li>
+                    <li>Futuros apresentam ajustes diários.</li>
+                    <li>O caminho dos preços afeta as necessidades de caixa.</li>
+                    <li>A especificação do contrato orienta o cálculo.</li>
+                </ul>
+
+                <p>
+                    Na próxima aula, estudaremos
+                    <strong>ajuste diário, margens e alavancagem</strong>.
+                </p>
+
+                <h2>Referências para aprofundamento</h2>
+
+                <ul>
+                    <li>
+                        ASSAF NETO, Alexandre.
+                        <cite>Mercado Financeiro</cite>. Atlas.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.gov.br/investidor/pt-br/investir/tipos-de-investimentos/derivativos/mercado-futuro"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            CVM — Portal do Investidor:
+                            Mercado Futuro
+                        </a>.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/pricing-valuation-futures-contracts"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            CFA Institute —
+                            Pricing and Valuation of Futures Contracts
+                        </a>.
+                    </li>
+                </ul>
+            </div>
+
+            <button
+                class="auth-submit"
+                type="button"
+                data-complete-lesson
+                disabled
+            >
+                Verificando progresso...
+            </button>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-button"
+                    href="/aulas/avancado/06-derivativos/01-fundamentos-dos-derivativos.html"
+                >
+                    Aula anterior
+                </a>
+
+                <a
+                    class="primary-button"
+                    href="/aulas.html?moduloId=1013"
+                    data-lesson-back
+                >
+                    Voltar às aulas
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

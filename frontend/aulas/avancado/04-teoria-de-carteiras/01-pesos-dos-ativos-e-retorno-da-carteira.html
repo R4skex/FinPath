@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Aprenda a calcular pesos, retorno e contribuições dos ativos para o resultado de uma carteira."
+    >
+
+    <title>Pesos dos ativos e retorno da carteira | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html?trilhaId=3">
+            Trilha avançada
+        </a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="137"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    Teoria de carteiras
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Pesos dos ativos e retorno da carteira
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> Teoria de carteiras ·
+                    <strong>Aula:</strong> 1 de 7.
+                </p>
+
+                <p>
+                    Uma carteira reúne investimentos em proporções
+                    diferentes. Seu resultado depende tanto
+                    do desempenho de cada posição quanto
+                    do valor destinado a ela.
+                </p>
+
+                <h2>Objetivos da aula</h2>
+
+                <ul>
+                    <li>Calcular o peso de cada posição.</li>
+                    <li>Calcular o retorno total da carteira.</li>
+                    <li>Identificar contribuições para o resultado.</li>
+                    <li>Distinguir retorno realizado e esperado.</li>
+                    <li>Entender por que os pesos mudam com o tempo.</li>
+                </ul>
+
+                <p>
+                    Consideramos carteiras sem empréstimos
+                    ou vendas a descoberto, com pesos não negativos.
+                    Os exemplos são hipotéticos e utilizam
+                    retornos do mesmo período e na mesma moeda.
+                </p>
+
+                <h2>1. O que é o peso de um ativo?</h2>
+
+                <p>
+                    O peso representa a participação financeira
+                    de uma posição no valor total da carteira:
+                </p>
+
+                <p>
+                    <strong>
+                        Peso do ativo = valor da posição ÷ valor da carteira.
+                    </strong>
+                </p>
+
+                <p>
+                    Para os exemplos, utilizamos valores de mercado
+                    no início do período, incluindo o caixa
+                    quando ele fizer parte da carteira.
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Valores e pesos iniciais da carteira"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Posição</th>
+                                <th scope="col">Valor inicial</th>
+                                <th scope="col">Cálculo do peso</th>
+                                <th scope="col">Peso</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">A</th>
+                                <td>R$ 5.000</td>
+                                <td>5.000 ÷ 10.000</td>
+                                <td>50%</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">B</th>
+                                <td>R$ 3.000</td>
+                                <td>3.000 ÷ 10.000</td>
+                                <td>30%</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">C</th>
+                                <td>R$ 2.000</td>
+                                <td>2.000 ÷ 10.000</td>
+                                <td>20%</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Total</th>
+                                <td>R$ 10.000</td>
+                                <td>—</td>
+                                <td>100%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    A quantidade de unidades não determina o peso.
+                    Dez unidades de um ativo caro podem representar
+                    mais dinheiro que cem unidades de outro.
+                </p>
+
+                <h2>2. Retorno da carteira em um período</h2>
+
+                <p>
+                    Sem aportes, retiradas ou negociações intermediárias,
+                    o retorno da carteira é a soma dos retornos
+                    individuais ponderados pelos pesos iniciais:
+                </p>
+
+                <p>
+                    <strong>Rₚ = Σ wᵢ × Rᵢ.</strong>
+                </p>
+
+                <ul>
+                    <li><strong>Rₚ:</strong> retorno da carteira.</li>
+                    <li><strong>wᵢ:</strong> peso inicial da posição.</li>
+                    <li><strong>Rᵢ:</strong> retorno da posição no período.</li>
+                </ul>
+
+                <p>
+                    Os retornos devem incluir os rendimentos relevantes.
+                    Para simplificar, suponha que eventuais distribuições
+                    sejam recebidas no final do período.
+                    Desconsideramos custos e tributos.
+                </p>
+
+                <h2>3. Exemplo de retorno realizado</h2>
+
+                <p>
+                    Considere os seguintes resultados para
+                    a carteira de R$ 10.000:
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Retorno e contribuição de cada posição"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Posição</th>
+                                <th scope="col">Peso inicial</th>
+                                <th scope="col">Retorno</th>
+                                <th scope="col">Contribuição</th>
+                                <th scope="col">Resultado em reais</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">A</th>
+                                <td>50%</td>
+                                <td>12%</td>
+                                <td>6 pontos percentuais</td>
+                                <td>R$ 600</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">B</th>
+                                <td>30%</td>
+                                <td>−4%</td>
+                                <td>−1,2 ponto percentual</td>
+                                <td>−R$ 120</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">C</th>
+                                <td>20%</td>
+                                <td>6%</td>
+                                <td>1,2 ponto percentual</td>
+                                <td>R$ 120</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    <strong>Retorno da carteira:</strong><br>
+                    Rₚ = 0,50 × 0,12
+                    + 0,30 × (−0,04)
+                    + 0,20 × 0,06<br>
+                    Rₚ = 0,06 − 0,012 + 0,012<br>
+                    Rₚ = <strong>6%</strong>.
+                </p>
+
+                <p>
+                    <strong>Resultado em reais:</strong><br>
+                    R$ 600 − R$ 120 + R$ 120 = R$ 600.
+                </p>
+
+                <p>
+                    <strong>Valor final:</strong><br>
+                    R$ 10.000 + R$ 600 = R$ 10.600.
+                </p>
+
+                <p>
+                    Podemos conferir pelo patrimônio:
+                </p>
+
+                <p>
+                    Rₚ = (R$ 10.600 − R$ 10.000) ÷ R$ 10.000<br>
+                    Rₚ = 6%.
+                </p>
+
+                <h2>4. Retorno e contribuição são diferentes</h2>
+
+                <p>
+                    A posição A rendeu 12%, mas contribuiu
+                    com 6 pontos percentuais para o retorno da carteira,
+                    porque representava metade do capital inicial.
+                </p>
+
+                <p>
+                    A contribuição de cada posição, neste cálculo,
+                    é seu peso inicial multiplicado pelo retorno.
+                    As contribuições somam o retorno total de 6%.
+                </p>
+
+                <p>
+                    Uma posição pequena pode apresentar grande variação
+                    percentual e ainda ter impacto limitado.
+                    Uma posição grande pode dominar o resultado,
+                    mesmo com uma variação menor.
+                </p>
+
+                <h2>5. Por que não usar a média simples?</h2>
+
+                <p>
+                    A média simples dos retornos do exemplo seria:
+                </p>
+
+                <p>
+                    (12% − 4% + 6%) ÷ 3 ≈ 4,67%.
+                </p>
+
+                <p>
+                    Esse resultado corresponderia a uma carteira
+                    com pesos iniciais iguais, não à distribuição
+                    de 50%, 30% e 20% utilizada.
+                </p>
+
+                <p>
+                    Portanto, a média simples só representa
+                    o retorno dessa forma quando cada posição
+                    tem o mesmo peso inicial.
+                </p>
+
+                <h2>6. Retorno esperado da carteira</h2>
+
+                <p>
+                    Para pesos definidos, aplicamos a mesma
+                    ponderação às estimativas de retorno:
+                </p>
+
+                <p>
+                    <strong>
+                        E(Rₚ) = Σ wᵢ × E(Rᵢ).
+                    </strong>
+                </p>
+
+                <p>
+                    Em um exemplo separado, considere
+                    retornos esperados de 8% para A,
+                    4% para B e 2% para C.
+                    Mantemos os pesos de 50%, 30% e 20%.
+                </p>
+
+                <p>
+                    E(Rₚ) = 0,50 × 8%
+                    + 0,30 × 4%
+                    + 0,20 × 2%<br>
+                    E(Rₚ) = 4% + 1,2% + 0,4%<br>
+                    E(Rₚ) = <strong>5,6%</strong>.
+                </p>
+
+                <p>
+                    Esse valor é uma estimativa.
+                    Ele não substitui o retorno realizado
+                    nem constitui promessa de rendimento.
+                </p>
+
+                <p>
+                    A correlação não aparece nesta soma.
+                    Ela será necessária para analisar
+                    como as posições afetam conjuntamente
+                    o risco da carteira.
+                </p>
+
+                <h2>7. Os pesos mudam com os resultados</h2>
+
+                <p>
+                    Retome o exemplo realizado de 6%.
+                    Para analisar os novos pesos, suponha agora
+                    que os retornos decorreram apenas
+                    de mudanças nos preços, sem distribuições.
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Pesos após os retornos do período"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Posição</th>
+                                <th scope="col">Valor final</th>
+                                <th scope="col">Peso final aproximado</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">A</th>
+                                <td>R$ 5.600</td>
+                                <td>52,83%</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">B</th>
+                                <td>R$ 2.880</td>
+                                <td>27,17%</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">C</th>
+                                <td>R$ 2.120</td>
+                                <td>20%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    Por exemplo, o peso final de A é:
+                </p>
+
+                <p>
+                    R$ 5.600 ÷ R$ 10.600 ≈ 52,83%.
+                </p>
+
+                <p>
+                    Nenhuma compra foi necessária para aumentar
+                    sua participação. Os desempenhos diferentes
+                    alteraram os pesos.
+                </p>
+
+                <p>
+                    Para calcular o retorno do período encerrado,
+                    utilizamos os pesos iniciais.
+                    Os pesos finais descrevem a composição
+                    após aquele resultado.
+                </p>
+
+                <p>
+                    Mais adiante, estudaremos o rebalanceamento:
+                    o ajuste das posições em relação
+                    a uma alocação definida.
+                </p>
+
+                <h2>8. Aportes não são rendimentos</h2>
+
+                <p>
+                    Imagine uma carteira que começa com R$ 10.000,
+                    recebe um aporte de R$ 1.000 exatamente
+                    no final do período e termina com R$ 12.000.
+                </p>
+
+                <p>
+                    O crescimento de R$ 2.000 não é inteiramente
+                    resultado dos investimentos.
+                    R$ 1.000 veio do próprio aporte.
+                </p>
+
+                <p>
+                    Como o aporte aconteceu no final,
+                    sem participar do rendimento do período:
+                </p>
+
+                <p>
+                    R = (R$ 12.000 − R$ 10.000 − R$ 1.000)
+                    ÷ R$ 10.000<br>
+                    R = <strong>10%</strong>.
+                </p>
+
+                <p>
+                    Essa conta depende do momento do aporte.
+                    Para fluxos durante o período,
+                    é necessário considerar suas datas,
+                    por exemplo dividindo o intervalo em subperíodos
+                    ou utilizando uma taxa ponderada pelo dinheiro.
+                </p>
+
+                <h2>9. Cuidados no cálculo</h2>
+
+                <ul>
+                    <li>
+                        Use valores de mercado da mesma data
+                        para calcular os pesos.
+                    </li>
+
+                    <li>
+                        Inclua todas as posições pertencentes
+                        à carteira, inclusive o caixa.
+                    </li>
+
+                    <li>
+                        Compare retornos do mesmo período,
+                        moeda e tratamento de custos e tributos.
+                    </li>
+
+                    <li>
+                        Evite contar distribuições duas vezes:
+                        no retorno do ativo e novamente
+                        como rendimento separado.
+                    </li>
+
+                    <li>
+                        Se houver negociações intermediárias,
+                        não aplique automaticamente uma única
+                        ponderação inicial ao período inteiro.
+                    </li>
+                </ul>
+
+                <h2>10. Atividade de reflexão</h2>
+
+                <p>
+                    Uma carteira de R$ 20.000 começa o período com:
+                </p>
+
+                <ul>
+                    <li>R$ 12.000 no ativo X.</li>
+                    <li>R$ 8.000 no ativo Y.</li>
+                </ul>
+
+                <p>
+                    X apresenta retorno de −10% e Y de +5%.
+                    Não há aportes, retiradas, negociações,
+                    custos ou tributos.
+                    Suponha que os retornos sejam apenas
+                    variações dos preços.
+                </p>
+
+                <ol>
+                    <li>Quais são os pesos iniciais?</li>
+                    <li>Qual é a contribuição de cada ativo?</li>
+                    <li>Qual é o retorno da carteira?</li>
+                    <li>Qual é o patrimônio final?</li>
+                    <li>O peso de X continua igual ao inicial?</li>
+                </ol>
+
+                <details>
+                    <summary>Conferir o raciocínio</summary>
+
+                    <p>
+                        <strong>Pesos iniciais:</strong><br>
+                        X: 12.000 ÷ 20.000 = 60%.<br>
+                        Y: 8.000 ÷ 20.000 = 40%.
+                    </p>
+
+                    <p>
+                        <strong>Contribuições:</strong><br>
+                        X: 0,60 × (−10%) = −6 pontos percentuais.<br>
+                        Y: 0,40 × 5% = 2 pontos percentuais.
+                    </p>
+
+                    <p>
+                        <strong>Retorno da carteira:</strong><br>
+                        −6% + 2% = −4%.
+                    </p>
+
+                    <p>
+                        <strong>Valores finais:</strong><br>
+                        X: R$ 12.000 × 0,90 = R$ 10.800.<br>
+                        Y: R$ 8.000 × 1,05 = R$ 8.400.<br>
+                        Total: R$ 19.200.
+                    </p>
+
+                    <p>
+                        <strong>Novo peso de X:</strong><br>
+                        R$ 10.800 ÷ R$ 19.200 = 56,25%.
+                    </p>
+
+                    <p>
+                        O peso de X caiu de 60% para 56,25%
+                        devido à diferença entre os retornos.
+                    </p>
+                </details>
+
+                <h2>Resumo da aula</h2>
+
+                <ul>
+                    <li>Pesos representam participações financeiras.</li>
+                    <li>Use os pesos iniciais no cálculo de um período.</li>
+                    <li>Contribuição é peso multiplicado pelo retorno.</li>
+                    <li>Retornos diferentes alteram os pesos finais.</li>
+                    <li>Aportes e retiradas precisam ser identificados.</li>
+                </ul>
+
+                <p>
+                    Na próxima aula, estudaremos
+                    <strong>risco de uma carteira e diversificação</strong>.
+                </p>
+
+                <h2>Referências para aprofundamento</h2>
+
+                <ul>
+                    <li>
+                        ASSAF NETO, Alexandre.
+                        <cite>Mercado Financeiro</cite>. Atlas.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/portfolio-mathematics"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            CFA Institute — Portfolio Mathematics
+                        </a>.
+                    </li>
+                </ul>
+            </div>
+
+            <button
+                class="auth-submit"
+                type="button"
+                data-complete-lesson
+                disabled
+            >
+                Verificando progresso...
+            </button>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-button"
+                    href="/trilha.html?trilhaId=3"
+                >
+                    Voltar à trilha
+                </a>
+
+                <a
+                    class="primary-button"
+                    href="/aulas.html?moduloId=1011"
+                    data-lesson-back
+                >
+                    Voltar às aulas
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

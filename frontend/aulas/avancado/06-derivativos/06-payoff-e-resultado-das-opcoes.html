@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Compare payoff e resultado das quatro posições básicas em opções e aprenda a somar posições."
+    >
+
+    <title>Payoff e resultado das opções | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html?trilhaId=3">
+            Trilha avançada
+        </a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="156"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    Derivativos
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Payoff e resultado das opções
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> Derivativos ·
+                    <strong>Aula:</strong> 6 de 9.
+                </p>
+
+                <p>
+                    Nas aulas anteriores, estudamos calls e puts.
+                    Agora vamos organizar os sinais, comparar
+                    as quatro posições básicas e somar
+                    os resultados de uma combinação.
+                </p>
+
+                <h2>Objetivos da aula</h2>
+
+                <ul>
+                    <li>Distinguir payoff e resultado após o prêmio.</li>
+                    <li>Comparar posições compradas e vendidas.</li>
+                    <li>Interpretar um gráfico de vencimento.</li>
+                    <li>Somar resultados de diferentes opções.</li>
+                    <li>Identificar equilíbrio e limites de resultado.</li>
+                </ul>
+
+                <p>
+                    Utilizamos opções fictícias sobre uma ação
+                    de preço não negativo.
+                    Os contratos têm exercício apenas no vencimento
+                    e liquidação financeira.
+                    Desconsideramos custos, tributos,
+                    inadimplência e valor do dinheiro no tempo.
+                </p>
+
+                <h2>1. Organizando os sinais</h2>
+
+                <p>
+                    Quem compra uma opção paga o prêmio.
+                    Quem lança recebe o prêmio,
+                    mas assume a obrigação correspondente.
+                </p>
+
+                <p>
+                    Para o titular, o payoff no vencimento
+                    é não negativo.
+                    Para o lançador, o fluxo correspondente
+                    tem sinal oposto.
+                </p>
+
+                <p>
+                    O resultado completo também considera
+                    o prêmio pago ou recebido no início.
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>Posição comprada:</strong>
+                        payoff recebido menos prêmio pago.
+                    </li>
+
+                    <li>
+                        <strong>Posição vendida:</strong>
+                        prêmio recebido menos payoff devido.
+                    </li>
+                </ul>
+
+                <h2>2. As quatro fórmulas básicas</h2>
+
+                <p>
+                    Nas expressões por unidade:
+                </p>
+
+                <ul>
+                    <li><strong>Sₜ:</strong> preço final do subjacente.</li>
+                    <li><strong>K:</strong> preço de exercício.</li>
+                    <li><strong>c:</strong> prêmio da call.</li>
+                    <li><strong>p:</strong> prêmio da put.</li>
+                </ul>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Fórmulas por unidade para as quatro posições básicas"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Posição</th>
+                                <th scope="col">Fluxo no vencimento</th>
+                                <th scope="col">Resultado com prêmio</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Call comprada</th>
+                                <td>máximo(Sₜ − K, 0)</td>
+                                <td>máximo(Sₜ − K, 0) − c</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Call vendida</th>
+                                <td>−máximo(Sₜ − K, 0)</td>
+                                <td>c − máximo(Sₜ − K, 0)</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Put comprada</th>
+                                <td>máximo(K − Sₜ, 0)</td>
+                                <td>máximo(K − Sₜ, 0) − p</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Put vendida</th>
+                                <td>−máximo(K − Sₜ, 0)</td>
+                                <td>p − máximo(K − Sₜ, 0)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    Para obter o resultado total,
+                    multiplique pela quantidade de unidades
+                    correspondente à posição.
+                    Considere o multiplicador do contrato,
+                    quando houver.
+                </p>
+
+                <h2>3. Comparação numérica</h2>
+
+                <p>
+                    Suponha exercício de R$ 50.
+                    Para comparar as contas,
+                    considere prêmio de R$ 3 para cada opção,
+                    em um exemplo hipotético.
+                </p>
+
+                <p>
+                    A tabela apresenta resultados
+                    <strong>por unidade</strong>,
+                    já incluindo o prêmio:
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Resultados por unidade das quatro posições básicas"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Preço final</th>
+                                <th scope="col">Call comprada</th>
+                                <th scope="col">Call vendida</th>
+                                <th scope="col">Put comprada</th>
+                                <th scope="col">Put vendida</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">R$ 40</th>
+                                <td>−R$ 3</td>
+                                <td>+R$ 3</td>
+                                <td>+R$ 7</td>
+                                <td>−R$ 7</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">R$ 47</th>
+                                <td>−R$ 3</td>
+                                <td>+R$ 3</td>
+                                <td>R$ 0</td>
+                                <td>R$ 0</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">R$ 50</th>
+                                <td>−R$ 3</td>
+                                <td>+R$ 3</td>
+                                <td>−R$ 3</td>
+                                <td>+R$ 3</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">R$ 53</th>
+                                <td>R$ 0</td>
+                                <td>R$ 0</td>
+                                <td>−R$ 3</td>
+                                <td>+R$ 3</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">R$ 60</th>
+                                <td>+R$ 7</td>
+                                <td>−R$ 7</td>
+                                <td>−R$ 3</td>
+                                <td>+R$ 3</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    Para 100 unidades, multiplique
+                    cada resultado por 100.
+                    Por exemplo, a call comprada
+                    a preço final de R$ 60 gera R$ 700.
+                </p>
+
+                <h2>4. Lendo o gráfico de uma call</h2>
+
+                <p>
+                    Considere novamente a call comprada
+                    com exercício de R$ 50,
+                    prêmio de R$ 3 e quantidade de 100 unidades.
+                </p>
+
+                <figure>
+                    <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 640 390"
+                        width="100%"
+                        role="img"
+                        aria-labelledby="call-chart-title call-chart-description"
+                    >
+                        <title id="call-chart-title">
+                            Payoff e resultado de uma call comprada
+                        </title>
+
+                        <desc id="call-chart-description">
+                            Até o preço final de 50 reais,
+                            o payoff é zero e o resultado é menos 300 reais.
+                            Acima de 50 reais, ambos aumentam.
+                            O resultado fica 300 reais abaixo do payoff
+                            e cruza zero no preço final de 53 reais.
+                        </desc>
+
+                        <rect
+                            x="0" y="0" width="640" height="390"
+                            fill="#ffffff"
+                        />
+
+                        <g stroke="#e2e8f0" stroke-width="1">
+                            <line x1="80" y1="110" x2="500" y2="110" />
+                            <line x1="80" y1="210" x2="500" y2="210" />
+                            <line x1="80" y1="290" x2="500" y2="290" />
+                        </g>
+
+                        <g stroke="#475569" stroke-width="2">
+                            <line x1="80" y1="55" x2="80" y2="315" />
+                            <line x1="80" y1="260" x2="500" y2="260" />
+                        </g>
+
+                        <line
+                            x1="240" y1="80" x2="240" y2="315"
+                            stroke="#94a3b8"
+                            stroke-dasharray="5 5"
+                        />
+
+                        <polyline
+                            points="80,260 240,260 480,110"
+                            fill="none"
+                            stroke="#2563eb"
+                            stroke-width="4"
+                        />
+
+                        <polyline
+                            points="80,290 240,290 480,140"
+                            fill="none"
+                            stroke="#b45309"
+                            stroke-width="4"
+                            stroke-dasharray="9 5"
+                        />
+
+                        <circle cx="288" cy="260" r="5" fill="#b45309" />
+
+                        <g
+                            fill="#334155"
+                            font-family="Arial, sans-serif"
+                            font-size="15"
+                        >
+                            <text x="80" y="25">Valores totais em R$</text>
+                            <text x="16" y="115">1.500</text>
+                            <text x="30" y="215">500</text>
+                            <text x="49" y="253">0</text>
+                            <text x="22" y="295">−300</text>
+
+                            <text x="73" y="340">40</text>
+                            <text x="230" y="340">50</text>
+                            <text x="278" y="340">53</text>
+                            <text x="469" y="340">65</text>
+
+                            <text x="330" y="370">Preço final da ação em R$</text>
+                        </g>
+
+                        <g
+                            font-family="Arial, sans-serif"
+                            font-size="15"
+                        >
+                            <text x="495" y="112" fill="#2563eb">Payoff</text>
+                            <text x="495" y="145" fill="#b45309">Resultado</text>
+                        </g>
+                    </svg>
+
+                    <figcaption>
+                        O prêmio total de R$ 300 desloca
+                        a linha de resultado para baixo
+                        em relação ao payoff.
+                        O equilíbrio ocorre em R$ 53.
+                    </figcaption>
+                </figure>
+
+                <p>
+                    O eixo horizontal mostra o preço final
+                    do subjacente, não a passagem do tempo.
+                    O gráfico descreve resultados no vencimento,
+                    não a cotação diária da opção.
+                </p>
+
+                <h2>5. Limites das posições isoladas</h2>
+
+                <p>
+                    Para opções sobre uma ação
+                    com preço não negativo,
+                    sem posições adicionais:
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>Call comprada:</strong>
+                        perda limitada ao prêmio;
+                        ganho sem teto teórico.
+                    </li>
+
+                    <li>
+                        <strong>Call vendida a descoberto:</strong>
+                        ganho limitado ao prêmio;
+                        perda sem teto teórico.
+                    </li>
+
+                    <li>
+                        <strong>Put comprada:</strong>
+                        perda limitada ao prêmio;
+                        ganho máximo igual a K − p por unidade.
+                    </li>
+
+                    <li>
+                        <strong>Put vendida:</strong>
+                        ganho limitado ao prêmio;
+                        perda máxima igual a K − p por unidade.
+                    </li>
+                </ul>
+
+                <p>
+                    Esses limites pressupõem as condições
+                    de liquidação e a análise até o vencimento.
+                    Novas posições geradas pelo exercício físico
+                    exigem avaliação própria.
+                </p>
+
+                <h2>6. Somando duas posições</h2>
+
+                <p>
+                    O resultado de uma combinação é a soma
+                    dos resultados de suas partes,
+                    respeitando quantidades e sinais.
+                </p>
+
+                <p>
+                    Em um exemplo separado, considere:
+                </p>
+
+                <ul>
+                    <li>
+                        Compra de call com exercício R$ 50
+                        e prêmio de R$ 5 por unidade.
+                    </li>
+
+                    <li>
+                        Venda de call com exercício R$ 60
+                        e prêmio de R$ 2 por unidade.
+                    </li>
+
+                    <li>
+                        Mesma ação, mesmo vencimento,
+                        mesma liquidação financeira
+                        e 100 unidades em cada posição.
+                    </li>
+                </ul>
+
+                <p>
+                    Essa combinação é uma trava de alta
+                    com calls, também chamada
+                    de bull call spread.
+                </p>
+
+                <p>
+                    <strong>Desembolso inicial líquido:</strong><br>
+                    100 × (R$ 5 − R$ 2) = R$ 300.
+                </p>
+
+                <h2>7. Resultado da combinação</h2>
+
+                <p>
+                    <strong>Resultado total:</strong><br>
+                    100 × [máximo(Sₜ − 50, 0)
+                    − máximo(Sₜ − 60, 0) − 3].
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Resultado da combinação de calls"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Preço final</th>
+                                <th scope="col">Fluxo da call comprada</th>
+                                <th scope="col">Fluxo da call vendida</th>
+                                <th scope="col">Resultado após prêmio líquido</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">R$ 45</th>
+                                <td>R$ 0</td>
+                                <td>R$ 0</td>
+                                <td>−R$ 300</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">R$ 53</th>
+                                <td>R$ 300</td>
+                                <td>R$ 0</td>
+                                <td>R$ 0</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">R$ 55</th>
+                                <td>R$ 500</td>
+                                <td>R$ 0</td>
+                                <td>+R$ 200</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">R$ 60</th>
+                                <td>R$ 1.000</td>
+                                <td>R$ 0</td>
+                                <td>+R$ 700</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">R$ 65</th>
+                                <td>R$ 1.500</td>
+                                <td>−R$ 500</td>
+                                <td>+R$ 700</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    Acima de R$ 60, o aumento do payoff
+                    da call comprada é compensado
+                    pelo aumento da obrigação da call vendida.
+                    O ganho deixa de crescer.
+                </p>
+
+                <h2>8. Limites e equilíbrio da combinação</h2>
+
+                <ul>
+                    <li>
+                        <strong>Perda máxima:</strong>
+                        desembolso líquido de R$ 300.
+                    </li>
+
+                    <li>
+                        <strong>Ganho máximo:</strong>
+                        100 × [(60 − 50) − 3] = R$ 700.
+                    </li>
+
+                    <li>
+                        <strong>Ponto de equilíbrio:</strong>
+                        R$ 50 + R$ 3 = R$ 53.
+                    </li>
+                </ul>
+
+                <p>
+                    Esses limites dependem de manter
+                    as duas posições nas quantidades
+                    e condições definidas.
+                    Encerrar apenas uma delas
+                    modifica a estrutura.
+                </p>
+
+                <p>
+                    Custos, falhas de execução,
+                    diferenças de liquidação ou exercício antecipado
+                    em outros estilos precisam ser considerados
+                    em uma operação real.
+                </p>
+
+                <h2>9. Vender antes do vencimento</h2>
+
+                <p>
+                    Se uma opção comprada por R$ 3
+                    for vendida por R$ 4 por unidade,
+                    o resultado da negociação será R$ 1
+                    por unidade, antes de custos.
+                </p>
+
+                <p>
+                    Nesse caso, utilize o preço efetivo
+                    de encerramento.
+                    Não substitua esse preço automaticamente
+                    pelo payoff que só seria calculado
+                    no vencimento.
+                </p>
+
+                <p>
+                    O tempo restante e outras condições
+                    podem fazer o preço da opção
+                    diferir de seu valor de exercício imediato.
+                </p>
+
+                <h2>10. Erros frequentes</h2>
+
+                <ul>
+                    <li>Apresentar payoff como se fosse lucro.</li>
+                    <li>Esquecer o prêmio da posição vendida.</li>
+                    <li>Trocar o sinal da obrigação do lançador.</li>
+                    <li>Confundir valor por unidade e valor total.</li>
+                    <li>Ignorar multiplicadores e quantidades diferentes.</li>
+                    <li>Usar resultado de vencimento em uma venda antecipada.</li>
+                </ul>
+
+                <p>
+                    Para conferir uma combinação,
+                    calcule cada parte separadamente
+                    e depois some seus fluxos e prêmios.
+                </p>
+
+                <h2>11. Atividade de reflexão</h2>
+
+                <p>
+                    Utilize a combinação estudada:
+                </p>
+
+                <ul>
+                    <li>Call comprada: exercício R$ 50, prêmio R$ 5.</li>
+                    <li>Call vendida: exercício R$ 60, prêmio R$ 2.</li>
+                    <li>100 unidades em cada posição.</li>
+                    <li>Preço final da ação: R$ 55.</li>
+                </ul>
+
+                <ol>
+                    <li>Qual foi o prêmio líquido pago?</li>
+                    <li>Qual é o fluxo de cada opção no vencimento?</li>
+                    <li>Qual é o resultado total?</li>
+                    <li>Se a ação terminasse em R$ 65, o ganho aumentaria?</li>
+                </ol>
+
+                <details>
+                    <summary>Conferir o raciocínio</summary>
+
+                    <p>
+                        <strong>Prêmio líquido:</strong><br>
+                        100 × (5 − 2) = R$ 300 pagos.
+                    </p>
+
+                    <p>
+                        <strong>A R$ 55:</strong><br>
+                        Call comprada: 100 × (55 − 50) = R$ 500.<br>
+                        Call vendida: fluxo zero.
+                    </p>
+
+                    <p>
+                        <strong>Resultado:</strong><br>
+                        R$ 500 − R$ 300 = R$ 200.
+                    </p>
+
+                    <p>
+                        <strong>A R$ 65:</strong><br>
+                        Call comprada: R$ 1.500.<br>
+                        Call vendida: −R$ 500.<br>
+                        Resultado: R$ 1.500 − R$ 500 − R$ 300
+                        = R$ 700.
+                    </p>
+
+                    <p>
+                        O ganho aumentaria em relação
+                        ao cenário de R$ 55,
+                        mas permaneceria limitado a R$ 700
+                        para qualquer preço final
+                        igual ou superior a R$ 60.
+                    </p>
+                </details>
+
+                <h2>Resumo da aula</h2>
+
+                <ul>
+                    <li>Payoff e resultado precisam ser separados.</li>
+                    <li>Prêmios entram com sinais diferentes na compra e venda.</li>
+                    <li>Quantidades e multiplicadores determinam o total.</li>
+                    <li>Combinações somam resultados de posições.</li>
+                    <li>Limites dependem de manter a estrutura definida.</li>
+                </ul>
+
+                <p>
+                    Na próxima aula, estudaremos
+                    <strong>swaps</strong>.
+                </p>
+
+                <h2>Referências para aprofundamento</h2>
+
+                <ul>
+                    <li>
+                        ASSAF NETO, Alexandre.
+                        <cite>Mercado Financeiro</cite>. Atlas.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://prd-web.optionseducation.org/optionsoverview/leverage-risk"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Options Industry Council — Leverage and Risk
+                        </a>.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.cmegroup.com/education/courses/option-strategies/bull-spread"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            CME Group — Bull Spread
+                        </a>.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.asx.com.au/investors/learn-about-our-investment-solutions/asx-options-knowledge-hub/investment-strategies/short-put"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            ASX — Short Put
+                        </a>.
+                    </li>
+                </ul>
+            </div>
+
+            <button
+                class="auth-submit"
+                type="button"
+                data-complete-lesson
+                disabled
+            >
+                Verificando progresso...
+            </button>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-button"
+                    href="/aulas/avancado/06-derivativos/05-opcoes-de-venda-put.html"
+                >
+                    Aula anterior
+                </a>
+
+                <a
+                    class="primary-button"
+                    href="/aulas.html?moduloId=1013"
+                    data-lesson-back
+                >
+                    Voltar às aulas
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

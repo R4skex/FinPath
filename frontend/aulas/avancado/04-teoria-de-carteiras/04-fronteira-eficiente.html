@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Entenda a fronteira eficiente, a dominância entre carteiras e a relação entre risco e retorno esperado."
+    >
+
+    <title>Fronteira eficiente | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html?trilhaId=3">
+            Trilha avançada
+        </a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="140"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    Teoria de carteiras
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Fronteira eficiente
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> Teoria de carteiras ·
+                    <strong>Aula:</strong> 4 de 7.
+                </p>
+
+                <p>
+                    O modelo de Markowitz permite comparar
+                    combinações de ativos.
+                    Nesta aula, vamos identificar quais combinações
+                    oferecem relações de risco e retorno esperado
+                    que não podem ser melhoradas simultaneamente.
+                </p>
+
+                <h2>Objetivos da aula</h2>
+
+                <ul>
+                    <li>Entender o conjunto de carteiras possíveis.</li>
+                    <li>Identificar carteiras dominadas.</li>
+                    <li>Interpretar a fronteira eficiente.</li>
+                    <li>Distinguir eficiência e adequação ao investidor.</li>
+                </ul>
+
+                <p>
+                    Usaremos exemplos hipotéticos de um período anual,
+                    sem custos, tributos ou movimentações intermediárias.
+                    O risco será medido pelo desvio-padrão dos retornos.
+                </p>
+
+                <h2>1. O conjunto de oportunidades</h2>
+
+                <p>
+                    Cada combinação permitida de pesos produz
+                    um retorno esperado e um risco estimado.
+                    O conjunto dessas combinações forma
+                    as oportunidades disponíveis no modelo.
+                </p>
+
+                <p>
+                    Em uma representação gráfica usual:
+                </p>
+
+                <ul>
+                    <li>
+                        O eixo horizontal mostra
+                        o desvio-padrão do retorno.
+                    </li>
+
+                    <li>
+                        O eixo vertical mostra
+                        o retorno esperado.
+                    </li>
+                </ul>
+
+                <p>
+                    Ir para a direita significa maior volatilidade.
+                    Subir significa maior retorno esperado.
+                    Nenhum desses movimentos garante
+                    o resultado que será realizado.
+                </p>
+
+                <h2>2. Quando uma carteira domina outra?</h2>
+
+                <p>
+                    Na comparação por média e variância,
+                    uma carteira domina outra quando apresenta:
+                </p>
+
+                <ul>
+                    <li>Retorno esperado pelo menos igual.</li>
+                    <li>Risco igual ou menor.</li>
+                    <li>Melhora estrita em pelo menos um desses critérios.</li>
+                </ul>
+
+                <p>
+                    Por exemplo, se duas carteiras têm
+                    o mesmo risco estimado, aquela com maior
+                    retorno esperado domina a outra
+                    por esses critérios.
+                </p>
+
+                <p>
+                    A comparação pressupõe condições compatíveis,
+                    incluindo horizonte e restrições.
+                    Outros aspectos podem importar
+                    para a decisão real.
+                </p>
+
+                <h2>3. Retomando os ativos A e B</h2>
+
+                <p>
+                    Na aula anterior, utilizamos:
+                </p>
+
+                <ul>
+                    <li>
+                        Ativo A: retorno esperado de 12%
+                        e desvio-padrão de 20%.
+                    </li>
+
+                    <li>
+                        Ativo B: retorno esperado de 6%
+                        e desvio-padrão de 10%.
+                    </li>
+
+                    <li>Correlação entre os retornos igual a zero.</li>
+                    <li>Pesos não negativos que somam 100%.</li>
+                </ul>
+
+                <p>
+                    Se w for o peso de A:
+                </p>
+
+                <p>
+                    <strong>Retorno esperado:</strong><br>
+                    μₚ = 0,06 + 0,06w.
+                </p>
+
+                <p>
+                    <strong>Variância:</strong><br>
+                    σₚ² = 0,05(w − 0,20)² + 0,008.
+                </p>
+
+                <h2>4. Comparando carteiras possíveis</h2>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Carteiras possíveis e classificação no exemplo"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Carteira</th>
+                                <th scope="col">Peso de A</th>
+                                <th scope="col">Peso de B</th>
+                                <th scope="col">Retorno esperado</th>
+                                <th scope="col">Desvio-padrão aproximado</th>
+                                <th scope="col">Classificação no modelo</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">P</th>
+                                <td>0%</td>
+                                <td>100%</td>
+                                <td>6%</td>
+                                <td>10%</td>
+                                <td>Dominada.</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">M</th>
+                                <td>20%</td>
+                                <td>80%</td>
+                                <td>7,2%</td>
+                                <td>8,94%</td>
+                                <td>Mínima variância global e eficiente.</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Q</th>
+                                <td>40%</td>
+                                <td>60%</td>
+                                <td>8,4%</td>
+                                <td>10%</td>
+                                <td>Eficiente.</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">R</th>
+                                <td>50%</td>
+                                <td>50%</td>
+                                <td>9%</td>
+                                <td>11,18%</td>
+                                <td>Eficiente.</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">S</th>
+                                <td>80%</td>
+                                <td>20%</td>
+                                <td>10,8%</td>
+                                <td>16,12%</td>
+                                <td>Eficiente.</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">T</th>
+                                <td>100%</td>
+                                <td>0%</td>
+                                <td>12%</td>
+                                <td>20%</td>
+                                <td>Eficiente.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    As classificações consideram todas as combinações
+                    permitidas pelo exemplo, não apenas
+                    as linhas apresentadas na tabela.
+                </p>
+
+                <h2>5. Por que P é dominada?</h2>
+
+                <p>
+                    Compare P e Q:
+                </p>
+
+                <ul>
+                    <li>P: retorno esperado de 6% e risco de 10%.</li>
+                    <li>Q: retorno esperado de 8,4% e risco de 10%.</li>
+                </ul>
+
+                <p>
+                    Q oferece maior retorno esperado
+                    com o mesmo desvio-padrão.
+                    Portanto, Q domina P.
+                </p>
+
+                <p>
+                    M também domina P:
+                    apresenta retorno esperado maior, de 7,2%,
+                    e risco menor, de aproximadamente 8,94%.
+                </p>
+
+                <p>
+                    Dentro das hipóteses do modelo,
+                    não é necessário aceitar P para obter
+                    um risco próximo de 10%.
+                </p>
+
+                <h2>6. Identificando a fronteira eficiente</h2>
+
+                <p>
+                    A fronteira eficiente reúne as carteiras
+                    que não são dominadas por outras
+                    oportunidades permitidas.
+                </p>
+
+                <p>
+                    No exemplo, a mínima variância ocorre
+                    com 20% em A.
+                    A partir desse peso, elevar o retorno esperado
+                    exige elevar também a volatilidade.
+                </p>
+
+                <p>
+                    Assim, as combinações de 20% até 100% em A
+                    formam a fronteira eficiente deste exemplo.
+                    Elas incluem os pontos M, Q, R, S e T
+                    e os pesos intermediários.
+                </p>
+
+                <p>
+                    Para pesos de A entre 0% e menos de 20%,
+                    o retorno esperado é inferior ao de M
+                    e a variância é superior à de M.
+                    Esse trecho é dominado.
+                </p>
+
+                <p>
+                    Em um gráfico de risco e retorno,
+                    a fronteira eficiente corresponde ao trecho
+                    superior a partir do ponto de mínima variância,
+                    respeitando os limites do conjunto disponível.
+                </p>
+
+                <h2>7. Mínima variância não significa maior retorno</h2>
+
+                <p>
+                    M tem a menor volatilidade do exemplo,
+                    mas seu retorno esperado é de 7,2%.
+                    T tem retorno esperado de 12%,
+                    mas volatilidade de 20%.
+                </p>
+
+                <p>
+                    M não domina T porque oferece menor retorno esperado.
+                    T não domina M porque apresenta maior risco.
+                </p>
+
+                <p>
+                    As duas são eficientes no conjunto analisado.
+                    Isso não significa que sejam igualmente adequadas
+                    a qualquer pessoa.
+                </p>
+
+                <h2>8. Uma meta não escolhe qualquer ponto</h2>
+
+                <p>
+                    Suponha a exigência de retorno esperado
+                    de pelo menos 9%.
+                    M e Q não atendem à condição.
+                </p>
+
+                <p>
+                    Pela fórmula:
+                </p>
+
+                <p>
+                    0,06 + 0,06w ≥ 0,09<br>
+                    w ≥ 0,50.
+                </p>
+
+                <p>
+                    Entre as combinações que atendem à meta,
+                    R apresenta a menor variância:
+                    50% em A e 50% em B.
+                </p>
+
+                <p>
+                    Escolher S ou T aumenta o retorno esperado,
+                    mas também aumenta o risco estimado.
+                    É necessário avaliar se essa troca
+                    é compatível com o objetivo do investidor.
+                </p>
+
+                <h2>9. O que muda com novos ativos ou limites?</h2>
+
+                <p>
+                    A fronteira depende do universo disponível,
+                    das estimativas e das restrições.
+                </p>
+
+                <ul>
+                    <li>
+                        Adicionar um ativo pode criar
+                        novas combinações mais favoráveis.
+                    </li>
+
+                    <li>
+                        Limitar o peso de um emissor
+                        pode excluir carteiras antes permitidas.
+                    </li>
+
+                    <li>
+                        Alterar retornos esperados ou covariâncias
+                        pode deslocar a fronteira estimada.
+                    </li>
+                </ul>
+
+                <p>
+                    Se apenas adicionarmos uma opção de investimento,
+                    mantendo os dados antigos e permitindo peso zero
+                    no novo ativo, as carteiras anteriores
+                    continuam disponíveis.
+                    A melhor oportunidade possível não piora
+                    simplesmente por existir essa opção adicional.
+                </p>
+
+                <p>
+                    Já mudanças nos dados, custos ou restrições
+                    podem alterar a comparação.
+                </p>
+
+                <h2>10. Eficiência não é garantia</h2>
+
+                <p>
+                    Uma carteira eficiente é eficiente
+                    em relação ao modelo utilizado.
+                    Ela pode sofrer perdas e apresentar
+                    resultados diferentes dos esperados.
+                </p>
+
+                <p>
+                    Antes de transformar uma solução em investimento,
+                    examine também:
+                </p>
+
+                <ul>
+                    <li>Necessidades de liquidez.</li>
+                    <li>Horizonte e obrigações financeiras.</li>
+                    <li>Concentração e exposição econômica.</li>
+                    <li>Custos e tributação aplicáveis.</li>
+                    <li>Perdas em cenários de estresse.</li>
+                    <li>Incerteza das estimativas.</li>
+                </ul>
+
+                <h2>11. Atividade de reflexão</h2>
+
+                <p>
+                    Considere apenas estas três alternativas
+                    em um exercício separado:
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Alternativas da atividade de reflexão"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Alternativa</th>
+                                <th scope="col">Retorno esperado</th>
+                                <th scope="col">Desvio-padrão</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">X</th>
+                                <td>8%</td>
+                                <td>12%</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Y</th>
+                                <td>9%</td>
+                                <td>12%</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Z</th>
+                                <td>10%</td>
+                                <td>15%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <ol>
+                    <li>Alguma alternativa domina X?</li>
+                    <li>Y domina Z?</li>
+                    <li>Z domina Y?</li>
+                    <li>
+                        Essa tabela prova que Y e Z estão
+                        na fronteira de um universo maior?
+                    </li>
+                </ol>
+
+                <details>
+                    <summary>Conferir o raciocínio</summary>
+
+                    <p>
+                        Y domina X, pois oferece retorno esperado
+                        de 9% em vez de 8%, com o mesmo risco de 12%.
+                    </p>
+
+                    <p>
+                        Y não domina Z porque seu retorno esperado
+                        é menor. Z não domina Y porque seu risco
+                        é maior.
+                    </p>
+
+                    <p>
+                        Entre as três alternativas apresentadas,
+                        Y e Z não são dominadas.
+                        Porém, podem existir outras carteiras
+                        em um universo maior que dominem
+                        uma delas ou ambas.
+                    </p>
+
+                    <p>
+                        Para afirmar eficiência nesse universo maior,
+                        precisamos analisar as demais
+                        combinações permitidas.
+                    </p>
+                </details>
+
+                <h2>Resumo da aula</h2>
+
+                <ul>
+                    <li>Carteiras dominadas têm alternativas superiores.</li>
+                    <li>A fronteira reúne combinações não dominadas.</li>
+                    <li>Ela depende dos ativos, dados e restrições.</li>
+                    <li>Existem diferentes escolhas ao longo da fronteira.</li>
+                    <li>Eficiência no modelo não garante resultados.</li>
+                </ul>
+
+                <p>
+                    Na próxima aula, estudaremos
+                    <strong>escolha da carteira e restrições</strong>.
+                </p>
+
+                <h2>Referências para aprofundamento</h2>
+
+                <ul>
+                    <li>
+                        ASSAF NETO, Alexandre.
+                        <cite>Mercado Financeiro</cite>. Atlas.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.nobelprize.org/uploads/2018/06/markowitz-lecture.pdf"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            MARKOWITZ, Harry —
+                            Foundations of Portfolio Theory
+                        </a>.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/portfolio-risk-return-part-1"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            CFA Institute —
+                            Portfolio Risk and Return: Part I
+                        </a>.
+                    </li>
+                </ul>
+            </div>
+
+            <button
+                class="auth-submit"
+                type="button"
+                data-complete-lesson
+                disabled
+            >
+                Verificando progresso...
+            </button>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-button"
+                    href="/aulas/avancado/04-teoria-de-carteiras/03-modelo-de-markowitz.html"
+                >
+                    Aula anterior
+                </a>
+
+                <a
+                    class="primary-button"
+                    href="/aulas.html?moduloId=1011"
+                    data-lesson-back
+                >
+                    Voltar às aulas
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

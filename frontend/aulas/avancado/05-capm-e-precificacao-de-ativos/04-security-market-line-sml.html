@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Aprenda a interpretar a Security Market Line e comparar estimativas de retorno com o retorno exigido pelo CAPM."
+    >
+
+    <title>Security Market Line — SML | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html?trilhaId=3">
+            Trilha avançada
+        </a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="147"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    CAPM e precificação de ativos
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Security Market Line — SML
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> CAPM e precificação de ativos ·
+                    <strong>Aula:</strong> 4 de 7.
+                </p>
+
+                <p>
+                    Na aula anterior, calculamos o retorno exigido
+                    pelo CAPM. Agora vamos representar essa relação
+                    em um gráfico e utilizá-la como referência
+                    para comparar projeções.
+                </p>
+
+                <h2>Objetivos da aula</h2>
+
+                <ul>
+                    <li>Identificar os eixos da SML.</li>
+                    <li>Interpretar seu intercepto e sua inclinação.</li>
+                    <li>Comparar retornos projetados com o CAPM.</li>
+                    <li>Distinguir projeção e resultado realizado.</li>
+                </ul>
+
+                <p>
+                    Os exemplos são hipotéticos.
+                    Utilizamos taxas anuais nominais na mesma moeda,
+                    sem custos ou tributos.
+                </p>
+
+                <h2>1. O que é a SML?</h2>
+
+                <p>
+                    A Security Market Line, ou linha de mercado
+                    de títulos, representa a equação do CAPM:
+                </p>
+
+                <p>
+                    <strong>
+                        kᵢ = R𝒇 + βᵢ × [E(Rₘ) − R𝒇].
+                    </strong>
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>Eixo horizontal:</strong>
+                        beta, a medida de exposição ao mercado.
+                    </li>
+
+                    <li>
+                        <strong>Eixo vertical:</strong>
+                        retorno esperado de equilíbrio,
+                        utilizado como retorno exigido.
+                    </li>
+                </ul>
+
+                <p>
+                    A SML utiliza beta, não desvio-padrão.
+                    Ela não é o gráfico da fronteira eficiente
+                    estudado no módulo anterior.
+                </p>
+
+                <h2>2. Intercepto e inclinação</h2>
+
+                <p>
+                    Quando o beta é zero, o retorno indicado
+                    pela equação é a taxa livre de risco.
+                    Esse é o intercepto da reta.
+                </p>
+
+                <p>
+                    A inclinação corresponde ao prêmio esperado
+                    de mercado: E(Rₘ) − R𝒇.
+                    Com prêmio positivo, a reta é crescente.
+                </p>
+
+                <p>
+                    Para beta igual a 1, o retorno indicado
+                    é E(Rₘ), pois:
+                </p>
+
+                <p>
+                    R𝒇 + 1 × [E(Rₘ) − R𝒇] = E(Rₘ).
+                </p>
+
+                <h2>3. Construindo uma SML</h2>
+
+                <p>
+                    Considere taxa livre de risco de 5%
+                    e retorno esperado do mercado de 11%.
+                    O prêmio de mercado é de 6 pontos percentuais.
+                </p>
+
+                <p>
+                    <strong>Equação do exemplo:</strong><br>
+                    k = 0,05 + 0,06β.
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Pontos da SML do exemplo"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Beta</th>
+                                <th scope="col">Retorno exigido</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">0,00</th>
+                                <td>5%</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">0,50</th>
+                                <td>8%</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">1,00</th>
+                                <td>11%</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">1,20</th>
+                                <td>12,2%</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">1,50</th>
+                                <td>14%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <figure>
+                    <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 640 380"
+                        width="100%"
+                        role="img"
+                        aria-labelledby="sml-chart-title sml-chart-description"
+                    >
+                        <title id="sml-chart-title">
+                            Security Market Line do exemplo
+                        </title>
+
+                        <desc id="sml-chart-description">
+                            A reta começa em beta zero e retorno de 5%.
+                            Passa por beta 1 e retorno de 11%.
+                            Para beta 1,2, o retorno exigido é 12,2%.
+                            Nesse mesmo beta, a projeção A de 14%
+                            fica acima da reta e a projeção B de 10%
+                            fica abaixo.
+                        </desc>
+
+                        <rect
+                            x="0" y="0" width="640" height="380"
+                            fill="#ffffff"
+                        />
+
+                        <g
+                            stroke="#e2e8f0"
+                            stroke-width="1"
+                        >
+                            <line x1="80" y1="300" x2="560" y2="300" />
+                            <line x1="80" y1="225" x2="560" y2="225" />
+                            <line x1="80" y1="150" x2="560" y2="150" />
+                            <line x1="80" y1="75" x2="560" y2="75" />
+                        </g>
+
+                        <g stroke="#475569" stroke-width="2">
+                            <line x1="80" y1="45" x2="80" y2="315" />
+                            <line x1="80" y1="315" x2="570" y2="315" />
+                        </g>
+
+                        <g
+                            fill="#334155"
+                            font-family="Arial, sans-serif"
+                            font-size="16"
+                        >
+                            <text x="35" y="305">5%</text>
+                            <text x="35" y="230">8%</text>
+                            <text x="25" y="155">11%</text>
+                            <text x="25" y="80">14%</text>
+
+                            <text x="75" y="340">0</text>
+                            <text x="225" y="340">0,5</text>
+                            <text x="385" y="340">1</text>
+                            <text x="535" y="340">1,5</text>
+
+                            <text x="80" y="25">Retorno anual</text>
+                            <text x="550" y="368">Beta</text>
+                        </g>
+
+                        <line
+                            x1="80" y1="300"
+                            x2="545" y2="75"
+                            stroke="#2563eb"
+                            stroke-width="4"
+                        />
+
+                        <line
+                            x1="452" y1="75"
+                            x2="452" y2="315"
+                            stroke="#94a3b8"
+                            stroke-width="1.5"
+                            stroke-dasharray="6 5"
+                        />
+
+                        <circle cx="452" cy="120" r="6" fill="#2563eb" />
+                        <circle cx="452" cy="75" r="6" fill="#15803d" />
+                        <circle cx="452" cy="175" r="6" fill="#b91c1c" />
+
+                        <g
+                            fill="#0f172a"
+                            font-family="Arial, sans-serif"
+                            font-size="15"
+                        >
+                            <text x="465" y="68">A: 14%</text>
+                            <text x="465" y="126">CAPM: 12,2%</text>
+                            <text x="465" y="194">B: 10%</text>
+                            <text x="435" y="340">1,2</text>
+                            <text x="295" y="180">SML</text>
+                        </g>
+                    </svg>
+
+                    <figcaption>
+                        Para o mesmo beta de 1,20,
+                        as projeções A e B são comparadas
+                        com o retorno exigido de 12,2%.
+                        O eixo vertical apresenta apenas
+                        o intervalo relevante ao exemplo.
+                    </figcaption>
+                </figure>
+
+                <h2>4. Projeção acima da reta</h2>
+
+                <p>
+                    Suponha que uma análise independente projete
+                    retorno de 14% para um ativo com beta de 1,20.
+                </p>
+
+                <p>
+                    <strong>Retorno exigido pelo CAPM:</strong><br>
+                    5% + 1,20 × 6% = 12,2%.
+                </p>
+
+                <p>
+                    <strong>Diferença projetada:</strong><br>
+                    14% − 12,2% = 1,8 ponto percentual.
+                </p>
+
+                <p>
+                    A projeção fica acima da SML.
+                    Se o CAPM, o beta e a projeção estiverem
+                    adequados, isso pode indicar um preço
+                    inferior ao valor compatível com essas hipóteses.
+                </p>
+
+                <p>
+                    Essa interpretação é condicional.
+                    A diferença também pode decorrer
+                    de uma projeção otimista ou de uma
+                    estimativa inadequada de risco.
+                </p>
+
+                <h2>5. Projeção abaixo da reta</h2>
+
+                <p>
+                    Agora considere retorno projetado de 10%,
+                    mantendo o beta de 1,20.
+                </p>
+
+                <p>
+                    <strong>Diferença projetada:</strong><br>
+                    10% − 12,2% = −2,2 pontos percentuais.
+                </p>
+
+                <p>
+                    A projeção fica abaixo da SML.
+                    Sob as mesmas condições de validade,
+                    o preço pode estar acima do valor
+                    compatível com o retorno exigido.
+                </p>
+
+                <p>
+                    Estar acima ou abaixo da reta não constitui,
+                    sozinho, uma decisão de compra ou venda.
+                    É necessário revisar dados, hipóteses,
+                    custos e condições do investimento.
+                </p>
+
+                <h2>6. Acima da SML não significa preço mais alto</h2>
+
+                <p>
+                    O eixo vertical mostra retorno,
+                    não preço.
+                    Portanto, dizer que um ponto está acima
+                    da SML significa que sua projeção de retorno
+                    supera o retorno indicado pela reta.
+                </p>
+
+                <p>
+                    Mantidas as expectativas de recebimentos,
+                    um preço de compra menor tende a produzir
+                    um retorno esperado maior.
+                    Essa é a relação que fundamenta
+                    a interpretação de possível subavaliação.
+                </p>
+
+                <p>
+                    Não confunda a posição vertical do ponto
+                    com o nível do preço do ativo.
+                </p>
+
+                <h2>7. Equilíbrio e projeções independentes</h2>
+
+                <p>
+                    No equilíbrio do CAPM, os retornos esperados
+                    são consistentes com a SML.
+                    Ao desenhar um ponto fora dela,
+                    estamos comparando o modelo
+                    com uma estimativa independente.
+                </p>
+
+                <p>
+                    Essa estimativa não se torna verdadeira
+                    simplesmente por ter sido colocada no gráfico.
+                    A divergência é um ponto de investigação.
+                </p>
+
+                <p>
+                    Também não basta usar o retorno passado
+                    de um único ano e chamar a diferença
+                    de oportunidade futura.
+                    Retorno realizado e retorno esperado
+                    são informações diferentes.
+                </p>
+
+                <h2>8. Como a reta pode mudar?</h2>
+
+                <p>
+                    Se a taxa livre de risco subir de 5% para 6%
+                    e o prêmio de mercado permanecer em
+                    6 pontos percentuais, a nova equação será:
+                </p>
+
+                <p>
+                    <strong>k = 0,06 + 0,06β.</strong>
+                </p>
+
+                <p>
+                    A reta se desloca para cima de forma paralela.
+                    Nesse caso, o retorno esperado do mercado
+                    passa a ser 12%.
+                </p>
+
+                <p>
+                    Se a taxa livre de risco continuar em 5%
+                    e o prêmio aumentar para 7 pontos percentuais:
+                </p>
+
+                <p>
+                    <strong>k = 0,05 + 0,07β.</strong>
+                </p>
+
+                <p>
+                    O intercepto permanece igual,
+                    mas a inclinação aumenta.
+                </p>
+
+                <p>
+                    Se a taxa livre de risco mudar enquanto
+                    o retorno esperado total do mercado
+                    permanecer constante, o prêmio também muda.
+                    Por isso, sempre informe o que foi
+                    mantido constante na comparação.
+                </p>
+
+                <h2>9. SML e CML são diferentes</h2>
+
+                <p>
+                    A SML utiliza beta no eixo horizontal
+                    e a relação de precificação do CAPM
+                    pode ser aplicada a ativos e carteiras.
+                </p>
+
+                <p>
+                    A Capital Market Line, ou CML,
+                    utiliza desvio-padrão e descreve
+                    combinações eficientes com a carteira
+                    de mercado e o ativo livre de risco,
+                    sob as hipóteses do modelo.
+                </p>
+
+                <p>
+                    A próxima aula será dedicada à CML.
+                    O primeiro cuidado é não trocar
+                    beta e volatilidade nos gráficos.
+                </p>
+
+                <h2>10. Atividade de reflexão</h2>
+
+                <p>
+                    Considere:
+                </p>
+
+                <ul>
+                    <li>Taxa livre de risco: 4%.</li>
+                    <li>Prêmio esperado de mercado: 5 pontos percentuais.</li>
+                    <li>Beta do ativo: 0,80.</li>
+                    <li>Retorno projetado por uma análise: 9,5%.</li>
+                </ul>
+
+                <ol>
+                    <li>Qual é o retorno exigido pelo CAPM?</li>
+                    <li>A projeção fica acima ou abaixo da SML?</li>
+                    <li>Qual é a diferença em pontos percentuais?</li>
+                    <li>A diferença garante um ganho futuro?</li>
+                </ol>
+
+                <details>
+                    <summary>Conferir o raciocínio</summary>
+
+                    <p>
+                        <strong>Retorno exigido:</strong><br>
+                        k = 4% + 0,80 × 5% = 8%.
+                    </p>
+
+                    <p>
+                        <strong>Diferença:</strong><br>
+                        9,5% − 8% = 1,5 ponto percentual.
+                    </p>
+
+                    <p>
+                        A projeção fica acima da SML.
+                        Isso pode indicar uma oportunidade
+                        em relação ao modelo, mas depende
+                        da qualidade das estimativas.
+                    </p>
+
+                    <p>
+                        Não existe garantia de ganho.
+                        O resultado realizado pode ser
+                        diferente da projeção.
+                    </p>
+                </details>
+
+                <h2>Resumo da aula</h2>
+
+                <ul>
+                    <li>A SML representa graficamente o CAPM.</li>
+                    <li>O eixo horizontal mostra beta.</li>
+                    <li>O intercepto é a taxa livre de risco.</li>
+                    <li>A inclinação é o prêmio de mercado.</li>
+                    <li>Desvios projetados exigem investigação.</li>
+                </ul>
+
+                <p>
+                    Na próxima aula, estudaremos
+                    <strong>Capital Market Line — CML</strong>.
+                </p>
+
+                <h2>Referências para aprofundamento</h2>
+
+                <ul>
+                    <li>
+                        ASSAF NETO, Alexandre.
+                        <cite>Mercado Financeiro</cite>. Atlas.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/portfolio-risk-return-part-2"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            CFA Institute —
+                            Portfolio Risk and Return: Part II
+                        </a>.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.cfainstitute.org/sites/default/files/-/media/documents/book/rf-publication/2013/rf-v2013-n4-1-pdf.pdf"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            CFA Institute Research Foundation —
+                            Manager Selection
+                        </a>.
+                    </li>
+                </ul>
+            </div>
+
+            <button
+                class="auth-submit"
+                type="button"
+                data-complete-lesson
+                disabled
+            >
+                Verificando progresso...
+            </button>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-button"
+                    href="/aulas/avancado/05-capm-e-precificacao-de-ativos/03-capm-e-retorno-exigido.html"
+                >
+                    Aula anterior
+                </a>
+
+                <a
+                    class="primary-button"
+                    href="/aulas.html?moduloId=1012"
+                    data-lesson-back
+                >
+                    Voltar às aulas
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

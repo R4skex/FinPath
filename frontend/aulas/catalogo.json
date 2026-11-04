@@ -678,5 +678,120 @@
   "id": 136,
   "moduloId": 9,
   "arquivo": "/aulas/avancado/03-risco-e-retorno-avancado/08-testes-de-estresse.html"
+  },
+  {
+  "id": 137,
+  "moduloId": 1011,
+  "arquivo": "/aulas/avancado/04-teoria-de-carteiras/01-pesos-dos-ativos-e-retorno-da-carteira.html"
+  },
+  {
+  "id": 138,
+  "moduloId": 1011,
+  "arquivo": "/aulas/avancado/04-teoria-de-carteiras/02-risco-de-uma-carteira-e-diversificacao.html"
+  },
+  {
+  "id": 139,
+  "moduloId": 1011,
+  "arquivo": "/aulas/avancado/04-teoria-de-carteiras/03-modelo-de-markowitz.html"
+  },
+  {
+  "id": 140,
+  "moduloId": 1011,
+  "arquivo": "/aulas/avancado/04-teoria-de-carteiras/04-fronteira-eficiente.html"
+  },
+  {
+  "id": 141,
+  "moduloId": 1011,
+  "arquivo": "/aulas/avancado/04-teoria-de-carteiras/05-escolha-da-carteira-e-restricoes.html"
+  },
+  {
+  "id": 142,
+  "moduloId": 1011,
+  "arquivo": "/aulas/avancado/04-teoria-de-carteiras/06-alocacao-estrategica-e-tatica.html"
+  },
+  {
+  "id": 143,
+  "moduloId": 1011,
+  "arquivo": "/aulas/avancado/04-teoria-de-carteiras/07-rebalanceamento.html"
+  },
+  {
+  "id": 144,
+  "moduloId": 1012,
+  "arquivo": "/aulas/avancado/05-capm-e-precificacao-de-ativos/01-beta-e-sensibilidade-ao-mercado.html"
+  },
+  {
+  "id": 145,
+  "moduloId": 1012,
+  "arquivo": "/aulas/avancado/05-capm-e-precificacao-de-ativos/02-taxa-livre-de-risco-e-premio-pelo-risco.html"
+  },
+  {
+  "id": 146,
+  "moduloId": 1012,
+  "arquivo": "/aulas/avancado/05-capm-e-precificacao-de-ativos/03-capm-e-retorno-exigido.html"
+  },
+  {
+  "id": 147,
+  "moduloId": 1012,
+  "arquivo": "/aulas/avancado/05-capm-e-precificacao-de-ativos/04-security-market-line-sml.html"
+  },
+  {
+  "id": 148,
+  "moduloId": 1012,
+  "arquivo": "/aulas/avancado/05-capm-e-precificacao-de-ativos/05-capital-market-line-cml.html"
+  },
+  {
+  "id": 149,
+  "moduloId": 1012,
+  "arquivo": "/aulas/avancado/05-capm-e-precificacao-de-ativos/06-alfa-de-jensen.html"
+  },
+  {
+  "id": 150,
+  "moduloId": 1012,
+  "arquivo": "/aulas/avancado/05-capm-e-precificacao-de-ativos/07-aplicacoes-e-limitacoes-do-capm.html"
+  },
+  {
+  "id": 151,
+  "moduloId": 1013,
+  "arquivo": "/aulas/avancado/06-derivativos/01-fundamentos-dos-derivativos.html"
+  },
+  {
+  "id": 152,
+  "moduloId": 1013,
+  "arquivo": "/aulas/avancado/06-derivativos/02-contratos-a-termo-e-futuros.html"
+  },
+  {
+  "id": 153,
+  "moduloId": 1013,
+  "arquivo": "/aulas/avancado/06-derivativos/03-ajuste-diario-margens-e-alavancagem.html"
+  },
+  {
+  "id": 154,
+  "moduloId": 1013,
+  "arquivo": "/aulas/avancado/06-derivativos/04-opcoes-de-compra-call.html"
+  },
+  {
+  "id": 155,
+  "moduloId": 1013,
+  "arquivo": "/aulas/avancado/06-derivativos/05-opcoes-de-venda-put.html"
+  },
+  {
+  "id": 156,
+  "moduloId": 1013,
+  "arquivo": "/aulas/avancado/06-derivativos/06-payoff-e-resultado-das-opcoes.html"
+  },
+  {
+  "id": 157,
+  "moduloId": 1013,
+  "arquivo": "/aulas/avancado/06-derivativos/07-swaps.html"
+  },
+  {
+  "id": 158,
+  "moduloId": 1013,
+  "arquivo": "/aulas/avancado/06-derivativos/08-hedge-especulacao-e-arbitragem.html"
+  },
+  {
+  "id": 159,
+  "moduloId": 1013,
+  "arquivo": "/aulas/avancado/06-derivativos/09-derivativos-na-gestao-de-riscos.html"
   }
 ]

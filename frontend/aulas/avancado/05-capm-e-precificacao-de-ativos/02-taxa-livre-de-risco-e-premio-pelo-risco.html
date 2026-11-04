@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Entenda a taxa livre de risco, o prêmio de mercado e a diferença entre retorno esperado e realizado."
+    >
+
+    <title>Taxa livre de risco e prêmio pelo risco | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html?trilhaId=3">
+            Trilha avançada
+        </a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="145"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    CAPM e precificação de ativos
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Taxa livre de risco e prêmio pelo risco
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> CAPM e precificação de ativos ·
+                    <strong>Aula:</strong> 2 de 7.
+                </p>
+
+                <p>
+                    Na aula anterior, estudamos a sensibilidade
+                    ao mercado por meio do beta.
+                    Agora vamos entender a referência de retorno
+                    sem risco do modelo e a compensação esperada
+                    por assumir risco de mercado.
+                </p>
+
+                <h2>Objetivos da aula</h2>
+
+                <ul>
+                    <li>Compreender o conceito de taxa livre de risco.</li>
+                    <li>Verificar compatibilidade de moeda e horizonte.</li>
+                    <li>Calcular o prêmio esperado de mercado.</li>
+                    <li>Distinguir prêmio esperado e excesso realizado.</li>
+                    <li>Separar retornos nominais e reais.</li>
+                </ul>
+
+                <p>
+                    Todos os percentuais são hipóteses didáticas,
+                    não taxas atuais de produtos ou previsões.
+                    Desconsideramos custos e tributos.
+                </p>
+
+                <h2>1. O que significa taxa livre de risco?</h2>
+
+                <p>
+                    No modelo, a taxa livre de risco representa
+                    o retorno conhecido de uma aplicação
+                    para o horizonte e a unidade de conta
+                    considerados.
+                </p>
+
+                <p>
+                    Essa definição exige cuidado com inadimplência,
+                    reinvestimento e prazo.
+                    Na prática, utilizamos referências
+                    que procuram aproximar essas condições.
+                </p>
+
+                <p>
+                    A expressão não significa proteção contra
+                    qualquer risco, em qualquer moeda,
+                    prazo ou situação.
+                </p>
+
+                <h2>2. Moeda e horizonte precisam combinar</h2>
+
+                <p>
+                    Uma taxa em dólares não pode ser combinada
+                    diretamente com retornos esperados em reais
+                    sem um tratamento consistente da moeda.
+                </p>
+
+                <p>
+                    O horizonte também importa.
+                    Aplicar por seis meses e depois reaplicar
+                    não garante hoje qual será o retorno
+                    total de um ano.
+                    A taxa futura de reinvestimento pode mudar.
+                </p>
+
+                <p>
+                    Como exemplo teórico, um título sem risco
+                    de inadimplência, sem pagamentos intermediários
+                    e com vencimento exatamente na data de utilização
+                    permite conhecer o pagamento nominal final.
+                </p>
+
+                <p>
+                    Se for necessário vendê-lo antes,
+                    seu preço pode variar.
+                    Ter um pagamento final conhecido não implica
+                    preço de mercado constante durante todo o caminho.
+                </p>
+
+                <h2>3. Risco nominal e poder de compra</h2>
+
+                <p>
+                    Receber um valor nominal conhecido não significa
+                    conhecer seu poder de compra futuro.
+                    Se a inflação for incerta, o retorno real
+                    de uma aplicação nominal também poderá ser.
+                </p>
+
+                <p>
+                    Por isso, informe se os retornos utilizados
+                    são nominais ou reais.
+                    Uma referência adequada depende
+                    do que está sendo medido.
+                </p>
+
+                <p>
+                    O fato de um título ser público não torna
+                    automaticamente qualquer aplicação nele
+                    livre de todos os riscos relevantes.
+                    As condições do emissor e do instrumento
+                    precisam ser consideradas.
+                </p>
+
+                <h2>4. Prêmio esperado de mercado</h2>
+
+                <p>
+                    No contexto do CAPM, o prêmio esperado
+                    de mercado é:
+                </p>
+
+                <p>
+                    <strong>
+                        Prêmio de mercado = E(Rₘ) − R𝒇.
+                    </strong>
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>E(Rₘ):</strong>
+                        retorno esperado do mercado.
+                    </li>
+
+                    <li>
+                        <strong>R𝒇:</strong>
+                        taxa livre de risco compatível.
+                    </li>
+                </ul>
+
+                <p>
+                    Esse prêmio é uma diferença entre taxas,
+                    expressa em pontos percentuais.
+                    Não é um pagamento adicional garantido.
+                </p>
+
+                <h2>5. Exemplo de prêmio esperado</h2>
+
+                <p>
+                    Considere, para um mesmo período de um ano,
+                    na mesma moeda e em termos nominais:
+                </p>
+
+                <ul>
+                    <li>Taxa livre de risco: 5%.</li>
+                    <li>Retorno esperado do mercado: 11%.</li>
+                </ul>
+
+                <p>
+                    <strong>Prêmio esperado:</strong><br>
+                    11% − 5% = 6 pontos percentuais.
+                </p>
+
+                <p>
+                    Na fórmula do CAPM, podemos representar
+                    essa diferença em decimal como 0,06.
+                </p>
+
+                <p>
+                    Para R$ 10.000, o valor final da aplicação
+                    livre de risco seria R$ 10.500,
+                    nas condições do modelo.
+                    O valor final esperado da aplicação no mercado
+                    seria R$ 11.100.
+                </p>
+
+                <p>
+                    A diferença esperada de R$ 600
+                    não é um valor assegurado.
+                    O resultado do mercado pode ficar
+                    acima ou abaixo dessa expectativa.
+                </p>
+
+                <h2>6. E se o mercado apresentar perda?</h2>
+
+                <p>
+                    Suponha que, ao final daquele ano,
+                    o retorno realizado do mercado seja −8%,
+                    enquanto a referência livre de risco
+                    tenha rendido os 5% definidos.
+                </p>
+
+                <p>
+                    <strong>Excesso de retorno realizado:</strong><br>
+                    −8% − 5% = −13 pontos percentuais.
+                </p>
+
+                <p>
+                    Os R$ 10.000 aplicados no mercado
+                    teriam passado a R$ 9.200.
+                    A aplicação de referência teria terminado
+                    em R$ 10.500.
+                    A diferença realizada seria de −R$ 1.300.
+                </p>
+
+                <p>
+                    O prêmio esperado no início era
+                    de 6 pontos percentuais.
+                    O excesso realizado foi negativo.
+                    São medidas referentes a momentos
+                    e informações diferentes.
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Comparação entre expectativa e resultado realizado"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Medida</th>
+                                <th scope="col">Cálculo</th>
+                                <th scope="col">Resultado</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Prêmio esperado</th>
+                                <td>11% − 5%</td>
+                                <td>6 pontos percentuais.</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Excesso realizado</th>
+                                <td>−8% − 5%</td>
+                                <td>−13 pontos percentuais.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h2>7. Histórico não é expectativa automática</h2>
+
+                <p>
+                    Um prêmio histórico resume diferenças
+                    de retornos observadas em uma amostra.
+                    Um prêmio esperado é uma estimativa
+                    para o futuro.
+                </p>
+
+                <p>
+                    Ao examinar uma estimativa histórica,
+                    verifique:
+                </p>
+
+                <ul>
+                    <li>Quais datas e mercados foram utilizados.</li>
+                    <li>Qual foi a referência de comparação.</li>
+                    <li>Se os retornos incluem distribuições.</li>
+                    <li>Se os dados estão na mesma moeda.</li>
+                    <li>Qual método de média foi empregado.</li>
+                </ul>
+
+                <p>
+                    Uma média aritmética de excessos anuais
+                    e uma medida baseada em retornos compostos
+                    não respondem exatamente à mesma pergunta.
+                    O método precisa acompanhar o resultado.
+                </p>
+
+                <p>
+                    O passado pode informar a análise,
+                    mas não assegura que o mesmo prêmio
+                    se repetirá.
+                </p>
+
+                <h2>8. Cuidado ao misturar nominal e real</h2>
+
+                <p>
+                    Retome a taxa nominal livre de risco de 5%.
+                    Se a inflação do período fosse exatamente 3%,
+                    seu retorno real seria:
+                </p>
+
+                <p>
+                    <strong>
+                        Retorno real = (1 + retorno nominal)
+                        ÷ (1 + inflação) − 1.
+                    </strong>
+                </p>
+
+                <p>
+                    R𝒇 real = 1,05 ÷ 1,03 − 1<br>
+                    R𝒇 real ≈ 1,94%.
+                </p>
+
+                <p>
+                    Não é correto subtrair esse retorno real
+                    de 1,94% diretamente dos 11% nominais
+                    esperados para o mercado.
+                    As bases são diferentes.
+                </p>
+
+                <p>
+                    O cálculo real acima utiliza uma inflação
+                    especificada para ilustrar a conversão.
+                    Ele não torna conhecida uma inflação
+                    futura que seja incerta.
+                </p>
+
+                <h2>9. O prêmio de mercado é igual para todo ativo?</h2>
+
+                <p>
+                    O prêmio de mercado descreve a diferença
+                    entre o retorno esperado do mercado
+                    e a taxa livre de risco.
+                </p>
+
+                <p>
+                    No CAPM, a compensação atribuída
+                    a um ativo depende de sua exposição
+                    ao risco de mercado, representada pelo beta.
+                </p>
+
+                <p>
+                    Portanto, não devemos acrescentar
+                    o mesmo prêmio integral a qualquer ativo
+                    sem considerar o modelo.
+                    Desenvolveremos essa relação
+                    na próxima aula.
+                </p>
+
+                <p>
+                    Também não confunda prêmio de mercado
+                    com qualquer diferença entre taxas
+                    de produtos financeiros.
+                    Uma diferença de rendimentos pode envolver
+                    crédito, prazo, liquidez e outras condições.
+                </p>
+
+                <h2>10. Uma sequência de verificação</h2>
+
+                <ol>
+                    <li>Defina a moeda da análise.</li>
+                    <li>Defina o horizonte dos retornos.</li>
+                    <li>Identifique a base nominal ou real.</li>
+                    <li>Escolha e justifique a referência livre de risco.</li>
+                    <li>Documente a estimativa de retorno do mercado.</li>
+                    <li>Calcule o prêmio sem misturar as bases.</li>
+                    <li>Teste a sensibilidade a outras estimativas.</li>
+                </ol>
+
+                <p>
+                    Uma apresentação com muitas casas decimais
+                    não elimina a incerteza das entradas.
+                    As hipóteses precisam permanecer visíveis.
+                </p>
+
+                <h2>11. Atividade de reflexão</h2>
+
+                <p>
+                    Para o mesmo período anual e na mesma moeda:
+                </p>
+
+                <ul>
+                    <li>Taxa livre de risco nominal: 4%.</li>
+                    <li>Retorno esperado nominal do mercado: 9%.</li>
+                    <li>Retorno realizado do mercado ao final: −3%.</li>
+                </ul>
+
+                <ol>
+                    <li>Qual era o prêmio esperado de mercado?</li>
+                    <li>Qual foi o excesso de retorno realizado?</li>
+                    <li>O resultado realizado contradiz uma garantia?</li>
+                    <li>
+                        Seria correto trocar apenas a taxa livre
+                        de risco por uma taxa em outra moeda?
+                    </li>
+                </ol>
+
+                <details>
+                    <summary>Conferir o raciocínio</summary>
+
+                    <p>
+                        <strong>Prêmio esperado:</strong><br>
+                        9% − 4% = 5 pontos percentuais.
+                    </p>
+
+                    <p>
+                        <strong>Excesso realizado:</strong><br>
+                        −3% − 4% = −7 pontos percentuais.
+                    </p>
+
+                    <p>
+                        O prêmio esperado não era uma garantia
+                        de resultado. Um excesso realizado negativo
+                        é possível em um investimento arriscado.
+                    </p>
+
+                    <p>
+                        Trocar somente uma taxa por outra moeda
+                        quebra a compatibilidade da comparação.
+                        A análise inteira precisa tratar
+                        a moeda de forma consistente.
+                    </p>
+                </details>
+
+                <h2>Resumo da aula</h2>
+
+                <ul>
+                    <li>A referência livre de risco depende da análise.</li>
+                    <li>Moeda, horizonte e base precisam ser compatíveis.</li>
+                    <li>Prêmio esperado de mercado é E(Rₘ) − R𝒇.</li>
+                    <li>Expectativa não é retorno realizado.</li>
+                    <li>Excesso realizado pode ser negativo.</li>
+                </ul>
+
+                <p>
+                    Na próxima aula, estudaremos
+                    <strong>CAPM e retorno exigido</strong>.
+                </p>
+
+                <h2>Referências para aprofundamento</h2>
+
+                <ul>
+                    <li>
+                        ASSAF NETO, Alexandre.
+                        <cite>Mercado Financeiro</cite>. Atlas.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://pages.stern.nyu.edu/adamodar/New_Home_Page/valquestions/riskfreerates.htm"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            DAMODARAN, Aswath —
+                            Riskfree Rates
+                        </a>.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://rpc.cfainstitute.org/topics/equity-risk-premium"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            CFA Institute —
+                            The Equity Risk Premium
+                        </a>.
+                    </li>
+                </ul>
+            </div>
+
+            <button
+                class="auth-submit"
+                type="button"
+                data-complete-lesson
+                disabled
+            >
+                Verificando progresso...
+            </button>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-button"
+                    href="/aulas/avancado/05-capm-e-precificacao-de-ativos/01-beta-e-sensibilidade-ao-mercado.html"
+                >
+                    Aula anterior
+                </a>
+
+                <a
+                    class="primary-button"
+                    href="/aulas.html?moduloId=1012"
+                    data-lesson-back
+                >
+                    Voltar às aulas
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

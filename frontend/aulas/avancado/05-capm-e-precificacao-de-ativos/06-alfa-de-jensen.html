@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Entenda o alfa de Jensen, a avaliação de desempenho ajustada pelo beta e os limites de sua interpretação."
+    >
+
+    <title>Alfa de Jensen | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html?trilhaId=3">
+            Trilha avançada
+        </a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="149"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    CAPM e precificação de ativos
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Alfa de Jensen
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> CAPM e precificação de ativos ·
+                    <strong>Aula:</strong> 6 de 7.
+                </p>
+
+                <p>
+                    Uma carteira pode superar o mercado simplesmente
+                    por assumir maior exposição a ele.
+                    O alfa de Jensen procura avaliar o desempenho
+                    que não é explicado pela relação do CAPM.
+                </p>
+
+                <h2>Objetivos da aula</h2>
+
+                <ul>
+                    <li>Calcular uma diferença de desempenho ajustada pelo beta.</li>
+                    <li>Interpretar resultados positivos e negativos.</li>
+                    <li>Entender o alfa como intercepto de uma regressão.</li>
+                    <li>Distinguir alfa, lucro e diferença para um índice.</li>
+                    <li>Reconhecer os efeitos de custos e incerteza.</li>
+                </ul>
+
+                <p>
+                    Os exemplos são hipotéticos,
+                    na mesma moeda e com períodos compatíveis.
+                    Custos serão considerados apenas
+                    quando explicitamente indicados.
+                </p>
+
+                <h2>1. Por que comparar somente com o índice é insuficiente?</h2>
+
+                <p>
+                    Suponha que uma carteira tenha rendido 14%
+                    e o mercado tenha rendido 11% em um ano.
+                    A diferença simples é de 3 pontos percentuais.
+                </p>
+
+                <p>
+                    Porém, se a carteira possui beta maior que 1,
+                    parte dessa diferença pode estar associada
+                    à maior exposição ao mercado.
+                </p>
+
+                <p>
+                    Precisamos comparar o resultado com uma referência
+                    que considere esse beta.
+                </p>
+
+                <h2>2. Comparação simplificada de um período</h2>
+
+                <p>
+                    Para um período, podemos calcular:
+                </p>
+
+                <p>
+                    <strong>
+                        Dₜ = Rₚ,ₜ − [R𝒇,ₜ + βₚ(Rₘ,ₜ − R𝒇,ₜ)].
+                    </strong>
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>Rₚ,ₜ:</strong>
+                        retorno realizado da carteira.
+                    </li>
+
+                    <li>
+                        <strong>Rₘ,ₜ:</strong>
+                        retorno realizado do mercado.
+                    </li>
+
+                    <li>
+                        <strong>R𝒇,ₜ:</strong>
+                        retorno livre de risco do período.
+                    </li>
+
+                    <li>
+                        <strong>βₚ:</strong>
+                        beta utilizado para a avaliação.
+                    </li>
+                </ul>
+
+                <p>
+                    Essa diferença é frequentemente apresentada
+                    em exercícios como uma medida ex post
+                    de desempenho ajustado pelo CAPM.
+                </p>
+
+                <p>
+                    Entretanto, um único resultado não estima,
+                    sozinho, o alfa persistente da carteira.
+                    No modelo de regressão, ele pode conter
+                    tanto alfa quanto um componente específico
+                    daquele período.
+                </p>
+
+                <h2>3. Exemplo de diferença positiva</h2>
+
+                <p>
+                    Considere os seguintes dados anuais:
+                </p>
+
+                <ul>
+                    <li>Retorno realizado da carteira: 14%.</li>
+                    <li>Retorno realizado do mercado: 11%.</li>
+                    <li>Retorno livre de risco: 5%.</li>
+                    <li>Beta da carteira: 1,20.</li>
+                </ul>
+
+                <p>
+                    <strong>Referência ajustada pelo beta:</strong><br>
+                    5% + 1,20 × (11% − 5%)<br>
+                    = 5% + 7,2% = 12,2%.
+                </p>
+
+                <p>
+                    <strong>Diferença de desempenho:</strong><br>
+                    D = 14% − 12,2%<br>
+                    D = <strong>1,8 ponto percentual</strong>.
+                </p>
+
+                <p>
+                    A carteira superou a referência ajustada
+                    em 1,8 ponto percentual.
+                    Esse valor difere dos 3 pontos percentuais
+                    obtidos na comparação direta com o mercado.
+                </p>
+
+                <p>
+                    Os números de 11% e 5% são resultados
+                    daquele período neste exercício.
+                    Não estamos utilizando uma previsão
+                    futura de mercado.
+                </p>
+
+                <h2>4. Exemplo de diferença negativa</h2>
+
+                <p>
+                    Mantenha mercado, taxa livre de risco
+                    e beta iguais, mas suponha
+                    que a carteira tenha rendido 10%.
+                </p>
+
+                <p>
+                    D = 10% − 12,2%<br>
+                    D = <strong>−2,2 pontos percentuais</strong>.
+                </p>
+
+                <p>
+                    A carteira apresentou ganho nominal de 10%,
+                    mas ficou abaixo da referência ajustada.
+                    Um resultado positivo em dinheiro
+                    não implica desempenho ajustado positivo.
+                </p>
+
+                <h2>5. Diferença positiva com perda de dinheiro</h2>
+
+                <p>
+                    Agora considere outro ano hipotético:
+                </p>
+
+                <ul>
+                    <li>Retorno da carteira: −5%.</li>
+                    <li>Retorno do mercado: −10%.</li>
+                    <li>Retorno livre de risco: 5%.</li>
+                    <li>Beta: 1,20.</li>
+                </ul>
+
+                <p>
+                    <strong>Referência ajustada:</strong><br>
+                    5% + 1,20 × (−10% − 5%)<br>
+                    = 5% − 18% = −13%.
+                </p>
+
+                <p>
+                    <strong>Diferença:</strong><br>
+                    D = −5% − (−13%)<br>
+                    D = <strong>8 pontos percentuais</strong>.
+                </p>
+
+                <p>
+                    A carteira perdeu dinheiro,
+                    mas perdeu menos que a referência ajustada.
+                    A diferença positiva não apaga
+                    a perda nominal de 5%.
+                </p>
+
+                <h2>6. O alfa de Jensen por regressão</h2>
+
+                <p>
+                    Para uma série de períodos,
+                    estimamos uma relação entre retornos
+                    em excesso da taxa livre de risco:
+                </p>
+
+                <p>
+                    <strong>
+                        Rₚ,ₜ − R𝒇,ₜ =
+                        αₚ + βₚ(Rₘ,ₜ − R𝒇,ₜ) + εₜ.
+                    </strong>
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>αₚ:</strong>
+                        intercepto, associado ao alfa de Jensen.
+                    </li>
+
+                    <li>
+                        <strong>βₚ:</strong>
+                        sensibilidade ao excesso de retorno do mercado.
+                    </li>
+
+                    <li>
+                        <strong>εₜ:</strong>
+                        componente do período não explicado
+                        pela regressão.
+                    </li>
+                </ul>
+
+                <p>
+                    Reorganizando:
+                </p>
+
+                <p>
+                    Rₚ,ₜ − [R𝒇,ₜ + βₚ(Rₘ,ₜ − R𝒇,ₜ)]
+                    = αₚ + εₜ.
+                </p>
+
+                <p>
+                    Isso mostra por que a diferença de um período
+                    não deve ser interpretada automaticamente
+                    como alfa persistente.
+                    Ela também contém o componente εₜ.
+                </p>
+
+                <p>
+                    Em uma regressão por mínimos quadrados
+                    com intercepto, a média dos resíduos estimados
+                    é zero. Assim, a média das diferenças calculadas
+                    com o beta dessa regressão corresponde
+                    ao intercepto estimado na amostra.
+                </p>
+
+                <h2>7. A frequência precisa acompanhar o resultado</h2>
+
+                <p>
+                    Se a regressão utiliza retornos mensais,
+                    o intercepto é uma medida mensal.
+                    Se utiliza retornos semanais,
+                    a unidade acompanha essa frequência.
+                </p>
+
+                <p>
+                    Não apresente um alfa mensal como anual
+                    sem explicar o procedimento.
+                    Composição de retornos e comportamento
+                    dos resíduos exigem cuidado.
+                </p>
+
+                <p>
+                    Também não confunda o intercepto de uma regressão
+                    de retornos totais com o intercepto
+                    de uma regressão de retornos em excesso.
+                    A distinção importa especialmente
+                    quando a taxa livre de risco varia.
+                </p>
+
+                <h2>8. Custos podem mudar a conclusão</h2>
+
+                <p>
+                    Retome o primeiro exemplo:
+                    carteira com 14% antes de um custo adicional,
+                    referência ajustada de 12,2%.
+                </p>
+
+                <p>
+                    Suponha um custo de 1% do patrimônio inicial,
+                    pago no final do período,
+                    sem outros efeitos.
+                    O retorno líquido passa a ser 13%.
+                </p>
+
+                <p>
+                    <strong>Diferença líquida:</strong><br>
+                    13% − 12,2% = 0,8 ponto percentual.
+                </p>
+
+                <p>
+                    A diferença caiu de 1,8 para 0,8 ponto percentual.
+                    A avaliação precisa informar quais despesas
+                    já estão incluídas no retorno.
+                </p>
+
+                <p>
+                    Não desconte novamente uma taxa
+                    que já tenha sido incorporada
+                    ao resultado divulgado.
+                </p>
+
+                <h2>9. Alfa estimado não prova habilidade</h2>
+
+                <p>
+                    Um intercepto positivo pode refletir
+                    habilidade, acaso, erros de medição
+                    ou riscos não representados pelo modelo.
+                </p>
+
+                <p>
+                    Antes de concluir, examine:
+                </p>
+
+                <ul>
+                    <li>Tamanho e representatividade da amostra.</li>
+                    <li>Incerteza estatística do intercepto.</li>
+                    <li>Adequação da referência de mercado.</li>
+                    <li>Mudanças de beta durante o intervalo.</li>
+                    <li>Exposições que o CAPM não captura.</li>
+                    <li>Custos e qualidade dos dados.</li>
+                </ul>
+
+                <p>
+                    Um alfa estimado acima de zero pode
+                    ter intervalo de confiança que inclua zero.
+                    Métodos de inferência também precisam considerar
+                    características da série, como dependência temporal
+                    e mudanças na variância dos resíduos.
+                </p>
+
+                <p>
+                    Resultados obtidos após testar muitas estratégias
+                    merecem atenção adicional:
+                    selecionar apenas os melhores pode
+                    exagerar a evidência de desempenho.
+                </p>
+
+                <h2>10. Projeção, realização e regressão</h2>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Diferenças entre formas de comparação de desempenho"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Análise</th>
+                                <th scope="col">Informação utilizada</th>
+                                <th scope="col">Interpretação</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Projeção contra a SML</th>
+                                <td>
+                                    Retorno projetado e retorno exigido.
+                                </td>
+                                <td>
+                                    Divergência esperada em relação
+                                    ao modelo.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Diferença de um período</th>
+                                <td>
+                                    Retornos realizados e um beta.
+                                </td>
+                                <td>
+                                    Resultado ajustado daquele período.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Alfa por regressão</th>
+                                <td>
+                                    Série de retornos em excesso.
+                                </td>
+                                <td>
+                                    Intercepto estimado,
+                                    sujeito a incerteza.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    Essas análises se relacionam,
+                    mas não são resultados intercambiáveis.
+                    Identifique qual delas está sendo apresentada.
+                </p>
+
+                <h2>11. Atividade de reflexão</h2>
+
+                <p>
+                    Para um período anual:
+                </p>
+
+                <ul>
+                    <li>Retorno realizado da carteira: 11%.</li>
+                    <li>Retorno realizado do mercado: 9%.</li>
+                    <li>Retorno livre de risco: 4%.</li>
+                    <li>Beta utilizado: 0,80.</li>
+                </ul>
+
+                <ol>
+                    <li>Calcule a referência ajustada pelo beta.</li>
+                    <li>Calcule a diferença de desempenho.</li>
+                    <li>Compare com a diferença simples para o mercado.</li>
+                    <li>
+                        Esse resultado demonstra habilidade persistente?
+                    </li>
+                </ol>
+
+                <details>
+                    <summary>Conferir o raciocínio</summary>
+
+                    <p>
+                        <strong>Referência ajustada:</strong><br>
+                        4% + 0,80 × (9% − 4%)<br>
+                        = 4% + 4% = 8%.
+                    </p>
+
+                    <p>
+                        <strong>Diferença ajustada:</strong><br>
+                        11% − 8% = 3 pontos percentuais.
+                    </p>
+
+                    <p>
+                        <strong>Diferença simples para o mercado:</strong><br>
+                        11% − 9% = 2 pontos percentuais.
+                    </p>
+
+                    <p>
+                        As diferenças não são iguais
+                        porque o ajuste utiliza beta de 0,80.
+                    </p>
+
+                    <p>
+                        Um período não demonstra
+                        habilidade persistente.
+                        É necessário analisar uma série de resultados,
+                        sua incerteza e a adequação do modelo.
+                    </p>
+                </details>
+
+                <h2>Resumo da aula</h2>
+
+                <ul>
+                    <li>Superar um índice não é o mesmo que gerar alfa.</li>
+                    <li>O ajuste considera beta e taxa livre de risco.</li>
+                    <li>Uma diferença positiva pode ocorrer com perda nominal.</li>
+                    <li>O alfa de regressão é estimado por uma série.</li>
+                    <li>Custos, referência e incerteza afetam a avaliação.</li>
+                </ul>
+
+                <p>
+                    Na próxima aula, estudaremos
+                    <strong>aplicações e limitações do CAPM</strong>.
+                </p>
+
+                <h2>Referências para aprofundamento</h2>
+
+                <ul>
+                    <li>
+                        ASSAF NETO, Alexandre.
+                        <cite>Mercado Financeiro</cite>. Atlas.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.1968.tb00815.x"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            JENSEN, Michael C. —
+                            The Performance of Mutual Funds
+                            in the Period 1945–1964
+                        </a>.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.nasdaq.com/glossary/a/alpha"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Nasdaq — Alpha
+                        </a>.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/portfolio-performance-evaluation"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            CFA Institute —
+                            Portfolio Performance Evaluation
+                        </a>.
+                    </li>
+                </ul>
+            </div>
+
+            <button
+                class="auth-submit"
+                type="button"
+                data-complete-lesson
+                disabled
+            >
+                Verificando progresso...
+            </button>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-button"
+                    href="/aulas/avancado/05-capm-e-precificacao-de-ativos/05-capital-market-line-cml.html"
+                >
+                    Aula anterior
+                </a>
+
+                <a
+                    class="primary-button"
+                    href="/aulas.html?moduloId=1012"
+                    data-lesson-back
+                >
+                    Voltar às aulas
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

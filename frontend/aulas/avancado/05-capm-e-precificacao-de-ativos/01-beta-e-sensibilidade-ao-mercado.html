@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Aprenda a calcular e interpretar o beta, distinguindo sensibilidade ao mercado, correlação e volatilidade."
+    >
+
+    <title>Beta e sensibilidade ao mercado | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html?trilhaId=3">
+            Trilha avançada
+        </a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="144"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    CAPM e precificação de ativos
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Beta e sensibilidade ao mercado
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> CAPM e precificação de ativos ·
+                    <strong>Aula:</strong> 1 de 7.
+                </p>
+
+                <p>
+                    No módulo anterior, analisamos o risco
+                    das combinações de investimentos.
+                    Agora vamos medir a sensibilidade linear
+                    do retorno de um ativo em relação
+                    a uma referência de mercado.
+                </p>
+
+                <h2>Objetivos da aula</h2>
+
+                <ul>
+                    <li>Calcular o beta a partir de covariância e variância.</li>
+                    <li>Relacionar beta, correlação e volatilidade.</li>
+                    <li>Interpretar o beta como inclinação de uma regressão.</li>
+                    <li>Calcular o beta de uma carteira.</li>
+                    <li>Reconhecer os limites de uma estimativa histórica.</li>
+                </ul>
+
+                <p>
+                    Os exemplos são hipotéticos e utilizam
+                    retornos do mesmo período e na mesma moeda.
+                    Desconsideramos custos e tributos.
+                </p>
+
+                <h2>1. O que é beta?</h2>
+
+                <p>
+                    Beta mede a sensibilidade linear do retorno
+                    de um ativo às variações do retorno
+                    da referência de mercado.
+                </p>
+
+                <p>
+                    Uma forma de calculá-lo é:
+                </p>
+
+                <p>
+                    <strong>
+                        βᵢ = Cov(Rᵢ, Rₘ) ÷ Var(Rₘ).
+                    </strong>
+                </p>
+
+                <ul>
+                    <li><strong>βᵢ:</strong> beta do ativo.</li>
+                    <li><strong>Rᵢ:</strong> retorno do ativo.</li>
+                    <li><strong>Rₘ:</strong> retorno da referência de mercado.</li>
+                    <li>
+                        <strong>Cov(Rᵢ, Rₘ):</strong>
+                        covariância entre os retornos.
+                    </li>
+                    <li>
+                        <strong>Var(Rₘ):</strong>
+                        variância do retorno da referência.
+                    </li>
+                </ul>
+
+                <p>
+                    O denominador precisa ser positivo.
+                    Se a referência não variar,
+                    essa razão não permite estimar o beta.
+                </p>
+
+                <h2>2. Qual mercado?</h2>
+
+                <p>
+                    O beta sempre depende da referência utilizada.
+                    Uma estimativa em relação a um índice de ações
+                    pode diferir daquela calculada
+                    em relação a outro índice.
+                </p>
+
+                <p>
+                    Na prática, índices servem como aproximações
+                    da referência de mercado.
+                    Um índice de ações não representa
+                    necessariamente todos os ativos arriscados
+                    considerados pelo CAPM teórico.
+                </p>
+
+                <p>
+                    Ao informar um beta, identifique o índice,
+                    o intervalo de dados, a frequência dos retornos
+                    e o método utilizado.
+                </p>
+
+                <h2>3. Beta, correlação e volatilidade</h2>
+
+                <p>
+                    Como a covariância pode ser escrita
+                    em função da correlação:
+                </p>
+
+                <p>
+                    <strong>
+                        βᵢ = ρᵢₘ × (σᵢ ÷ σₘ).
+                    </strong>
+                </p>
+
+                <p>
+                    Considere estimativas anuais compatíveis:
+                </p>
+
+                <ul>
+                    <li>Volatilidade do ativo: 30%.</li>
+                    <li>Volatilidade da referência: 15%.</li>
+                    <li>Correlação entre os retornos: 0,60.</li>
+                </ul>
+
+                <p>
+                    βᵢ = 0,60 × (0,30 ÷ 0,15)<br>
+                    βᵢ = 0,60 × 2<br>
+                    βᵢ = <strong>1,20</strong>.
+                </p>
+
+                <p>
+                    Podemos conferir pela covariância:
+                </p>
+
+                <p>
+                    Cov(Rᵢ, Rₘ) = 0,60 × 0,30 × 0,15 = 0,027.<br>
+                    Var(Rₘ) = 0,15² = 0,0225.<br>
+                    βᵢ = 0,027 ÷ 0,0225 = 1,20.
+                </p>
+
+                <p>
+                    Nesse exemplo, a volatilidade do ativo
+                    é o dobro da volatilidade da referência,
+                    mas o beta é 1,20, não 2.
+                    A correlação também participa do cálculo.
+                </p>
+
+                <h2>4. Como interpretar diferentes valores?</h2>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Interpretação de diferentes valores de beta"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Beta</th>
+                                <th scope="col">Interpretação da sensibilidade</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Maior que 1</th>
+                                <td>
+                                    Sensibilidade positiva superior
+                                    à unidade.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Igual a 1</th>
+                                <td>
+                                    Sensibilidade positiva unitária.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Entre 0 e 1</th>
+                                <td>
+                                    Sensibilidade positiva inferior
+                                    à unidade.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Igual a 0</th>
+                                <td>
+                                    Covariância zero com a referência,
+                                    quando sua variância é positiva.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Negativo</th>
+                                <td>
+                                    Sensibilidade linear em direção
+                                    oposta à referência.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    Beta não fica limitado ao intervalo
+                    de −1 a +1.
+                    Esse limite pertence à correlação de Pearson.
+                </p>
+
+                <p>
+                    Um beta baixo ou zero não significa
+                    ausência de risco.
+                    O ativo pode apresentar variações específicas
+                    relevantes e outros tipos de exposição.
+                </p>
+
+                <h2>5. Beta como inclinação de uma regressão</h2>
+
+                <p>
+                    Uma representação linear dos retornos é:
+                </p>
+
+                <p>
+                    <strong>
+                        Rᵢ,ₜ = aᵢ + βᵢRₘ,ₜ + εᵢ,ₜ.
+                    </strong>
+                </p>
+
+                <ul>
+                    <li><strong>aᵢ:</strong> intercepto da relação.</li>
+                    <li><strong>βᵢ:</strong> inclinação da relação.</li>
+                    <li>
+                        <strong>εᵢ,ₜ:</strong>
+                        parcela não explicada pela linha.
+                    </li>
+                </ul>
+
+                <p>
+                    Com beta de 1,20, um aumento de um ponto
+                    percentual no retorno da referência está
+                    associado a um aumento de 1,20 ponto percentual
+                    no retorno ajustado pela linha estimada.
+                </p>
+
+                <p>
+                    Isso não significa que, se o mercado
+                    subir 1%, o ativo necessariamente subirá 1,20%.
+                    O intercepto e o resultado específico
+                    também participam do retorno observado.
+                </p>
+
+                <p>
+                    O modelo linear de retornos não é,
+                    por si só, a equação de precificação do CAPM.
+                    Essa distinção será desenvolvida
+                    nas próximas aulas.
+                </p>
+
+                <h2>6. Exemplo com três observações</h2>
+
+                <p>
+                    Para ilustrar a conta, considere três
+                    observações mensais pareadas:
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Retornos mensais hipotéticos do ativo e da referência"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Mês</th>
+                                <th scope="col">Referência</th>
+                                <th scope="col">Ativo</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">1</th>
+                                <td>−4%</td>
+                                <td>−5%</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">2</th>
+                                <td>0%</td>
+                                <td>1%</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">3</th>
+                                <td>4%</td>
+                                <td>7%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    As médias são 0% para a referência
+                    e 1% para o ativo.
+                    Em decimais, os desvios são:
+                </p>
+
+                <ul>
+                    <li>Referência: −0,04; 0; 0,04.</li>
+                    <li>Ativo: −0,06; 0; 0,06.</li>
+                </ul>
+
+                <p>
+                    <strong>Covariância amostral:</strong><br>
+                    sᵢₘ = [(-0,06) × (-0,04) + 0 + 0,06 × 0,04]
+                    ÷ (3 − 1)<br>
+                    sᵢₘ = 0,0048 ÷ 2 = 0,0024.
+                </p>
+
+                <p>
+                    <strong>Variância amostral da referência:</strong><br>
+                    sₘ² = [(-0,04)² + 0² + 0,04²] ÷ (3 − 1)<br>
+                    sₘ² = 0,0032 ÷ 2 = 0,0016.
+                </p>
+
+                <p>
+                    <strong>Beta estimado:</strong><br>
+                    β̂ = 0,0024 ÷ 0,0016 = 1,50.
+                </p>
+
+                <p>
+                    O intercepto da linha é:
+                </p>
+
+                <p>
+                    â = média do ativo − β̂ × média da referência<br>
+                    â = 0,01 − 1,50 × 0 = 0,01.
+                </p>
+
+                <p>
+                    Portanto, as três observações do exemplo
+                    estão exatamente sobre a linha:
+                </p>
+
+                <p>
+                    <strong>Rᵢ = 0,01 + 1,50Rₘ.</strong>
+                </p>
+
+                <p>
+                    Essa correspondência perfeita foi construída
+                    para facilitar o aprendizado.
+                    Três observações não bastam para uma estimativa
+                    confiável de uso prático.
+                </p>
+
+                <p>
+                    O intercepto de 1% dessa regressão de retornos
+                    totais não deve ser chamado automaticamente
+                    de alfa de Jensen.
+                    Estudaremos essa medida em uma aula própria.
+                </p>
+
+                <h2>7. Beta de uma carteira</h2>
+
+                <p>
+                    Para pesos definidos e betas calculados
+                    sobre a mesma referência e base,
+                    o beta da carteira é a média ponderada:
+                </p>
+
+                <p>
+                    <strong>βₚ = Σ wᵢβᵢ.</strong>
+                </p>
+
+                <p>
+                    Considere uma carteira com:
+                </p>
+
+                <ul>
+                    <li>40% em A, com beta de 1,50.</li>
+                    <li>60% em B, com beta de 0,50.</li>
+                </ul>
+
+                <p>
+                    βₚ = 0,40 × 1,50 + 0,60 × 0,50<br>
+                    βₚ = 0,60 + 0,30<br>
+                    βₚ = <strong>0,90</strong>.
+                </p>
+
+                <p>
+                    O resultado resume a sensibilidade
+                    da carteira à referência.
+                    Ele não informa sozinho sua volatilidade,
+                    sua perda máxima ou seu retorno esperado.
+                </p>
+
+                <h2>8. Cuidados ao estimar</h2>
+
+                <ul>
+                    <li>
+                        <strong>Referência:</strong>
+                        documente qual índice foi utilizado.
+                    </li>
+
+                    <li>
+                        <strong>Pareamento:</strong>
+                        alinhe os retornos nas mesmas datas.
+                    </li>
+
+                    <li>
+                        <strong>Frequência:</strong>
+                        estimativas diárias e mensais
+                        podem produzir valores diferentes.
+                    </li>
+
+                    <li>
+                        <strong>Janela histórica:</strong>
+                        uma amostra antiga pode refletir
+                        condições que já mudaram.
+                    </li>
+
+                    <li>
+                        <strong>Liquidez:</strong>
+                        preços pouco atualizados podem
+                        distorcer a relação observada.
+                    </li>
+
+                    <li>
+                        <strong>Incerteza:</strong>
+                        o beta estimado possui erro estatístico
+                        e pode mudar no futuro.
+                    </li>
+                </ul>
+
+                <p>
+                    Alterações no negócio, no endividamento
+                    ou na composição da carteira podem mudar
+                    a sensibilidade ao mercado.
+                </p>
+
+                <p>
+                    Também é necessário informar se a estimação
+                    utiliza retornos totais ou retornos
+                    em excesso da taxa livre de risco.
+                    Não misture procedimentos diferentes
+                    como se fossem necessariamente equivalentes.
+                </p>
+
+                <h2>9. Atividade de reflexão</h2>
+
+                <p>
+                    Uma análise apresenta:
+                </p>
+
+                <ul>
+                    <li>Covariância do ativo com o mercado: 0,012.</li>
+                    <li>Variância do mercado: 0,010.</li>
+                </ul>
+
+                <p>
+                    As medidas utilizam os mesmos retornos
+                    e o mesmo intervalo.
+                </p>
+
+                <ol>
+                    <li>Calcule o beta.</li>
+                    <li>
+                        Esse beta representa uma volatilidade
+                        de 120%?
+                    </li>
+                    <li>
+                        Se o mercado cair 2%, o ativo
+                        necessariamente cairá 2,4%?
+                    </li>
+                    <li>
+                        É possível conhecer o retorno esperado
+                        apenas com esse beta?
+                    </li>
+                </ol>
+
+                <details>
+                    <summary>Conferir o raciocínio</summary>
+
+                    <p>
+                        <strong>Beta:</strong><br>
+                        β = 0,012 ÷ 0,010 = 1,20.
+                    </p>
+
+                    <p>
+                        Beta é uma medida de sensibilidade,
+                        não uma volatilidade de 120%.
+                    </p>
+
+                    <p>
+                        O produto 1,20 × (−2%) = −2,4%
+                        corresponde ao componente associado
+                        ao mercado na relação linear,
+                        sem considerar intercepto e resíduo.
+                        Não determina o retorno realizado.
+                    </p>
+
+                    <p>
+                        Para estimar retorno esperado,
+                        precisamos de informações e hipóteses
+                        adicionais. O CAPM apresentará
+                        uma forma de estabelecer essa relação.
+                    </p>
+                </details>
+
+                <h2>Resumo da aula</h2>
+
+                <ul>
+                    <li>Beta utiliza covariância e variância do mercado.</li>
+                    <li>Ele depende da referência escolhida.</li>
+                    <li>Não é sinônimo de correlação ou volatilidade.</li>
+                    <li>O beta da carteira pode ser calculado pelos pesos.</li>
+                    <li>Estimativas históricas não garantem relações futuras.</li>
+                </ul>
+
+                <p>
+                    Na próxima aula, estudaremos
+                    <strong>taxa livre de risco e prêmio pelo risco</strong>.
+                </p>
+
+                <h2>Referências para aprofundamento</h2>
+
+                <ul>
+                    <li>
+                        ASSAF NETO, Alexandre.
+                        <cite>Mercado Financeiro</cite>. Atlas.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/portfolio-risk-return-part-2"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            CFA Institute —
+                            Portfolio Risk and Return: Part II
+                        </a>.
+                    </li>
+                </ul>
+            </div>
+
+            <button
+                class="auth-submit"
+                type="button"
+                data-complete-lesson
+                disabled
+            >
+                Verificando progresso...
+            </button>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-button"
+                    href="/trilha.html?trilhaId=3"
+                >
+                    Voltar à trilha
+                </a>
+
+                <a
+                    class="primary-button"
+                    href="/aulas.html?moduloId=1012"
+                    data-lesson-back
+                >
+                    Voltar às aulas
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

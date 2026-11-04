@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Revise as aplicações do CAPM em avaliação e desempenho, reconhecendo os limites das estimativas e do modelo."
+    >
+
+    <title>Aplicações e limitações do CAPM | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html?trilhaId=3">
+            Trilha avançada
+        </a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="150"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    CAPM e precificação de ativos
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Aplicações e limitações do CAPM
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> CAPM e precificação de ativos ·
+                    <strong>Aula:</strong> 7 de 7.
+                </p>
+
+                <p>
+                    O CAPM organiza uma relação entre exposição
+                    ao mercado e retorno exigido.
+                    Nesta aula, vamos revisar suas aplicações
+                    e identificar os cuidados necessários
+                    antes de utilizar seus resultados.
+                </p>
+
+                <h2>Objetivos da aula</h2>
+
+                <ul>
+                    <li>Identificar aplicações do CAPM.</li>
+                    <li>Relacionar taxa exigida e valor presente.</li>
+                    <li>Verificar compatibilidade entre risco, taxa e fluxo.</li>
+                    <li>Examinar a sensibilidade das estimativas.</li>
+                    <li>Reconhecer limitações teóricas e práticas.</li>
+                </ul>
+
+                <p>
+                    Os exemplos são hipotéticos.
+                    Utilizamos taxas anuais nominais na mesma moeda,
+                    sem custos ou tributos,
+                    salvo indicação específica.
+                </p>
+
+                <h2>1. A relação central</h2>
+
+                <p>
+                    <strong>
+                        kᵢ = R𝒇 + βᵢ × [E(Rₘ) − R𝒇].
+                    </strong>
+                </p>
+
+                <p>
+                    A taxa livre de risco estabelece a referência.
+                    O beta ajusta o prêmio esperado de mercado
+                    à exposição do ativo.
+                </p>
+
+                <p>
+                    O resultado é uma taxa exigida
+                    condicionada às hipóteses e às entradas.
+                    Ele não é uma previsão garantida
+                    do retorno do próximo período.
+                </p>
+
+                <h2>2. Aplicações principais</h2>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Aplicações do CAPM e seus cuidados"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Aplicação</th>
+                                <th scope="col">Utilidade</th>
+                                <th scope="col">Cuidado</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Custo do capital próprio</th>
+                                <td>
+                                    Estimar a remuneração exigida
+                                    pelos acionistas.
+                                </td>
+                                <td>
+                                    Utilizar beta compatível
+                                    com o negócio e o financiamento.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Avaliação</th>
+                                <td>
+                                    Auxiliar a escolha de uma taxa
+                                    para descontar fluxos apropriados.
+                                </td>
+                                <td>
+                                    Compatibilizar taxa, moeda,
+                                    prazo e beneficiário do fluxo.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Comparação com a SML</th>
+                                <td>
+                                    Comparar uma projeção independente
+                                    com o retorno exigido.
+                                </td>
+                                <td>
+                                    Investigar erros de projeção
+                                    e de mensuração do risco.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Avaliação de desempenho</th>
+                                <td>
+                                    Construir uma referência
+                                    ajustada pelo beta.
+                                </td>
+                                <td>
+                                    Considerar amostra, custos,
+                                    modelo e incerteza estatística.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h2>3. Exemplo integrado de avaliação</h2>
+
+                <p>
+                    Considere um direito aos acionistas
+                    que encerra sua existência daqui a um ano,
+                    com recebimento total esperado de R$ 112,20.
+                    Esse recebimento é incerto.
+                </p>
+
+                <p>
+                    Suponha que as estimativas adequadas sejam:
+                </p>
+
+                <ul>
+                    <li>Taxa livre de risco: 5%.</li>
+                    <li>Retorno esperado do mercado: 11%.</li>
+                    <li>Beta do direito avaliado: 1,20.</li>
+                </ul>
+
+                <p>
+                    <strong>Retorno exigido:</strong><br>
+                    k = 5% + 1,20 × (11% − 5%)<br>
+                    k = 12,2%.
+                </p>
+
+                <p>
+                    <strong>Valor presente estimado:</strong><br>
+                    V₀ = R$ 112,20 ÷ 1,122<br>
+                    V₀ = R$ 100,00.
+                </p>
+
+                <p>
+                    O cálculo relaciona um recebimento esperado
+                    a uma taxa compatível com seu risco.
+                    Ele não assegura que R$ 112,20
+                    será efetivamente recebido.
+                </p>
+
+                <h2>4. Sensibilidade ao beta</h2>
+
+                <p>
+                    Mantenha o recebimento esperado de R$ 112,20,
+                    a taxa livre de risco de 5%
+                    e o prêmio de mercado de 6 pontos percentuais.
+                    Altere somente o beta utilizado:
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Sensibilidade do valor presente ao beta"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Beta</th>
+                                <th scope="col">Retorno exigido</th>
+                                <th scope="col">Valor presente aproximado</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">0,80</th>
+                                <td>9,8%</td>
+                                <td>R$ 102,19</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">1,20</th>
+                                <td>12,2%</td>
+                                <td>R$ 100,00</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">1,60</th>
+                                <td>14,6%</td>
+                                <td>R$ 97,91</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    Com prêmio positivo e recebimento esperado
+                    mantido constante, um beta maior eleva
+                    a taxa exigida e reduz o valor presente.
+                </p>
+
+                <p>
+                    Esse exercício mede sensibilidade.
+                    Não significa que mudanças reais de risco
+                    deixariam necessariamente os recebimentos
+                    esperados inalterados.
+                </p>
+
+                <h2>5. A taxa da empresa serve para qualquer projeto?</h2>
+
+                <p>
+                    Não automaticamente.
+                    Uma empresa pode avaliar um projeto
+                    com exposição econômica diferente
+                    de suas operações atuais.
+                </p>
+
+                <p>
+                    Imagine uma empresa de serviços
+                    entrando em uma atividade industrial.
+                    Copiar seu beta histórico pode representar
+                    mal o risco do novo negócio.
+                </p>
+
+                <p>
+                    É necessário examinar o risco do projeto
+                    e seu financiamento.
+                    Empresas comparáveis podem fornecer informações,
+                    mas diferenças de endividamento e operação
+                    precisam ser tratadas.
+                </p>
+
+                <p>
+                    A estimativa de custo do capital próprio
+                    é apenas uma parte dessa análise.
+                    Para fluxos destinados ao conjunto
+                    dos financiadores, pode ser necessário
+                    calcular um WACC compatível.
+                </p>
+
+                <h2>6. Não desconte qualquer fluxo pela mesma taxa</h2>
+
+                <p>
+                    Antes de usar o resultado do CAPM,
+                    identifique:
+                </p>
+
+                <ul>
+                    <li>Quem recebe o fluxo: acionistas ou financiadores.</li>
+                    <li>Em qual moeda ele está projetado.</li>
+                    <li>Se os valores são nominais ou reais.</li>
+                    <li>Qual é o horizonte considerado.</li>
+                    <li>Como o risco varia ao longo do tempo.</li>
+                </ul>
+
+                <p>
+                    Uma taxa nominal em uma moeda
+                    não deve ser aplicada diretamente
+                    a fluxos reais em outra moeda.
+                    A precisão da fórmula não corrige
+                    uma incompatibilidade de bases.
+                </p>
+
+                <h2>7. Limitações das estimativas</h2>
+
+                <h3>Beta histórico</h3>
+
+                <p>
+                    O beta depende da referência,
+                    da frequência e da janela de observações.
+                    Mudanças no negócio e no endividamento
+                    podem reduzir sua representatividade futura.
+                </p>
+
+                <h3>Prêmio de mercado</h3>
+
+                <p>
+                    O prêmio esperado não é diretamente
+                    observado como um resultado futuro.
+                    Estimativas históricas ou prospectivas
+                    incorporam escolhas e incerteza.
+                </p>
+
+                <h3>Referência livre de risco</h3>
+
+                <p>
+                    A escolha precisa considerar moeda,
+                    prazo e condições do instrumento.
+                    Uma referência inadequada afeta
+                    a taxa final calculada.
+                </p>
+
+                <h2>8. Limitações do modelo</h2>
+
+                <p>
+                    O CAPM resume a compensação pelo risco
+                    em uma relação com a carteira de mercado.
+                    Essa simplificação pode deixar de representar
+                    características relevantes dos investimentos.
+                </p>
+
+                <ul>
+                    <li>
+                        A carteira de mercado teórica não é
+                        diretamente reproduzida por qualquer índice.
+                    </li>
+
+                    <li>
+                        Investidores podem ter expectativas,
+                        restrições e acesso a financiamento diferentes.
+                    </li>
+
+                    <li>
+                        Custos, tributos e limites de negociação
+                        afetam as oportunidades reais.
+                    </li>
+
+                    <li>
+                        A relação entre beta e retornos
+                        não explica perfeitamente
+                        os resultados observados.
+                    </li>
+                </ul>
+
+                <p>
+                    Modelos com fatores adicionais podem
+                    ser utilizados em outras análises.
+                    Eles também exigem justificativa,
+                    dados adequados e avaliação de limitações.
+                </p>
+
+                <h2>9. CAPM não mede a perda máxima</h2>
+
+                <p>
+                    Uma taxa exigida de 12,2% não informa
+                    quanto a carteira pode perder em uma crise,
+                    nem quando será possível vender suas posições.
+                </p>
+
+                <p>
+                    Complemente a análise com:
+                </p>
+
+                <ul>
+                    <li>Distribuição dos resultados possíveis.</li>
+                    <li>Concentração e exposições específicas.</li>
+                    <li>Condições de liquidez.</li>
+                    <li>Cenários adversos e testes de estresse.</li>
+                    <li>Obrigações e capacidade de absorver perdas.</li>
+                </ul>
+
+                <p>
+                    O conhecimento de um modelo de precificação
+                    não substitui a análise da situação
+                    do investidor.
+                </p>
+
+                <h2>10. Roteiro de uso responsável do modelo</h2>
+
+                <ol>
+                    <li>
+                        Defina a pergunta:
+                        avaliação, retorno exigido
+                        ou desempenho.
+                    </li>
+
+                    <li>
+                        Identifique o ativo, a carteira
+                        ou o fluxo analisado.
+                    </li>
+
+                    <li>
+                        Documente moeda, horizonte
+                        e base nominal ou real.
+                    </li>
+
+                    <li>
+                        Justifique taxa livre de risco,
+                        beta e prêmio de mercado.
+                    </li>
+
+                    <li>
+                        Calcule o resultado
+                        e confira as unidades.
+                    </li>
+
+                    <li>
+                        Teste outras entradas plausíveis
+                        e examine cenários adversos.
+                    </li>
+
+                    <li>
+                        Registre o que o modelo explica
+                        e o que permanece fora dele.
+                    </li>
+                </ol>
+
+                <p>
+                    A conclusão deve acompanhar suas hipóteses.
+                    Apresentar apenas uma taxa final
+                    esconde decisões relevantes da análise.
+                </p>
+
+                <h2>11. Atividade de reflexão</h2>
+
+                <p>
+                    Uma análise utiliza:
+                </p>
+
+                <ul>
+                    <li>Taxa livre de risco: 4% ao ano.</li>
+                    <li>Retorno esperado do mercado: 10% ao ano.</li>
+                    <li>Beta do ativo: 1,10.</li>
+                    <li>Retorno projetado independentemente: 10,5% ao ano.</li>
+                </ul>
+
+                <p>
+                    Todas as taxas estão na mesma moeda
+                    e em termos nominais.
+                </p>
+
+                <ol>
+                    <li>Qual é o prêmio esperado de mercado?</li>
+                    <li>Qual é o retorno exigido pelo CAPM?</li>
+                    <li>
+                        A projeção está acima ou abaixo
+                        do retorno exigido?
+                    </li>
+                    <li>
+                        Essa diferença basta para decidir
+                        uma compra ou venda?
+                    </li>
+                </ol>
+
+                <details>
+                    <summary>Conferir o raciocínio</summary>
+
+                    <p>
+                        <strong>Prêmio de mercado:</strong><br>
+                        10% − 4% = 6 pontos percentuais.
+                    </p>
+
+                    <p>
+                        <strong>Retorno exigido:</strong><br>
+                        k = 4% + 1,10 × 6%<br>
+                        k = 10,6%.
+                    </p>
+
+                    <p>
+                        <strong>Diferença projetada:</strong><br>
+                        10,5% − 10,6% = −0,1 ponto percentual.
+                    </p>
+
+                    <p>
+                        A projeção fica ligeiramente abaixo
+                        da referência do modelo.
+                        Entretanto, a incerteza das entradas
+                        pode ser maior que essa diferença.
+                    </p>
+
+                    <p>
+                        A decisão exige investigar as hipóteses,
+                        os custos, os demais riscos
+                        e a adequação ao planejamento.
+                    </p>
+                </details>
+
+                <h2>Encerramento do módulo</h2>
+
+                <p>
+                    Neste módulo, você estudou:
+                </p>
+
+                <ul>
+                    <li>Beta e sensibilidade ao mercado.</li>
+                    <li>Taxa livre de risco e prêmio pelo risco.</li>
+                    <li>CAPM e retorno exigido.</li>
+                    <li>Security Market Line — SML.</li>
+                    <li>Capital Market Line — CML.</li>
+                    <li>Alfa de Jensen.</li>
+                    <li>Aplicações e limitações do CAPM.</li>
+                </ul>
+
+                <p>
+                    No próximo módulo,
+                    <strong>Derivativos</strong>,
+                    estudaremos contratos, mecanismos
+                    e usos na gestão de riscos.
+                </p>
+
+                <h2>Referências para aprofundamento</h2>
+
+                <ul>
+                    <li>
+                        ASSAF NETO, Alexandre.
+                        <cite>Mercado Financeiro</cite>. Atlas.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/portfolio-risk-return-part-2"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            CFA Institute —
+                            Portfolio Risk and Return: Part II
+                        </a>.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.accaglobal.com/uk/en/student/exam-support-resources/fundamentals-exams-study-resources/f9/technical-articles/CAPM-theory.html"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            ACCA —
+                            The capital asset pricing model: Part 3
+                        </a>.
+                    </li>
+                </ul>
+            </div>
+
+            <button
+                class="auth-submit"
+                type="button"
+                data-complete-lesson
+                disabled
+            >
+                Verificando progresso...
+            </button>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-button"
+                    href="/aulas/avancado/05-capm-e-precificacao-de-ativos/06-alfa-de-jensen.html"
+                >
+                    Aula anterior
+                </a>
+
+                <a
+                    class="primary-button"
+                    href="/aulas.html?moduloId=1012"
+                    data-lesson-back
+                >
+                    Voltar às aulas
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

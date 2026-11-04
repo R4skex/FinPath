@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Distinga hedge, especulação e arbitragem e analise a finalidade econômica de operações com derivativos."
+    >
+
+    <title>Hedge, especulação e arbitragem | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html?trilhaId=3">
+            Trilha avançada
+        </a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="158"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    Derivativos
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Hedge, especulação e arbitragem
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> Derivativos ·
+                    <strong>Aula:</strong> 8 de 9.
+                </p>
+
+                <p>
+                    Conhecer o contrato não basta
+                    para identificar a finalidade da operação.
+                    Precisamos observar a exposição original
+                    e as demais posições do participante.
+                </p>
+
+                <h2>Objetivos da aula</h2>
+
+                <ul>
+                    <li>Identificar uma operação de proteção.</li>
+                    <li>Distinguir proteção e exposição direcional.</li>
+                    <li>Entender a lógica da arbitragem.</li>
+                    <li>Incorporar financiamento e custos aos cálculos.</li>
+                    <li>Reconhecer riscos que permanecem na execução.</li>
+                </ul>
+
+                <p>
+                    Os exemplos são fictícios.
+                    Suas hipóteses não representam
+                    condições disponíveis de negociação.
+                </p>
+
+                <h2>1. Três finalidades diferentes</h2>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Comparação entre hedge, especulação e arbitragem"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Finalidade</th>
+                                <th scope="col">Pergunta central</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Hedge</th>
+                                <td>
+                                    Qual exposição existente ou prevista
+                                    está sendo reduzida?
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Especulação</th>
+                                <td>
+                                    Qual movimento de mercado
+                                    produziria o ganho pretendido?
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Arbitragem</th>
+                                <td>
+                                    Há preços incompatíveis entre
+                                    operações que podem ser combinadas?
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    Comprar ou vender um derivativo,
+                    isoladamente, não determina a classificação.
+                    O contexto econômico é essencial.
+                </p>
+
+                <h2>2. Exemplo de hedge de uma receita</h2>
+
+                <p>
+                    Um produtor prevê vender 1.000 unidades
+                    de uma mercadoria em uma data futura.
+                    Ele deseja reduzir a exposição
+                    à queda do preço de venda.
+                </p>
+
+                <p>
+                    Para isso, vende um termo financeiro
+                    sobre 1.000 unidades,
+                    a R$ 100 por unidade.
+                </p>
+
+                <p>
+                    Suponha que quantidade, data e referência
+                    coincidam exatamente com a venda física.
+                    Desconsidere custos, tributos,
+                    despesas de produção e inadimplência.
+                </p>
+
+                <p>
+                    <strong>Receita da venda física:</strong><br>
+                    Q × Sₜ.
+                </p>
+
+                <p>
+                    <strong>Resultado do termo vendido:</strong><br>
+                    Q × (K − Sₜ).
+                </p>
+
+                <p>
+                    <strong>Total:</strong><br>
+                    QSₜ + Q(K − Sₜ) = QK.
+                </p>
+
+                <h2>3. Avaliando os dois lados da proteção</h2>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Receita física e resultado do termo de proteção"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Preço final</th>
+                                <th scope="col">Receita física</th>
+                                <th scope="col">Resultado do termo</th>
+                                <th scope="col">Total combinado</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">R$ 80</th>
+                                <td>R$ 80.000</td>
+                                <td>+R$ 20.000</td>
+                                <td>R$ 100.000</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">R$ 120</th>
+                                <td>R$ 120.000</td>
+                                <td>−R$ 20.000</td>
+                                <td>R$ 100.000</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    A perda no derivativo no cenário de alta
+                    é compensada pela receita física maior.
+                    A finalidade era estabilizar o valor,
+                    não obter ganho em todas as partes.
+                </p>
+
+                <p>
+                    Os R$ 100.000 não são lucro líquido
+                    do produtor: custos de produção
+                    e outras despesas não foram considerados.
+                </p>
+
+                <h2>4. Quando o hedge deixa de corresponder à exposição?</h2>
+
+                <p>
+                    Imagine que a produção final
+                    seja de apenas 500 unidades,
+                    mas o termo continue vendido
+                    sobre 1.000 unidades.
+                </p>
+
+                <p>
+                    A parcela excedente do derivativo
+                    já não corresponde à venda prevista.
+                    Ela cria uma exposição adicional.
+                </p>
+
+                <p>
+                    Também podem existir diferenças
+                    entre preço local e referência contratual,
+                    qualidade da mercadoria ou datas.
+                    Por isso, a proteção precisa
+                    ser acompanhada durante sua vigência.
+                </p>
+
+                <h2>5. Especulação: a mesma venda, outro contexto</h2>
+
+                <p>
+                    Considere outro participante,
+                    sem mercadoria para vender,
+                    que assume a mesma posição vendida
+                    no termo de 1.000 unidades a R$ 100.
+                </p>
+
+                <p>
+                    Seu objetivo é ganhar
+                    se a referência cair.
+                    Sem uma exposição original compensatória,
+                    o resultado é direcional:
+                </p>
+
+                <ul>
+                    <li>
+                        A R$ 80, recebe R$ 20.000.
+                    </li>
+
+                    <li>
+                        A R$ 120, paga R$ 20.000.
+                    </li>
+                </ul>
+
+                <p>
+                    O contrato é igual ao do produtor,
+                    mas a finalidade e a exposição conjunta
+                    são diferentes.
+                </p>
+
+                <p>
+                    Especulação não exige necessariamente
+                    negociações de curtíssimo prazo.
+                    A classificação depende da tomada
+                    de exposição, não apenas
+                    da duração da operação.
+                </p>
+
+                <h2>6. Arbitragem: outra lógica</h2>
+
+                <p>
+                    Na arbitragem teórica,
+                    combinamos operações de modo a obter
+                    um ganho sem depender de acertar
+                    a direção futura do mercado,
+                    sob as hipóteses estabelecidas.
+                </p>
+
+                <p>
+                    Isso é diferente de comprar
+                    algo aparentemente barato
+                    e esperar que seu preço suba.
+                    Nesse segundo caso, o resultado
+                    ainda pode depender do movimento futuro.
+                </p>
+
+                <h2>7. Exemplo de compra à vista e venda a termo</h2>
+
+                <p>
+                    Considere um ativo financeiro
+                    sem distribuições durante um ano,
+                    sem custo de manutenção
+                    e que pode ser entregue no termo.
+                </p>
+
+                <p>
+                    Suponha:
+                </p>
+
+                <ul>
+                    <li>Preço à vista: R$ 100 por unidade.</li>
+                    <li>Financiamento fixo de um ano: 5%.</li>
+                    <li>Preço de venda a termo de um ano: R$ 110.</li>
+                    <li>Termo sem pagamento inicial.</li>
+                    <li>Operações executadas simultaneamente.</li>
+                </ul>
+
+                <p>
+                    Desconsidere custos, tributos,
+                    garantias adicionais e inadimplência.
+                    Essas condições são hipóteses fortes
+                    do exercício.
+                </p>
+
+                <p>
+                    <strong>Hoje:</strong>
+                </p>
+
+                <ol>
+                    <li>Tome R$ 100 emprestados.</li>
+                    <li>Compre uma unidade do ativo por R$ 100.</li>
+                    <li>Venda essa unidade a termo por R$ 110.</li>
+                </ol>
+
+                <p>
+                    O empréstimo financia integralmente
+                    a compra inicial.
+                </p>
+
+                <p>
+                    <strong>No vencimento:</strong>
+                </p>
+
+                <ol>
+                    <li>Entregue a unidade no termo e receba R$ 110.</li>
+                    <li>Pague a dívida de R$ 100 × 1,05 = R$ 105.</li>
+                </ol>
+
+                <p>
+                    <strong>Saldo final:</strong><br>
+                    R$ 110 − R$ 105 = R$ 5 por unidade.
+                </p>
+
+                <p>
+                    O preço à vista no vencimento
+                    não entra nesse saldo:
+                    a unidade já foi comprada
+                    e sua venda futura foi contratada.
+                </p>
+
+                <h2>8. A relação de não arbitragem do exemplo</h2>
+
+                <p>
+                    Sem distribuições e demais custos,
+                    a referência simples para um ano é:
+                </p>
+
+                <p>
+                    <strong>
+                        Preço a termo = preço à vista × (1 + taxa).
+                    </strong>
+                </p>
+
+                <p>
+                    R$ 100 × 1,05 = R$ 105.
+                </p>
+
+                <p>
+                    A cotação de R$ 110 oferece,
+                    nas condições idealizadas,
+                    uma diferença de R$ 5
+                    em relação ao custo financiado.
+                </p>
+
+                <p>
+                    Essa fórmula não deve ser aplicada
+                    automaticamente a qualquer subjacente.
+                    Distribuições, armazenamento,
+                    moedas e outras condições
+                    modificam a relação.
+                </p>
+
+                <h2>9. Custos e riscos de execução</h2>
+
+                <p>
+                    Em uma operação real, verifique:
+                </p>
+
+                <ul>
+                    <li>Preços efetivos de compra e venda.</li>
+                    <li>Custo de financiamento realmente disponível.</li>
+                    <li>Despesas e tributos aplicáveis.</li>
+                    <li>Garantias e necessidades de caixa.</li>
+                    <li>Possibilidade de entrega do ativo correto.</li>
+                    <li>Risco de contraparte e liquidação.</li>
+                    <li>Execução de todas as partes da operação.</li>
+                </ul>
+
+                <p>
+                    Se apenas a compra à vista for executada
+                    e a venda a termo não ocorrer,
+                    a posição resultante ficará exposta
+                    ao preço futuro.
+                </p>
+
+                <p>
+                    Operações chamadas de “arbitragem”
+                    no uso cotidiano podem conter riscos.
+                    A classificação não substitui
+                    a conferência dos fluxos.
+                </p>
+
+                <h2>10. Participantes e transferência de risco</h2>
+
+                <p>
+                    Um participante que busca proteção
+                    pode negociar com outro que deseja
+                    assumir exposição.
+                    Também pode negociar com outro hedger
+                    ou com um intermediário que administra
+                    várias posições.
+                </p>
+
+                <p>
+                    Não é necessário que toda contraparte
+                    de um hedge seja um especulador isolado.
+                    A estrutura de negociação e compensação
+                    pode envolver diferentes agentes.
+                </p>
+
+                <p>
+                    Um mesmo participante pode manter
+                    operações com finalidades diferentes.
+                    Analise cada exposição
+                    e seu efeito no conjunto.
+                </p>
+
+                <h2>11. Atividade de reflexão</h2>
+
+                <p>
+                    Classifique as situações:
+                </p>
+
+                <ol>
+                    <li>
+                        Um importador compra proteção cambial
+                        compatível com um pagamento em dólares.
+                    </li>
+
+                    <li>
+                        Um investidor compra futuros de um índice
+                        buscando ganhar com sua alta,
+                        sem exposição original a proteger.
+                    </li>
+
+                    <li>
+                        Um participante compra um ativo à vista,
+                        financia a compra e trava simultaneamente
+                        uma venda a termo por valor superior
+                        ao custo total conhecido.
+                    </li>
+                </ol>
+
+                <p>
+                    Depois, examine esta conta:
+                    preço à vista de R$ 100,
+                    financiamento anual de 5%,
+                    venda a termo por R$ 106
+                    e custos adicionais de R$ 2 por unidade,
+                    pagos no vencimento.
+                </p>
+
+                <p>
+                    Qual é o saldo final
+                    da estratégia de comprar à vista
+                    e vender a termo?
+                </p>
+
+                <details>
+                    <summary>Conferir o raciocínio</summary>
+
+                    <ul>
+                        <li>
+                            <strong>Situação 1:</strong>
+                            hedge cambial.
+                        </li>
+
+                        <li>
+                            <strong>Situação 2:</strong>
+                            especulação direcional.
+                        </li>
+
+                        <li>
+                            <strong>Situação 3:</strong>
+                            arbitragem nas hipóteses descritas.
+                        </li>
+                    </ul>
+
+                    <p>
+                        <strong>Dívida no vencimento:</strong><br>
+                        R$ 100 × 1,05 = R$ 105.
+                    </p>
+
+                    <p>
+                        <strong>Saldo após os custos:</strong><br>
+                        R$ 106 − R$ 105 − R$ 2 = −R$ 1.
+                    </p>
+
+                    <p>
+                        A estratégia proposta não produz
+                        ganho líquido nessa direção.
+                        Comparar somente R$ 106 com R$ 100
+                        esconderia financiamento e despesas.
+                    </p>
+                </details>
+
+                <h2>Resumo da aula</h2>
+
+                <ul>
+                    <li>A finalidade depende da exposição conjunta.</li>
+                    <li>Hedge busca reduzir um risco identificado.</li>
+                    <li>Especulação assume exposição a movimentos.</li>
+                    <li>Arbitragem combina preços e fluxos relacionados.</li>
+                    <li>Custos e execução podem alterar a conclusão.</li>
+                </ul>
+
+                <p>
+                    Na próxima aula, estudaremos
+                    <strong>derivativos na gestão de riscos</strong>,
+                    encerrando este módulo.
+                </p>
+
+                <h2>Referências para aprofundamento</h2>
+
+                <ul>
+                    <li>
+                        ASSAF NETO, Alexandre.
+                        <cite>Mercado Financeiro</cite>. Atlas.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.gov.br/investidor/pt-br/investir/tipos-de-investimentos/derivativos/para-que-servem-os-derivativos"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            CVM — Para que servem os derivativos
+                        </a>.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/arbitrage-replication-cost-of-carry-in-pricing-derivatives"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            CFA Institute — Arbitrage, Replication,
+                            and the Cost of Carry in Pricing Derivatives
+                        </a>.
+                    </li>
+                </ul>
+            </div>
+
+            <button
+                class="auth-submit"
+                type="button"
+                data-complete-lesson
+                disabled
+            >
+                Verificando progresso...
+            </button>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-button"
+                    href="/aulas/avancado/06-derivativos/07-swaps.html"
+                >
+                    Aula anterior
+                </a>
+
+                <a
+                    class="primary-button"
+                    href="/aulas.html?moduloId=1013"
+                    data-lesson-back
+                >
+                    Voltar às aulas
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

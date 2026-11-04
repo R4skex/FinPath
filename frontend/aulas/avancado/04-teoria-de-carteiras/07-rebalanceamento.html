@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Aprenda a rebalancear uma carteira, calcular ajustes e comparar regras por calendário, faixas e novos aportes."
+    >
+
+    <title>Rebalanceamento | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html?trilhaId=3">
+            Trilha avançada
+        </a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="143"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    Teoria de carteiras
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Rebalanceamento
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> Teoria de carteiras ·
+                    <strong>Aula:</strong> 7 de 7.
+                </p>
+
+                <p>
+                    Os pesos de uma carteira mudam com os retornos
+                    e com as movimentações de recursos.
+                    Rebalancear significa ajustar sua composição
+                    para aproximá-la da referência definida
+                    pela política de investimento.
+                </p>
+
+                <h2>Objetivos da aula</h2>
+
+                <ul>
+                    <li>Identificar desvios em relação aos pesos-alvo.</li>
+                    <li>Calcular valores de compra e venda.</li>
+                    <li>Comparar regras de rebalanceamento.</li>
+                    <li>Entender o uso de aportes para ajustar os pesos.</li>
+                    <li>Avaliar custos e limitações.</li>
+                </ul>
+
+                <p>
+                    Os exemplos são hipotéticos.
+                    Desconsideramos tributos, custos de negociação,
+                    diferenças entre preços de compra e venda
+                    e mudanças de preço durante os ajustes.
+                </p>
+
+                <h2>1. Por que os pesos se afastam da referência?</h2>
+
+                <p>
+                    Considere uma carteira inicial de R$ 100.000:
+                </p>
+
+                <ul>
+                    <li>R$ 60.000 em ações: peso de 60%.</li>
+                    <li>R$ 40.000 em renda fixa: peso de 40%.</li>
+                </ul>
+
+                <p>
+                    Suponha que as ações valorizem 10%
+                    e a renda fixa permaneça estável,
+                    sem distribuições ou movimentações.
+                </p>
+
+                <p>
+                    <strong>Novos valores:</strong><br>
+                    Ações: R$ 60.000 × 1,10 = R$ 66.000.<br>
+                    Renda fixa: R$ 40.000.<br>
+                    Total: R$ 106.000.
+                </p>
+
+                <p>
+                    <strong>Novos pesos:</strong><br>
+                    Ações: R$ 66.000 ÷ R$ 106.000 ≈ 62,26%.<br>
+                    Renda fixa: R$ 40.000 ÷ R$ 106.000 ≈ 37,74%.
+                </p>
+
+                <p>
+                    A carteira ficou mais exposta às ações
+                    mesmo sem novas compras.
+                    O peso precisa ser calculado sobre
+                    o patrimônio atualizado.
+                </p>
+
+                <h2>2. Rebalanceamento por vendas e compras</h2>
+
+                <p>
+                    Suponha que a regra determine retornar
+                    exatamente à referência de 60% e 40%.
+                    Não haverá aporte nem retirada.
+                </p>
+
+                <p>
+                    <strong>Valores-alvo sobre R$ 106.000:</strong><br>
+                    Ações: 60% × R$ 106.000 = R$ 63.600.<br>
+                    Renda fixa: 40% × R$ 106.000 = R$ 42.400.
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Ajustes necessários para retornar aos pesos-alvo"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Classe</th>
+                                <th scope="col">Valor atual</th>
+                                <th scope="col">Valor-alvo</th>
+                                <th scope="col">Ajuste</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Ações</th>
+                                <td>R$ 66.000</td>
+                                <td>R$ 63.600</td>
+                                <td>Vender R$ 2.400.</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Renda fixa</th>
+                                <td>R$ 40.000</td>
+                                <td>R$ 42.400</td>
+                                <td>Comprar R$ 2.400.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    Na ausência de custos e mudanças de preços,
+                    a operação mantém o patrimônio em R$ 106.000
+                    e restaura os pesos.
+                </p>
+
+                <p>
+                    O ajuste não gera lucro por si só.
+                    Ele modifica a distribuição das exposições.
+                </p>
+
+                <h2>3. Rebalanceamento com novo aporte</h2>
+
+                <p>
+                    Em uma alternativa ao exemplo anterior,
+                    suponha que não sejam vendidas ações.
+                    Um novo aporte será aplicado somente
+                    na renda fixa.
+                </p>
+
+                <p>
+                    Para que os R$ 66.000 em ações representem 60%:
+                </p>
+
+                <p>
+                    R$ 66.000 ÷ novo patrimônio = 0,60<br>
+                    Novo patrimônio = R$ 66.000 ÷ 0,60<br>
+                    Novo patrimônio = R$ 110.000.
+                </p>
+
+                <p>
+                    <strong>Aporte necessário:</strong><br>
+                    R$ 110.000 − R$ 106.000 = R$ 4.000.
+                </p>
+
+                <p>
+                    Depois do aporte na renda fixa:
+                </p>
+
+                <ul>
+                    <li>Ações: R$ 66.000, equivalentes a 60%.</li>
+                    <li>Renda fixa: R$ 44.000, equivalentes a 40%.</li>
+                    <li>Total: R$ 110.000.</li>
+                </ul>
+
+                <p>
+                    O aporte é recurso novo do investidor,
+                    não rendimento da carteira.
+                    Essa alternativa depende de haver
+                    dinheiro disponível para aportar.
+                </p>
+
+                <p>
+                    Um aporte menor pode reduzir o desvio
+                    sem eliminá-lo completamente.
+                    Fluxos de rendimentos e retiradas planejadas
+                    também podem ser considerados nos ajustes.
+                </p>
+
+                <h2>4. Regra por calendário</h2>
+
+                <p>
+                    A política pode estabelecer avaliações
+                    em datas predefinidas.
+                    Por exemplo, conferir a carteira semestralmente
+                    e ajustar os pesos conforme a regra aprovada.
+                </p>
+
+                <p>
+                    A previsibilidade facilita a organização,
+                    mas os pesos podem se afastar da referência
+                    entre as datas.
+                </p>
+
+                <p>
+                    É importante dizer se a data implica
+                    apenas uma revisão ou a execução
+                    de um ajuste aos pesos-alvo.
+                </p>
+
+                <h2>5. Regra por faixas</h2>
+
+                <p>
+                    Outra política pode definir uma referência
+                    de 60% em ações e uma faixa permitida
+                    de 55% a 65%.
+                    Neste exemplo, o ajuste é acionado
+                    quando o peso fica fora da faixa.
+                </p>
+
+                <ul>
+                    <li>62,26%: dentro da faixa.</li>
+                    <li>66%: acima do limite superior.</li>
+                    <li>54%: abaixo do limite inferior.</li>
+                </ul>
+
+                <p>
+                    Assim, a valorização do primeiro exemplo
+                    não acionaria essa regra de faixa,
+                    embora uma regra por calendário pudesse
+                    determinar um ajuste.
+                </p>
+
+                <p>
+                    A política também deve indicar a frequência
+                    de monitoramento e o destino do ajuste:
+                    retorno ao alvo, ao limite da faixa
+                    ou a outro ponto previamente definido.
+                </p>
+
+                <h2>6. Pontos percentuais e variação relativa</h2>
+
+                <p>
+                    De 60% para 66%, o peso aumenta:
+                </p>
+
+                <ul>
+                    <li>6 pontos percentuais.</li>
+                    <li>10% em relação ao peso inicial de 60%.</li>
+                </ul>
+
+                <p>
+                    <strong>Variação relativa:</strong><br>
+                    (66% − 60%) ÷ 60% = 10%.
+                </p>
+
+                <p>
+                    Uma regra de “cinco pontos percentuais”
+                    é diferente de uma regra de
+                    “cinco por cento do peso-alvo”.
+                    A redação precisa evitar essa ambiguidade.
+                </p>
+
+                <h2>7. Regra combinada</h2>
+
+                <p>
+                    Uma política pode conferir os pesos mensalmente
+                    e negociar apenas quando alguma faixa
+                    for ultrapassada.
+                </p>
+
+                <p>
+                    Isso combina uma frequência de observação
+                    com um critério de execução.
+                    Não existe uma frequência universal
+                    adequada a todas as carteiras.
+                </p>
+
+                <h2>8. Custos e viabilidade</h2>
+
+                <p>
+                    Antes de executar, examine:
+                </p>
+
+                <ul>
+                    <li>Custos de negociação e eventuais tributos.</li>
+                    <li>Prazos de resgate e liquidação.</li>
+                    <li>Valores mínimos e tamanhos de lote.</li>
+                    <li>Liquidez e impacto das ordens nos preços.</li>
+                    <li>Necessidades próximas de caixa.</li>
+                </ul>
+
+                <p>
+                    Se custos forem pagos pela própria carteira,
+                    o patrimônio disponível para distribuir
+                    será menor. Os valores-alvo precisarão
+                    considerar essa diferença.
+                </p>
+
+                <p>
+                    Ajustes muito frequentes podem elevar despesas.
+                    Ajustes pouco frequentes podem permitir
+                    desvios maiores de exposição.
+                    A política precisa tratar essa troca.
+                </p>
+
+                <h2>9. Rebalancear não garante maior retorno</h2>
+
+                <p>
+                    Vender parte de uma posição que subiu
+                    pode reduzir a exposição antes de uma queda,
+                    mas também pode reduzir a participação
+                    em uma alta que continue.
+                </p>
+
+                <p>
+                    O objetivo principal é manter a carteira
+                    alinhada à política.
+                    Não é garantir que ela terá rendimento
+                    superior ao de uma carteira sem ajustes.
+                </p>
+
+                <p>
+                    Rebalancear também não significa comprar
+                    automaticamente qualquer ativo que caiu.
+                    Primeiro verifique se ele continua
+                    permitido e compatível com o planejamento.
+                </p>
+
+                <h2>10. Um processo de acompanhamento</h2>
+
+                <ol>
+                    <li>
+                        Atualize os valores de mercado
+                        e os recursos em caixa.
+                    </li>
+
+                    <li>
+                        Calcule os pesos e compare-os
+                        com os limites da política.
+                    </li>
+
+                    <li>
+                        Identifique aportes, retiradas
+                        e necessidades próximas de recursos.
+                    </li>
+
+                    <li>
+                        Calcule os ajustes e estime
+                        seus custos.
+                    </li>
+
+                    <li>
+                        Verifique prazos e condições
+                        antes da execução.
+                    </li>
+
+                    <li>
+                        Confira a composição resultante
+                        e registre a decisão.
+                    </li>
+                </ol>
+
+                <p>
+                    Se os objetivos ou as restrições mudaram,
+                    pode ser necessário revisar a política,
+                    em vez de simplesmente retornar
+                    a uma referência antiga.
+                </p>
+
+                <h2>11. Atividade de reflexão</h2>
+
+                <p>
+                    Uma carteira possui atualmente:
+                </p>
+
+                <ul>
+                    <li>R$ 70.000 em ações.</li>
+                    <li>R$ 40.000 em renda fixa.</li>
+                </ul>
+
+                <p>
+                    A referência é 60% em ações e 40% em renda fixa.
+                    Na data de revisão, a regra por calendário
+                    determina retornar exatamente a esses pesos.
+                    Não haverá aporte nem retirada.
+                    Desconsidere custos e mudanças de preços.
+                </p>
+
+                <ol>
+                    <li>Qual é o patrimônio atual?</li>
+                    <li>Quais são os valores-alvo?</li>
+                    <li>Quanto deve ser vendido e comprado?</li>
+                    <li>
+                        O ajuste representa um novo rendimento?
+                    </li>
+                </ol>
+
+                <details>
+                    <summary>Conferir o raciocínio</summary>
+
+                    <p>
+                        <strong>Patrimônio:</strong><br>
+                        R$ 70.000 + R$ 40.000 = R$ 110.000.
+                    </p>
+
+                    <p>
+                        <strong>Valores-alvo:</strong><br>
+                        Ações: 60% × R$ 110.000 = R$ 66.000.<br>
+                        Renda fixa: 40% × R$ 110.000 = R$ 44.000.
+                    </p>
+
+                    <p>
+                        <strong>Ajustes:</strong><br>
+                        Vender R$ 4.000 em ações
+                        e comprar R$ 4.000 em renda fixa.
+                    </p>
+
+                    <p>
+                        O ajuste mantém o patrimônio
+                        em R$ 110.000 nas condições do exercício.
+                        Ele redistribui recursos;
+                        não cria rendimento.
+                    </p>
+
+                    <p>
+                        Com uma política diferente, baseada apenas
+                        na faixa de 55% a 65% em ações,
+                        o peso atual de aproximadamente 63,64%
+                        não acionaria o ajuste.
+                    </p>
+                </details>
+
+                <h2>Encerramento do módulo</h2>
+
+                <p>
+                    Em Teoria de carteiras, você estudou:
+                </p>
+
+                <ul>
+                    <li>Pesos dos ativos e retorno da carteira.</li>
+                    <li>Risco conjunto e diversificação.</li>
+                    <li>Modelo de Markowitz.</li>
+                    <li>Fronteira eficiente.</li>
+                    <li>Objetivos e restrições.</li>
+                    <li>Alocação estratégica e tática.</li>
+                    <li>Rebalanceamento.</li>
+                </ul>
+
+                <p>
+                    No próximo módulo,
+                    <strong>CAPM e precificação de ativos</strong>,
+                    estudaremos beta, prêmio pelo risco
+                    e retorno exigido.
+                </p>
+
+                <h2>Referências para aprofundamento</h2>
+
+                <ul>
+                    <li>
+                        ASSAF NETO, Alexandre.
+                        <cite>Mercado Financeiro</cite>. Atlas.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/overview-asset-allocation"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            CFA Institute — Overview of Asset Allocation
+                        </a>.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.investor.gov/additional-resources/general-resources/publications-research/info-sheets/beginners-guide-asset"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Investor.gov — Beginners’ Guide to Asset
+                            Allocation, Diversification, and Rebalancing
+                        </a>.
+                    </li>
+                </ul>
+            </div>
+
+            <button
+                class="auth-submit"
+                type="button"
+                data-complete-lesson
+                disabled
+            >
+                Verificando progresso...
+            </button>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-button"
+                    href="/aulas/avancado/04-teoria-de-carteiras/06-alocacao-estrategica-e-tatica.html"
+                >
+                    Aula anterior
+                </a>
+
+                <a
+                    class="primary-button"
+                    href="/aulas.html?moduloId=1011"
+                    data-lesson-back
+                >
+                    Voltar às aulas
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

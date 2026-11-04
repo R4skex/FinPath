@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Entenda ajustes diários, margem de garantia, necessidades de caixa e alavancagem em contratos futuros."
+    >
+
+    <title>Ajuste diário, margens e alavancagem | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html?trilhaId=3">
+            Trilha avançada
+        </a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="153"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    Derivativos
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Ajuste diário, margens e alavancagem
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> Derivativos ·
+                    <strong>Aula:</strong> 3 de 9.
+                </p>
+
+                <p>
+                    Um contrato futuro pode terminar com resultado
+                    positivo e, mesmo assim, exigir pagamentos
+                    durante sua manutenção.
+                    Nesta aula, vamos acompanhar esses fluxos
+                    e relacioná-los ao capital disponível.
+                </p>
+
+                <h2>Objetivos da aula</h2>
+
+                <ul>
+                    <li>Calcular ajustes de um contrato linear.</li>
+                    <li>Distinguir ajuste e margem de garantia.</li>
+                    <li>Acompanhar necessidades de caixa.</li>
+                    <li>Calcular uma medida simples de alavancagem.</li>
+                    <li>Entender por que a margem não limita a perda.</li>
+                </ul>
+
+                <p>
+                    Os contratos e as exigências deste exemplo
+                    são fictícios. Desconsideramos custos,
+                    tributos, rendimentos das garantias
+                    e mudanças de preço durante a execução.
+                </p>
+
+                <h2>1. O que é ajuste diário?</h2>
+
+                <p>
+                    É a liquidação dos ganhos e das perdas
+                    apurados segundo as regras do contrato.
+                    O resultado produz recebimentos ou pagamentos
+                    ao longo da posição.
+                </p>
+
+                <p>
+                    Para um futuro linear fictício,
+                    cotado em reais por unidade:
+                </p>
+
+                <p>
+                    <strong>Ajuste do comprado:</strong><br>
+                    Q × (preço de ajuste atual − referência anterior).
+                </p>
+
+                <p>
+                    Para o vendido, o sinal é oposto.
+                    No primeiro ajuste, a referência considera
+                    o preço da operação, conforme a regra aplicável.
+                </p>
+
+                <p>
+                    Contratos reais podem utilizar multiplicadores,
+                    fatores de atualização e outras convenções.
+                    Consulte sua especificação antes de calcular.
+                </p>
+
+                <h2>2. Margem de garantia não é ajuste</h2>
+
+                <p>
+                    A margem é uma garantia exigida
+                    para apoiar o cumprimento das obrigações.
+                    O ajuste é o pagamento ou recebimento
+                    do resultado apurado.
+                </p>
+
+                <ul>
+                    <li>
+                        Depositar uma garantia não significa,
+                        por si só, realizar uma perda.
+                    </li>
+
+                    <li>
+                        Pagar um ajuste negativo representa
+                        liquidar um resultado desfavorável.
+                    </li>
+
+                    <li>
+                        Encerrar a posição não elimina
+                        pagamentos já devidos.
+                    </li>
+                </ul>
+
+                <p>
+                    A forma de movimentação da garantia
+                    e do caixa depende da estrutura da conta.
+                    Não suponha que qualquer ativo depositado
+                    possa ser usado imediatamente para pagar ajustes.
+                </p>
+
+                <h2>3. Organizando o exemplo</h2>
+
+                <p>
+                    Considere uma posição comprada com:
+                </p>
+
+                <ul>
+                    <li>Exposição total a 100 unidades.</li>
+                    <li>Preço inicial de R$ 100 por unidade.</li>
+                    <li>Valor nocional inicial de R$ 10.000.</li>
+                    <li>Capital próprio total de R$ 2.500.</li>
+                </ul>
+
+                <p>
+                    Para acompanhar o caixa separadamente,
+                    suponha que R$ 2.000 permaneçam bloqueados
+                    como garantia e R$ 500 fiquem disponíveis
+                    para os ajustes.
+                </p>
+
+                <p>
+                    Neste exercício, a exigência de garantia
+                    não muda durante os três dias.
+                    Os pagamentos são feitos pela reserva disponível.
+                    Essa organização é uma hipótese didática,
+                    não uma descrição universal das contas reais.
+                </p>
+
+                <h2>4. Acompanhando os ajustes</h2>
+
+                <p>
+                    Os preços de ajuste passam de R$ 100
+                    para R$ 98, depois R$ 95 e finalmente R$ 101.
+                    A posição é encerrada no último ajuste.
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Ajustes diários e saldo disponível do exemplo"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Momento</th>
+                                <th scope="col">Preço</th>
+                                <th scope="col">Ajuste</th>
+                                <th scope="col">Reserva disponível após ajuste</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Início</th>
+                                <td>R$ 100</td>
+                                <td>—</td>
+                                <td>R$ 500</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Dia 1</th>
+                                <td>R$ 98</td>
+                                <td>−R$ 200</td>
+                                <td>R$ 300</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Dia 2</th>
+                                <td>R$ 95</td>
+                                <td>−R$ 300</td>
+                                <td>R$ 0</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Dia 3</th>
+                                <td>R$ 101</td>
+                                <td>+R$ 600</td>
+                                <td>R$ 600</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    <strong>Cálculos:</strong><br>
+                    Dia 1: 100 × (98 − 100) = −R$ 200.<br>
+                    Dia 2: 100 × (95 − 98) = −R$ 300.<br>
+                    Dia 3: 100 × (101 − 95) = +R$ 600.
+                </p>
+
+                <p>
+                    <strong>Resultado acumulado:</strong><br>
+                    −R$ 200 − R$ 300 + R$ 600 = +R$ 100.
+                </p>
+
+                <p>
+                    A posição terminou com ganho de R$ 100,
+                    mas consumiu toda a reserva de R$ 500
+                    antes da recuperação.
+                </p>
+
+                <h2>5. Não conte a garantia como despesa</h2>
+
+                <p>
+                    Depois do encerramento e da liberação
+                    da garantia, nas condições simplificadas:
+                </p>
+
+                <p>
+                    Patrimônio final =
+                    R$ 2.000 de garantia liberada
+                    + R$ 600 disponíveis<br>
+                    Patrimônio final = R$ 2.600.
+                </p>
+
+                <p>
+                    O patrimônio inicial era R$ 2.500.
+                    O ganho foi de R$ 100.
+                    Os R$ 2.000 bloqueados não foram
+                    uma despesa adicional.
+                </p>
+
+                <p>
+                    Em uma situação real, a liberação depende
+                    da liquidação das obrigações e dos prazos
+                    e procedimentos aplicáveis.
+                </p>
+
+                <h2>6. Reforço de garantia</h2>
+
+                <p>
+                    A exigência de garantia pode aumentar
+                    por mudanças de risco, preços,
+                    composição da carteira ou critérios
+                    do intermediário e da infraestrutura.
+                </p>
+
+                <p>
+                    Em um exemplo separado, se a exigência
+                    passar de R$ 2.000 para R$ 2.600,
+                    será necessário disponibilizar
+                    R$ 600 adicionais em garantia elegível.
+                </p>
+
+                <p>
+                    Esse reforço não é automaticamente
+                    uma nova perda de R$ 600.
+                    Ele representa recursos adicionais
+                    comprometidos como garantia.
+                </p>
+
+                <p>
+                    Ainda assim, pode criar uma necessidade
+                    de liquidez, inclusive quando
+                    não houver um ajuste negativo
+                    do mesmo valor.
+                </p>
+
+                <h2>7. O que é alavancagem neste exemplo?</h2>
+
+                <p>
+                    Uma medida simples é comparar
+                    o nocional inicial com o capital próprio
+                    destinado à operação:
+                </p>
+
+                <p>
+                    <strong>
+                        Alavancagem nocional =
+                        exposição nocional ÷ capital próprio.
+                    </strong>
+                </p>
+
+                <p>
+                    R$ 10.000 ÷ R$ 2.500 = 4 vezes.
+                </p>
+
+                <p>
+                    Essa é uma medida do contrato linear
+                    e do capital definido no exercício.
+                    Ela não resume todos os riscos
+                    de qualquer derivativo.
+                </p>
+
+                <p>
+                    Dividir o nocional apenas pela garantia
+                    de R$ 2.000 produziria 5 vezes.
+                    Porém, isso excluiria a reserva de R$ 500.
+                    Sempre informe qual capital está
+                    no denominador.
+                </p>
+
+                <h2>8. Pequena oscilação, grande efeito no capital</h2>
+
+                <p>
+                    No segundo dia, o preço estava em R$ 95,
+                    uma queda de 5% em relação aos R$ 100 iniciais.
+                </p>
+
+                <p>
+                    <strong>Resultado acumulado:</strong><br>
+                    100 × (95 − 100) = −R$ 500.
+                </p>
+
+                <p>
+                    <strong>Impacto sobre o capital inicial:</strong><br>
+                    −R$ 500 ÷ R$ 2.500 = −20%.
+                </p>
+
+                <p>
+                    A queda de 5% na referência produziu
+                    perda de 20% sobre o capital próprio
+                    destinado à operação.
+                </p>
+
+                <p>
+                    No encerramento a R$ 101,
+                    a alta acumulada de 1% produziu
+                    ganho de R$ 100, equivalente a 4%
+                    daquele capital inicial.
+                </p>
+
+                <p>
+                    Essas relações dependem da exposição linear
+                    e das simplificações do exercício.
+                    Não devem ser transferidas automaticamente
+                    para opções ou outros contratos.
+                </p>
+
+                <h2>9. A margem limita a perda?</h2>
+
+                <p>
+                    Não. Considere um cenário alternativo
+                    em que a referência passe de R$ 100
+                    para R$ 70, mantendo a posição comprada.
+                </p>
+
+                <p>
+                    <strong>Resultado:</strong><br>
+                    100 × (70 − 100) = −R$ 3.000.
+                </p>
+
+                <p>
+                    A perda supera tanto a garantia inicial
+                    de R$ 2.000 quanto o capital de R$ 2.500
+                    considerado no exemplo.
+                </p>
+
+                <p>
+                    Esse cenário ilustra a exposição econômica,
+                    sem afirmar que o movimento ocorreria
+                    em um único pregão de um contrato real.
+                    Limites, intervenções e regras de encerramento
+                    precisam ser examinados.
+                </p>
+
+                <p>
+                    Uma liquidação compulsória não garante
+                    execução exatamente no preço necessário
+                    para limitar a perda ao dinheiro depositado.
+                </p>
+
+                <h2>10. Hedge também exige caixa</h2>
+
+                <p>
+                    Um produtor que vende futuros para proteger
+                    uma receita pode pagar ajustes
+                    quando o preço futuro sobe.
+                </p>
+
+                <p>
+                    Ao mesmo tempo, seu produto pode
+                    estar se valorizando.
+                    Porém, a receita da venda física
+                    talvez só chegue depois.
+                </p>
+
+                <p>
+                    A compensação econômica esperada
+                    não elimina o descasamento
+                    entre datas de pagamentos e recebimentos.
+                    A proteção precisa incluir
+                    um planejamento de liquidez.
+                </p>
+
+                <h2>11. Cuidados de acompanhamento</h2>
+
+                <ul>
+                    <li>Calcule a exposição total, não apenas a margem.</li>
+                    <li>Conheça horários e prazos dos pagamentos.</li>
+                    <li>Considere reforços de garantia.</li>
+                    <li>Verifique ativos aceitos e descontos de avaliação.</li>
+                    <li>Teste movimentos adversos e falta de liquidez.</li>
+                    <li>Entenda as condições de encerramento compulsório.</li>
+                </ul>
+
+                <p>
+                    Recursos usados para uma obrigação próxima
+                    não devem ser confundidos com uma reserva
+                    disponível para ajustes imprevistos.
+                </p>
+
+                <h2>12. Atividade de reflexão</h2>
+
+                <p>
+                    Uma posição comprada possui:
+                </p>
+
+                <ul>
+                    <li>Exposição a 200 unidades.</li>
+                    <li>Preço inicial de R$ 50 por unidade.</li>
+                    <li>Capital próprio destinado à operação: R$ 2.500.</li>
+                </ul>
+
+                <p>
+                    A referência passa para R$ 47.
+                    Desconsidere custos e demais efeitos.
+                </p>
+
+                <ol>
+                    <li>Qual é o nocional inicial?</li>
+                    <li>Qual é a alavancagem nocional inicial?</li>
+                    <li>Qual é o resultado acumulado?</li>
+                    <li>Qual é o impacto percentual sobre o capital?</li>
+                    <li>A garantia depositada define a perda máxima?</li>
+                </ol>
+
+                <details>
+                    <summary>Conferir o raciocínio</summary>
+
+                    <p>
+                        <strong>Nocional inicial:</strong><br>
+                        200 × R$ 50 = R$ 10.000.
+                    </p>
+
+                    <p>
+                        <strong>Alavancagem inicial:</strong><br>
+                        R$ 10.000 ÷ R$ 2.500 = 4 vezes.
+                    </p>
+
+                    <p>
+                        <strong>Resultado acumulado:</strong><br>
+                        200 × (47 − 50) = −R$ 600.
+                    </p>
+
+                    <p>
+                        <strong>Impacto no capital:</strong><br>
+                        −R$ 600 ÷ R$ 2.500 = −24%.
+                    </p>
+
+                    <p>
+                        A referência caiu 6%,
+                        enquanto a perda correspondeu
+                        a 24% do capital inicial.
+                    </p>
+
+                    <p>
+                        A garantia não estabelece
+                        um limite automático de perda.
+                        Os pagamentos continuam sujeitos
+                        às obrigações da posição.
+                    </p>
+                </details>
+
+                <h2>Resumo da aula</h2>
+
+                <ul>
+                    <li>Ajustes liquidam resultados ao longo da posição.</li>
+                    <li>Garantia e pagamento de perda são diferentes.</li>
+                    <li>Um ganho final pode exigir caixa antes.</li>
+                    <li>Alavancagem amplia o impacto sobre o capital.</li>
+                    <li>Perdas podem superar a garantia depositada.</li>
+                </ul>
+
+                <p>
+                    Na próxima aula, estudaremos
+                    <strong>opções de compra — call</strong>.
+                </p>
+
+                <h2>Referências para aprofundamento</h2>
+
+                <ul>
+                    <li>
+                        ASSAF NETO, Alexandre.
+                        <cite>Mercado Financeiro</cite>. Atlas.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.gov.br/investidor/pt-br/investir/tipos-de-investimentos/derivativos/riscos"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            CVM — Portal do Investidor:
+                            Riscos dos derivativos
+                        </a>.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.cmegroup.com/solutions/risk-management/financial-safeguards.html"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            CME Group — Financial Safeguards
+                        </a>.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.cmegroup.com/education/articles-and-reports/understanding-margin-changes"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            CME Group — Understanding Margin Changes
+                        </a>.
+                    </li>
+                </ul>
+            </div>
+
+            <button
+                class="auth-submit"
+                type="button"
+                data-complete-lesson
+                disabled
+            >
+                Verificando progresso...
+            </button>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-button"
+                    href="/aulas/avancado/06-derivativos/02-contratos-a-termo-e-futuros.html"
+                >
+                    Aula anterior
+                </a>
+
+                <a
+                    class="primary-button"
+                    href="/aulas.html?moduloId=1013"
+                    data-lesson-back
+                >
+                    Voltar às aulas
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

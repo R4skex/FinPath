@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Entenda opções de venda, payoff, ponto de equilíbrio e proteção de uma posição em ações."
+    >
+
+    <title>Opções de venda — put | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html?trilhaId=3">
+            Trilha avançada
+        </a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="155"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    Derivativos
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Opções de venda — put
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> Derivativos ·
+                    <strong>Aula:</strong> 5 de 9.
+                </p>
+
+                <p>
+                    A call confere um direito de compra.
+                    A put confere um direito de venda
+                    e pode ser utilizada para assumir
+                    exposição à queda ou proteger
+                    uma posição já existente.
+                </p>
+
+                <h2>Objetivos da aula</h2>
+
+                <ul>
+                    <li>Entender os direitos e as obrigações de uma put.</li>
+                    <li>Calcular payoff e resultado no vencimento.</li>
+                    <li>Identificar o ponto de equilíbrio.</li>
+                    <li>Distinguir os riscos do titular e do lançador.</li>
+                    <li>Analisar ações combinadas com uma put.</li>
+                </ul>
+
+                <p>
+                    Os contratos são fictícios.
+                    Desconsideramos custos, tributos,
+                    distribuições da ação e valor do dinheiro no tempo.
+                    Os cálculos referem-se ao vencimento.
+                </p>
+
+                <h2>1. O que é uma put?</h2>
+
+                <p>
+                    Uma opção de venda, ou put,
+                    confere ao titular o direito de vender
+                    o subjacente pelo preço de exercício,
+                    conforme as condições do contrato.
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>Titular:</strong>
+                        paga o prêmio e adquire o direito.
+                    </li>
+
+                    <li>
+                        <strong>Lançador:</strong>
+                        recebe o prêmio e assume
+                        a obrigação correspondente.
+                    </li>
+                </ul>
+
+                <p>
+                    Em uma put com entrega física,
+                    o lançador deve comprar o subjacente
+                    se houver exercício válido.
+                    Em uma put financeira,
+                    a obrigação é liquidada
+                    pela diferença prevista no contrato.
+                </p>
+
+                <h2>2. Condições do exemplo</h2>
+
+                <p>
+                    Considere uma put sobre uma ação,
+                    cujo preço não pode ser negativo:
+                </p>
+
+                <ul>
+                    <li>Quantidade total: 100 unidades.</li>
+                    <li>Preço de exercício: R$ 50 por unidade.</li>
+                    <li>Prêmio: R$ 3 por unidade.</li>
+                    <li>Exercício apenas no vencimento.</li>
+                    <li>Liquidação financeira.</li>
+                </ul>
+
+                <p>
+                    <strong>Prêmio total:</strong><br>
+                    100 × R$ 3 = R$ 300.
+                </p>
+
+                <p>
+                    A quantidade é uma hipótese do exercício.
+                    O tamanho de um contrato real
+                    deve ser consultado em sua especificação.
+                </p>
+
+                <h2>3. Payoff do titular</h2>
+
+                <p>
+                    No vencimento:
+                </p>
+
+                <p>
+                    <strong>
+                        Payoff da put comprada =
+                        Q × máximo(K − Sₜ, 0).
+                    </strong>
+                </p>
+
+                <ul>
+                    <li><strong>Q:</strong> quantidade de unidades.</li>
+                    <li><strong>K:</strong> preço de exercício.</li>
+                    <li><strong>Sₜ:</strong> referência final da ação.</li>
+                </ul>
+
+                <p>
+                    Se a ação terminar a R$ 40:
+                </p>
+
+                <p>
+                    Payoff = 100 × máximo(50 − 40, 0)<br>
+                    Payoff = R$ 1.000.
+                </p>
+
+                <p>
+                    Se terminar a R$ 60,
+                    o payoff é zero.
+                    O direito de vender por R$ 50
+                    não oferece vantagem econômica
+                    diante dessa referência final.
+                </p>
+
+                <h2>4. Resultado após o prêmio</h2>
+
+                <p>
+                    <strong>
+                        Resultado do titular =
+                        payoff − prêmio total.
+                    </strong>
+                </p>
+
+                <p>
+                    Com preço final de R$ 40:
+                </p>
+
+                <p>
+                    Resultado = R$ 1.000 − R$ 300<br>
+                    Resultado = R$ 700.
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Payoff e resultado da put comprada"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Preço final da ação</th>
+                                <th scope="col">Payoff total</th>
+                                <th scope="col">Resultado após o prêmio</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">R$ 40</th>
+                                <td>R$ 1.000</td>
+                                <td>+R$ 700</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">R$ 47</th>
+                                <td>R$ 300</td>
+                                <td>R$ 0</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">R$ 49</th>
+                                <td>R$ 100</td>
+                                <td>−R$ 200</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">R$ 50</th>
+                                <td>R$ 0</td>
+                                <td>−R$ 300</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">R$ 60</th>
+                                <td>R$ 0</td>
+                                <td>−R$ 300</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    Com referência final de R$ 49,
+                    existe payoff positivo,
+                    mas ele não cobre o prêmio.
+                    Resultado da opção e payoff
+                    não são a mesma medida.
+                </p>
+
+                <h2>5. Ponto de equilíbrio</h2>
+
+                <p>
+                    No vencimento, nas simplificações adotadas:
+                </p>
+
+                <p>
+                    <strong>
+                        Ponto de equilíbrio =
+                        preço de exercício − prêmio por unidade.
+                    </strong>
+                </p>
+
+                <p>
+                    R$ 50 − R$ 3 = R$ 47.
+                </p>
+
+                <ul>
+                    <li>Abaixo de R$ 47: resultado positivo.</li>
+                    <li>Em R$ 47: resultado zero.</li>
+                    <li>Acima de R$ 47: resultado negativo.</li>
+                </ul>
+
+                <p>
+                    Antes do vencimento, a opção possui
+                    um preço de negociação que pode incluir
+                    valor além do exercício imediato.
+                    Essa regra de equilíbrio não substitui
+                    o cálculo de uma venda antecipada.
+                </p>
+
+                <h2>6. Dentro, no e fora do dinheiro</h2>
+
+                <p>
+                    Para uma put:
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>Dentro do dinheiro:</strong>
+                        preço do subjacente abaixo do exercício.
+                    </li>
+
+                    <li>
+                        <strong>No dinheiro:</strong>
+                        preço do subjacente igual ao exercício.
+                    </li>
+
+                    <li>
+                        <strong>Fora do dinheiro:</strong>
+                        preço do subjacente acima do exercício.
+                    </li>
+                </ul>
+
+                <p>
+                    A classificação não considera
+                    o prêmio inicialmente pago.
+                    A put do exemplo está dentro do dinheiro
+                    a R$ 49, mas seu resultado completo
+                    é negativo.
+                </p>
+
+                <h2>7. Limites da posição comprada</h2>
+
+                <p>
+                    Na compra isolada da put financeira,
+                    a perda máxima é o prêmio total
+                    de R$ 300, antes de custos.
+                </p>
+
+                <p>
+                    Para a ação de preço não negativo,
+                    o maior payoff ocorre se ela terminar em zero:
+                </p>
+
+                <p>
+                    Payoff máximo = 100 × (50 − 0) = R$ 5.000.<br>
+                    Resultado máximo = R$ 5.000 − R$ 300 = R$ 4.700.
+                </p>
+
+                <p>
+                    Portanto, o ganho potencial dessa put
+                    é limitado.
+                    Não aplique automaticamente
+                    a ideia de ganho ilimitado
+                    da call comprada a uma put de ação.
+                </p>
+
+                <h2>8. Resultado do lançador</h2>
+
+                <p>
+                    Para a put vendida isoladamente:
+                </p>
+
+                <p>
+                    <strong>
+                        Resultado do lançador =
+                        prêmio recebido − Q × máximo(K − Sₜ, 0).
+                    </strong>
+                </p>
+
+                <p>
+                    Com preço final de R$ 40:
+                </p>
+
+                <p>
+                    Resultado = R$ 300 − R$ 1.000 = −R$ 700.
+                </p>
+
+                <p>
+                    Se a opção terminar sem payoff,
+                    o ganho do lançador é o prêmio
+                    de R$ 300, antes de custos.
+                </p>
+
+                <p>
+                    Se a ação terminar em zero,
+                    a perda será de R$ 4.700
+                    nas condições deste contrato.
+                    É uma perda limitada matematicamente,
+                    mas pode ser muito elevada
+                    em relação à garantia depositada.
+                </p>
+
+                <p>
+                    A put vendida sobre uma ação
+                    de preço não negativo não possui
+                    a mesma perda teoricamente ilimitada
+                    da call vendida a descoberto.
+                </p>
+
+                <h2>9. Protegendo uma posição em ações</h2>
+
+                <p>
+                    Agora considere uma carteira que compra:
+                </p>
+
+                <ul>
+                    <li>100 ações por R$ 50 cada: R$ 5.000.</li>
+                    <li>A put do exemplo: prêmio total de R$ 300.</li>
+                </ul>
+
+                <p>
+                    <strong>Desembolso inicial conjunto:</strong><br>
+                    R$ 5.000 + R$ 300 = R$ 5.300.
+                </p>
+
+                <p>
+                    Suponha que a put seja liquidada corretamente,
+                    tenha exatamente a mesma quantidade
+                    e utilize a mesma referência das ações.
+                </p>
+
+                <p>
+                    <strong>Valor conjunto no vencimento:</strong><br>
+                    100Sₜ + 100 × máximo(50 − Sₜ, 0).
+                </p>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Ações combinadas com a put de proteção"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Preço final</th>
+                                <th scope="col">Valor das ações</th>
+                                <th scope="col">Payoff da put</th>
+                                <th scope="col">Valor conjunto</th>
+                                <th scope="col">Resultado conjunto</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">R$ 40</th>
+                                <td>R$ 4.000</td>
+                                <td>R$ 1.000</td>
+                                <td>R$ 5.000</td>
+                                <td>−R$ 300</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">R$ 50</th>
+                                <td>R$ 5.000</td>
+                                <td>R$ 0</td>
+                                <td>R$ 5.000</td>
+                                <td>−R$ 300</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">R$ 60</th>
+                                <td>R$ 6.000</td>
+                                <td>R$ 0</td>
+                                <td>R$ 6.000</td>
+                                <td>+R$ 700</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    A proteção estabelece um piso
+                    de R$ 5.000 para o valor conjunto
+                    no vencimento, sob as hipóteses adotadas.
+                    Como o desembolso foi R$ 5.300,
+                    a perda máxima conjunta é R$ 300.
+                </p>
+
+                <p>
+                    Esse resultado decorre de o exercício
+                    ser igual ao preço inicial das ações.
+                    Com outro preço de compra ou outro exercício,
+                    o limite de perda seria diferente.
+                </p>
+
+                <h2>10. A proteção tem custo e prazo</h2>
+
+                <p>
+                    Se a ação subir, a put pode terminar
+                    sem payoff. O prêmio reduz
+                    o resultado conjunto em comparação
+                    com manter apenas as ações.
+                </p>
+
+                <p>
+                    Isso não significa automaticamente
+                    que a proteção foi inadequada:
+                    o pagamento comprou um direito
+                    durante um período definido.
+                </p>
+
+                <p>
+                    Depois do vencimento, esse direito termina.
+                    Renovar a proteção exige nova operação,
+                    com preço e condições possivelmente diferentes.
+                </p>
+
+                <p>
+                    Quantidades diferentes, referências distintas,
+                    custos e inadimplência podem alterar
+                    a compensação pretendida.
+                </p>
+
+                <h2>11. Exercício e exposição posterior</h2>
+
+                <p>
+                    Na put financeira dos exemplos,
+                    o contrato paga a diferença.
+                    Ele não vende as ações automaticamente.
+                </p>
+
+                <p>
+                    Em uma put com entrega física,
+                    o titular precisa atender às condições
+                    de entrega do subjacente.
+                    Exercer sem possuir as ações
+                    pode criar obrigações adicionais.
+                </p>
+
+                <p>
+                    Confira estilo, liquidação,
+                    procedimentos e recursos necessários.
+                    O limite de perda da opção comprada
+                    não deve ser estendido automaticamente
+                    a novas posições criadas pelo exercício.
+                </p>
+
+                <h2>12. Atividade de reflexão</h2>
+
+                <p>
+                    Considere uma put financeira com:
+                </p>
+
+                <ul>
+                    <li>Quantidade: 200 unidades.</li>
+                    <li>Preço de exercício: R$ 30.</li>
+                    <li>Prêmio: R$ 2 por unidade.</li>
+                    <li>Preço final do subjacente: R$ 25.</li>
+                </ul>
+
+                <ol>
+                    <li>Qual foi o prêmio total?</li>
+                    <li>Qual é o payoff?</li>
+                    <li>Qual é o resultado do titular?</li>
+                    <li>Qual é o ponto de equilíbrio?</li>
+                    <li>
+                        Se o preço final fosse R$ 29,
+                        o titular teria lucro?
+                    </li>
+                </ol>
+
+                <details>
+                    <summary>Conferir o raciocínio</summary>
+
+                    <p>
+                        <strong>Prêmio total:</strong><br>
+                        200 × R$ 2 = R$ 400.
+                    </p>
+
+                    <p>
+                        <strong>Payoff a R$ 25:</strong><br>
+                        200 × (30 − 25) = R$ 1.000.
+                    </p>
+
+                    <p>
+                        <strong>Resultado:</strong><br>
+                        R$ 1.000 − R$ 400 = R$ 600.
+                    </p>
+
+                    <p>
+                        <strong>Ponto de equilíbrio:</strong><br>
+                        R$ 30 − R$ 2 = R$ 28.
+                    </p>
+
+                    <p>
+                        <strong>Se terminasse a R$ 29:</strong><br>
+                        Payoff = 200 × (30 − 29) = R$ 200.<br>
+                        Resultado = R$ 200 − R$ 400 = −R$ 200.
+                    </p>
+
+                    <p>
+                        A put estaria dentro do dinheiro,
+                        mas o payoff seria insuficiente
+                        para recuperar o prêmio.
+                    </p>
+                </details>
+
+                <h2>Resumo da aula</h2>
+
+                <ul>
+                    <li>A put confere um direito de venda.</li>
+                    <li>Seu payoff aumenta com a queda abaixo do exercício.</li>
+                    <li>O prêmio precisa entrar no resultado.</li>
+                    <li>Os limites dependem do subjacente e da posição.</li>
+                    <li>A proteção deve ser avaliada junto das ações.</li>
+                </ul>
+
+                <p>
+                    Na próxima aula, estudaremos
+                    <strong>payoff e resultado das opções</strong>.
+                </p>
+
+                <h2>Referências para aprofundamento</h2>
+
+                <ul>
+                    <li>
+                        ASSAF NETO, Alexandre.
+                        <cite>Mercado Financeiro</cite>. Atlas.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.gov.br/investidor/pt-br/investir/tipos-de-investimentos/derivativos/mercado-de-opcoes"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            CVM — Portal do Investidor:
+                            Mercado de Opções
+                        </a>.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://prd-web.optionseducation.org/strategies/all-strategies/long-put"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Options Industry Council — Long Put
+                        </a>.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://prd-web.optionseducation.org/strategies/all-strategies/protective-put-married-put"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Options Industry Council — Protective Put
+                        </a>.
+                    </li>
+                </ul>
+            </div>
+
+            <button
+                class="auth-submit"
+                type="button"
+                data-complete-lesson
+                disabled
+            >
+                Verificando progresso...
+            </button>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-button"
+                    href="/aulas/avancado/06-derivativos/04-opcoes-de-compra-call.html"
+                >
+                    Aula anterior
+                </a>
+
+                <a
+                    class="primary-button"
+                    href="/aulas.html?moduloId=1013"
+                    data-lesson-back
+                >
+                    Voltar às aulas
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

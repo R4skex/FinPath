@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Aprenda a planejar, dimensionar e acompanhar uma proteção com derivativos, considerando riscos residuais e liquidez."
+    >
+
+    <title>Derivativos na gestão de riscos | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html?trilhaId=3">
+            Trilha avançada
+        </a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="159"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    Derivativos
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Derivativos na gestão de riscos
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> Derivativos ·
+                    <strong>Aula:</strong> 9 de 9.
+                </p>
+
+                <p>
+                    Conhecer o resultado de um contrato
+                    é apenas uma parte da gestão de riscos.
+                    Também precisamos definir o que será protegido,
+                    dimensionar a operação e acompanhar
+                    as exposições que permanecem.
+                </p>
+
+                <h2>Objetivos da aula</h2>
+
+                <ul>
+                    <li>Relacionar proteção e exposição original.</li>
+                    <li>Calcular uma proteção parcial.</li>
+                    <li>Comparar compromissos e direitos opcionais.</li>
+                    <li>Identificar descasamentos e necessidades de caixa.</li>
+                    <li>Organizar critérios de acompanhamento.</li>
+                </ul>
+
+                <p>
+                    Os contratos são fictícios.
+                    Desconsideramos custos, tributos,
+                    diferenças de compra e venda,
+                    inadimplência e valor do dinheiro no tempo.
+                    As hipóteses adicionais serão informadas.
+                </p>
+
+                <h2>1. Comece pela exposição</h2>
+
+                <p>
+                    Antes de escolher o instrumento,
+                    descreva a situação:
+                </p>
+
+                <ul>
+                    <li>Qual valor está sujeito à variação?</li>
+                    <li>Qual fator produz o risco?</li>
+                    <li>Em qual moeda ocorre a obrigação?</li>
+                    <li>Quando haverá pagamento ou recebimento?</li>
+                    <li>A quantidade é certa ou apenas prevista?</li>
+                </ul>
+
+                <p>
+                    Um pagamento em moeda estrangeira
+                    tem características diferentes
+                    de uma receita variável de produção.
+                    A escolha do contrato precisa refletir
+                    essas diferenças.
+                </p>
+
+                <h2>2. Exemplo de proteção parcial</h2>
+
+                <p>
+                    Uma empresa prevê pagar US$ 10.000
+                    em uma data futura.
+                    Sua política hipotética determina
+                    proteger 80% desse valor com um termo.
+                </p>
+
+                <p>
+                    <strong>Quantidade protegida:</strong><br>
+                    US$ 10.000 × 80% = US$ 8.000.
+                </p>
+
+                <p>
+                    <strong>Quantidade residual:</strong><br>
+                    US$ 10.000 − US$ 8.000 = US$ 2.000.
+                </p>
+
+                <p>
+                    O termo financeiro possui taxa contratada
+                    de R$ 5,00 por dólar.
+                    Suponha mesma data e mesma referência
+                    da compra dos dólares para o pagamento.
+                </p>
+
+                <p>
+                    <strong>Resultado recebido no termo:</strong><br>
+                    US$ 8.000 × (Sₜ − 5,00).
+                </p>
+
+                <p>
+                    Se o resultado for negativo,
+                    a empresa paga a diferença.
+                </p>
+
+                <h2>3. Resultado conjunto nos cenários</h2>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Pagamento cambial com proteção de oitenta por cento"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Cotação final</th>
+                                <th scope="col">Custo dos US$ 10.000</th>
+                                <th scope="col">Resultado do termo</th>
+                                <th scope="col">Desembolso líquido</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">R$ 4,50</th>
+                                <td>R$ 45.000</td>
+                                <td>−R$ 4.000</td>
+                                <td>R$ 49.000</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">R$ 5,00</th>
+                                <td>R$ 50.000</td>
+                                <td>R$ 0</td>
+                                <td>R$ 50.000</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">R$ 5,80</th>
+                                <td>R$ 58.000</td>
+                                <td>+R$ 6.400</td>
+                                <td>R$ 51.600</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    O desembolso líquido é o custo
+                    dos dólares menos o resultado recebido
+                    no derivativo.
+                    Subtrair um resultado negativo
+                    equivale a acrescentar seu pagamento.
+                </p>
+
+                <p>
+                    <strong>Conferência pela exposição residual:</strong><br>
+                    Desembolso = US$ 8.000 × R$ 5,00
+                    + US$ 2.000 × Sₜ.
+                </p>
+
+                <p>
+                    O custo não fica completamente fixo:
+                    os US$ 2.000 restantes continuam
+                    sujeitos à cotação final.
+                </p>
+
+                <h2>4. Por que 80% não significa eliminar 80% de todo risco?</h2>
+
+                <p>
+                    Os 80% representam a proporção
+                    da quantidade protegida
+                    neste exemplo linear e perfeitamente casado.
+                </p>
+
+                <p>
+                    Essa proporção não mede automaticamente
+                    a redução de todos os riscos da empresa.
+                    Não inclui, por exemplo,
+                    risco de contraparte ou necessidade de caixa.
+                </p>
+
+                <p>
+                    Em instrumentos com comportamento não linear
+                    ou referências diferentes,
+                    o nocional sozinho pode não representar
+                    adequadamente a sensibilidade protegida.
+                </p>
+
+                <h2>5. Alternativa com opção</h2>
+
+                <p>
+                    Em um exemplo separado, a empresa compra
+                    uma call financeira de dólar
+                    para os US$ 10.000 completos:
+                </p>
+
+                <ul>
+                    <li>Exercício: R$ 5,00 por dólar.</li>
+                    <li>Prêmio: R$ 0,15 por dólar.</li>
+                    <li>Prêmio total: R$ 1.500.</li>
+                    <li>Mesma data e referência da obrigação.</li>
+                </ul>
+
+                <p>
+                    <strong>Custo total ao longo da operação:</strong><br>
+                    10.000Sₜ − 10.000 × máximo(Sₜ − 5,00, 0)
+                    + R$ 1.500.
+                </p>
+
+                <p>
+                    Como ignoramos o valor do dinheiro no tempo,
+                    somamos o prêmio inicial ao desembolso final
+                    apenas para comparar os custos totais.
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>A R$ 4,50:</strong>
+                        R$ 45.000 + R$ 1.500 = R$ 46.500.
+                    </li>
+
+                    <li>
+                        <strong>A R$ 5,80:</strong>
+                        R$ 58.000 − R$ 8.000 + R$ 1.500
+                        = R$ 51.500.
+                    </li>
+                </ul>
+
+                <p>
+                    A opção limita o custo nesse modelo,
+                    preservando o benefício de uma queda do dólar,
+                    mas exige o prêmio.
+                </p>
+
+                <p>
+                    O termo parcial e a opção integral
+                    possuem coberturas e custos diferentes.
+                    A comparação não demonstra que uma alternativa
+                    seja universalmente superior.
+                </p>
+
+                <h2>6. A exposição mudou?</h2>
+
+                <p>
+                    Retome o termo sobre US$ 8.000.
+                    Suponha que o pagamento previsto
+                    caia de US$ 10.000 para US$ 7.000.
+                </p>
+
+                <p>
+                    Agora, o contrato supera
+                    a obrigação em US$ 1.000.
+                    A posição deixou de representar
+                    uma proteção parcial de 80%
+                    da obrigação atual.
+                </p>
+
+                <p>
+                    É necessário avaliar redução,
+                    encerramento ou outra adaptação,
+                    considerando preços e custos.
+                    O contrato não se ajusta
+                    automaticamente à nova necessidade.
+                </p>
+
+                <h2>7. Risco de base e descasamento de datas</h2>
+
+                <p>
+                    A compensação pode ser imperfeita
+                    quando a referência do contrato
+                    não acompanha exatamente
+                    o preço efetivamente pago ou recebido.
+                    Essa diferença caracteriza risco de base.
+                </p>
+
+                <p>
+                    Também pode ocorrer descasamento
+                    entre as datas:
+                    o derivativo liquida hoje,
+                    mas a obrigação original vence depois.
+                </p>
+
+                <p>
+                    O intervalo cria necessidade
+                    de administrar os recursos
+                    e pode deixar uma exposição residual.
+                </p>
+
+                <h2>8. Proteção econômica não elimina necessidade de caixa</h2>
+
+                <p>
+                    Um futuro pode exigir ajustes negativos
+                    antes de a operação protegida
+                    gerar seu recebimento.
+                    Um swap pode exigir garantias
+                    ou um pagamento em seu encerramento.
+                </p>
+
+                <p>
+                    O planejamento deve separar:
+                </p>
+
+                <ul>
+                    <li>Resultado econômico conjunto.</li>
+                    <li>Datas de pagamentos e recebimentos.</li>
+                    <li>Garantias comprometidas.</li>
+                    <li>Caixa livre para cumprir obrigações.</li>
+                </ul>
+
+                <p>
+                    Uma proteção pode fazer sentido economicamente
+                    e ainda ser inviável por falta de liquidez
+                    durante sua manutenção.
+                </p>
+
+                <h2>9. O que testar antes de contratar?</h2>
+
+                <p>
+                    Construa cenários que incluam:
+                </p>
+
+                <ul>
+                    <li>Movimento adverso do fator protegido.</li>
+                    <li>Movimento favorável com perda no derivativo.</li>
+                    <li>Redução ou cancelamento da obrigação original.</li>
+                    <li>Diferença entre a referência e o preço efetivo.</li>
+                    <li>Aumento de garantia.</li>
+                    <li>Atraso de recebimentos ou falha de contraparte.</li>
+                </ul>
+
+                <p>
+                    Para cada cenário, apresente
+                    a exposição original, o derivativo,
+                    o resultado conjunto e os fluxos de caixa.
+                </p>
+
+                <p>
+                    O teste não precisa atribuir
+                    uma probabilidade exata a cada choque.
+                    Seu objetivo pode ser identificar
+                    condições que comprometeriam
+                    o cumprimento das obrigações.
+                </p>
+
+                <h2>10. Política e acompanhamento</h2>
+
+                <p>
+                    Uma política de proteção pode definir:
+                </p>
+
+                <ul>
+                    <li>Quais exposições podem ser protegidas.</li>
+                    <li>Instrumentos e contrapartes permitidos.</li>
+                    <li>Limites de quantidade e prazo.</li>
+                    <li>Recursos disponíveis para garantias e pagamentos.</li>
+                    <li>Responsáveis por autorizar e acompanhar.</li>
+                    <li>Critérios para revisão e encerramento.</li>
+                </ul>
+
+                <p>
+                    O acompanhamento deve verificar
+                    se a operação continua coerente
+                    com a necessidade original.
+                    Um resultado negativo isolado
+                    do derivativo não demonstra,
+                    sozinho, falha da proteção.
+                </p>
+
+                <p>
+                    Também não basta chamar uma operação
+                    de hedge para que ela reduza riscos.
+                    A relação precisa ser demonstrada
+                    pelos fluxos e pelas exposições.
+                </p>
+
+                <h2>11. Atividade de reflexão</h2>
+
+                <p>
+                    Uma empresa prevê pagar US$ 20.000
+                    e contrata um termo financeiro
+                    sobre US$ 15.000,
+                    à taxa de R$ 5,10 por dólar.
+                </p>
+
+                <p>
+                    No vencimento, a cotação usada
+                    tanto no contrato quanto na compra
+                    dos dólares é R$ 5,60.
+                    As datas coincidem.
+                    Desconsidere custos e demais efeitos.
+                </p>
+
+                <ol>
+                    <li>Qual proporção da quantidade foi protegida?</li>
+                    <li>Quanto custa comprar os US$ 20.000?</li>
+                    <li>Qual é o resultado do termo?</li>
+                    <li>Qual é o desembolso líquido?</li>
+                    <li>Qual quantidade permanece exposta?</li>
+                </ol>
+
+                <details>
+                    <summary>Conferir o raciocínio</summary>
+
+                    <p>
+                        <strong>Proporção protegida:</strong><br>
+                        US$ 15.000 ÷ US$ 20.000 = 75%.
+                    </p>
+
+                    <p>
+                        <strong>Custo dos dólares:</strong><br>
+                        US$ 20.000 × R$ 5,60 = R$ 112.000.
+                    </p>
+
+                    <p>
+                        <strong>Resultado recebido no termo:</strong><br>
+                        15.000 × (5,60 − 5,10) = R$ 7.500.
+                    </p>
+
+                    <p>
+                        <strong>Desembolso líquido:</strong><br>
+                        R$ 112.000 − R$ 7.500 = R$ 104.500.
+                    </p>
+
+                    <p>
+                        <strong>Conferência:</strong><br>
+                        US$ 15.000 × R$ 5,10
+                        + US$ 5.000 × R$ 5,60<br>
+                        = R$ 76.500 + R$ 28.000<br>
+                        = R$ 104.500.
+                    </p>
+
+                    <p>
+                        Permanecem US$ 5.000 expostos
+                        à cotação final.
+                        O custo total não ficou
+                        completamente fixo.
+                    </p>
+                </details>
+
+                <h2>Encerramento do módulo</h2>
+
+                <p>
+                    Em Derivativos, você estudou:
+                </p>
+
+                <ul>
+                    <li>Fundamentos dos contratos.</li>
+                    <li>Termos e futuros.</li>
+                    <li>Ajustes, margens e alavancagem.</li>
+                    <li>Opções de compra e de venda.</li>
+                    <li>Payoff e resultado das opções.</li>
+                    <li>Swaps.</li>
+                    <li>Hedge, especulação e arbitragem.</li>
+                    <li>Aplicações na gestão de riscos.</li>
+                </ul>
+
+                <h2>Encerramento das aulas da trilha</h2>
+
+                <p>
+                    Ao longo da trilha avançada,
+                    os conteúdos conectaram avaliação,
+                    risco, construção de carteiras,
+                    precificação e proteção.
+                </p>
+
+                <p>
+                    O ponto comum é a consistência:
+                    identificar hipóteses,
+                    conferir unidades e fluxos,
+                    avaliar cenários e reconhecer
+                    o que permanece incerto.
+                </p>
+
+                <p>
+                    Conhecer uma fórmula não substitui
+                    a análise econômica da operação.
+                    O resultado precisa ser interpretado
+                    no contexto do patrimônio,
+                    das obrigações e dos objetivos.
+                </p>
+
+                <h2>Referências para aprofundamento</h2>
+
+                <ul>
+                    <li>
+                        ASSAF NETO, Alexandre.
+                        <cite>Mercado Financeiro</cite>. Atlas.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.gov.br/investidor/pt-br/investir/tipos-de-investimentos/derivativos/riscos"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            CVM — Portal do Investidor:
+                            Riscos dos derivativos
+                        </a>.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-risk-management"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            CFA Institute —
+                            Introduction to Risk Management
+                        </a>.
+                    </li>
+                </ul>
+            </div>
+
+            <button
+                class="auth-submit"
+                type="button"
+                data-complete-lesson
+                disabled
+            >
+                Verificando progresso...
+            </button>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-button"
+                    href="/aulas/avancado/06-derivativos/08-hedge-especulacao-e-arbitragem.html"
+                >
+                    Aula anterior
+                </a>
+
+                <a
+                    class="primary-button"
+                    href="/aulas.html?moduloId=1013"
+                    data-lesson-back
+                >
+                    Voltar às aulas
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>

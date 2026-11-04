@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Entenda swaps, fluxos fixos e variáveis e sua utilização na alteração da exposição financeira."
+    >
+
+    <title>Swaps | FINPATH</title>
+
+    <link rel="stylesheet" href="/styles/main.css?v=aulas-html-1">
+</head>
+
+<body class="result-page lesson-page">
+    <header class="navbar">
+        <a class="logo" href="/index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <a class="login-link" href="/trilha.html?trilhaId=3">
+            Trilha avançada
+        </a>
+
+        <button type="button" class="login-link" data-logout>
+            Sair
+        </button>
+    </header>
+
+    <main class="result-main">
+        <article
+            class="result-card"
+            data-lesson-page
+            data-lesson-static
+            data-lesson-id="157"
+            aria-labelledby="lesson-title"
+        >
+            <div class="result-header">
+                <span class="auth-eyebrow" data-lesson-module>
+                    Derivativos
+                </span>
+
+                <h1 id="lesson-title" data-lesson-title>
+                    Swaps
+                </h1>
+            </div>
+
+            <p data-lesson-message role="status" aria-live="polite">
+                Verificando sua sessão...
+            </p>
+
+            <div class="lesson-content" data-lesson-content hidden>
+                <p>
+                    <strong>Nível:</strong> Avançado ·
+                    <strong>Trilha:</strong> Análise de investimentos ·
+                    <strong>Módulo:</strong> Derivativos ·
+                    <strong>Aula:</strong> 7 de 9.
+                </p>
+
+                <p>
+                    Um swap permite combinar pagamentos
+                    calculados por referências diferentes.
+                    Ele pode modificar a exposição econômica
+                    de uma dívida ou de um investimento
+                    sem substituir o contrato original.
+                </p>
+
+                <h2>Objetivos da aula</h2>
+
+                <ul>
+                    <li>Identificar as partes de um swap.</li>
+                    <li>Calcular fluxos fixos e variáveis.</li>
+                    <li>Interpretar a liquidação pela diferença.</li>
+                    <li>Analisar dívida e proteção em conjunto.</li>
+                    <li>Reconhecer descasamentos e riscos remanescentes.</li>
+                </ul>
+
+                <p>
+                    Os contratos e as taxas são fictícios.
+                    Desconsideramos custos, tributos,
+                    pagamentos iniciais e inadimplência.
+                    As simplificações de cálculo serão
+                    explicitadas no exemplo.
+                </p>
+
+                <h2>1. O que é um swap?</h2>
+
+                <p>
+                    É um contrato de troca de fluxos
+                    ou resultados calculados a partir
+                    de referências previamente definidas.
+                </p>
+
+                <p>
+                    Em um swap de juros fixo contra variável,
+                    uma parte paga a referência fixa
+                    e recebe a variável.
+                    A contraparte assume os fluxos opostos.
+                </p>
+
+                <p>
+                    Esses pagamentos são obrigações contratuais.
+                    Não representam um direito de escolha
+                    semelhante ao do titular de uma opção.
+                </p>
+
+                <h2>2. Elementos do contrato</h2>
+
+                <ul>
+                    <li>
+                        <strong>Nocional:</strong>
+                        base utilizada para calcular os fluxos.
+                    </li>
+
+                    <li>
+                        <strong>Ponta recebida:</strong>
+                        referência cujo resultado será recebido.
+                    </li>
+
+                    <li>
+                        <strong>Ponta paga:</strong>
+                        referência cujo resultado será pago.
+                    </li>
+
+                    <li>
+                        <strong>Datas:</strong>
+                        períodos de apuração e pagamento.
+                    </li>
+
+                    <li>
+                        <strong>Convenções:</strong>
+                        cálculo de taxas, dias e atualização.
+                    </li>
+
+                    <li>
+                        <strong>Liquidação e garantias:</strong>
+                        condições para cumprir as obrigações.
+                    </li>
+                </ul>
+
+                <p>
+                    O nocional não é automaticamente
+                    o valor econômico do swap
+                    nem o dinheiro pago para contratá-lo.
+                </p>
+
+                <h2>3. Exemplo de dívida com juros variáveis</h2>
+
+                <p>
+                    Uma empresa possui dívida de R$ 100.000.
+                    O principal permanece constante
+                    até o pagamento final.
+                </p>
+
+                <p>
+                    Em cada período de um ano,
+                    o contrato fictício calcula os juros como:
+                </p>
+
+                <p>
+                    <strong>
+                        Juros da dívida = R$ 100.000 × (r + 0,02).
+                    </strong>
+                </p>
+
+                <p>
+                    A variável r representa a taxa de referência
+                    daquele período.
+                    O adicional contratual é de
+                    2 pontos percentuais.
+                </p>
+
+                <p>
+                    Essa soma é uma regra específica
+                    do exercício. Não representa
+                    a convenção de qualquer produto real
+                    indexado a uma taxa de mercado.
+                </p>
+
+                <h2>4. Estrutura da proteção</h2>
+
+                <p>
+                    A empresa contrata um swap,
+                    sobre os mesmos R$ 100.000, em que:
+                </p>
+
+                <ul>
+                    <li>Recebe o resultado da taxa variável r.</li>
+                    <li>Paga taxa fixa de 10% por período anual.</li>
+                </ul>
+
+                <p>
+                    Suponha que dívida e swap tenham
+                    os mesmos períodos, datas de pagamento
+                    e critérios para a referência variável.
+                </p>
+
+                <p>
+                    <strong>Recebimento variável:</strong><br>
+                    R$ 100.000 × r.
+                </p>
+
+                <p>
+                    <strong>Pagamento fixo:</strong><br>
+                    R$ 100.000 × 10% = R$ 10.000.
+                </p>
+
+                <p>
+                    Quando os dois fluxos forem compensados
+                    na mesma data:
+                </p>
+
+                <p>
+                    <strong>
+                        Resultado líquido do swap para a empresa =
+                        R$ 100.000 × (r − 0,10).
+                    </strong>
+                </p>
+
+                <h2>5. Cenário com referência de 12%</h2>
+
+                <p>
+                    <strong>Juros da dívida:</strong><br>
+                    R$ 100.000 × (12% + 2%) = R$ 14.000.
+                </p>
+
+                <p>
+                    <strong>Resultado líquido do swap:</strong><br>
+                    R$ 100.000 × (12% − 10%) = R$ 2.000 recebidos.
+                </p>
+
+                <p>
+                    <strong>Despesa líquida de juros:</strong><br>
+                    R$ 14.000 − R$ 2.000 = R$ 12.000.
+                </p>
+
+                <p>
+                    O swap compensa parte da despesa variável.
+                    O resultado conjunto equivale,
+                    neste período, a 12% do principal.
+                </p>
+
+                <h2>6. Cenário com referência de 8%</h2>
+
+                <p>
+                    <strong>Juros da dívida:</strong><br>
+                    R$ 100.000 × (8% + 2%) = R$ 10.000.
+                </p>
+
+                <p>
+                    <strong>Resultado líquido do swap:</strong><br>
+                    R$ 100.000 × (8% − 10%) = −R$ 2.000.
+                </p>
+
+                <p>
+                    A empresa paga R$ 2.000 no swap.
+                </p>
+
+                <p>
+                    <strong>Despesa líquida de juros:</strong><br>
+                    R$ 10.000 + R$ 2.000 = R$ 12.000.
+                </p>
+
+                <p>
+                    O resultado negativo do swap
+                    não deve ser analisado isoladamente.
+                    A despesa da dívida também caiu.
+                </p>
+
+                <h2>7. Comparando os cenários</h2>
+
+                <div
+                    class="lesson-table"
+                    role="region"
+                    aria-label="Dívida e swap em diferentes cenários anuais"
+                    tabindex="0"
+                >
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Referência r</th>
+                                <th scope="col">Juros da dívida</th>
+                                <th scope="col">Resultado do swap</th>
+                                <th scope="col">Despesa líquida</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">8%</th>
+                                <td>R$ 10.000</td>
+                                <td>−R$ 2.000</td>
+                                <td>R$ 12.000</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">12%</th>
+                                <td>R$ 14.000</td>
+                                <td>+R$ 2.000</td>
+                                <td>R$ 12.000</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">15%</th>
+                                <td>R$ 17.000</td>
+                                <td>+R$ 5.000</td>
+                                <td>R$ 12.000</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    Os sinais do swap são apresentados
+                    da perspectiva da empresa:
+                    positivo significa recebimento
+                    e negativo significa pagamento.
+                </p>
+
+                <p>
+                    A taxa fixa do swap é 10%,
+                    mas o custo conjunto é 12%,
+                    pois os 2 pontos percentuais
+                    da dívida permanecem.
+                </p>
+
+                <h2>8. Conferindo pela álgebra</h2>
+
+                <p>
+                    <strong>
+                        Despesa líquida =
+                        juros da dívida − resultado recebido no swap.
+                    </strong>
+                </p>
+
+                <p>
+                    N(r + 0,02) − N(r − 0,10)<br>
+                    = Nr + 0,02N − Nr + 0,10N<br>
+                    = 0,12N.
+                </p>
+
+                <p>
+                    A referência variável se cancela
+                    porque aparece com o mesmo nocional
+                    e as mesmas condições.
+                </p>
+
+                <p>
+                    O contrato original da dívida continua
+                    com juros variáveis.
+                    É a combinação econômica com o swap
+                    que produz o resultado fixo do exemplo.
+                </p>
+
+                <h2>9. O principal da dívida continua existindo</h2>
+
+                <p>
+                    A despesa de R$ 12.000 calculada
+                    representa apenas juros do período.
+                    Ela não inclui a devolução
+                    dos R$ 100.000 de principal.
+                </p>
+
+                <p>
+                    No swap de juros do exemplo,
+                    o nocional não é trocado.
+                    Ele serve como base de cálculo.
+                </p>
+
+                <p>
+                    Outros swaps podem ter estruturas diferentes.
+                    Em operações entre moedas,
+                    pode haver troca de principais.
+                    Não transforme a regra deste exemplo
+                    em uma afirmação sobre todos os swaps.
+                </p>
+
+                <h2>10. Outras referências</h2>
+
+                <p>
+                    Swaps podem relacionar referências como:
+                </p>
+
+                <ul>
+                    <li>Taxas fixas e variáveis.</li>
+                    <li>Diferentes taxas variáveis.</li>
+                    <li>Câmbio e juros.</li>
+                    <li>Inflação.</li>
+                    <li>Retorno de índices ou outros ativos.</li>
+                </ul>
+
+                <p>
+                    A palavra swap não informa sozinha
+                    como será o cálculo.
+                    É necessário identificar as duas pontas,
+                    a forma de atualização
+                    e a liquidação contratada.
+                </p>
+
+                <h2>11. Pagamento do período e valor do swap</h2>
+
+                <p>
+                    O recebimento de R$ 2.000 em um período
+                    não significa que o swap inteiro
+                    valha R$ 2.000 naquela data.
+                </p>
+
+                <p>
+                    Se ainda existem pagamentos futuros,
+                    seu valor econômico depende
+                    das expectativas e do desconto
+                    dos fluxos remanescentes.
+                </p>
+
+                <p>
+                    Mudanças nas taxas podem alterar
+                    a marcação a mercado.
+                    Um encerramento antecipado
+                    pode exigir pagamento,
+                    mesmo que a operação tenha sido
+                    contratada para proteção.
+                </p>
+
+                <h2>12. Riscos e descasamentos</h2>
+
+                <ul>
+                    <li>
+                        <strong>Referência diferente:</strong>
+                        o índice recebido pode não acompanhar
+                        exatamente o custo da dívida.
+                    </li>
+
+                    <li>
+                        <strong>Nocional diferente:</strong>
+                        amortizações podem deixar
+                        parte da posição sem correspondência.
+                    </li>
+
+                    <li>
+                        <strong>Datas diferentes:</strong>
+                        pagamentos podem vencer
+                        antes dos recebimentos.
+                    </li>
+
+                    <li>
+                        <strong>Contraparte:</strong>
+                        o recebimento esperado pode
+                        não ser cumprido.
+                    </li>
+
+                    <li>
+                        <strong>Garantias e liquidez:</strong>
+                        a estrutura pode exigir recursos
+                        durante a operação.
+                    </li>
+                </ul>
+
+                <p>
+                    Se a dívida for quitada antecipadamente,
+                    o swap não desaparece automaticamente.
+                    A posição remanescente precisa
+                    ser reavaliada.
+                </p>
+
+                <p>
+                    Transformar a despesa em fixa
+                    também significa deixar de aproveitar
+                    integralmente uma eventual queda
+                    da referência variável.
+                </p>
+
+                <h2>13. Atividade de reflexão</h2>
+
+                <p>
+                    Uma empresa possui dívida de R$ 200.000.
+                    Para um período anual,
+                    os juros seguem a regra fictícia:
+                    N × (r + 0,01).
+                </p>
+
+                <p>
+                    Ela contrata um swap sobre o mesmo nocional,
+                    recebendo r e pagando taxa fixa de 9%,
+                    nas mesmas datas e convenções.
+                    A referência do período é 11%.
+                </p>
+
+                <ol>
+                    <li>Quais são os juros da dívida?</li>
+                    <li>Qual é o resultado líquido do swap?</li>
+                    <li>Qual é a despesa líquida de juros?</li>
+                    <li>A devolução do principal está incluída?</li>
+                </ol>
+
+                <details>
+                    <summary>Conferir o raciocínio</summary>
+
+                    <p>
+                        <strong>Juros da dívida:</strong><br>
+                        R$ 200.000 × (11% + 1%) = R$ 24.000.
+                    </p>
+
+                    <p>
+                        <strong>Resultado do swap:</strong><br>
+                        R$ 200.000 × (11% − 9%)
+                        = R$ 4.000 recebidos.
+                    </p>
+
+                    <p>
+                        <strong>Despesa líquida:</strong><br>
+                        R$ 24.000 − R$ 4.000 = R$ 20.000.
+                    </p>
+
+                    <p>
+                        O custo conjunto corresponde a
+                        9% fixos mais 1 ponto percentual,
+                        totalizando 10% sobre o principal.
+                    </p>
+
+                    <p>
+                        A devolução dos R$ 200.000
+                        não está incluída nessa despesa de juros.
+                    </p>
+                </details>
+
+                <h2>Resumo da aula</h2>
+
+                <ul>
+                    <li>Swaps trocam fluxos calculados por referências.</li>
+                    <li>O nocional é uma base, não o valor do contrato.</li>
+                    <li>A proteção deve ser analisada junto da exposição.</li>
+                    <li>O contrato original continua existindo.</li>
+                    <li>Datas, índices e quantidades precisam ser compatíveis.</li>
+                </ul>
+
+                <p>
+                    Na próxima aula, estudaremos
+                    <strong>hedge, especulação e arbitragem</strong>.
+                </p>
+
+                <h2>Referências para aprofundamento</h2>
+
+                <ul>
+                    <li>
+                        ASSAF NETO, Alexandre.
+                        <cite>Mercado Financeiro</cite>. Atlas.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.bcb.gov.br/estabilidadefinanceira/swapcambial"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Banco Central do Brasil — Swap cambial
+                        </a>.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/pricing-valuation-interest-rate-swaps"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            CFA Institute —
+                            Pricing and Valuation of Interest Rates
+                            and Other Swaps
+                        </a>.
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.b3.com.br/pt_br/produtos-e-servicos/registro/derivativos-de-balcao/swap.htm"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            B3 — Swap
+                        </a>.
+                    </li>
+                </ul>
+            </div>
+
+            <button
+                class="auth-submit"
+                type="button"
+                data-complete-lesson
+                disabled
+            >
+                Verificando progresso...
+            </button>
+
+            <p data-lesson-progress role="status" aria-live="polite"></p>
+
+            <div class="result-actions">
+                <a
+                    class="secondary-button"
+                    href="/aulas/avancado/06-derivativos/06-payoff-e-resultado-das-opcoes.html"
+                >
+                    Aula anterior
+                </a>
+
+                <a
+                    class="primary-button"
+                    href="/aulas.html?moduloId=1013"
+                    data-lesson-back
+                >
+                    Voltar às aulas
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <script src="/scripts/main.js?v=aulas-html-1"></script>
+</body>
+</html>
