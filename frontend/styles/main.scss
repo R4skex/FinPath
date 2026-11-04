@@ -451,6 +451,40 @@ footer {
 }
 
 /* LOGIN E REGISTRO */
+.auth-page .login-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 1px solid #bfdbfe;
+  border-radius: 10px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.auth-page .login-link::before {
+  content: "\2190";
+  font-size: 18px;
+  line-height: 1;
+}
+
+.auth-page .login-link:hover {
+  background: #dbeafe;
+  border-color: #93c5fd;
+  color: #1e40af;
+}
+
+.auth-page .login-link:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 3px;
+}
+
 .auth-page {
     min-height: 100vh;
     display: flex;
