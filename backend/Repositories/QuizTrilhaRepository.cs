@@ -110,6 +110,18 @@ public class QuizTrilhaRepository
                         (8, 2),
                         (9, 2);
                 END
+                ELSE IF @TrilhaId = 3
+                BEGIN
+                    -- Contempla os seis módulos da trilha avançada.
+                    INSERT INTO @Regras (OrdemModulo, Quantidade)
+                    VALUES
+                        (1, 4), -- Avaliação de renda fixa
+                        (2, 4), -- Avaliação de ações
+                        (3, 4), -- Risco e retorno avançado
+                        (4, 4), -- Teoria de carteiras
+                        (5, 4), -- CAPM e precificação de ativos
+                        (6, 5); -- Derivativos
+                END
                 ELSE
                 BEGIN
                     THROW 51001,
