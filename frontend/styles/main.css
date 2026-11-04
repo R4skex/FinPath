@@ -2182,6 +2182,134 @@ footer > p {
   }
 }
 
+.recommendation-card[hidden], .recommendation-card [hidden] {
+  display: none !important;
+}
+.recommendation-card {
+  padding: 28px;
+  border: 1px solid #dbe6fc;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #f0f5ff, #fff);
+}
+.recommendation-card .recommendation-eyebrow {
+  display: block;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+.recommendation-card h2 {
+  margin: 16px 0;
+  font-size: 26px;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+.recommendation-card .recommendation-level {
+  display: inline-block;
+  padding: 7px 12px;
+  border-radius: 20px;
+  background: #e3edff;
+  color: #1e40af;
+  font-size: 14px;
+  font-weight: 600;
+}
+.recommendation-card p {
+  margin: 18px 0 24px;
+  color: #475569;
+  font-size: 16px;
+  line-height: 1.6;
+}
+.recommendation-card .primary-button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+}
+
+.account-page .recommendation-card {
+  margin: 24px 0;
+}
+
+.recommendation-card .recommendation-study {
+  margin: 24px 0;
+  padding-top: 22px;
+  border-top: 1px solid #dbe6fc;
+}
+.recommendation-card .recommendation-study .recommendation-progress-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: #0f172a;
+  font-size: 14px;
+}
+.recommendation-card .recommendation-study .recommendation-progress-heading strong {
+  color: #2563eb;
+  font-size: 18px;
+}
+.recommendation-card .recommendation-study .recommendation-progress {
+  display: block;
+  width: 100%;
+  height: 10px;
+  margin: 12px 0 8px;
+  border: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  appearance: none;
+  background: #e0e8f7;
+  accent-color: #2563eb;
+}
+.recommendation-card .recommendation-study .recommendation-progress::-webkit-progress-bar {
+  background: #e0e8f7;
+  border-radius: 12px;
+}
+.recommendation-card .recommendation-study .recommendation-progress::-webkit-progress-value {
+  background: #2563eb;
+  border-radius: 12px;
+}
+.recommendation-card .recommendation-study .recommendation-progress::-moz-progress-bar {
+  background: #2563eb;
+  border-radius: 12px;
+}
+.recommendation-card .recommendation-study .recommendation-count {
+  margin: 8px 0 20px;
+  font-size: 13px;
+}
+.recommendation-card .recommendation-study .recommendation-current {
+  display: grid;
+  gap: 18px;
+}
+.recommendation-card .recommendation-study .recommendation-current dt {
+  margin-bottom: 6px;
+  color: #475569;
+  font-size: 13px;
+}
+.recommendation-card .recommendation-study .recommendation-current dd {
+  color: #0f172a;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+.recommendation-card .recommendation-study .recommendation-study-status {
+  margin: 16px 0 0;
+  font-size: 13px;
+}
+
+.home-page .hero-card.recommendation-card {
+  align-self: center;
+}
+
+@media (max-width: 600px) {
+  .recommendation-card {
+    padding: 22px;
+  }
+  .recommendation-card h2 {
+    font-size: 23px;
+  }
+  .recommendation-card .primary-button {
+    width: 100%;
+  }
+}
 .account-page [hidden] {
   display: none !important;
 }

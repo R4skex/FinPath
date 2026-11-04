@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Minha conta | FINPATH</title>
-    <link rel="stylesheet" href="./styles/main.css?v=conta-2">
+    <link rel="stylesheet" href="./styles/main.css?v=minha-trilha-1">
 </head>
 <body class="result-page account-page">
     <header class="navbar">
@@ -24,6 +24,14 @@
                     <div><dt>Nome</dt><dd data-account-name></dd></div>
                     <div><dt>E-mail</dt><dd data-account-email></dd></div>
                 </dl>
+                <section class="recommendation-card" data-recommended-track hidden
+                         aria-labelledby="account-recommendation-title">
+                    <span class="recommendation-eyebrow">SUA TRILHA RECOMENDADA</span>
+                    <h2 id="account-recommendation-title" data-recommendation-title>Carregando sua trilha...</h2>
+                    <span class="recommendation-level" data-recommendation-level hidden></span>
+                    <p data-recommendation-description role="status" aria-live="polite"></p>
+                    <a class="primary-button" href="./trilha.html" data-recommendation-link hidden>Continuar estudando →</a>
+                </section>
                 <button class="secondary-action" type="button" data-account-edit
                         aria-expanded="false" aria-controls="account-edit-form">Editar informações</button>
                 <form class="account-edit-form" id="account-edit-form" data-account-form hidden>
@@ -51,6 +59,6 @@
             </div>
         </section>
     </main>
-    <script src="./scripts/main.js?v=conta-2"></script>
+    <script src="./scripts/main.js?v=minha-trilha-1"></script>
 </body>
 </html>

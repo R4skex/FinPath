@@ -76,6 +76,9 @@ function atualizarHome() {
             if (diagnosticStart) {
                 diagnosticStart.textContent = "Realizar diagnóstico";
             }
+            const recommendation = document.querySelector("[data-recommended-track]");
+            if (recommendation)
+                void carregarTrilhaDoUsuario(recommendation);
         }
         catch (_a) {
             // Keep the public navigation available if the API cannot be reached.
@@ -140,6 +143,9 @@ function carregarConta() {
             email.textContent = usuario.email;
             details.hidden = false;
             message.textContent = "";
+            const recommendation = page.querySelector("[data-recommended-track]");
+            if (recommendation)
+                void carregarTrilhaDoUsuario(recommendation);
             const form = page.querySelector("[data-account-form]");
             const edit = page.querySelector("[data-account-edit]");
             const cancel = page.querySelector("[data-account-cancel]");
@@ -544,6 +550,163 @@ function carregarHistorico() {
     });
 }
 void carregarHistorico();
+function carregarTrilhaDoUsuario(card) {
+    return __awaiter(this, void 0, void 0, function* () {
+        const title = card.querySelector("[data-recommendation-title]");
+        const description = card.querySelector("[data-recommendation-description]");
+        const level = card.querySelector("[data-recommendation-level]");
+        const link = card.querySelector("[data-recommendation-link]");
+        if (!title || !description || !level || !link)
+            return;
+        card.hidden = false;
+        card.setAttribute("aria-busy", "true");
+        title.textContent = "Carregando sua trilha...";
+        description.textContent = "";
+        level.hidden = true;
+        link.hidden = true;
+        const study = card.querySelector("[data-recommendation-study]");
+        if (study)
+            study.hidden = true;
+        try {
+            const response = yield fetch("/api/trilhas/recomendada", {
+                credentials: "same-origin", cache: "no-store"
+            });
+            if (response.status === 401) {
+                card.hidden = true;
+                if (document.querySelector("[data-account-page]"))
+                    window.location.replace("/login.html");
+                return;
+            }
+            if (response.status === 404) {
+                title.textContent = "Descubra sua trilha";
+                description.textContent = "Realize o diagnóstico para conhecer seu nível e receber uma trilha recomendada.";
+                link.textContent = "Realizar diagnóstico";
+                link.href = "./diagnostico.html";
+                link.hidden = false;
+                return;
+            }
+            if (!response.ok)
+                throw new Error("Não foi possível consultar sua recomendação agora.");
+            const trilha = yield response.json();
+            if (!Number.isInteger(trilha.id) || trilha.id <= 0 ||
+                typeof trilha.titulo !== "string" || typeof trilha.nivel !== "string") {
+                throw new Error("Não foi possível consultar sua recomendação agora.");
+            }
+            title.textContent = trilha.titulo;
+            level.textContent = `Nível ${trilha.nivel}`;
+            level.hidden = false;
+            description.textContent = study
+                ? "Recomendada a partir do seu último diagnóstico."
+                : "Conforme seu último diagnóstico. Sua recomendação é atualizada quando você refaz a avaliação.";
+            link.textContent = "Continuar estudando →";
+            link.href = `./trilha.html?trilhaId=${trilha.id}`;
+            link.hidden = false;
+            if (study)
+                yield carregarResumoEstudo(card, trilha, link);
+        }
+        catch (_a) {
+            title.textContent = "Sua trilha recomendada";
+            description.textContent = "Não foi possível consultar sua recomendação agora. Tente novamente ao abrir sua trilha.";
+            link.textContent = "Consultar minha trilha";
+            link.href = "./trilha.html";
+            link.hidden = false;
+        }
+        finally {
+            card.setAttribute("aria-busy", "false");
+        }
+    });
+}
+function carregarResumoEstudo(card, trilha, link) {
+    return __awaiter(this, void 0, void 0, function* () {
+        const study = card.querySelector("[data-recommendation-study]");
+        const percent = card.querySelector("[data-recommendation-percent]");
+        const progress = card.querySelector("[data-recommendation-progress]");
+        const count = card.querySelector("[data-recommendation-count]");
+        const module = card.querySelector("[data-recommendation-module]");
+        const lesson = card.querySelector("[data-recommendation-lesson]");
+        const status = card.querySelector("[data-recommendation-study-status]");
+        if (!study || !percent || !progress || !count || !module || !lesson || !status)
+            return;
+        study.hidden = false;
+        progress.hidden = false;
+        count.textContent = "";
+        percent.textContent = "";
+        status.textContent = "";
+        module.textContent = "Carregando...";
+        lesson.textContent = "Carregando...";
+        try {
+            if (!Array.isArray(trilha.modulos) || trilha.modulos.some(m => !Number.isInteger(m.totalAulas) || !Number.isInteger(m.aulasConcluidas) ||
+                m.totalAulas < 0 || m.aulasConcluidas < 0 || m.aulasConcluidas > m.totalAulas)) {
+                throw new Error("Progresso indisponível.");
+            }
+            const modules = [...trilha.modulos].sort((a, b) => a.ordem - b.ordem || a.id - b.id);
+            const total = modules.reduce((sum, m) => sum + m.totalAulas, 0);
+            const completed = modules.reduce((sum, m) => sum + m.aulasConcluidas, 0);
+            const percentage = total === 0 ? 0 : completed === total ? 100 : Math.min(99, Math.round(completed * 100 / total));
+            percent.textContent = `${percentage}%`;
+            progress.value = percentage;
+            count.textContent = `${completed} de ${total} aulas concluídas`;
+            if (total === 0) {
+                module.textContent = "Conteúdo em preparação";
+                lesson.textContent = "As aulas desta trilha ainda não estão disponíveis.";
+                link.textContent = "Ver trilha →";
+                return;
+            }
+            if (completed === total) {
+                module.textContent = "Todas as aulas concluídas";
+                lesson.textContent = "Você pode revisar as aulas ou realizar a avaliação geral da trilha.";
+                status.textContent = "Parabéns por concluir as aulas da sua trilha!";
+                link.textContent = "Ver minha trilha →";
+                return;
+            }
+            for (const current of modules.filter(m => m.aulasConcluidas < m.totalAulas)) {
+                const response = yield fetch(`/api/modulos/${current.id}/aulas`, {
+                    credentials: "same-origin", cache: "no-store"
+                });
+                if (response.status === 401) {
+                    card.hidden = true;
+                    return;
+                }
+                if (!response.ok)
+                    throw new Error("Não foi possível consultar a próxima aula.");
+                const lessons = yield response.json();
+                if (!Array.isArray(lessons) || lessons.some(a => !Number.isInteger(a.id) || a.id <= 0 || typeof a.titulo !== "string" ||
+                    typeof a.concluida !== "boolean" || !Number.isInteger(a.ordem))) {
+                    throw new Error("Lista de aulas inválida.");
+                }
+                const next = [...lessons].sort((a, b) => a.ordem - b.ordem || a.id - b.id)
+                    .find(a => !a.concluida);
+                if (!next)
+                    continue;
+                module.textContent = `Módulo ${current.ordem} · ${current.titulo}`;
+                lesson.textContent = `Aula ${next.ordem} · ${next.titulo}`;
+                // A página de aula resolve o endereço do HTML pelo catálogo existente.
+                link.href = `./aula.html?id=${next.id}`;
+                link.textContent = completed === 0 ? "Começar a estudar →" : "Continuar estudando →";
+                status.textContent = "Continue pela primeira aula que você ainda não concluiu.";
+                return;
+            }
+            throw new Error("O progresso mudou durante a consulta.");
+        }
+        catch (_a) {
+            // Uma falha na lista de aulas não apaga a recomendação nem inventa um próximo passo.
+            if (!count.textContent) {
+                percent.textContent = "—";
+                progress.hidden = true;
+            }
+            module.textContent = "Consulte os módulos na sua trilha";
+            lesson.textContent = "Não foi possível identificar a próxima aula agora.";
+            status.textContent = "Abra sua trilha ou atualize a página para tentar novamente.";
+            link.href = `./trilha.html?trilhaId=${trilha.id}`;
+            link.textContent = "Ver minha trilha →";
+        }
+    });
+}
+// Atualiza a recomendação e a sessão ao voltar de outra página pelo navegador.
+window.addEventListener("pageshow", event => {
+    if (event.persisted && document.querySelector("[data-recommended-track]"))
+        window.location.reload();
+});
 function criarIconeTrilha(tipo) {
     const desenhos = {
         banco: '<path d="m3 9 9-6 9 6H3Zm2 3v7m5-7v7m4-7v7m5-7v7M3 21h18"/>',

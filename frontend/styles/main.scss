@@ -1813,6 +1813,44 @@ footer {
     }
 }
 
+.recommendation-card {
+    &[hidden], [hidden] { display: none !important; }
+    padding: 28px; border: 1px solid #dbe6fc; border-radius: 20px;
+    background: linear-gradient(135deg, #f0f5ff, #fff);
+    .recommendation-eyebrow { display: block; color: $primary; font-size: 12px; font-weight: 700; letter-spacing: 1px; }
+    h2 { margin: 16px 0; font-size: 26px; line-height: 1.25; overflow-wrap: anywhere; }
+    .recommendation-level { display: inline-block; padding: 7px 12px; border-radius: 20px; background: #e3edff; color: #1e40af; font-size: 14px; font-weight: 600; }
+    p { margin: 18px 0 24px; color: $text; font-size: 16px; line-height: 1.6; }
+    .primary-button { display: inline-flex; justify-content: center; align-items: center; text-decoration: none; }
+}
+.account-page .recommendation-card { margin: 24px 0; }
+.recommendation-card .recommendation-study {
+    margin: 24px 0; padding-top: 22px; border-top: 1px solid #dbe6fc;
+    .recommendation-progress-heading { display: flex; justify-content: space-between; gap: 12px; color: $secondary; font-size: 14px; }
+    .recommendation-progress-heading strong { color: $primary; font-size: 18px; }
+    .recommendation-progress {
+        display: block; width: 100%; height: 10px; margin: 12px 0 8px;
+        border: 0; border-radius: 12px; overflow: hidden;
+        appearance: none; background: #e0e8f7; accent-color: $primary;
+        &::-webkit-progress-bar { background: #e0e8f7; border-radius: 12px; }
+        &::-webkit-progress-value { background: $primary; border-radius: 12px; }
+        &::-moz-progress-bar { background: $primary; border-radius: 12px; }
+    }
+    .recommendation-count { margin: 8px 0 20px; font-size: 13px; }
+    .recommendation-current {
+        display: grid; gap: 18px;
+        dt { margin-bottom: 6px; color: $text; font-size: 13px; }
+        dd { color: $secondary; font-size: 16px; font-weight: 600; line-height: 1.45; overflow-wrap: anywhere; }
+    }
+    .recommendation-study-status { margin: 16px 0 0; font-size: 13px; }
+}
+.home-page .hero-card.recommendation-card { align-self: center; }
+@media (max-width: 600px) {
+    .recommendation-card { padding: 22px; }
+    .recommendation-card h2 { font-size: 23px; }
+    .recommendation-card .primary-button { width: 100%; }
+}
+
 .account-page {
     [hidden] { display: none !important; }
     button { font: inherit; cursor: pointer; }

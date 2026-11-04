@@ -6,7 +6,7 @@
 
     <title>FINPATH | Educação Financeira</title>
 
-    <link rel="stylesheet" href="./styles/main.css?v=conta-1">
+    <link rel="stylesheet" href="./styles/main.css?v=minha-trilha-2">
 </head>
 
 <body class="home-page">
@@ -131,7 +131,30 @@
             </div>
 
 
-            <aside class="hero-card" aria-labelledby="home-journey-title">
+            <aside class="hero-card recommendation-card" data-recommended-track hidden
+                   aria-labelledby="home-recommendation-title">
+                <span class="recommendation-eyebrow">SUA TRILHA RECOMENDADA</span>
+                <h2 id="home-recommendation-title" data-recommendation-title>Carregando sua trilha...</h2>
+                <span class="recommendation-level" data-recommendation-level hidden></span>
+                <p data-recommendation-description role="status" aria-live="polite"></p>
+                <div class="recommendation-study" data-recommendation-study hidden>
+                    <div class="recommendation-progress-heading">
+                        <span>Conclusão das aulas</span>
+                        <strong data-recommendation-percent></strong>
+                    </div>
+                    <progress class="recommendation-progress" data-recommendation-progress max="100" value="0"
+                              aria-label="Percentual de aulas concluídas na trilha"></progress>
+                    <p class="recommendation-count" data-recommendation-count></p>
+                    <dl class="recommendation-current">
+                        <div><dt>Módulo atual</dt><dd data-recommendation-module></dd></div>
+                        <div><dt>Próxima aula</dt><dd data-recommendation-lesson></dd></div>
+                    </dl>
+                    <p class="recommendation-study-status" data-recommendation-study-status role="status" aria-live="polite"></p>
+                </div>
+                <a class="primary-button" href="./trilha.html" data-recommendation-link hidden>Continuar estudando →</a>
+            </aside>
+
+            <aside class="hero-card" data-guest-action aria-labelledby="home-journey-title">
 
                 <div class="card-header">
                     <span>Sua jornada financeira</span>
@@ -382,7 +405,7 @@
     </footer>
 
 
-    <script src="./scripts/main.js?v=conta-2"></script>
+    <script src="./scripts/main.js?v=minha-trilha-2"></script>
 
 </body>
 </html>
