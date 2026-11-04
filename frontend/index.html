@@ -6,32 +6,52 @@
 
     <title>FINPATH | Educação Financeira</title>
 
-    <link rel="stylesheet" href="./styles/main.css">
+    <link rel="stylesheet" href="./styles/main.css?v=home-reference-5">
 </head>
 
-<body>
+<body class="home-page">
+    <svg class="home-icon-sprite" aria-hidden="true" focusable="false">
+        <defs>
+            <symbol id="home-icon-house" viewBox="0 0 24 24"><path d="m3 10 9-8 9 8v11h-6v-7H9v7H3V10Z"/></symbol>
+            <symbol id="home-icon-book" viewBox="0 0 24 24"><path d="M12 5c-3-2-6-2-9-1v15c3-1 6-1 9 1m0-15c3-2 6-2 9-1v15c-3-1-6-1-9 1V5Z"/></symbol>
+            <symbol id="home-icon-layers" viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8l10-5Zm-10 9 10 5 10-5M2 16l10 5 10-5"/></symbol>
+            <symbol id="home-icon-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10h.01"/></symbol>
+            <symbol id="home-icon-chart" viewBox="0 0 24 24"><path d="M4 16v5m7-10v10m7-15v15M3 10l7-4 4 1 7-5m-5 0h5v5"/></symbol>
+            <symbol id="home-icon-play" viewBox="0 0 24 24"><path d="m7 3 14 9-14 9V3Z"/></symbol>
+            <symbol id="home-icon-cap" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5L2 8Zm4 2v7c4 3 8 3 12 0v-7m4-2v8"/></symbol>
+            <symbol id="home-icon-bulb" viewBox="0 0 24 24"><path d="M9 18h6m-6 3h6M8 15a6 6 0 1 1 8 0l-1 3H9l-1-3ZM12 1v2M2 10H0m24 0h-2M4 3l2 2m14-2-2 2"/></symbol>
+        </defs>
+    </svg>
 
     <!-- NAVBAR -->
-    <header class="navbar">
+    <header class="navbar home-navbar">
 
-        <div class="logo">
+        <a class="logo" href="./index.html" aria-label="FINPATH — início">
             FIN<span>PATH</span>
-        </div>
+        </a>
 
-        <nav class="nav-links">
-            <a href="#inicio">Início</a>
-            <a href="#como-funciona">Como funciona</a>
-            <a href="#trilhas">Trilhas</a>
-            <a href="#sobre">Sobre</a>
+        <nav class="nav-links" aria-label="Navegação principal">
+            <a href="#inicio" class="is-active" aria-current="location"><svg class="home-svg" aria-hidden="true"><use href="#home-icon-house"/></svg>Início</a>
+            <a href="#como-funciona"><svg class="home-svg" aria-hidden="true"><use href="#home-icon-book"/></svg>Como funciona</a>
+            <a href="#trilhas"><svg class="home-svg" aria-hidden="true"><use href="#home-icon-layers"/></svg>Trilhas</a>
+            <a href="#sobre"><svg class="home-svg" aria-hidden="true"><use href="#home-icon-info"/></svg>Sobre</a>
         </nav>
 
         <div class="nav-actions">
             <a href="./login.html" class="login-link" data-guest-action>Entrar</a>
             <a href="./registro.html" class="register-button" data-guest-action>Criar conta</a>
-            <a href="./diagnostico.html" class="login-link" data-member-action hidden>Realizar diagnóstico</a>
-            <a href="./trilha.html" class="login-link" data-member-action hidden>Minhas aulas</a>
-            <a href="./historico.html" class="login-link" data-member-action hidden>Meu histórico</a>
-            <button type="button" class="login-link" data-member-action data-logout hidden>Sair</button>
+            <a href="./diagnostico.html" class="primary-button home-diagnostic" data-member-action hidden><svg class="home-svg" aria-hidden="true"><use href="#home-icon-chart"/></svg>Realizar diagnóstico</a>
+            <button type="button" class="home-icon-button" disabled data-member-action hidden
+                    aria-label="Notificações — em breve" title="Notificações — em breve">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M5 17h14l-2-3V9a5 5 0 0 0-10 0v5l-2 3Zm5 3a2 2 0 0 0 4 0M12 2v2"/>
+                </svg>
+            </button>
+            <button type="button" class="home-account" disabled data-member-action hidden
+                    aria-label="Conta do usuário — em breve" title="Conta do usuário — em breve">
+                <span class="home-avatar" data-home-initials>EU</span>
+                <svg class="home-svg home-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
+            </button>
         </div>
 
     </header>
@@ -61,15 +81,18 @@
 
                 <div class="hero-buttons">
 
-                    <a href="./registro.html" class="primary-button" data-diagnostic-start>
-                        Descobrir minha trilha
+                    <a href="./registro.html" class="primary-button">
+                        <svg class="home-svg" aria-hidden="true"><use href="#home-icon-chart"/></svg>
+                        <span data-diagnostic-start>Descobrir minha trilha</span>
                     </a>
 
                     <a href="./trilha.html" class="secondary-button" data-member-action hidden>
+                        <svg class="home-svg" aria-hidden="true"><use href="#home-icon-book"/></svg>
                         Minhas aulas
                     </a>
 
                     <a href="#como-funciona" class="secondary-button">
+                        <svg class="home-svg" aria-hidden="true"><use href="#home-icon-play"/></svg>
                         Como funciona
                     </a>
 
@@ -77,19 +100,22 @@
 
                 <div class="hero-info">
 
-                    <div>
-                        <strong>Personalizado</strong>
-                        <span>Trilhas para o seu nível</span>
+                    <div class="hero-feature">
+                        <span class="hero-feature-icon"><svg class="home-svg" aria-hidden="true"><use href="#home-icon-cap"/></svg></span>
+                        <div><strong>Personalizado</strong>
+                        <span>Trilhas para o seu nível de conhecimento</span></div>
                     </div>
 
-                    <div>
-                        <strong>Interativo</strong>
-                        <span>Quizzes e simuladores</span>
+                    <div class="hero-feature">
+                        <span class="hero-feature-icon"><svg class="home-svg" aria-hidden="true"><use href="#home-icon-bulb"/></svg></span>
+                        <div><strong>Interativo</strong>
+                        <span>Quizzes e simuladores para fixar o conteúdo</span></div>
                     </div>
 
-                    <div>
-                        <strong>Progressivo</strong>
-                        <span>Acompanhe sua evolução</span>
+                    <div class="hero-feature">
+                        <span class="hero-feature-icon"><svg class="home-svg" aria-hidden="true"><use href="#home-icon-chart"/></svg></span>
+                        <div><strong>Progressivo</strong>
+                        <span>Acompanhe sua evolução e alcance seus objetivos</span></div>
                     </div>
 
                 </div>
@@ -97,14 +123,14 @@
             </div>
 
 
-            <div class="hero-card">
+            <aside class="hero-card" aria-labelledby="home-journey-title">
 
                 <div class="card-header">
                     <span>Sua jornada financeira</span>
                     <span class="level">Iniciante</span>
                 </div>
 
-                <h3>Educação Financeira</h3>
+                <h2 id="home-journey-title">Educação Financeira</h2>
 
                 <p>
                     Aprenda os fundamentos e avance até conteúdos
@@ -116,7 +142,8 @@
                     <span>35%</span>
                 </div>
 
-                <div class="progress-bar">
+                <div class="progress-bar" role="progressbar" aria-label="Exemplo de progresso na jornada"
+                     aria-valuenow="35" aria-valuemin="0" aria-valuemax="100">
                     <div class="progress"></div>
                 </div>
 
@@ -144,7 +171,7 @@
 
                 </div>
 
-            </div>
+            </aside>
 
         </section>
 
@@ -329,7 +356,8 @@
 
 
     <!-- FOOTER -->
-    <footer>
+    <footer id="sobre">
+        <button type="button" class="home-logout" data-member-action data-logout hidden>Sair da conta</button>
 
         <div class="footer-logo">
             FIN<span>PATH</span>
@@ -346,7 +374,7 @@
     </footer>
 
 
-    <script src="./scripts/main.js?v=home-login-2"></script>
+    <script src="./scripts/main.js?v=home-reference-5"></script>
 
 </body>
 </html>

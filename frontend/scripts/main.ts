@@ -31,6 +31,18 @@ async function atualizarHome(): Promise<void> {
     const guestActions = document.querySelectorAll<HTMLElement>("[data-guest-action]");
     if (guestActions.length === 0) return;
 
+    const links = document.querySelectorAll<HTMLAnchorElement>(".home-navbar .nav-links a");
+    const atualizarNavegacao = (): void => {
+        links.forEach(link => {
+            const ativa = link.getAttribute("href") === (window.location.hash || "#inicio");
+            link.classList.toggle("is-active", ativa);
+            if (ativa) link.setAttribute("aria-current", "location");
+            else link.removeAttribute("aria-current");
+        });
+    };
+    atualizarNavegacao();
+    window.addEventListener("hashchange", atualizarNavegacao);
+
     try {
         const response = await fetch("/api/auth/me", {
             credentials: "same-origin",
@@ -39,6 +51,14 @@ async function atualizarHome(): Promise<void> {
 
         if (!response.ok) return;
 
+        const usuario = await response.json();
+        const nome = typeof usuario.nome === "string" ? usuario.nome.trim().split(/\s+/) : [];
+        const avatar = document.querySelector<HTMLElement>("[data-home-initials]");
+        if (avatar && nome[0]) {
+            avatar.textContent = (nome[0][0] + (nome.length > 1 ? nome[nome.length - 1][0] : ""))
+                .toLocaleUpperCase("pt-BR");
+        }
+
         guestActions.forEach(element => { element.hidden = true; });
         document.querySelectorAll<HTMLElement>("[data-member-action]")
             .forEach(element => { element.hidden = false; });
@@ -46,7 +66,7 @@ async function atualizarHome(): Promise<void> {
         document.querySelectorAll<HTMLAnchorElement>('a[href="./registro.html"]')
             .forEach(link => { link.href = "./diagnostico.html"; });
 
-        const diagnosticStart = document.querySelector<HTMLAnchorElement>("[data-diagnostic-start]");
+        const diagnosticStart = document.querySelector<HTMLElement>("[data-diagnostic-start]");
         if (diagnosticStart) {
             diagnosticStart.textContent = "Realizar diagnóstico";
         }
