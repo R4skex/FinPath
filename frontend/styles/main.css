@@ -1393,7 +1393,7 @@ footer > p {
   }
 }
 
-/* Cards compartilhados pelas trilhas iniciante e intermediária */
+/* Cards compartilhados pelas trilhas iniciante, intermediária e avançada */
 .track-modules-page {
   background: radial-gradient(ellipse at top left, #edf5ff 0, transparent 45%), radial-gradient(ellipse at bottom right, #edf5ff 0, transparent 45%), #f8fafc;
 }

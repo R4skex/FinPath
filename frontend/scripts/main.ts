@@ -593,7 +593,7 @@ async function carregarTrilha(): Promise<void> {
         }
 
         const trilha: TrilhaRecomendada = data;
-        const usarCardsModulos = trilha.id === 1 || trilha.id === 2;
+        const usarCardsModulos = trilha.id === 1 || trilha.id === 2 || trilha.id === 3;
         document.body.classList.toggle("track-modules-page", usarCardsModulos);
         if (usarCardsModulos) {
             const iconesAcoes = ["documento", "trofeu", "reiniciar", "casa"];
@@ -663,8 +663,10 @@ async function carregarTrilha(): Promise<void> {
                 icon.className = "track-module-icon";
                 const tipos = trilha.id === 1
                     ? ["carteira", "calculadora", "grafico", "banco", "camadas", "seguranca"]
-                    : ["banco", "calculadora", "documento", "grafico",
-                        "camadas", "carteira", "escudo", "pessoas", "seguranca"];
+                    : trilha.id === 3
+                        ? ["documento", "grafico", "escudo", "camadas", "calculadora", "carteira"]
+                        : ["banco", "calculadora", "documento", "grafico",
+                            "camadas", "carteira", "escudo", "pessoas", "seguranca"];
                 icon.append(criarIconeTrilha(tipos[modulo.ordem - 1] || "documento"));
                 item.append(icon);
             }
@@ -838,6 +840,18 @@ async function carregarListaAulas(): Promise<void> {
                 { id: 1007, titulo: "Previdência complementar" },
                 { id: 1008, titulo: "Perfil do investidor e suitability" },
                 { id: 1009, titulo: "Ética, regulamentação e segurança" }
+            ]
+        },
+        {
+            id: 3,
+            titulo: "Análise de investimentos",
+            modulos: [
+                { id: 7, titulo: "Avaliação de renda fixa" },
+                { id: 8, titulo: "Avaliação de ações" },
+                { id: 9, titulo: "Risco e retorno avançado" },
+                { id: 1011, titulo: "Teoria de carteiras" },
+                { id: 1012, titulo: "CAPM e precificação de ativos" },
+                { id: 1013, titulo: "Derivativos" }
             ]
         }
     ];
