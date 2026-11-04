@@ -4,47 +4,93 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Resultado do diagnóstico | FINPATH</title>
-    <link rel="stylesheet" href="./styles/main.css">
+    <link rel="stylesheet" href="./styles/main.css?v=diagnostico-resultado-2">
 </head>
-<body class="result-page">
-    <header class="navbar">
-        <a class="logo" href="./index.html" aria-label="FINPATH, voltar ao início">FIN<span>PATH</span></a>
-        <a class="login-link" href="./index.html">Voltar ao início</a>
-        <a class="login-link" href="./historico.html">Meu histórico</a>
-        <a class="login-link" href="./trilha.html">Minha trilha</a>
-        <button type="button" class="login-link" data-logout>Sair</button>
+<body class="result-page diagnostic-result-page">
+    <header class="navbar track-navbar">
+        <a class="logo" href="./index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <nav class="track-navigation" aria-label="Navegação principal">
+            <a class="track-navigation-item" href="./index.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m3 10 9-8 9 8v11h-6v-7H9v7H3V10Z"/>
+                </svg>
+                <span>Início</span>
+            </a>
+            <a class="track-navigation-item is-active" href="./index.html#trilhas">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M12 5c-3-2-6-2-9-1v15c3-1 6-1 9 1m0-15c3-2 6-2 9-1v15c-3-1-6-1-9 1V5Z"/>
+                </svg>
+                <span>Trilhas de estudo</span>
+            </a>
+            <a class="track-navigation-item" href="./progresso.html" data-track-progress-link>
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M5 14v7m7-18v18m7-12v12"/>
+                </svg>
+                <span>Meu progresso</span>
+            </a>
+            <a class="track-navigation-item" href="./conta.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <circle cx="12" cy="7" r="4"/>
+                    <path d="M4 21v-2a8 8 0 0 1 16 0v2H4Z"/>
+                </svg>
+                <span>Perfil</span>
+            </a>
+        </nav>
+
+        <button type="button" class="login-link track-logout" data-logout>
+            Sair
+        </button>
     </header>
 
     <main class="result-main">
         <section class="result-card" data-result-page aria-labelledby="result-title">
             <div class="result-header">
                 <span class="auth-eyebrow">DIAGNÓSTICO CONCLUÍDO</span>
-                <h1 id="result-title">Seu resultado</h1>
-                <p>Este resultado ajuda a identificar o melhor ponto de partida para seus estudos.</p>
+                <h1 id="result-title">Resultado do diagnóstico</h1>
             </div>
 
-            <div class="result-summary">
-                <div class="level-summary">
-                    <span>Seu nível atual</span>
-                    <strong data-result-level>—</strong>
-                    <p data-result-description></p>
+            <div class="quiz-result-summary">
+                <div class="quiz-score-ring" data-result-ring>
+                    <div class="quiz-score-inner">
+                        <p data-result-percentage>—</p>
+                        <span>Aproveitamento</span>
+                    </div>
                 </div>
-
-                <div class="score-summary" aria-label="Pontuação do diagnóstico">
-                    <strong data-result-percentage>—</strong>
-                    <span data-result-score></span>
+                <div class="quiz-result-copy">
+                    <span class="quiz-result-eyebrow">SEU PONTO DE PARTIDA</span>
+                    <h2>Seu nível atual</h2>
+                    <span class="quiz-result-badge diagnostic-level-badge" data-result-level>—</span>
+                    <p class="quiz-status-message" data-result-description></p>
                 </div>
             </div>
+            <dl class="quiz-result-metrics">
+                <div><dt>Acertos</dt><dd data-result-score>—</dd></div>
+                <div><dt>Questões para revisar</dt><dd data-result-incorrect>—</dd></div>
+                <div><dt>Questões respondidas</dt><dd data-result-total>—</dd></div>
+            </dl>
 
             <section class="topic-results" aria-labelledby="blocks-title">
                 <h2 id="blocks-title">Desempenho por bloco</h2>
-                <div class="topic-list" data-result-blocks></div>
+                <div class="diagnostic-blocks" data-result-blocks></div>
             </section>
 
-            <div class="topic-results">
-                <h2>Desempenho por assunto</h2>
-                <div class="topic-list" data-topic-results></div>
-            </div>
+            <section class="topic-results" aria-labelledby="diagnostic-topics-title">
+                <div class="quiz-review-heading">
+                    <h2 id="diagnostic-topics-title">Desempenho por assunto</h2>
+                    <p>Confira seus acertos e os assuntos que merecem atenção.</p>
+                </div>
+                <div class="quiz-review-toolbar" data-diagnostic-filters>
+                    <div class="quiz-review-filters" role="group" aria-label="Filtrar assuntos">
+                        <button type="button" data-diagnostic-filter="all" aria-pressed="true">Todos <span data-diagnostic-all-count>0</span></button>
+                        <button type="button" data-diagnostic-filter="review" aria-pressed="false">Para revisar <span data-diagnostic-review-count>0</span></button>
+                    </div>
+                </div>
+                <p class="quiz-review-empty" data-diagnostic-review-empty role="status" hidden>Você acertou todos os assuntos. Nenhuma questão para revisar!</p>
+                <div class="quiz-feedback" data-topic-results></div>
+            </section>
 
             <aside class="recommended-path">
                 <div>
@@ -52,7 +98,7 @@
                     <h2 data-recommended-path>Carregando trilha...</h2>
                     <p data-path-description aria-live="polite"></p>
                 </div>
-                <a class="auth-submit dashboard-button" href="./trilha.html">Ver minha trilha</a>
+                <a class="auth-submit dashboard-button" href="./trilha.html" data-recommended-link>Ver minha trilha</a>
             </aside>
 
             <div class="result-actions">
@@ -60,10 +106,9 @@
                 <a class="primary-button" href="./index.html">Voltar ao início</a>
             </div>
 
-            <p class="result-storage-note">Seu diagnóstico foi salvo. Consulte os resultados anteriores em Meu histórico.</p>
         </section>
     </main>
 
-    <script src="./scripts/main.js?v=resultado-blocos-1"></script>
+    <script src="./scripts/main.js?v=diagnostico-resultado-2"></script>
 </body>
 </html>

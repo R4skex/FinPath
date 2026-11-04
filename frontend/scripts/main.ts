@@ -489,8 +489,14 @@ if (resultPage) {
             description.textContent = diagnosticResult.motivoRecomendacao
                 ?? descriptions[diagnosticResult.level];
         }
-        if (percentage) percentage.textContent = `${diagnosticResult.percentage}%`;
-        if (score) score.textContent = `${diagnosticResult.score} de ${diagnosticResult.total} respostas corretas`;
+        if (percentage) percentage.textContent = `${diagnosticResult.percentage.toLocaleString("pt-BR")}%`;
+        if (score) score.textContent = `${diagnosticResult.score} de ${diagnosticResult.total}`;
+        const ring = resultPage.querySelector<HTMLElement>("[data-result-ring]");
+        ring?.style.setProperty("--quiz-percentage", `${Math.max(0, Math.min(100, diagnosticResult.percentage))}%`);
+        const incorrect = resultPage.querySelector<HTMLElement>("[data-result-incorrect]");
+        if (incorrect) incorrect.textContent = String(Math.max(0, diagnosticResult.total - diagnosticResult.score));
+        const total = resultPage.querySelector<HTMLElement>("[data-result-total]");
+        if (total) total.textContent = String(diagnosticResult.total);
 
         const blocks = resultPage.querySelector<HTMLElement>("[data-result-blocks]");
         if (blocks) {
@@ -499,15 +505,24 @@ if (resultPage) {
             if (diagnosticResult.blocos?.length) {
                 for (const bloco of diagnosticResult.blocos) {
                     const item = document.createElement("div");
-                    item.className = "topic-result";
+                    item.className = "diagnostic-block";
 
-                    const name = document.createElement("span");
+                    const header = document.createElement("div");
+                    header.className = "diagnostic-block-heading";
+                    const name = document.createElement("h3");
                     name.textContent = bloco.nome;
+                    const percent = document.createElement("span");
+                    percent.textContent = `${bloco.total > 0 ? Math.round(bloco.acertos / bloco.total * 100) : 0}%`;
+                    header.append(name, percent);
+                    const bar = document.createElement("progress");
+                    bar.max = Math.max(1, bloco.total);
+                    bar.value = bloco.acertos;
+                    bar.setAttribute("aria-label", `Desempenho em ${bloco.nome}`);
 
-                    const points = document.createElement("strong");
+                    const points = document.createElement("p");
                     points.textContent = `${bloco.acertos} de ${bloco.total} acertos`;
 
-                    item.append(name, points);
+                    item.append(header, bar, points);
                     blocks.append(item);
                 }
             } else {
@@ -516,12 +531,46 @@ if (resultPage) {
         }
 
         if (topicResults) {
-            topicResults.innerHTML = diagnosticResult.topics.map((topic) => `
-                <div class="topic-result ${topic.correct ? "correct" : "review"}">
-                    <span>${topic.name}</span>
-                    <strong>${topic.correct ? "Acertou" : "Revisar"}</strong>
-                </div>
-            `).join("");
+            const topics = diagnosticResult.topics ?? [];
+            topicResults.replaceChildren();
+            topics.forEach((topic, index) => {
+                const item = document.createElement("article");
+                item.className = `quiz-feedback-card diagnostic-topic ${topic.correct ? "is-correct" : "is-incorrect"}`;
+                item.dataset.diagnosticCorrect = String(topic.correct);
+                const number = document.createElement("span");
+                number.className = "quiz-question-number";
+                number.textContent = String(index + 1);
+                number.setAttribute("aria-hidden", "true");
+                const name = document.createElement("h3");
+                name.textContent = topic.name;
+                const state = document.createElement("span");
+                state.className = "quiz-question-status";
+                state.textContent = topic.correct ? "Acertou" : "Revisar";
+                state.prepend(criarIconeTrilha(topic.correct ? "concluir" : "reiniciar"));
+                item.append(number, name, state);
+                topicResults.append(item);
+            });
+            const allCount = resultPage.querySelector<HTMLElement>("[data-diagnostic-all-count]");
+            if (allCount) allCount.textContent = String(topics.length);
+            const reviewCount = resultPage.querySelector<HTMLElement>("[data-diagnostic-review-count]");
+            if (reviewCount) reviewCount.textContent = String(topics.filter(topic => !topic.correct).length);
+            const filters = resultPage.querySelectorAll<HTMLButtonElement>("[data-diagnostic-filter]");
+            const emptyReview = resultPage.querySelector<HTMLElement>("[data-diagnostic-review-empty]");
+            filters.forEach(button => button.addEventListener("click", () => {
+                const reviewOnly = button.dataset.diagnosticFilter === "review";
+                let visible = 0;
+                topicResults.querySelectorAll<HTMLElement>("[data-diagnostic-correct]").forEach(item => {
+                    item.hidden = reviewOnly && item.dataset.diagnosticCorrect === "true";
+                    if (!item.hidden) visible++;
+                });
+                filters.forEach(item => item.setAttribute("aria-pressed", String(item === button)));
+                if (emptyReview) emptyReview.hidden = visible > 0;
+            }));
+            if (topics.length === 0) {
+                topicResults.textContent = "Refaça o diagnóstico para visualizar seu desempenho por assunto.";
+                const toolbar = resultPage.querySelector<HTMLElement>("[data-diagnostic-filters]");
+                if (toolbar) toolbar.hidden = true;
+            }
         }
     }
 }
@@ -1183,6 +1232,10 @@ async function carregarRecomendacaoResultado(): Promise<void> {
         const trilha: TrilhaRecomendada = data;
         title.textContent = trilha.titulo;
         description.textContent = trilha.descricao;
+        const link = resultPage.querySelector<HTMLAnchorElement>("[data-recommended-link]");
+        if (link) link.href = `./trilha.html?trilhaId=${trilha.id}`;
+        document.querySelectorAll<HTMLAnchorElement>("[data-track-progress-link]")
+            .forEach(link => { link.href = `./progresso.html?trilhaId=${trilha.id}`; });
     } catch (error) {
         title.textContent = "Recomendação indisponível";
         description.textContent = error instanceof Error
@@ -1205,6 +1258,46 @@ interface AulaResumo {
 
 interface AulaDetalhe extends AulaResumo {
     moduloTitulo: string;
+    trilhaId: number;
+    trilhaTitulo: string;
+}
+
+function configurarNavegacaoEstudo(contexto: {
+    trilhaId: number;
+    trilhaTitulo: string;
+    moduloId: number;
+    moduloTitulo: string;
+    tituloAtual: string;
+}): void {
+    document.querySelectorAll<HTMLAnchorElement>("[data-track-progress-link]")
+        .forEach(link => { link.href = `/progresso.html?trilhaId=${contexto.trilhaId}`; });
+    const breadcrumb = document.querySelector<HTMLElement>("[data-study-breadcrumb]");
+    if (!breadcrumb) return;
+    const list = document.createElement("ol");
+    list.setAttribute("role", "list");
+    const steps = [
+        { titulo: "Trilhas de estudo", href: "/index.html#trilhas" },
+        { titulo: contexto.trilhaTitulo, href: `/trilha.html?trilhaId=${contexto.trilhaId}` },
+        { titulo: contexto.moduloTitulo, href: `/aulas.html?moduloId=${contexto.moduloId}` },
+        { titulo: contexto.tituloAtual, href: null }
+    ];
+    steps.forEach((step, index) => {
+        const item = document.createElement("li");
+        if (index > 0) {
+            const separator = document.createElement("span");
+            separator.textContent = "›";
+            separator.setAttribute("aria-hidden", "true");
+            item.append(separator);
+        }
+        const label = document.createElement(step.href ? "a" : "span");
+        label.textContent = step.titulo;
+        if (step.href) label.setAttribute("href", step.href);
+        else label.setAttribute("aria-current", "page");
+        item.append(label);
+        list.append(item);
+    });
+    breadcrumb.replaceChildren(list);
+    breadcrumb.hidden = false;
 }
 
 function obterIdParametro(nome: string): number | null {
@@ -1219,26 +1312,7 @@ function obterIdParametro(nome: string): number | null {
         : null;
 }
 
-async function carregarListaAulas(): Promise<void> {
-    const page =
-        document.querySelector<HTMLElement>("[data-lessons-page]");
-
-    if (!page) return;
-
-    const message =
-        page.querySelector<HTMLElement>("[data-lessons-message]");
-    const list =
-        page.querySelector<HTMLElement>("[data-lessons-list]");
-
-    if (!message || !list) return;
-
-    const moduloId = obterIdParametro("moduloId");
-
-    if (moduloId === null) {
-        message.textContent =
-            "Módulo inválido. Volte à sua trilha e escolha um módulo.";
-        return;
-    }
+function obterTrilhaDoModulo(moduloId: number) {
     // A ordem dos módulos é diferente dos IDs cadastrados no banco.
     const trilhasComCards = [
         {
@@ -1281,7 +1355,30 @@ async function carregarListaAulas(): Promise<void> {
             ]
         }
     ];
-    const trilha = trilhasComCards.find(item => item.modulos.some(modulo => modulo.id === moduloId));
+    return trilhasComCards.find(item => item.modulos.some(modulo => modulo.id === moduloId));
+}
+
+async function carregarListaAulas(): Promise<void> {
+    const page =
+        document.querySelector<HTMLElement>("[data-lessons-page]");
+
+    if (!page) return;
+
+    const message =
+        page.querySelector<HTMLElement>("[data-lessons-message]");
+    const list =
+        page.querySelector<HTMLElement>("[data-lessons-list]");
+
+    if (!message || !list) return;
+
+    const moduloId = obterIdParametro("moduloId");
+
+    if (moduloId === null) {
+        message.textContent =
+            "Módulo inválido. Volte à sua trilha e escolha um módulo.";
+        return;
+    }
+    const trilha = obterTrilhaDoModulo(moduloId);
     const listaEstilizada = trilha !== undefined;
     document.body.classList.toggle("module-lessons-page", listaEstilizada);
     const breadcrumb = document.querySelector<HTMLElement>("[data-lessons-breadcrumb]");
@@ -1606,6 +1703,13 @@ async function carregarAula(): Promise<void> {
 
         title.textContent = aula.titulo;
         moduleTitle.textContent = aula.moduloTitulo;
+        configurarNavegacaoEstudo({
+            trilhaId: aula.trilhaId,
+            trilhaTitulo: aula.trilhaTitulo,
+            moduloId: aula.moduloId,
+            moduloTitulo: aula.moduloTitulo,
+            tituloAtual: aula.titulo
+        });
         content.hidden = false;
         back.href = `/aulas.html?moduloId=${aula.moduloId}`;
         back.textContent = "Voltar às aulas do módulo";
@@ -1739,6 +1843,17 @@ async function carregarQuiz(): Promise<void> {
     back.textContent = "Voltar às aulas do módulo";
     back.prepend(criarIconeTrilha("voltar"));
     retry.prepend(criarIconeTrilha("reiniciar"));
+    const trilhaDoQuiz = obterTrilhaDoModulo(moduloId);
+    const moduloDoQuiz = trilhaDoQuiz?.modulos.find(modulo => modulo.id === moduloId);
+    if (trilhaDoQuiz && moduloDoQuiz) {
+        configurarNavegacaoEstudo({
+            trilhaId: trilhaDoQuiz.id,
+            trilhaTitulo: trilhaDoQuiz.titulo,
+            moduloId,
+            moduloTitulo: moduloDoQuiz.titulo,
+            tituloAtual: "Quiz do módulo"
+        });
+    }
 
     try {
         const response = await fetch(
@@ -2163,6 +2278,8 @@ async function prepararAvaliacaoTrilha(): Promise<void> {
         message.textContent = "Escolha a avaliação pela página Minha trilha.";
         return;
     }
+    document.querySelectorAll<HTMLAnchorElement>("[data-track-progress-link]")
+        .forEach(link => { link.href = `./progresso.html?trilhaId=${trilhaId}`; });
 
     try {
         const session = await fetch("/api/auth/me", {

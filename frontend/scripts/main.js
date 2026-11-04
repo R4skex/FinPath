@@ -9,7 +9,7 @@ var __awaiter = (this && this.__awaiter) || function (thisArg, _arguments, P, ge
     });
 };
 var _a, _b;
-var _c;
+var _c, _d;
 function verificarSessao() {
     return __awaiter(this, void 0, void 0, function* () {
         const paginaProtegida = document.querySelector("[data-diagnostic], [data-result-page]");
@@ -425,21 +425,38 @@ if (resultPage) {
             description.textContent = (_c = diagnosticResult.motivoRecomendacao) !== null && _c !== void 0 ? _c : descriptions[diagnosticResult.level];
         }
         if (percentage)
-            percentage.textContent = `${diagnosticResult.percentage}%`;
+            percentage.textContent = `${diagnosticResult.percentage.toLocaleString("pt-BR")}%`;
         if (score)
-            score.textContent = `${diagnosticResult.score} de ${diagnosticResult.total} respostas corretas`;
+            score.textContent = `${diagnosticResult.score} de ${diagnosticResult.total}`;
+        const ring = resultPage.querySelector("[data-result-ring]");
+        ring === null || ring === void 0 ? void 0 : ring.style.setProperty("--quiz-percentage", `${Math.max(0, Math.min(100, diagnosticResult.percentage))}%`);
+        const incorrect = resultPage.querySelector("[data-result-incorrect]");
+        if (incorrect)
+            incorrect.textContent = String(Math.max(0, diagnosticResult.total - diagnosticResult.score));
+        const total = resultPage.querySelector("[data-result-total]");
+        if (total)
+            total.textContent = String(diagnosticResult.total);
         const blocks = resultPage.querySelector("[data-result-blocks]");
         if (blocks) {
             blocks.replaceChildren();
             if ((_b = diagnosticResult.blocos) === null || _b === void 0 ? void 0 : _b.length) {
                 for (const bloco of diagnosticResult.blocos) {
                     const item = document.createElement("div");
-                    item.className = "topic-result";
-                    const name = document.createElement("span");
+                    item.className = "diagnostic-block";
+                    const header = document.createElement("div");
+                    header.className = "diagnostic-block-heading";
+                    const name = document.createElement("h3");
                     name.textContent = bloco.nome;
-                    const points = document.createElement("strong");
+                    const percent = document.createElement("span");
+                    percent.textContent = `${bloco.total > 0 ? Math.round(bloco.acertos / bloco.total * 100) : 0}%`;
+                    header.append(name, percent);
+                    const bar = document.createElement("progress");
+                    bar.max = Math.max(1, bloco.total);
+                    bar.value = bloco.acertos;
+                    bar.setAttribute("aria-label", `Desempenho em ${bloco.nome}`);
+                    const points = document.createElement("p");
                     points.textContent = `${bloco.acertos} de ${bloco.total} acertos`;
-                    item.append(name, points);
+                    item.append(header, bar, points);
                     blocks.append(item);
                 }
             }
@@ -448,12 +465,51 @@ if (resultPage) {
             }
         }
         if (topicResults) {
-            topicResults.innerHTML = diagnosticResult.topics.map((topic) => `
-                <div class="topic-result ${topic.correct ? "correct" : "review"}">
-                    <span>${topic.name}</span>
-                    <strong>${topic.correct ? "Acertou" : "Revisar"}</strong>
-                </div>
-            `).join("");
+            const topics = (_d = diagnosticResult.topics) !== null && _d !== void 0 ? _d : [];
+            topicResults.replaceChildren();
+            topics.forEach((topic, index) => {
+                const item = document.createElement("article");
+                item.className = `quiz-feedback-card diagnostic-topic ${topic.correct ? "is-correct" : "is-incorrect"}`;
+                item.dataset.diagnosticCorrect = String(topic.correct);
+                const number = document.createElement("span");
+                number.className = "quiz-question-number";
+                number.textContent = String(index + 1);
+                number.setAttribute("aria-hidden", "true");
+                const name = document.createElement("h3");
+                name.textContent = topic.name;
+                const state = document.createElement("span");
+                state.className = "quiz-question-status";
+                state.textContent = topic.correct ? "Acertou" : "Revisar";
+                state.prepend(criarIconeTrilha(topic.correct ? "concluir" : "reiniciar"));
+                item.append(number, name, state);
+                topicResults.append(item);
+            });
+            const allCount = resultPage.querySelector("[data-diagnostic-all-count]");
+            if (allCount)
+                allCount.textContent = String(topics.length);
+            const reviewCount = resultPage.querySelector("[data-diagnostic-review-count]");
+            if (reviewCount)
+                reviewCount.textContent = String(topics.filter(topic => !topic.correct).length);
+            const filters = resultPage.querySelectorAll("[data-diagnostic-filter]");
+            const emptyReview = resultPage.querySelector("[data-diagnostic-review-empty]");
+            filters.forEach(button => button.addEventListener("click", () => {
+                const reviewOnly = button.dataset.diagnosticFilter === "review";
+                let visible = 0;
+                topicResults.querySelectorAll("[data-diagnostic-correct]").forEach(item => {
+                    item.hidden = reviewOnly && item.dataset.diagnosticCorrect === "true";
+                    if (!item.hidden)
+                        visible++;
+                });
+                filters.forEach(item => item.setAttribute("aria-pressed", String(item === button)));
+                if (emptyReview)
+                    emptyReview.hidden = visible > 0;
+            }));
+            if (topics.length === 0) {
+                topicResults.textContent = "Refaça o diagnóstico para visualizar seu desempenho por assunto.";
+                const toolbar = resultPage.querySelector("[data-diagnostic-filters]");
+                if (toolbar)
+                    toolbar.hidden = true;
+            }
         }
     }
 }
@@ -1043,6 +1099,11 @@ function carregarRecomendacaoResultado() {
             const trilha = data;
             title.textContent = trilha.titulo;
             description.textContent = trilha.descricao;
+            const link = resultPage.querySelector("[data-recommended-link]");
+            if (link)
+                link.href = `./trilha.html?trilhaId=${trilha.id}`;
+            document.querySelectorAll("[data-track-progress-link]")
+                .forEach(link => { link.href = `./progresso.html?trilhaId=${trilha.id}`; });
         }
         catch (error) {
             title.textContent = "Recomendação indisponível";
@@ -1053,6 +1114,40 @@ function carregarRecomendacaoResultado() {
     });
 }
 void carregarRecomendacaoResultado();
+function configurarNavegacaoEstudo(contexto) {
+    document.querySelectorAll("[data-track-progress-link]")
+        .forEach(link => { link.href = `/progresso.html?trilhaId=${contexto.trilhaId}`; });
+    const breadcrumb = document.querySelector("[data-study-breadcrumb]");
+    if (!breadcrumb)
+        return;
+    const list = document.createElement("ol");
+    list.setAttribute("role", "list");
+    const steps = [
+        { titulo: "Trilhas de estudo", href: "/index.html#trilhas" },
+        { titulo: contexto.trilhaTitulo, href: `/trilha.html?trilhaId=${contexto.trilhaId}` },
+        { titulo: contexto.moduloTitulo, href: `/aulas.html?moduloId=${contexto.moduloId}` },
+        { titulo: contexto.tituloAtual, href: null }
+    ];
+    steps.forEach((step, index) => {
+        const item = document.createElement("li");
+        if (index > 0) {
+            const separator = document.createElement("span");
+            separator.textContent = "›";
+            separator.setAttribute("aria-hidden", "true");
+            item.append(separator);
+        }
+        const label = document.createElement(step.href ? "a" : "span");
+        label.textContent = step.titulo;
+        if (step.href)
+            label.setAttribute("href", step.href);
+        else
+            label.setAttribute("aria-current", "page");
+        item.append(label);
+        list.append(item);
+    });
+    breadcrumb.replaceChildren(list);
+    breadcrumb.hidden = false;
+}
 function obterIdParametro(nome) {
     const valor = new URLSearchParams(window.location.search).get(nome);
     if (!valor || !/^[1-9]\d*$/.test(valor))
@@ -1061,6 +1156,51 @@ function obterIdParametro(nome) {
     return Number.isSafeInteger(id) && id <= 2147483647
         ? id
         : null;
+}
+function obterTrilhaDoModulo(moduloId) {
+    // A ordem dos módulos é diferente dos IDs cadastrados no banco.
+    const trilhasComCards = [
+        {
+            id: 1,
+            titulo: "Fundamentos financeiros",
+            modulos: [
+                { id: 1, titulo: "Organização financeira pessoal" },
+                { id: 2, titulo: "Matemática financeira básica" },
+                { id: 3, titulo: "Economia para o cotidiano" },
+                { id: 1002, titulo: "Sistema Financeiro Nacional" },
+                { id: 1003, titulo: "Primeiros investimentos" },
+                { id: 1004, titulo: "Crédito e consumo consciente" }
+            ]
+        },
+        {
+            id: 2,
+            titulo: "Mercado financeiro e base CPA",
+            modulos: [
+                { id: 4, titulo: "Estrutura e dinâmica do mercado financeiro" },
+                { id: 5, titulo: "Matemática financeira aplicada" },
+                { id: 6, titulo: "Mercado de crédito e renda fixa" },
+                { id: 1006, titulo: "Mercado de capitais e ações" },
+                { id: 1005, titulo: "Fundos de investimento" },
+                { id: 1010, titulo: "Risco e retorno" },
+                { id: 1007, titulo: "Previdência complementar" },
+                { id: 1008, titulo: "Perfil do investidor e suitability" },
+                { id: 1009, titulo: "Ética, regulamentação e segurança" }
+            ]
+        },
+        {
+            id: 3,
+            titulo: "Análise de investimentos",
+            modulos: [
+                { id: 7, titulo: "Avaliação de renda fixa" },
+                { id: 8, titulo: "Avaliação de ações" },
+                { id: 9, titulo: "Risco e retorno avançado" },
+                { id: 1011, titulo: "Teoria de carteiras" },
+                { id: 1012, titulo: "CAPM e precificação de ativos" },
+                { id: 1013, titulo: "Derivativos" }
+            ]
+        }
+    ];
+    return trilhasComCards.find(item => item.modulos.some(modulo => modulo.id === moduloId));
 }
 function carregarListaAulas() {
     return __awaiter(this, void 0, void 0, function* () {
@@ -1078,49 +1218,7 @@ function carregarListaAulas() {
                 "Módulo inválido. Volte à sua trilha e escolha um módulo.";
             return;
         }
-        // A ordem dos módulos é diferente dos IDs cadastrados no banco.
-        const trilhasComCards = [
-            {
-                id: 1,
-                titulo: "Fundamentos financeiros",
-                modulos: [
-                    { id: 1, titulo: "Organização financeira pessoal" },
-                    { id: 2, titulo: "Matemática financeira básica" },
-                    { id: 3, titulo: "Economia para o cotidiano" },
-                    { id: 1002, titulo: "Sistema Financeiro Nacional" },
-                    { id: 1003, titulo: "Primeiros investimentos" },
-                    { id: 1004, titulo: "Crédito e consumo consciente" }
-                ]
-            },
-            {
-                id: 2,
-                titulo: "Mercado financeiro e base CPA",
-                modulos: [
-                    { id: 4, titulo: "Estrutura e dinâmica do mercado financeiro" },
-                    { id: 5, titulo: "Matemática financeira aplicada" },
-                    { id: 6, titulo: "Mercado de crédito e renda fixa" },
-                    { id: 1006, titulo: "Mercado de capitais e ações" },
-                    { id: 1005, titulo: "Fundos de investimento" },
-                    { id: 1010, titulo: "Risco e retorno" },
-                    { id: 1007, titulo: "Previdência complementar" },
-                    { id: 1008, titulo: "Perfil do investidor e suitability" },
-                    { id: 1009, titulo: "Ética, regulamentação e segurança" }
-                ]
-            },
-            {
-                id: 3,
-                titulo: "Análise de investimentos",
-                modulos: [
-                    { id: 7, titulo: "Avaliação de renda fixa" },
-                    { id: 8, titulo: "Avaliação de ações" },
-                    { id: 9, titulo: "Risco e retorno avançado" },
-                    { id: 1011, titulo: "Teoria de carteiras" },
-                    { id: 1012, titulo: "CAPM e precificação de ativos" },
-                    { id: 1013, titulo: "Derivativos" }
-                ]
-            }
-        ];
-        const trilha = trilhasComCards.find(item => item.modulos.some(modulo => modulo.id === moduloId));
+        const trilha = obterTrilhaDoModulo(moduloId);
         const listaEstilizada = trilha !== undefined;
         document.body.classList.toggle("module-lessons-page", listaEstilizada);
         const breadcrumb = document.querySelector("[data-lessons-breadcrumb]");
@@ -1382,6 +1480,13 @@ function carregarAula() {
             }
             title.textContent = aula.titulo;
             moduleTitle.textContent = aula.moduloTitulo;
+            configurarNavegacaoEstudo({
+                trilhaId: aula.trilhaId,
+                trilhaTitulo: aula.trilhaTitulo,
+                moduloId: aula.moduloId,
+                moduloTitulo: aula.moduloTitulo,
+                tituloAtual: aula.titulo
+            });
             content.hidden = false;
             back.href = `/aulas.html?moduloId=${aula.moduloId}`;
             back.textContent = "Voltar às aulas do módulo";
@@ -1467,6 +1572,17 @@ function carregarQuiz() {
         back.textContent = "Voltar às aulas do módulo";
         back.prepend(criarIconeTrilha("voltar"));
         retry.prepend(criarIconeTrilha("reiniciar"));
+        const trilhaDoQuiz = obterTrilhaDoModulo(moduloId);
+        const moduloDoQuiz = trilhaDoQuiz === null || trilhaDoQuiz === void 0 ? void 0 : trilhaDoQuiz.modulos.find(modulo => modulo.id === moduloId);
+        if (trilhaDoQuiz && moduloDoQuiz) {
+            configurarNavegacaoEstudo({
+                trilhaId: trilhaDoQuiz.id,
+                trilhaTitulo: trilhaDoQuiz.titulo,
+                moduloId,
+                moduloTitulo: moduloDoQuiz.titulo,
+                tituloAtual: "Quiz do módulo"
+            });
+        }
         try {
             const response = yield fetch(`/api/modulos/${moduloId}/quiz`, {
                 credentials: "same-origin",
@@ -1806,6 +1922,8 @@ function prepararAvaliacaoTrilha() {
             message.textContent = "Escolha a avaliação pela página Minha trilha.";
             return;
         }
+        document.querySelectorAll("[data-track-progress-link]")
+            .forEach(link => { link.href = `./progresso.html?trilhaId=${trilhaId}`; });
         try {
             const session = yield fetch("/api/auth/me", {
                 credentials: "same-origin", cache: "no-store"

@@ -1139,7 +1139,7 @@ footer {
 
 .track-navbar {
     height: auto;
-    min-height: 80px;
+    min-height: 72px;
     gap: 24px;
     padding-top: 10px;
     padding-bottom: 10px;
@@ -1412,8 +1412,33 @@ footer {
     }
 }
 
+.study-content-page {
+    .result-main, .diagnostic-main { padding: 28px 20px 48px; }
+    .study-breadcrumb {
+        max-width: 900px;
+        margin: 0 auto 22px;
+        color: #64748b;
+        font-size: 12px;
+        line-height: 1.6;
+        &[hidden] { display: none; }
+        ol { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0; padding: 0; list-style: none; }
+        li { display: inline-flex; align-items: baseline; gap: 10px; min-width: 0; }
+        li > span[aria-hidden] { color: #94a3b8; }
+        a { color: #526487; }
+        a:hover { color: $primary; text-decoration: underline; }
+        [aria-current] { color: $secondary; overflow-wrap: anywhere; }
+        a:focus-visible { outline: 3px solid #93b8ff; outline-offset: 3px; border-radius: 2px; }
+    }
+    @media (max-width: 600px) {
+        .result-main, .diagnostic-main { padding: 24px 14px 32px; }
+        .study-breadcrumb { margin-bottom: 18px; font-size: 11px; }
+    }
+}
+.module-quiz-page .study-breadcrumb { max-width: 780px; }
+.module-quiz-page:has(.has-quiz-result) .study-breadcrumb { max-width: 1040px; }
+
 /* Resultado dos quizzes de modulo */
-.module-quiz-page {
+.module-quiz-page, .diagnostic-result-page {
     [hidden] { display: none !important; }
     .diagnostic-card.has-quiz-result { max-width: 1040px; }
     .has-quiz-result .diagnostic-heading h1 { max-width: none; font-size: clamp(24px, 3vw, 30px); }
@@ -1448,13 +1473,13 @@ footer {
         height: 136px;
         border-radius: 50%;
         background: $white;
-        [data-quiz-score] { margin: 0; color: $secondary; font-size: 36px; font-weight: 700; line-height: 1.1; }
+        [data-quiz-score], [data-result-percentage] { margin: 0; color: $secondary; font-size: 36px; font-weight: 700; line-height: 1.1; }
         span { color: #64748b; font-size: 11px; }
     }
     .quiz-result-eyebrow { color: $primary; font-size: 11px; font-weight: 700; letter-spacing: 1.5px; }
     .quiz-result-copy {
         h2 { margin: 7px 0 10px; font-size: 28px; line-height: 1.2; }
-        [data-quiz-status] { margin: 12px 0 0; color: $text; font-size: 14px; line-height: 1.6; }
+        [data-quiz-status], .quiz-status-message { margin: 12px 0 0; color: $text; font-size: 14px; line-height: 1.6; }
     }
     .quiz-result-badge {
         display: inline-flex;
@@ -1541,7 +1566,7 @@ footer {
         .diagnostic-card.has-quiz-result { padding: 24px 18px; }
         .quiz-result-summary { grid-template-columns: minmax(0, 1fr); gap: 18px; padding: 22px 18px; text-align: center; }
         .quiz-score-ring { justify-self: center; width: 132px; height: 132px; }
-        .quiz-score-inner { width: 114px; height: 114px; [data-quiz-score] { font-size: 30px; } }
+        .quiz-score-inner { width: 114px; height: 114px; [data-quiz-score], [data-result-percentage] { font-size: 30px; } }
         .quiz-result-copy h2 { font-size: 25px; }
         .quiz-result-metrics { gap: 8px; > div { padding: 12px 9px; } dt { font-size: 11px; } dd { font-size: 19px; } }
         .quiz-review-toolbar { align-items: flex-start; }
@@ -1552,6 +1577,53 @@ footer {
         .quiz-feedback-chevron { grid-column: 3; grid-row: 1 / 3; }
         .quiz-feedback-body { padding: 0 12px 16px; }
         .quiz-result-actions { flex-direction: column; align-items: stretch; a, button { width: 100%; } }
+    }
+}
+
+.diagnostic-result-page {
+    .result-main { padding: 28px 20px 48px; }
+    [data-result-page] { max-width: 1040px; }
+    .result-header { margin-bottom: 24px; text-align: left; h1 { font-size: clamp(24px, 3vw, 30px); } }
+    .diagnostic-level-badge { background: #e2edff; color: $primary-dark; }
+    .topic-results { margin-bottom: 30px; h2 { font-size: 21px; } }
+    .quiz-review-heading h2 { margin-bottom: 7px; }
+    .diagnostic-blocks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .diagnostic-block { padding: 18px; border: 1px solid $border; border-radius: 12px; p { margin: 9px 0 0; color: #64748b; font-size: 12px; } }
+    .diagnostic-block-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 12px; h3 { font-size: 14px; line-height: 1.4; } span { color: $primary; font-size: 12px; font-weight: 700; } }
+    .diagnostic-block progress {
+        display: block;
+        appearance: none;
+        width: 100%;
+        height: 7px;
+        border: 0;
+        border-radius: 8px;
+        overflow: hidden;
+        background: #e2eaf6;
+        color: $primary;
+        &::-webkit-progress-bar { background: #e2eaf6; }
+        &::-webkit-progress-value { background: $primary; border-radius: 8px; }
+        &::-moz-progress-bar { background: $primary; border-radius: 8px; }
+    }
+    .diagnostic-topic { display: grid; grid-template-columns: 36px minmax(0, 1fr) auto; align-items: center; gap: 14px; padding: 16px 18px; h3 { margin: 0; font-size: 14px; line-height: 1.5; overflow-wrap: anywhere; } }
+    .recommended-path {
+        margin-top: 32px;
+        border-radius: 16px;
+        h2 { font-size: 24px; }
+        p { font-size: 14px; }
+        .dashboard-button { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 12px 20px; opacity: 1; cursor: pointer; font-size: 13px; white-space: nowrap; }
+    }
+    .result-actions { flex-wrap: wrap; padding-top: 20px; border-top: 1px solid $border; a { padding: 13px 20px; font-size: 13px; text-align: center; } }
+    .result-storage-note { margin-top: 20px; line-height: 1.5; a { color: $primary; text-decoration: underline; } }
+    @media (max-width: 760px) {
+        .recommended-path { align-items: flex-start; flex-direction: column; gap: 20px; .dashboard-button { width: 100%; } }
+        .diagnostic-blocks { grid-template-columns: minmax(0, 1fr); }
+    }
+    @media (max-width: 600px) {
+        .result-main { padding: 24px 14px 32px; }
+        [data-result-page] { padding: 24px 18px; }
+        .diagnostic-topic { grid-template-columns: 30px minmax(0, 1fr); gap: 9px 12px; padding: 15px 12px; .quiz-question-number { grid-column: 1; grid-row: 1 / 3; } h3 { grid-column: 2; } .quiz-question-status { grid-column: 2; } }
+        .recommended-path { padding: 22px; h2 { font-size: 22px; } }
+        .result-actions { flex-direction: column; align-items: stretch; a { width: 100%; } }
     }
 }
 
