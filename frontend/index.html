@@ -6,7 +6,7 @@
 
     <title>FINPATH | Educação Financeira</title>
 
-    <link rel="stylesheet" href="./styles/main.css?v=minha-trilha-2">
+    <link rel="stylesheet" href="./styles/main.css?v=home-icones-6">
 </head>
 
 <body class="home-page">
@@ -16,8 +16,8 @@
             <symbol id="home-icon-book" viewBox="0 0 24 24"><path d="M12 5c-3-2-6-2-9-1v15c3-1 6-1 9 1m0-15c3-2 6-2 9-1v15c-3-1-6-1-9 1V5Z"/></symbol>
             <symbol id="home-icon-layers" viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8l10-5Zm-10 9 10 5 10-5M2 16l10 5 10-5"/></symbol>
             <symbol id="home-icon-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10h.01"/></symbol>
+            <symbol id="home-icon-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m16 8-2.5 5.5L8 16l2.5-5.5L16 8Z"/></symbol>
             <symbol id="home-icon-chart" viewBox="0 0 24 24"><path d="M4 16v5m7-10v10m7-15v15M3 10l7-4 4 1 7-5m-5 0h5v5"/></symbol>
-            <symbol id="home-icon-play" viewBox="0 0 24 24"><path d="m7 3 14 9-14 9V3Z"/></symbol>
             <symbol id="home-icon-cap" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5L2 8Zm4 2v7c4 3 8 3 12 0v-7m4-2v8"/></symbol>
             <symbol id="home-icon-bulb" viewBox="0 0 24 24"><path d="M9 18h6m-6 3h6M8 15a6 6 0 1 1 8 0l-1 3H9l-1-3ZM12 1v2M2 10H0m24 0h-2M4 3l2 2m14-2-2 2"/></symbol>
         </defs>
@@ -32,7 +32,7 @@
 
         <nav class="nav-links" aria-label="Navegação principal">
             <a href="#inicio" class="is-active" aria-current="location"><svg class="home-svg" aria-hidden="true"><use href="#home-icon-house"/></svg>Início</a>
-            <a href="#como-funciona"><svg class="home-svg" aria-hidden="true"><use href="#home-icon-book"/></svg>Como funciona</a>
+            <a href="#como-funciona"><svg class="home-svg" aria-hidden="true"><use href="#home-icon-compass"/></svg>Como funciona</a>
             <a href="#trilhas"><svg class="home-svg" aria-hidden="true"><use href="#home-icon-layers"/></svg>Trilhas</a>
             <a href="#sobre"><svg class="home-svg" aria-hidden="true"><use href="#home-icon-info"/></svg>Sobre</a>
         </nav>
@@ -41,12 +41,6 @@
             <a href="./login.html" class="login-link" data-guest-action>Entrar</a>
             <a href="./registro.html" class="register-button" data-guest-action>Criar conta</a>
             <a href="./diagnostico.html" class="primary-button home-diagnostic" data-member-action hidden><svg class="home-svg" aria-hidden="true"><use href="#home-icon-chart"/></svg>Realizar diagnóstico</a>
-            <button type="button" class="home-icon-button" disabled data-member-action hidden
-                    aria-label="Notificações — em breve" title="Notificações — em breve">
-                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                    <path d="M5 17h14l-2-3V9a5 5 0 0 0-10 0v5l-2 3Zm5 3a2 2 0 0 0 4 0M12 2v2"/>
-                </svg>
-            </button>
             <div class="home-account-wrapper" data-member-action hidden>
                 <button type="button" class="home-account" data-account-toggle
                         aria-label="Opções da minha conta" aria-expanded="false" aria-controls="account-options">
@@ -100,7 +94,7 @@
                     </a>
 
                     <a href="#como-funciona" class="secondary-button">
-                        <svg class="home-svg" aria-hidden="true"><use href="#home-icon-play"/></svg>
+                        <svg class="home-svg" aria-hidden="true"><use href="#home-icon-compass"/></svg>
                         Como funciona
                     </a>
 

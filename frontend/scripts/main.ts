@@ -1808,7 +1808,9 @@ async function carregarQuiz(): Promise<void> {
         const visible = Array.from(feedback!.querySelectorAll<HTMLDetailsElement>("details:not([hidden])"));
         if (expand) {
             expand.hidden = visible.length === 0;
-            expand.textContent = visible.length > 0 && visible.every(item => item.open)
+            const expanded = visible.length > 0 && visible.every(item => item.open);
+            expand.setAttribute("aria-expanded", String(expanded));
+            expand.textContent = expanded
                 ? "Recolher explicações" : "Expandir explicações";
         }
     }
@@ -2196,6 +2198,106 @@ interface ResultadoAvaliacaoTrilha {
     }>;
 }
 
+const revisoesDeAvaliacao = new WeakMap<HTMLElement, AbortController>();
+
+function renderizarRevisaoAvaliacaoTrilha(
+    root: HTMLElement,
+    feedback: HTMLElement,
+    questoes: ResultadoAvaliacaoTrilha["questoes"],
+    prefix: "history" | "final"
+): void {
+    revisoesDeAvaliacao.get(feedback)?.abort();
+    const controller = new AbortController();
+    revisoesDeAvaliacao.set(feedback, controller);
+    const setText = (selector: string, text: string): void => {
+        const element = root.querySelector<HTMLElement>(selector);
+        if (element) element.textContent = text;
+    };
+    feedback.replaceChildren();
+    for (const correcao of questoes) {
+        const article = document.createElement("details");
+        article.className = `quiz-feedback-card ${correcao.correta ? "is-correct" : "is-incorrect"}`;
+        article.dataset.correct = String(correcao.correta);
+        article.open = !correcao.correta;
+        const questionSummary = document.createElement("summary");
+        const number = document.createElement("span");
+        number.className = "quiz-question-number";
+        number.textContent = String(correcao.ordem);
+        number.setAttribute("aria-hidden", "true");
+        const content = document.createElement("div");
+        content.className = "quiz-feedback-question";
+        const heading = document.createElement("h3");
+        heading.textContent = `Questão ${correcao.ordem} · ${correcao.moduloTitulo}`;
+        const statement = document.createElement("p");
+        statement.textContent = correcao.enunciado;
+        content.append(heading, statement);
+        const questionStatus = document.createElement("span");
+        questionStatus.className = "quiz-question-status";
+        questionStatus.textContent = correcao.correta ? "Acertou" : "Revisar";
+        questionStatus.prepend(criarIconeTrilha(correcao.correta ? "concluir" : "reiniciar"));
+        const chevron = criarIconeTrilha("seta");
+        chevron.classList.add("quiz-feedback-chevron");
+        questionSummary.append(number, content, questionStatus, chevron);
+        const body = document.createElement("div");
+        body.className = "quiz-feedback-body";
+        const sections = [
+            { label: "Sua resposta", text: correcao.respostaEscolhida, className: "quiz-selected-answer" },
+            ...(!correcao.correta ? [{ label: "Resposta correta", text: correcao.respostaCorreta, className: "history-correct-answer" }] : []),
+            { label: "Explicação", text: correcao.explicacao, className: "quiz-explanation" }
+        ];
+        for (const section of sections) {
+            const box = document.createElement("div");
+            box.className = section.className;
+            const label = document.createElement("h4");
+            label.textContent = section.label;
+            const paragraph = document.createElement("p");
+            paragraph.textContent = section.text;
+            box.append(label, paragraph);
+            body.append(box);
+        }
+        article.append(questionSummary, body);
+        feedback.append(article);
+    }
+    const expand = root.querySelector<HTMLButtonElement>(`[data-${prefix}-expand]`);
+    const updateExpand = (): void => {
+        const cards = Array.from(feedback.querySelectorAll<HTMLDetailsElement>("details:not([hidden])"));
+        if (expand) {
+            expand.hidden = cards.length === 0;
+            const expanded = cards.length > 0 && cards.every(card => card.open);
+            expand.setAttribute("aria-expanded", String(expanded));
+            expand.textContent = expanded ? "Recolher explicações" : "Expandir explicações";
+        }
+    };
+    setText(`[data-${prefix}-question-all-count]`, String(questoes.length));
+    setText(`[data-${prefix}-question-review-count]`, String(questoes.filter(item => !item.correta).length));
+    const questionFilters = root.querySelectorAll<HTMLButtonElement>(`[data-${prefix}-question-filter]`);
+    const noQuestions = root.querySelector<HTMLElement>(`[data-${prefix}-question-empty]`);
+    const filterQuestions = (filter: string): void => {
+        let visible = 0;
+        feedback.querySelectorAll<HTMLDetailsElement>("details").forEach(card => {
+            card.hidden = filter === "review" && card.dataset.correct === "true";
+            if (!card.hidden) visible++;
+        });
+        questionFilters.forEach(button => button.setAttribute("aria-pressed", String(button.getAttribute(`data-${prefix}-question-filter`) === filter)));
+        if (noQuestions) {
+            noQuestions.hidden = visible > 0;
+            noQuestions.textContent = questoes.length > 0
+                ? "Você acertou todas as questões. Nenhuma questão para revisar!"
+                : "Não há questões disponíveis para revisão nesta tentativa.";
+        }
+        updateExpand();
+    };
+    questionFilters.forEach(button => button.addEventListener("click", () => filterQuestions(button.getAttribute(`data-${prefix}-question-filter`) || "all"), { signal: controller.signal }));
+    expand?.addEventListener("click", () => {
+        const cards = Array.from(feedback.querySelectorAll<HTMLDetailsElement>("details:not([hidden])"));
+        const open = !cards.every(card => card.open);
+        cards.forEach(card => { card.open = open; });
+        updateExpand();
+    }, { signal: controller.signal });
+    feedback.addEventListener("toggle", updateExpand, { capture: true, signal: controller.signal });
+    filterQuestions("all");
+}
+
 async function prepararAvaliacaoTrilha(): Promise<void> {
     const page = document.querySelector<HTMLElement>("[data-final-assessment-page]");
     if (!page) return;
@@ -2218,6 +2320,12 @@ async function prepararAvaliacaoTrilha(): Promise<void> {
     if (!button || !title || !message || !summary || !questions ||
         !form || !submit || !result || !score || !status || !feedback ||
         !previous || !counter || !progressTrack || !progress) return;
+    const intro = page.querySelector<HTMLElement>("[data-final-intro]");
+    const retry = page.querySelector<HTMLButtonElement>("[data-final-retry]");
+    const back = page.querySelector<HTMLAnchorElement>("[data-final-back]");
+    retry?.prepend(criarIconeTrilha("reiniciar"));
+    back?.prepend(criarIconeTrilha("voltar"));
+    retry?.addEventListener("click", () => { button.click(); });
 
     let tentativaAtual: TentativaAvaliacaoTrilha | null = null;
     let sending = false;
@@ -2280,6 +2388,7 @@ async function prepararAvaliacaoTrilha(): Promise<void> {
     }
     document.querySelectorAll<HTMLAnchorElement>("[data-track-progress-link]")
         .forEach(link => { link.href = `./progresso.html?trilhaId=${trilhaId}`; });
+    if (back) back.href = `./trilha.html?trilhaId=${trilhaId}`;
 
     try {
         const session = await fetch("/api/auth/me", {
@@ -2299,6 +2408,7 @@ async function prepararAvaliacaoTrilha(): Promise<void> {
     button.addEventListener("click", async () => {
         if (sending) return;
         button.disabled = true;
+        if (retry) retry.disabled = true;
         message.textContent = "Preparando sua avaliação...";
 
         try {
@@ -2341,8 +2451,7 @@ async function prepararAvaliacaoTrilha(): Promise<void> {
             } catch { /* Um rascunho inválido não deve impedir a avaliação. */ }
 
             title.textContent = tentativa.titulo;
-            summary.textContent = `Tentativa ${tentativa.tentativaId} — 25 questões. ` +
-                `Aprovação: ${tentativa.percentualAprovacao}% de acertos.`;
+            summary.textContent = `25 questões · Meta de aprovação: ${tentativa.percentualAprovacao}% de acertos.`;
             questions.replaceChildren();
 
             for (const questao of tentativa.questoes) {
@@ -2374,6 +2483,11 @@ async function prepararAvaliacaoTrilha(): Promise<void> {
 
             form.hidden = false;
             result.hidden = true;
+            page.classList.remove("has-quiz-result");
+            button.hidden = false;
+            summary.hidden = false;
+            if (intro) intro.hidden = false;
+            if (retry) retry.hidden = true;
             const escolhas = new FormData(form);
             const primeiraPendente = tentativa.questoes.findIndex(questao => !escolhas.get(`final-${questao.id}`));
             currentQuestion = primeiraPendente < 0 ? 0 : primeiraPendente;
@@ -2384,6 +2498,7 @@ async function prepararAvaliacaoTrilha(): Promise<void> {
             message.textContent = error instanceof Error ? error.message : "Não foi possível carregar a avaliação.";
         } finally {
             button.disabled = false;
+            if (retry) retry.disabled = false;
         }
     });
 
@@ -2438,39 +2553,49 @@ async function prepararAvaliacaoTrilha(): Promise<void> {
             const data = await response.json().catch(() => null);
             if (!response.ok) throw new Error(data?.mensagem || data?.title || "Não foi possível concluir a avaliação.");
             const resultado: ResultadoAvaliacaoTrilha = data;
-            score.textContent = `${resultado.acertos} de ${resultado.totalQuestoes} acertos — ${resultado.percentual.toLocaleString("pt-BR")}%.`;
+            score.textContent = `${resultado.percentual.toLocaleString("pt-BR")}%`;
+            result.classList.toggle("needs-review", !resultado.aprovado);
+            const ring = page.querySelector<HTMLElement>("[data-final-score-ring]");
+            ring?.style.setProperty("--quiz-percentage", `${Math.max(0, Math.min(100, resultado.percentual))}%`);
+            const badge = page.querySelector<HTMLElement>("[data-final-result-badge]");
+            if (badge) {
+                badge.textContent = resultado.aprovado ? "Aprovado" : "Abaixo da meta";
+                badge.prepend(criarIconeTrilha(resultado.aprovado ? "concluir" : "documento"));
+            }
+            const values: Record<string, string> = {
+                "[data-final-correct]": `${resultado.acertos} de ${resultado.totalQuestoes}`,
+                "[data-final-incorrect]": String(Math.max(0, resultado.totalQuestoes - resultado.acertos)),
+                "[data-final-target]": `${resultado.percentualAprovacao}%`,
+                "[data-final-result-date]": `Concluída em ${new Intl.DateTimeFormat("pt-BR", { dateStyle: "short", timeStyle: "short" }).format(new Date(resultado.concluidoEm))}`
+            };
+            for (const [selector, text] of Object.entries(values)) {
+                const element = page.querySelector<HTMLElement>(selector);
+                if (element) element.textContent = text;
+            }
             status.textContent = resultado.aprovado
-                ? "Você atingiu o percentual de aprovação!"
+                ? "Você atingiu a meta de aprovação desta trilha. Confira sua próxima etapa e a revisão das respostas."
                 : `Você ainda não atingiu os ${resultado.percentualAprovacao}% necessários. Revise os assuntos abaixo.`;
             const recommendation = result.querySelector<HTMLElement>("[data-recommended-track]");
             if (recommendation) {
                 recommendation.hidden = true;
                 if (resultado.aprovado) void carregarTrilhaDoUsuario(recommendation);
             }
-            feedback.replaceChildren();
-            for (const correcao of resultado.questoes) {
-                const article = document.createElement("article");
-                const heading = document.createElement("h3");
-                heading.textContent = `${correcao.ordem}. ${correcao.correta ? "Acertou" : "Revisar"} — ${correcao.moduloTitulo}`;
-                article.append(heading);
-                for (const texto of [correcao.enunciado,
-                    `Sua resposta: ${correcao.respostaEscolhida}`,
-                    `Resposta correta: ${correcao.respostaCorreta}`, correcao.explicacao]) {
-                    const paragraph = document.createElement("p");
-                    paragraph.textContent = texto;
-                    article.append(paragraph);
-                }
-                feedback.append(article);
-            }
+            renderizarRevisaoAvaliacaoTrilha(page, feedback, resultado.questoes, "final");
             form.hidden = true;
             result.hidden = false;
+            page.classList.add("has-quiz-result");
+            button.hidden = true;
+            summary.hidden = true;
+            if (intro) intro.hidden = true;
+            if (retry) retry.hidden = false;
             counter.hidden = true;
             progressTrack.hidden = true;
             tentativaAtual = null;
             try { sessionStorage.removeItem(chaveRascunho(tentativa.tentativaId)); } catch { /* Sem efeito na gravação do servidor. */ }
-            message.textContent = `Tentativa ${resultado.tentativaId} concluída e salva.`;
+            message.textContent = "";
             button.textContent = "Iniciar nova avaliação";
-            result.scrollIntoView({ block: "start" });
+            result.focus({ preventScroll: true });
+            page.scrollIntoView({ block: "start" });
         } catch (error) {
             message.textContent = error instanceof Error ? error.message : "Não foi possível enviar. Tente novamente.";
         } finally {
@@ -2510,8 +2635,21 @@ async function carregarHistoricoAvaliacoes(): Promise<void> {
     const status = page.querySelector<HTMLElement>("[data-final-history-status]");
     const feedback = page.querySelector<HTMLElement>("[data-final-history-feedback]");
     if (!title || !message || !list || !review || !score || !status || !feedback) return;
+    const setText = (selector: string, text: string): void => {
+        const element = page.querySelector<HTMLElement>(selector);
+        if (element) element.textContent = text;
+    };
+    const summary = page.querySelector<HTMLElement>("[data-history-summary]");
+    const filterPanel = page.querySelector<HTMLElement>("[data-history-filters]");
+    const trackFilter = page.querySelector<HTMLSelectElement>("[data-history-track]");
+    const statusFilter = page.querySelector<HTMLSelectElement>("[data-history-status]");
+    const empty = page.querySelector<HTMLElement>("[data-history-empty]");
+    const clear = page.querySelector<HTMLButtonElement>("[data-history-clear]");
+    page.querySelector<HTMLElement>("[data-history-empty-icon]")?.append(criarIconeTrilha("documento"));
 
     const reviewing = new URLSearchParams(window.location.search).has("tentativaId");
+    const all = page.querySelector<HTMLAnchorElement>("[data-history-all]");
+    if (all) all.hidden = !reviewing;
     const tentativaId = obterIdParametro("tentativaId");
     if (reviewing && tentativaId === null) {
         message.textContent = "Tentativa inválida. Escolha uma avaliação pelo histórico.";
@@ -2537,62 +2675,113 @@ async function carregarHistoricoAvaliacoes(): Promise<void> {
         if (reviewing) {
             const resultado: ResultadoAvaliacaoTrilha = data;
             title.textContent = resultado.titulo;
-            document.title = `Tentativa ${resultado.tentativaId} | FINPATH`;
-            score.textContent = `Tentativa ${resultado.tentativaId} — ${dateFormatter.format(new Date(resultado.concluidoEm))} — ` +
-                `${resultado.acertos} de ${resultado.totalQuestoes} acertos (${resultado.percentual.toLocaleString("pt-BR")}%).`;
-            status.textContent = `${resultado.aprovado ? "Aprovado" : "Percentual de aprovação não atingido"}. ` +
-                `Critério desta tentativa: ${resultado.percentualAprovacao}%.`;
-            feedback.replaceChildren();
-            for (const correcao of resultado.questoes) {
-                const article = document.createElement("article");
-                const heading = document.createElement("h3");
-                heading.textContent = `${correcao.ordem}. ${correcao.correta ? "Acertou" : "Revisar"} — ${correcao.moduloTitulo}`;
-                article.append(heading);
-                for (const texto of [correcao.enunciado, `Sua resposta: ${correcao.respostaEscolhida}`,
-                    `Resposta correta: ${correcao.respostaCorreta}`, correcao.explicacao]) {
-                    const paragraph = document.createElement("p");
-                    paragraph.textContent = texto;
-                    article.append(paragraph);
-                }
-                feedback.append(article);
+            document.title = `Revisão: ${resultado.titulo} | FINPATH`;
+            setText("[data-final-history-intro]", "Confira o resultado salvo e revise as respostas desta avaliação.");
+            setText("[data-final-history-date]", `Concluída em ${dateFormatter.format(new Date(resultado.concluidoEm))}`);
+            score.textContent = `${resultado.percentual.toLocaleString("pt-BR")}%`;
+            status.textContent = resultado.aprovado
+                ? "Você atingiu a meta de aprovação desta avaliação. Confira abaixo a revisão das respostas."
+                : "A meta desta avaliação não foi atingida. Aproveite as explicações para reforçar seus estudos.";
+            review.classList.toggle("needs-review", !resultado.aprovado);
+            const ring = page.querySelector<HTMLElement>("[data-history-score-ring]");
+            ring?.style.setProperty("--quiz-percentage", `${Math.max(0, Math.min(100, resultado.percentual))}%`);
+            const badge = page.querySelector<HTMLElement>("[data-history-review-badge]");
+            if (badge) {
+                badge.textContent = resultado.aprovado ? "Aprovado" : "Abaixo da meta";
+                badge.prepend(criarIconeTrilha(resultado.aprovado ? "concluir" : "documento"));
             }
+            setText("[data-history-review-correct]", `${resultado.acertos} de ${resultado.totalQuestoes}`);
+            setText("[data-history-review-incorrect]", String(Math.max(0, resultado.totalQuestoes - resultado.acertos)));
+            setText("[data-history-review-target]", `${resultado.percentualAprovacao}%`);
+            renderizarRevisaoAvaliacaoTrilha(page, feedback, resultado.questoes, "history");
             review.hidden = false;
             message.textContent = "";
             return;
         }
 
         const historico: HistoricoAvaliacaoTrilha[] = data;
+        setText("[data-history-total]", String(historico.length));
+        setText("[data-history-approved]", String(historico.filter(item => item.aprovado).length));
+        setText("[data-history-best]", historico.length > 0 ? `${Math.max(...historico.map(item => item.percentual)).toLocaleString("pt-BR")}%` : "—");
+        if (summary) summary.hidden = historico.length === 0;
+        if (filterPanel) filterPanel.hidden = historico.length < 2;
+        const tracks = new Map(historico.map(item => [item.trilhaId, item.trilhaTitulo]));
+        tracks.forEach((name, id) => {
+            const option = document.createElement("option");
+            option.value = String(id);
+            option.textContent = name;
+            trackFilter?.append(option);
+        });
         list.replaceChildren();
         for (const tentativa of historico) {
             const article = document.createElement("article");
-            article.className = "topic-result";
+            article.className = `history-attempt ${tentativa.aprovado ? "is-approved" : "needs-review"}`;
+            article.dataset.track = String(tentativa.trilhaId);
+            article.dataset.approved = String(tentativa.aprovado);
+            const icon = document.createElement("span");
+            icon.className = "history-attempt-icon";
+            icon.append(criarIconeTrilha(tentativa.aprovado ? "trofeu" : "documento"));
             const details = document.createElement("div");
+            details.className = "history-attempt-info";
             const heading = document.createElement("h2");
             heading.textContent = tentativa.trilhaTitulo;
-            const date = document.createElement("p");
-            date.textContent = `Tentativa ${tentativa.tentativaId} — ${dateFormatter.format(new Date(tentativa.concluidoEm))}`;
+            const date = document.createElement("time");
+            date.dateTime = tentativa.concluidoEm;
+            date.textContent = dateFormatter.format(new Date(tentativa.concluidoEm));
+            const approval = document.createElement("span");
+            approval.className = "history-approval";
+            approval.textContent = tentativa.aprovado ? "Aprovado" : "Abaixo da meta";
+            approval.prepend(criarIconeTrilha(tentativa.aprovado ? "concluir" : "reiniciar"));
+            details.append(heading, date, approval);
+            const grade = document.createElement("div");
+            grade.className = "history-attempt-grade";
+            const percent = document.createElement("strong");
+            percent.textContent = `${tentativa.percentual.toLocaleString("pt-BR")}%`;
             const points = document.createElement("p");
-            points.textContent = `${tentativa.acertos} de ${tentativa.totalQuestoes} acertos — ${tentativa.percentual.toLocaleString("pt-BR")}%.`;
-            const approval = document.createElement("strong");
-            approval.textContent = tentativa.aprovado ? "Aprovado" : "Percentual de aprovação não atingido";
-            details.append(heading, date, points, approval);
-            article.append(details);
+            points.textContent = `${tentativa.acertos} de ${tentativa.totalQuestoes} acertos`;
+            const target = document.createElement("span");
+            target.textContent = `Meta: ${tentativa.percentualAprovacao}%`;
+            grade.append(percent, points, target);
+            const actions = document.createElement("div");
+            actions.className = "history-attempt-actions";
             if (tentativa.revisaoDisponivel) {
                 const link = document.createElement("a");
-                link.className = "login-link";
+                link.className = "history-review-link";
                 link.href = `./historico-avaliacoes.html?tentativaId=${tentativa.tentativaId}`;
                 link.textContent = "Revisar respostas";
-                article.append(link);
+                link.setAttribute("aria-label", `Revisar respostas de ${tentativa.trilhaTitulo}, avaliação de ${dateFormatter.format(new Date(tentativa.concluidoEm))}`);
+                link.append(criarIconeTrilha("seta"));
+                actions.append(link);
             } else {
                 const note = document.createElement("p");
-                note.textContent = "Esta tentativa possui apenas o resumo salvo.";
-                details.append(note);
+                note.className = "history-summary-only";
+                note.textContent = "Somente resumo disponível";
+                actions.append(note);
             }
+            article.append(icon, details, grade, actions);
             list.append(article);
         }
-        message.textContent = historico.length === 0
-            ? "Você ainda não concluiu nenhuma avaliação final de trilha."
-            : `${historico.length} ${historico.length === 1 ? "avaliação concluída" : "avaliações concluídas"}. Datas no horário local.`;
+        const applyFilters = (): void => {
+            let visible = 0;
+            list.querySelectorAll<HTMLElement>(".history-attempt").forEach(card => {
+                const trackMatches = !trackFilter || trackFilter.value === "all" || trackFilter.value === card.dataset.track;
+                const statusMatches = !statusFilter || statusFilter.value === "all" || (statusFilter.value === "approved") === (card.dataset.approved === "true");
+                card.hidden = !trackMatches || !statusMatches;
+                if (!card.hidden) visible++;
+            });
+            const filtered = trackFilter?.value !== "all" || statusFilter?.value !== "all";
+            message.textContent = historico.length === 0 ? "" : filtered
+                ? `${visible} de ${historico.length} avaliações encontradas. Datas no horário local.`
+                : `${historico.length} ${historico.length === 1 ? "avaliação concluída" : "avaliações concluídas"}. Datas no horário local.`;
+            if (empty) empty.hidden = visible > 0;
+            if (clear) clear.hidden = historico.length === 0;
+            setText("[data-history-empty-title]", historico.length ? "Nenhuma avaliação com estes filtros" : "Nenhuma avaliação concluída");
+            setText("[data-history-empty-description]", historico.length ? "Experimente outra trilha ou situação para encontrar seus resultados." : "Ao finalizar uma avaliação de trilha, o resultado aparecerá aqui.");
+        };
+        trackFilter?.addEventListener("change", applyFilters);
+        statusFilter?.addEventListener("change", applyFilters);
+        clear?.addEventListener("click", () => { if (trackFilter) trackFilter.value = "all"; if (statusFilter) statusFilter.value = "all"; applyFilters(); });
+        applyFilters();
     } catch (error) {
         message.textContent = error instanceof Error ? error.message : "Não foi possível carregar o histórico. Tente novamente.";
     }

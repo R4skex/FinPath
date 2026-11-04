@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Avaliação final da trilha | FINPATH</title>
-    <link rel="stylesheet" href="./styles/main.css?v=avaliacao-navbar-2">
+    <link rel="stylesheet" href="./styles/main.css?v=avaliacao-resultado-3">
 </head>
-<body class="diagnostic-page">
+<body class="diagnostic-page final-assessment-page">
     <header class="navbar track-navbar">
         <a class="logo" href="./index.html">
             FIN<span>PATH</span>
@@ -53,7 +53,7 @@
                 </div>
                 <span class="question-counter" data-final-counter hidden></span>
             </div>
-            <p class="diagnostic-intro">São 25 questões dos seis módulos. Uma tentativa em andamento mantém as mesmas questões e alternativas.</p>
+            <p class="diagnostic-intro" data-final-intro>A avaliação reúne 25 questões da trilha. Uma tentativa em andamento mantém as mesmas questões e alternativas.</p>
             <button type="button" class="auth-submit" data-final-start>
                 Iniciar ou retomar avaliação
             </button>
@@ -69,10 +69,22 @@
                     <button type="submit" class="auth-submit diagnostic-next" data-final-submit>Próxima pergunta</button>
                 </div>
             </form>
-            <section data-final-result hidden aria-labelledby="final-result-title">
-                <h2 id="final-result-title">Resultado da avaliação</h2>
-                <p data-final-score></p>
-                <p data-final-status></p>
+            <section data-final-result hidden tabindex="-1" aria-labelledby="final-result-title">
+                <p class="final-result-date" data-final-result-date></p>
+                <div class="quiz-result-summary">
+                    <div class="quiz-score-ring" data-final-score-ring><div class="quiz-score-inner"><p class="quiz-score-value" data-final-score></p><span>Aproveitamento</span></div></div>
+                    <div class="quiz-result-copy">
+                        <span class="quiz-result-eyebrow">AVALIAÇÃO CONCLUÍDA</span>
+                        <h2 id="final-result-title">Resultado da avaliação</h2>
+                        <span class="quiz-result-badge" data-final-result-badge></span>
+                        <p class="quiz-status-message" data-final-status></p>
+                    </div>
+                </div>
+                <dl class="quiz-result-metrics">
+                    <div><dt>Acertos</dt><dd data-final-correct></dd></div>
+                    <div><dt>Questões para revisar</dt><dd data-final-incorrect></dd></div>
+                    <div><dt>Meta de aprovação</dt><dd data-final-target></dd></div>
+                </dl>
                 <section class="recommendation-card" data-recommended-track hidden
                          aria-labelledby="assessment-recommendation-title">
                     <span class="recommendation-eyebrow">SUA PRÓXIMA ETAPA</span>
@@ -81,14 +93,24 @@
                     <p data-recommendation-description role="status" aria-live="polite"></p>
                     <a class="primary-button" href="./trilha.html" data-recommendation-link hidden>Continuar estudando →</a>
                 </section>
-                <div class="topic-list" data-final-feedback></div>
+                <div class="quiz-review-heading"><h2>Revisão das respostas</h2><p>Abra uma questão para conferir suas respostas e explicações.</p></div>
+                <div class="quiz-review-toolbar">
+                    <div class="quiz-review-filters" role="group" aria-label="Filtrar questões da avaliação">
+                        <button type="button" data-final-question-filter="all" aria-pressed="true">Todas <span data-final-question-all-count>0</span></button>
+                        <button type="button" data-final-question-filter="review" aria-pressed="false">Para revisar <span data-final-question-review-count>0</span></button>
+                    </div>
+                    <button class="quiz-expand" type="button" data-final-expand aria-expanded="false" aria-controls="final-feedback-list">Expandir explicações</button>
+                </div>
+                <p class="quiz-review-empty" data-final-question-empty role="status" hidden>Você acertou todas as questões. Nenhuma questão para revisar!</p>
+                <div class="quiz-feedback" id="final-feedback-list" data-final-feedback></div>
             </section>
             <div class="result-actions">
+                <button type="button" class="secondary-action" data-final-retry hidden>Iniciar nova avaliação</button>
                 <a class="secondary-action" href="./historico-avaliacoes.html">Histórico de avaliações</a>
-                <a class="secondary-action" href="./trilha.html">Voltar à minha trilha</a>
+                <a class="secondary-action" href="./trilha.html" data-final-back>Voltar à minha trilha</a>
             </div>
         </section>
     </main>
-    <script src="./scripts/main.js?v=avaliacao-navbar-2"></script>
+    <script src="./scripts/main.js?v=avaliacao-resultado-3"></script>
 </body>
 </html>

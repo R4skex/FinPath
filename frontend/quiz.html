@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Quiz do módulo | FINPATH</title>
-    <link rel="stylesheet" href="./styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="./styles/main.css?v=quiz-expand-4">
 </head>
 <body class="diagnostic-page module-quiz-page study-content-page">
     <header class="navbar track-navbar">
@@ -108,10 +108,10 @@
                         <button type="button" data-quiz-filter="all" aria-pressed="true">Todas <span data-quiz-all-count>0</span></button>
                         <button type="button" data-quiz-filter="review" aria-pressed="false">Para revisar <span data-quiz-review-count>0</span></button>
                     </div>
-                    <button class="quiz-expand" type="button" data-quiz-expand>Expandir explicações</button>
+                    <button class="quiz-expand" type="button" data-quiz-expand aria-expanded="false" aria-controls="quiz-feedback-list">Expandir explicações</button>
                 </div>
                 <p class="quiz-review-empty" data-quiz-review-empty role="status" hidden>Você acertou todas as questões. Nenhuma questão para revisar!</p>
-                <div class="quiz-feedback" data-quiz-feedback></div>
+                <div class="quiz-feedback" id="quiz-feedback-list" data-quiz-feedback></div>
             </section>
 
             <div class="result-actions quiz-result-actions">
@@ -124,6 +124,6 @@
         </section>
     </main>
 
-    <script src="./scripts/main.js?v=study-navigation-1"></script>
+    <script src="./scripts/main.js?v=quiz-expand-4"></script>
 </body>
 </html>

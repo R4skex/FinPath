@@ -4,35 +4,103 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Histórico de avaliações | FINPATH</title>
-    <link rel="stylesheet" href="./styles/main.css">
+    <link rel="stylesheet" href="./styles/main.css?v=quiz-expand-4">
 </head>
-<body class="result-page">
-    <header class="navbar">
-        <a class="logo" href="./index.html">FIN<span>PATH</span></a>
-        <a class="login-link" href="./trilha.html">Minha trilha</a>
-        <button type="button" class="login-link" data-logout>Sair</button>
+<body class="result-page assessment-history-page">
+    <header class="navbar track-navbar">
+        <a class="logo" href="./index.html">
+            FIN<span>PATH</span>
+        </a>
+
+        <nav class="track-navigation" aria-label="Navegação principal">
+            <a class="track-navigation-item" href="./index.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m3 10 9-8 9 8v11h-6v-7H9v7H3V10Z"/>
+                </svg>
+                <span>Início</span>
+            </a>
+            <a class="track-navigation-item is-active" href="./index.html#trilhas">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M12 5c-3-2-6-2-9-1v15c3-1 6-1 9 1m0-15c3-2 6-2 9-1v15c-3-1-6-1-9 1V5Z"/>
+                </svg>
+                <span>Trilhas de estudo</span>
+            </a>
+            <a class="track-navigation-item" href="./progresso.html" data-track-progress-link>
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M5 14v7m7-18v18m7-12v12"/>
+                </svg>
+                <span>Meu progresso</span>
+            </a>
+            <a class="track-navigation-item" href="./conta.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <circle cx="12" cy="7" r="4"/>
+                    <path d="M4 21v-2a8 8 0 0 1 16 0v2H4Z"/>
+                </svg>
+                <span>Perfil</span>
+            </a>
+        </nav>
+
+        <button type="button" class="login-link track-logout" data-logout>
+            Sair
+        </button>
     </header>
     <main class="result-main">
         <section class="result-card" data-final-history-page aria-labelledby="history-title">
             <div class="result-header">
                 <span class="auth-eyebrow">AVALIAÇÕES FINAIS DAS TRILHAS</span>
                 <h1 id="history-title" data-final-history-title>Histórico de avaliações</h1>
-                <p>Consulte suas tentativas concluídas e revise as respostas.</p>
+                <p data-final-history-intro>Consulte suas avaliações concluídas e acompanhe sua evolução nas trilhas.</p>
+            </div>
+            <dl class="quiz-result-metrics" data-history-summary hidden>
+                <div><dt>Avaliações concluídas</dt><dd data-history-total>0</dd></div>
+                <div><dt>Aprovações</dt><dd data-history-approved>0</dd></div>
+                <div><dt>Melhor aproveitamento</dt><dd data-history-best>—</dd></div>
+            </dl>
+            <div class="history-filters" data-history-filters hidden>
+                <label>Trilha de estudo<select data-history-track><option value="all">Todas as trilhas</option></select></label>
+                <label>Situação<select data-history-status><option value="all">Todas as situações</option><option value="approved">Aprovado</option><option value="review">Abaixo da meta</option></select></label>
             </div>
             <p class="form-message" data-final-history-message role="status" aria-live="polite">Carregando...</p>
-            <div class="topic-list" data-final-history-list></div>
+            <div class="assessment-history-list" data-final-history-list></div>
+            <section class="history-empty" data-history-empty hidden aria-labelledby="history-empty-title">
+                <span class="history-empty-icon" data-history-empty-icon aria-hidden="true"></span>
+                <h2 id="history-empty-title" data-history-empty-title>Nenhuma avaliação concluída</h2>
+                <p data-history-empty-description>Ao finalizar uma avaliação de trilha, o resultado aparecerá aqui.</p>
+                <button type="button" class="secondary-action" data-history-clear hidden>Limpar filtros</button>
+            </section>
             <section data-final-history-review hidden aria-labelledby="review-title">
-                <h2 id="review-title">Revisão da tentativa</h2>
-                <p data-final-history-score></p>
-                <p data-final-history-status></p>
-                <div class="topic-list" data-final-history-feedback></div>
+                <p class="history-review-date" data-final-history-date></p>
+                <div class="quiz-result-summary">
+                    <div class="quiz-score-ring" data-history-score-ring><div class="quiz-score-inner"><p class="quiz-score-value" data-final-history-score></p><span>Aproveitamento</span></div></div>
+                    <div class="quiz-result-copy">
+                        <span class="quiz-result-eyebrow">AVALIAÇÃO CONCLUÍDA</span>
+                        <h2 id="review-title">Resultado da avaliação</h2>
+                        <span class="quiz-result-badge" data-history-review-badge></span>
+                        <p class="quiz-status-message" data-final-history-status></p>
+                    </div>
+                </div>
+                <dl class="quiz-result-metrics">
+                    <div><dt>Acertos</dt><dd data-history-review-correct></dd></div>
+                    <div><dt>Questões para revisar</dt><dd data-history-review-incorrect></dd></div>
+                    <div><dt>Meta desta avaliação</dt><dd data-history-review-target></dd></div>
+                </dl>
+                <div class="quiz-review-heading"><h2>Revisão das respostas</h2><p>Abra uma questão para conferir suas respostas e explicações.</p></div>
+                <div class="quiz-review-toolbar">
+                    <div class="quiz-review-filters" role="group" aria-label="Filtrar questões da avaliação">
+                        <button type="button" data-history-question-filter="all" aria-pressed="true">Todas <span data-history-question-all-count>0</span></button>
+                        <button type="button" data-history-question-filter="review" aria-pressed="false">Para revisar <span data-history-question-review-count>0</span></button>
+                    </div>
+                    <button class="quiz-expand" type="button" data-history-expand aria-expanded="false" aria-controls="history-feedback-list">Expandir explicações</button>
+                </div>
+                <p class="quiz-review-empty" data-history-question-empty role="status" hidden>Você acertou todas as questões. Nenhuma questão para revisar!</p>
+                <div class="quiz-feedback" id="history-feedback-list" data-final-history-feedback></div>
             </section>
             <div class="result-actions">
-                <a class="secondary-action" href="./historico-avaliacoes.html">Todas as avaliações</a>
+                <a class="secondary-action" href="./historico-avaliacoes.html" data-history-all hidden>Todas as avaliações</a>
                 <a class="primary-button" href="./trilha.html">Minha trilha</a>
             </div>
         </section>
     </main>
-    <script src="./scripts/main.js?v=historico-avaliacoes-1"></script>
+    <script src="./scripts/main.js?v=historico-sem-numero-5"></script>
 </body>
 </html>
