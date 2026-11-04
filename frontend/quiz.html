@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Quiz do módulo | FINPATH</title>
-    <link rel="stylesheet" href="./styles/main.css">
+    <link rel="stylesheet" href="./styles/main.css?v=quiz-resultado-3">
 </head>
-<body class="diagnostic-page">
+<body class="diagnostic-page module-quiz-page">
     <header class="navbar">
         <a class="logo" href="./index.html">FIN<span>PATH</span></a>
         <a class="login-link" href="./trilha.html">Minha trilha</a>
@@ -44,20 +44,45 @@
                 </div>
             </form>
 
-            <section class="diagnostic-result" data-quiz-result hidden
+            <section class="diagnostic-result quiz-result" data-quiz-result hidden tabindex="-1"
                      aria-labelledby="quiz-result-title">
-                <h2 id="quiz-result-title">Resultado</h2>
-                <p data-quiz-score></p>
-                <p data-quiz-status></p>
-                <div class="topic-list" data-quiz-feedback></div>
+                <div class="quiz-result-summary">
+                    <div class="quiz-score-ring" data-quiz-score-ring>
+                        <div class="quiz-score-inner">
+                            <p data-quiz-score></p>
+                            <span>Aproveitamento</span>
+                        </div>
+                    </div>
+                    <div class="quiz-result-copy">
+                        <span class="quiz-result-eyebrow">QUIZ CONCLUÍDO</span>
+                        <h2 id="quiz-result-title">Seu resultado</h2>
+                        <span class="quiz-result-badge" data-quiz-result-badge></span>
+                        <p data-quiz-status></p>
+                    </div>
+                </div>
+                <dl class="quiz-result-metrics">
+                    <div><dt>Acertos</dt><dd data-quiz-correct></dd></div>
+                    <div><dt>Questões para revisar</dt><dd data-quiz-incorrect></dd></div>
+                    <div><dt>Meta de aprovação</dt><dd data-quiz-target></dd></div>
+                </dl>
 
-                <button class="secondary-action" type="button"
-                        data-quiz-retry>
-                    Tentar novamente
-                </button>
+                <div class="quiz-review-heading">
+                    <h2>Revisão das questões</h2>
+                    <p>Abra uma questão para conferir sua resposta e a explicação.</p>
+                </div>
+                <div class="quiz-review-toolbar">
+                    <div class="quiz-review-filters" role="group" aria-label="Filtrar questões">
+                        <button type="button" data-quiz-filter="all" aria-pressed="true">Todas <span data-quiz-all-count>0</span></button>
+                        <button type="button" data-quiz-filter="review" aria-pressed="false">Para revisar <span data-quiz-review-count>0</span></button>
+                    </div>
+                    <button class="quiz-expand" type="button" data-quiz-expand>Expandir explicações</button>
+                </div>
+                <p class="quiz-review-empty" data-quiz-review-empty role="status" hidden>Você acertou todas as questões. Nenhuma questão para revisar!</p>
+                <div class="quiz-feedback" data-quiz-feedback></div>
             </section>
 
-            <div class="result-actions">
+            <div class="result-actions quiz-result-actions">
+                <button class="secondary-action" type="button" data-quiz-retry hidden>Tentar novamente</button>
                 <a class="secondary-action" href="./trilha.html"
                    data-quiz-back>
                     Voltar à trilha
@@ -66,6 +91,6 @@
         </section>
     </main>
 
-    <script src="./scripts/main.js?v=quiz-2"></script>
+    <script src="./scripts/main.js?v=quiz-resultado-4"></script>
 </body>
 </html>

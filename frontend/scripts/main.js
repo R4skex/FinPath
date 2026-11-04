@@ -1426,6 +1426,38 @@ function carregarQuiz() {
         const previous = page.querySelector("[data-quiz-previous]");
         if (!counter || !progressTrack || !progress || !previous)
             return;
+        const filters = page.querySelectorAll("[data-quiz-filter]");
+        const expand = page.querySelector("[data-quiz-expand]");
+        const emptyReview = page.querySelector("[data-quiz-review-empty]");
+        function atualizarBotaoExpansao() {
+            const visible = Array.from(feedback.querySelectorAll("details:not([hidden])"));
+            if (expand) {
+                expand.hidden = visible.length === 0;
+                expand.textContent = visible.length > 0 && visible.every(item => item.open)
+                    ? "Recolher explicações" : "Expandir explicações";
+            }
+        }
+        function filtrarQuestoes(filter) {
+            const cards = feedback.querySelectorAll("details");
+            let visible = 0;
+            cards.forEach(card => {
+                card.hidden = filter === "review" && card.dataset.correct === "true";
+                if (!card.hidden)
+                    visible++;
+            });
+            filters.forEach(button => button.setAttribute("aria-pressed", String(button.dataset.quizFilter === filter)));
+            if (emptyReview)
+                emptyReview.hidden = visible > 0;
+            atualizarBotaoExpansao();
+        }
+        filters.forEach(button => button.addEventListener("click", () => filtrarQuestoes(button.dataset.quizFilter || "all")));
+        expand === null || expand === void 0 ? void 0 : expand.addEventListener("click", () => {
+            const visible = Array.from(feedback.querySelectorAll("details:not([hidden])"));
+            const open = !visible.every(item => item.open);
+            visible.forEach(item => { item.open = open; });
+            atualizarBotaoExpansao();
+        });
+        feedback.addEventListener("toggle", atualizarBotaoExpansao, true);
         const moduloId = obterIdParametro("moduloId");
         if (moduloId === null) {
             message.textContent = "Módulo inválido.";
@@ -1433,6 +1465,8 @@ function carregarQuiz() {
         }
         back.href = `./aulas.html?moduloId=${moduloId}`;
         back.textContent = "Voltar às aulas do módulo";
+        back.prepend(criarIconeTrilha("voltar"));
+        retry.prepend(criarIconeTrilha("reiniciar"));
         try {
             const response = yield fetch(`/api/modulos/${moduloId}/quiz`, {
                 credentials: "same-origin",
@@ -1563,11 +1597,30 @@ function carregarQuiz() {
                     }
                     const resultado = correction;
                     score.textContent =
-                        `${resultado.acertos} de ` +
-                            `${resultado.totalQuestoes} acertos — ` +
-                            `${resultado.percentual.toLocaleString("pt-BR")}%.`;
+                        `${resultado.percentual.toLocaleString("pt-BR")}%`;
+                    result.classList.toggle("is-approved", resultado.aprovado);
+                    result.classList.toggle("needs-review", !resultado.aprovado);
+                    const ring = page.querySelector("[data-quiz-score-ring]");
+                    ring === null || ring === void 0 ? void 0 : ring.style.setProperty("--quiz-percentage", `${Math.max(0, Math.min(100, resultado.percentual))}%`);
+                    const badge = page.querySelector("[data-quiz-result-badge]");
+                    if (badge) {
+                        badge.textContent = resultado.aprovado ? "Aprovado" : "Revisão recomendada";
+                        badge.prepend(criarIconeTrilha(resultado.aprovado ? "concluir" : "documento"));
+                    }
+                    const metrics = {
+                        "[data-quiz-correct]": `${resultado.acertos} de ${resultado.totalQuestoes}`,
+                        "[data-quiz-incorrect]": String(Math.max(0, resultado.totalQuestoes - resultado.acertos)),
+                        "[data-quiz-target]": `${resultado.percentualAprovacao}%`,
+                        "[data-quiz-all-count]": String(resultado.totalQuestoes),
+                        "[data-quiz-review-count]": String(Math.max(0, resultado.totalQuestoes - resultado.acertos))
+                    };
+                    for (const [selector, text] of Object.entries(metrics)) {
+                        const element = page.querySelector(selector);
+                        if (element)
+                            element.textContent = text;
+                    }
                     status.textContent = resultado.aprovado
-                        ? "Você atingiu o percentual de aprovação!"
+                        ? "Você atingiu a meta de aprovação deste módulo. Confira a revisão e continue sua jornada de estudos."
                         : `Você ainda não atingiu os ` +
                             `${resultado.percentualAprovacao}% necessários. ` +
                             "Revise as explicações e tente novamente.";
@@ -1576,28 +1629,63 @@ function carregarQuiz() {
                         const correcao = resultado.questoes.find(item => item.questaoId === questao.id);
                         if (!correcao)
                             continue;
-                        const item = document.createElement("article");
-                        item.className = "topic-result";
+                        const item = document.createElement("details");
+                        item.className = "quiz-feedback-card";
+                        item.classList.add(correcao.correta ? "is-correct" : "is-incorrect");
+                        item.dataset.correct = String(correcao.correta);
+                        item.open = !correcao.correta;
+                        const summary = document.createElement("summary");
+                        const number = document.createElement("span");
+                        number.className = "quiz-question-number";
+                        number.textContent = String(questao.ordem);
+                        number.setAttribute("aria-hidden", "true");
                         const content = document.createElement("div");
+                        content.className = "quiz-feedback-question";
                         const heading = document.createElement("h3");
-                        heading.textContent =
-                            `${questao.ordem}. ` +
-                                `${correcao.correta ? "Acertou" : "Revisar"}`;
+                        heading.textContent = `Questão ${questao.ordem}`;
                         const statement = document.createElement("p");
                         statement.textContent = questao.enunciado;
+                        content.append(heading, statement);
+                        const answerStatus = document.createElement("span");
+                        answerStatus.className = "quiz-question-status";
+                        answerStatus.textContent = correcao.correta ? "Acertou" : "Revisar";
+                        answerStatus.prepend(criarIconeTrilha(correcao.correta ? "concluir" : "reiniciar"));
+                        const chevron = criarIconeTrilha("seta");
+                        chevron.classList.add("quiz-feedback-chevron");
+                        summary.append(number, content, answerStatus, chevron);
+                        const body = document.createElement("div");
+                        body.className = "quiz-feedback-body";
+                        const answer = document.createElement("div");
+                        answer.className = "quiz-selected-answer";
+                        const answerLabel = document.createElement("h4");
+                        answerLabel.textContent = "Sua resposta";
+                        const selected = respostas.find(item => item.questaoId === questao.id);
+                        const alternative = questao.alternativas.find(item => item.id === (selected === null || selected === void 0 ? void 0 : selected.alternativaId));
+                        const answerText = document.createElement("p");
+                        answerText.textContent = (alternative === null || alternative === void 0 ? void 0 : alternative.texto) || "Resposta não identificada.";
+                        answer.append(answerLabel, answerText);
+                        const explanationBox = document.createElement("div");
+                        explanationBox.className = "quiz-explanation";
+                        const explanationLabel = document.createElement("h4");
+                        explanationLabel.textContent = "Explicação";
                         const explanation = document.createElement("p");
                         explanation.textContent = correcao.explicacao;
-                        content.append(heading, statement, explanation);
-                        item.append(content);
+                        explanationBox.append(explanationLabel, explanation);
+                        body.append(answer, explanationBox);
+                        item.append(summary, body);
                         feedback.append(item);
                     }
+                    filtrarQuestoes("all");
                     counter.hidden = true;
                     progressTrack.hidden = true;
                     form.hidden = true;
                     result.hidden = false;
-                    message.textContent =
-                        `Tentativa ${resultado.tentativaId} salva.`;
-                    result.scrollIntoView({ block: "start" });
+                    retry.hidden = false;
+                    description.hidden = true;
+                    page.classList.add("has-quiz-result");
+                    message.textContent = "";
+                    result.focus({ preventScroll: true });
+                    page.scrollIntoView({ block: "start" });
                 }
                 catch (error) {
                     message.textContent = error instanceof Error
@@ -1611,6 +1699,9 @@ function carregarQuiz() {
                 }
             }));
             retry.addEventListener("click", () => {
+                page.classList.remove("has-quiz-result");
+                retry.hidden = true;
+                description.hidden = false;
                 form.reset();
                 currentQuestion = 0;
                 counter.hidden = false;
