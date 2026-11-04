@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Avaliação final da trilha | FINPATH</title>
-    <link rel="stylesheet" href="./styles/main.css">
+    <link rel="stylesheet" href="./styles/main.css?v=progressao-1">
 </head>
 <body class="diagnostic-page">
     <header class="navbar">
@@ -41,6 +41,14 @@
                 <h2 id="final-result-title">Resultado da avaliação</h2>
                 <p data-final-score></p>
                 <p data-final-status></p>
+                <section class="recommendation-card" data-recommended-track hidden
+                         aria-labelledby="assessment-recommendation-title">
+                    <span class="recommendation-eyebrow">SUA PRÓXIMA ETAPA</span>
+                    <h3 id="assessment-recommendation-title" data-recommendation-title>Carregando sua trilha...</h3>
+                    <span class="recommendation-level" data-recommendation-level hidden></span>
+                    <p data-recommendation-description role="status" aria-live="polite"></p>
+                    <a class="primary-button" href="./trilha.html" data-recommendation-link hidden>Continuar estudando →</a>
+                </section>
                 <div class="topic-list" data-final-feedback></div>
             </section>
             <div class="result-actions">
@@ -49,6 +57,6 @@
             </div>
         </section>
     </main>
-    <script src="./scripts/main.js?v=historico-avaliacoes-1"></script>
+    <script src="./scripts/main.js?v=progressao-1"></script>
 </body>
 </html>

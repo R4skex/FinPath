@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu progresso | FINPATH</title>
+    <link rel="stylesheet" href="./styles/main.css?v=progresso-1">
+</head>
+<body class="result-page study-progress-page">
+    <header class="navbar track-navbar">
+        <a class="logo" href="./index.html" aria-label="FINPATH — início">FIN<span>PATH</span></a>
+        <nav class="track-navigation" aria-label="Navegação principal">
+            <a class="track-navigation-item" href="./index.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-8 9 8v11h-6v-7H9v7H3V10Z"/></svg>
+                <span>Início</span>
+            </a>
+            <a class="track-navigation-item" href="./trilha.html" data-progress-back>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5c-3-2-6-2-9-1v15c3-1 6-1 9 1m0-15c3-2 6-2 9-1v15c-3-1-6-1-9 1V5Z"/></svg>
+                <span>Trilhas de estudo</span>
+            </a>
+            <a class="track-navigation-item is-active" href="./progresso.html" aria-current="page" data-track-progress-link>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 14v7m7-18v18m7-12v12"/></svg>
+                <span>Meu progresso</span>
+            </a>
+            <a class="track-navigation-item" href="./conta.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2H4Z"/></svg>
+                <span>Perfil</span>
+            </a>
+        </nav>
+        <button type="button" class="login-link track-logout" data-logout>Sair</button>
+    </header>
+    <main class="result-main">
+        <section class="result-card" data-study-progress-page aria-labelledby="progress-title">
+            <div class="result-header">
+                <span class="auth-eyebrow">SUA EVOLUÇÃO</span>
+                <h1 id="progress-title">Meu progresso</h1>
+                <p>Acompanhe as aulas concluídas na trilha e em cada módulo.</p>
+            </div>
+            <p data-study-progress-message role="status" aria-live="polite">Carregando seu progresso...</p>
+            <div data-study-progress-content hidden>
+                <section class="study-progress-summary" aria-labelledby="progress-track-title">
+                    <span class="auth-eyebrow" data-study-progress-level></span>
+                    <h2 id="progress-track-title" data-study-progress-title></h2>
+                    <div class="study-progress-total">
+                        <span>Conclusão das aulas</span><strong data-study-progress-percent></strong>
+                    </div>
+                    <progress max="100" value="0" data-study-progress-bar aria-label="Percentual de aulas concluídas na trilha"></progress>
+                    <p data-study-progress-count></p>
+                    <p data-study-progress-modules-count></p>
+                    <p class="study-progress-note">Este progresso considera as aulas marcadas como concluídas. Os resultados dos quizzes são acompanhados separadamente.</p>
+                </section>
+                <h2 class="study-progress-modules-title">Progresso por módulo</h2>
+                <div class="study-progress-modules" data-study-progress-modules></div>
+            </div>
+            <div class="result-actions">
+                <a class="primary-button" href="./trilha.html" data-progress-back>Voltar à trilha</a>
+                <a class="secondary-action" href="./diagnostico.html" data-progress-diagnostic hidden>Realizar diagnóstico</a>
+                <a class="secondary-action" href="./index.html">Voltar ao início</a>
+            </div>
+        </section>
+    </main>
+    <script src="./scripts/main.js?v=progresso-1"></script>
+</body>
+</html>

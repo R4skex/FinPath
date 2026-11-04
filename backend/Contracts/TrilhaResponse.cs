@@ -14,5 +14,7 @@ public record TrilhaResponse(
     string Nivel,
     string Titulo,
     string Descricao,
-    List<ModuloResponse> Modulos
+    List<ModuloResponse> Modulos,
+    string? OrigemRecomendacao = null,
+    bool PercursoConcluido = false
 );

@@ -1,6 +1,7 @@
 using System.Data;
 using FinPath.Api.Contracts;
 using Microsoft.Data.SqlClient;
+using FinPath.Api.Services;
 
 namespace FinPath.Api.Repositories;
 
@@ -55,6 +56,37 @@ public class TrilhaRepository
         await using var connection = new SqlConnection(_connectionString);
         await connection.OpenAsync(cancellationToken);
 
+        RecomendacaoTrilha? recomendacao = null;
+        if (trilhaId is null)
+        {
+            await using var evolucao = connection.CreateCommand();
+            evolucao.CommandText = """
+                SELECT
+                    (SELECT TOP (1) d.Nivel
+                     FROM dbo.Diagnosticos d
+                     WHERE d.UsuarioId = @UsuarioId
+                     ORDER BY d.CriadoEm DESC, d.Id DESC),
+                    COALESCE(MAX(CASE t.Nivel
+                        WHEN N'Iniciante' THEN 1
+                        WHEN N'Intermediário' THEN 2
+                        WHEN N'Avançado' THEN 3
+                        ELSE 0 END), 0)
+                FROM dbo.TentativasQuizTrilha tentativa
+                INNER JOIN dbo.QuizzesTrilha quiz ON quiz.Id = tentativa.QuizTrilhaId
+                INNER JOIN dbo.Trilhas t ON t.Id = quiz.TrilhaId
+                WHERE tentativa.UsuarioId = @UsuarioId
+                  AND tentativa.Status = N'Concluida'
+                  AND tentativa.Aprovado = 1;
+                """;
+            evolucao.Parameters.Add("@UsuarioId", SqlDbType.Int).Value = usuarioId;
+            await using var evolucaoReader = await evolucao.ExecuteReaderAsync(cancellationToken);
+            await evolucaoReader.ReadAsync(cancellationToken);
+            recomendacao = ProgressaoTrilha.Definir(
+                evolucaoReader.IsDBNull(0) ? null : evolucaoReader.GetString(0),
+                evolucaoReader.GetInt32(1));
+            if (recomendacao.Nivel is null) return null;
+        }
+
         await using var command = connection.CreateCommand();
 
        command.CommandText = """
@@ -83,12 +115,7 @@ public class TrilhaRepository
     FROM dbo.Trilhas t
     LEFT JOIN dbo.Modulos m ON m.TrilhaId = t.Id
     WHERE (@TrilhaId IS NOT NULL AND t.Id = @TrilhaId)
-       OR (@TrilhaId IS NULL AND t.Nivel = (
-        SELECT TOP (1) d.Nivel
-        FROM dbo.Diagnosticos d
-        WHERE d.UsuarioId = @UsuarioId
-        ORDER BY d.CriadoEm DESC, d.Id DESC
-    ))
+       OR (@TrilhaId IS NULL AND t.Nivel = @NivelRecomendado)
     ORDER BY m.Ordem;
     """;
 
@@ -96,6 +123,8 @@ public class TrilhaRepository
             usuarioId;
         command.Parameters.Add("@TrilhaId", SqlDbType.Int).Value =
             (object?)trilhaId ?? DBNull.Value;
+        command.Parameters.Add("@NivelRecomendado", SqlDbType.NVarChar, 30).Value =
+            (object?)recomendacao?.Nivel ?? DBNull.Value;
 
         await using var reader =
             await command.ExecuteReaderAsync(cancellationToken);
@@ -109,7 +138,9 @@ public class TrilhaRepository
                 reader.GetString(1),
                 reader.GetString(2),
                 reader.GetString(3),
-                new List<ModuloResponse>()
+                new List<ModuloResponse>(),
+                recomendacao?.Origem,
+                recomendacao?.PercursoConcluido ?? false
             );
 
             if (!reader.IsDBNull(4))
