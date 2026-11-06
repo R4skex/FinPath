@@ -53,6 +53,8 @@ async function atualizarHome(): Promise<void> {
 
         const usuario = await response.json();
         const nome = typeof usuario.nome === "string" ? usuario.nome.trim().split(/\s+/) : [];
+        const welcomeName = document.querySelector<HTMLElement>("[data-home-welcome-name]");
+        if (welcomeName) welcomeName.textContent = nome[0] ? `, ${nome[0]}` : "";
         const avatar = document.querySelector<HTMLElement>("[data-home-initials]");
         if (avatar && nome[0]) {
             avatar.textContent = (nome[0][0] + (nome.length > 1 ? nome[nome.length - 1][0] : ""))
