@@ -9,8 +9,30 @@ using Microsoft.AspNetCore.Authentication.Cookies;
 using Microsoft.Extensions.FileProviders;
 using Microsoft.AspNetCore.Antiforgery;
 using FinPath.Api.Services;
+using System.Threading.RateLimiting;
+using Microsoft.AspNetCore.RateLimiting;
+using Microsoft.Extensions.Options;
 
 var builder = WebApplication.CreateBuilder(args);
+
+builder.Services.Configure<TutorOptions>(
+    builder.Configuration.GetSection(TutorOptions.SectionName));
+
+builder.Services.AddHttpClient<TutorService>(client =>
+{
+    client.Timeout = TimeSpan.FromSeconds(60);
+});
+
+builder.Services.AddMemoryCache();
+builder.Services.AddHttpClient<TutorReferenciasService>(client =>
+{
+    client.Timeout = TimeSpan.FromSeconds(5);
+    client.DefaultRequestHeaders.UserAgent.ParseAdd("FinPath-Tutor/1.0");
+}).ConfigurePrimaryHttpMessageHandler(() => new HttpClientHandler
+{
+    AllowAutoRedirect = false,
+    UseCookies = false
+});
 
 builder.Services.AddScoped<UsuarioRepository>();
 builder.Services.AddScoped<IPasswordHasher<Usuario>, PasswordHasher<Usuario>>();
@@ -50,6 +72,24 @@ builder.Services.AddAntiforgery(options =>
     options.HeaderName = "X-CSRF-TOKEN";
 });
 
+builder.Services.AddRateLimiter(options =>
+{
+    options.RejectionStatusCode =
+        StatusCodes.Status429TooManyRequests;
+
+    options.AddPolicy("tutor", context =>
+        RateLimitPartition.GetFixedWindowLimiter(
+            partitionKey: context.User.FindFirstValue(
+                ClaimTypes.NameIdentifier) ?? "anonimo",
+            factory: _ => new FixedWindowRateLimiterOptions
+            {
+                PermitLimit = 5,
+                Window = TimeSpan.FromMinutes(1),
+                QueueLimit = 0,
+                AutoReplenishment = true
+            }));
+});
+
 builder.Services.AddScoped<PerguntaRepository>();
 builder.Services.AddScoped<DiagnosticoRepository>();
 builder.Services.AddScoped<TrilhaRepository>();
@@ -58,6 +98,7 @@ builder.Services.AddSingleton<AulaCatalogo>();
 builder.Services.AddScoped<ProgressoAulaRepository>();
 builder.Services.AddScoped<QuizRepository>();
 builder.Services.AddScoped<QuizTrilhaRepository>();
+builder.Services.AddScoped<TutorConteudoService>();
 
 var app = builder.Build();
 var frontendPath = Path.GetFullPath(
@@ -65,8 +106,10 @@ var frontendPath = Path.GetFullPath(
 
 var frontendProvider = new PhysicalFileProvider(frontendPath);
 
+app.UseRouting();
 app.UseAuthentication();
 app.UseAuthorization();
+app.UseRateLimiter();
 
 // As páginas HTML das aulas continuam exigindo a sessão autenticada.
 app.Use(async (context, next) =>
@@ -952,5 +995,150 @@ app.MapGet("/api/avaliacao-trilha/tentativas/{tentativaId:int}", async (
         ? Results.NotFound(new { mensagem = "Revisão não disponível para esta tentativa." })
         : Results.Ok(resultado);
 }).RequireAuthorization();
+
+app.MapPost("/api/tutor/perguntar", async (
+    TutorPerguntaRequest request,
+    HttpContext context,
+    IAntiforgery antiforgery,
+    AulaRepository aulas,
+    TutorConteudoService conteudos,
+    TutorReferenciasService referencias,
+    TutorService tutor,
+    IOptions<TutorOptions> options,
+    ILogger<Program> logger,
+    CancellationToken cancellationToken) =>
+{
+    context.Response.Headers.CacheControl = "no-store";
+
+    if (!int.TryParse(
+        context.User.FindFirstValue(ClaimTypes.NameIdentifier),
+        out _))
+    {
+        return Results.Unauthorized();
+    }
+
+    try
+    {
+        await antiforgery.ValidateRequestAsync(context);
+    }
+    catch (AntiforgeryValidationException)
+    {
+        return Results.BadRequest(new
+        {
+            mensagem = "Sessão de segurança inválida. Atualize a página."
+        });
+    }
+
+    if (request.AulaId <= 0 ||
+        string.IsNullOrWhiteSpace(request.Pergunta) ||
+        request.Pergunta.Trim().Length is < 3 or > 1000)
+    {
+        return Results.BadRequest(new
+        {
+            mensagem =
+                "Informe uma aula válida e uma pergunta de 3 a 1000 caracteres."
+        });
+    }
+
+    var configuracao = options.Value;
+
+    if (!configuracao.Habilitado ||
+        string.IsNullOrWhiteSpace(configuracao.Modelo))
+    {
+        return Results.Json(
+            new { mensagem = "O tutor está indisponível no momento." },
+            statusCode: StatusCodes.Status503ServiceUnavailable);
+    }
+
+    try
+    {
+        var aula = await aulas.BuscarPorIdAsync(
+            request.AulaId,
+            cancellationToken);
+
+        if (aula is null)
+        {
+            return Results.NotFound(new
+            {
+                mensagem = "Aula não encontrada."
+            });
+        }
+
+        var conteudo = await conteudos.ObterAsync(
+            aula.Id,
+            aula.ModuloId,
+            cancellationToken);
+
+        if (string.IsNullOrWhiteSpace(conteudo))
+        {
+            return Results.Json(
+                new
+                {
+                    mensagem = "Esta aula ainda não possui conteúdo para o tutor."
+                },
+                statusCode: StatusCodes.Status503ServiceUnavailable);
+        }
+
+        var fontes = await referencias.ConsultarAsync(
+            await conteudos.ObterReferenciasAsync(aula.Id, aula.ModuloId, cancellationToken),
+            cancellationToken);
+
+        var resposta = await tutor.ResponderAsync(
+            conteudo + "\n\n" + fontes.Conteudo,
+            request.Pergunta.Trim(),
+            cancellationToken);
+
+        return Results.Ok(
+            new TutorRespostaResponse(aula.Id, resposta, fontes.Referencias));
+    }
+    catch (OperationCanceledException)
+        when (!cancellationToken.IsCancellationRequested)
+    {
+        return Results.Json(
+            new { mensagem = "O tutor demorou para responder. Tente novamente." },
+            statusCode: StatusCodes.Status504GatewayTimeout);
+    }
+    catch (HttpRequestException exception)
+    {
+        logger.LogWarning(
+            "Falha na consulta do tutor ao provedor. HTTP: {StatusCode}",
+            exception.StatusCode is { } code ? (int)code : 0);
+
+        var mensagem = exception.StatusCode switch
+        {
+            System.Net.HttpStatusCode.Unauthorized =>
+                "O Ollama recusou o acesso. Confira a configuração local.",
+            System.Net.HttpStatusCode.Forbidden =>
+                "O Ollama recusou o acesso. Confira a configuração local.",
+            System.Net.HttpStatusCode.NotFound =>
+                "Modelo local não encontrado. Execute: ollama pull qwen2.5:1.5b.",
+            System.Net.HttpStatusCode.TooManyRequests =>
+                "O serviço local está ocupado. Aguarde e tente novamente.",
+            _ => "Não foi possível consultar a IA local. Verifique se o Ollama está aberto."
+        };
+
+        return Results.Json(
+            new { mensagem },
+            statusCode: StatusCodes.Status503ServiceUnavailable);
+    }
+    catch (Exception exception)
+        when (exception is InvalidOperationException
+            or InvalidOperationException
+            or System.Text.Json.JsonException
+            or IOException
+            or Microsoft.Data.SqlClient.SqlException)
+    {
+        // Registra somente o tipo do erro, sem chave ou pergunta.
+        logger.LogWarning(
+            "Falha no tutor. Tipo: {ErrorType}",
+            exception.GetType().Name);
+
+        return Results.Json(
+            new { mensagem = "Não foi possível responder agora. Tente novamente." },
+            statusCode: StatusCodes.Status503ServiceUnavailable);
+    }
+})
+.RequireAuthorization()
+.RequireRateLimiting("tutor");
 
 app.Run();

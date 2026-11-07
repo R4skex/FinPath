@@ -1,0 +1,46 @@
+.lesson-tutor {
+    margin: 36px 0;
+    padding: 28px;
+    border: 1px solid #dbe5f4;
+    border-radius: 16px;
+    background: #f8faff;
+    color: #0f172a;
+    font-size: 16px;
+    line-height: 1.6;
+}
+.lesson-tutor h2 { margin: 0 0 8px; font-size: 24px; }
+.lesson-tutor .tutor-description { margin: 0 0 24px; color: #475569; }
+.lesson-tutor label { display: block; font-weight: 600; }
+.lesson-tutor textarea {
+    display: block; width: 100%; box-sizing: border-box;
+    margin: 8px 0 12px; padding: 14px 16px; min-height: 112px;
+    border: 1px solid #94a3b8; border-radius: 10px;
+    background: #fff; color: #0f172a; font: inherit; resize: vertical;
+}
+.lesson-tutor :is(textarea, button, summary, a):focus-visible {
+    outline: 3px solid #2563eb; outline-offset: 3px;
+}
+.tutor-form-footer { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.tutor-form-footer > span { color: #64748b; font-size: 13px; }
+.lesson-tutor .primary-button { border: 0; font: inherit; font-weight: 600; cursor: pointer; padding: 12px 20px; }
+.lesson-tutor button:disabled { opacity: .65; cursor: wait; }
+.lesson-tutor #tutor-status { margin: 12px 0; color: #475569; font-size: 14px; }
+.lesson-tutor #tutor-status:empty { display: none; }
+.lesson-tutor #tutor-resultado > h3 { margin: 24px 0 12px; font-size: 18px; }
+.tutor-excerpt { margin: 0 0 16px; padding: 20px; border: 1px solid #e2e8f0; border-left: 4px solid #2563eb; border-radius: 10px; background: #fff; }
+.tutor-excerpt blockquote { margin: 0; line-height: 1.75; overflow-wrap: anywhere; white-space: pre-wrap; }
+.tutor-excerpt figcaption { margin-top: 16px; padding-top: 12px; border-top: 1px solid #e2e8f0; font-size: 13px; }
+.lesson-tutor a { color: #1d4ed8; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.tutor-source-hint { display: block; color: #64748b; margin-top: 4px; }
+.tutor-truncation, .tutor-empty { color: #475569; margin: 12px 0; }
+.tutor-truncation { font-size: 13px; }
+.tutor-references { margin-top: 20px; padding-top: 16px; border-top: 1px solid #dbe5f4; font-size: 14px; }
+.tutor-references summary { cursor: pointer; color: #334155; font-weight: 600; }
+.tutor-references ul { margin: 16px 0 0; padding-left: 20px; }
+.tutor-references li { margin-bottom: 14px; }
+.tutor-reference-status { display: block; color: #64748b; font-size: 13px; }
+@media (max-width: 600px) {
+    .lesson-tutor { padding: 18px; margin: 28px 0; }
+    .tutor-form-footer { align-items: stretch; flex-direction: column; gap: 10px; }
+    .tutor-excerpt { padding: 16px; }
+}
