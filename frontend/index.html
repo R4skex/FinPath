@@ -6,7 +6,7 @@
 
     <title>FINPATH | Educação Financeira</title>
 
-    <link rel="stylesheet" href="./styles/main.css?v=home-icones-6">
+    <link rel="stylesheet" href="./styles/main.css?v=home-conta-hover-13">
 </head>
 
 <body class="home-page">
@@ -48,10 +48,28 @@
                     <svg class="home-svg home-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
                 </button>
                 <nav class="account-options" id="account-options" aria-label="Minha conta" hidden>
-                    <a href="./conta.html">Minha conta</a>
-                    <a href="./trilha.html">Minha trilha</a>
-                    <a href="./historico-avaliacoes.html">Histórico de avaliações</a>
-                    <button type="button" data-logout>Sair da conta</button>
+                    <span class="account-options-heading">Sua conta</span>
+                    <a href="./conta.html">
+                        <span class="account-option-icon"><svg class="home-svg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg></span>
+                        <span>Minha conta</span>
+                        <svg class="home-svg account-option-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+                    </a>
+                    <a href="./trilha.html">
+                        <span class="account-option-icon"><svg class="home-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3 4 21M16 3l4 18M12 3v3m0 5v3m0 5v2"/></svg></span>
+                        <span>Minha trilha</span>
+                        <svg class="home-svg account-option-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+                    </a>
+                    <a href="./historico-avaliacoes.html">
+                        <span class="account-option-icon"><svg class="home-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11a9 9 0 1 1 2.6 7M3 4v7h7m2-4v5l3 2"/></svg></span>
+                        <span>Histórico de avaliações</span>
+                        <svg class="home-svg account-option-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+                    </a>
+                    <div class="account-options-footer">
+                        <button type="button" data-logout>
+                            <span class="account-option-icon"><svg class="home-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v16h5m5-12 4 4-4 4M9 12h12"/></svg></span>
+                            <span>Sair da conta</span>
+                        </button>
+                    </div>
                 </nav>
             </div>
         </div>
@@ -157,13 +175,13 @@
 
 
         <!-- COMO FUNCIONA -->
-        <section class="how-it-works" id="como-funciona">
+        <section class="how-it-works" id="como-funciona" aria-labelledby="how-it-works-title">
 
             <div class="section-header">
 
-                <span>COMO FUNCIONA</span>
+                <span class="how-eyebrow"><svg class="home-svg" aria-hidden="true"><use href="#home-icon-compass"/></svg>COMO FUNCIONA</span>
 
-                <h2>
+                <h2 id="how-it-works-title">
                     Seu aprendizado começa com você
                 </h2>
 
@@ -175,12 +193,13 @@
             </div>
 
 
-            <div class="steps">
+            <ol class="steps">
 
-                <div class="step-card">
+                <li class="step-card">
 
-                    <div class="step-number">
-                        01
+                    <div class="step-heading">
+                        <span class="step-icon"><svg class="home-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H5v17h14V4h-4M9 3h6v4H9V3Zm0 9h6m-6 4h4"/></svg></span>
+                        <span class="step-number">Etapa 01</span>
                     </div>
 
                     <h3>Faça o diagnóstico</h3>
@@ -190,13 +209,14 @@
                         seu conhecimento financeiro atual.
                     </p>
 
-                </div>
+                </li>
 
 
-                <div class="step-card">
+                <li class="step-card">
 
-                    <div class="step-number">
-                        02
+                    <div class="step-heading">
+                        <span class="step-icon"><svg class="home-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3 4 21M16 3l4 18M12 3v3m0 5v3m0 5v2"/></svg></span>
+                        <span class="step-number">Etapa 02</span>
                     </div>
 
                     <h3>Receba sua trilha</h3>
@@ -206,13 +226,14 @@
                         adequado ao seu nível e aos seus objetivos.
                     </p>
 
-                </div>
+                </li>
 
 
-                <div class="step-card">
+                <li class="step-card">
 
-                    <div class="step-number">
-                        03
+                    <div class="step-heading">
+                        <span class="step-icon"><svg class="home-svg" aria-hidden="true"><use href="#home-icon-chart"/></svg></span>
+                        <span class="step-number">Etapa 03</span>
                     </div>
 
                     <h3>Aprenda e evolua</h3>
@@ -222,34 +243,36 @@
                         seu progresso ao longo da jornada.
                     </p>
 
-                </div>
+                </li>
 
-            </div>
+            </ol>
 
         </section>
 
 
         <!-- TRILHAS -->
-        <section class="learning-paths" id="trilhas">
+        <section class="learning-paths" id="trilhas" aria-labelledby="learning-paths-title">
 
             <div class="section-header">
 
-                <span>TRILHAS DE APRENDIZADO</span>
+                <span class="paths-eyebrow"><svg class="home-svg" aria-hidden="true"><use href="#home-icon-layers"/></svg>TRILHAS DE APRENDIZADO</span>
 
-                <h2>
+                <h2 id="learning-paths-title">
                     Do básico ao mercado financeiro
                 </h2>
 
+                <p>Encontre seu ponto de partida e avance no seu ritmo.</p>
             </div>
 
 
             <div class="path-cards">
 
-                <article class="path-card">
+                <article class="path-card path-card-beginner">
 
-                    <span class="path-level">
-                        INICIANTE
-                    </span>
+                    <div class="path-card-heading">
+                        <span class="path-icon"><svg class="home-svg difficulty-bars" viewBox="0 0 24 24" aria-hidden="true"><rect class="is-filled" x="3" y="15" width="4" height="6" rx="1"/><rect x="10" y="10" width="4" height="11" rx="1"/><rect x="17" y="4" width="4" height="17" rx="1"/></svg></span>
+                        <span class="path-level">Iniciante</span>
+                    </div>
 
                     <h3>
                         Fundamentos financeiros
@@ -260,18 +283,19 @@
                         os conceitos básicos.
                     </p>
 
-                    <a href="./trilha.html?trilhaId=1">
-                        Acessar trilha →
+                    <a href="./trilha.html?trilhaId=1" aria-label="Acessar trilha Fundamentos financeiros">
+                        Acessar trilha <svg class="home-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
                     </a>
 
                 </article>
 
 
-                <article class="path-card">
+                <article class="path-card path-card-intermediate">
 
-                    <span class="path-level">
-                        INTERMEDIÁRIO
-                    </span>
+                    <div class="path-card-heading">
+                        <span class="path-icon"><svg class="home-svg difficulty-bars" viewBox="0 0 24 24" aria-hidden="true"><rect class="is-filled" x="3" y="15" width="4" height="6" rx="1"/><rect class="is-filled" x="10" y="10" width="4" height="11" rx="1"/><rect x="17" y="4" width="4" height="17" rx="1"/></svg></span>
+                        <span class="path-level">Intermediário</span>
+                    </div>
 
                     <h3>
                         Planejamento e primeiros investimentos
@@ -282,18 +306,19 @@
                         risco, retorno e liquidez.
                     </p>
 
-                    <a href="./trilha.html?trilhaId=2">
-                        Acessar trilha →
+                    <a href="./trilha.html?trilhaId=2" aria-label="Acessar trilha Planejamento e primeiros investimentos">
+                        Acessar trilha <svg class="home-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
                     </a>
 
                 </article>
 
 
-                <article class="path-card">
+                <article class="path-card path-card-advanced">
 
-                    <span class="path-level">
-                        AVANÇADO
-                    </span>
+                    <div class="path-card-heading">
+                        <span class="path-icon"><svg class="home-svg difficulty-bars" viewBox="0 0 24 24" aria-hidden="true"><rect class="is-filled" x="3" y="15" width="4" height="6" rx="1"/><rect class="is-filled" x="10" y="10" width="4" height="11" rx="1"/><rect class="is-filled" x="17" y="4" width="4" height="17" rx="1"/></svg></span>
+                        <span class="path-level">Avançado</span>
+                    </div>
 
                     <h3>
                         Análise de investimentos
@@ -304,8 +329,8 @@
                         gestão de riscos, carteiras e derivativos.
                     </p>
 
-                    <a href="./trilha.html?trilhaId=3">
-                        Acessar trilha →
+                    <a href="./trilha.html?trilhaId=3" aria-label="Acessar trilha Análise de investimentos">
+                        Acessar trilha <svg class="home-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
                     </a>
 
                 </article>
@@ -316,9 +341,11 @@
 
 
         <!-- CTA -->
-        <section class="cta">
+        <section class="cta" aria-labelledby="home-cta-title">
 
-            <h2>
+            <span class="cta-eyebrow">Seu próximo passo</span>
+
+            <h2 id="home-cta-title">
                 Pronto para começar seu caminho?
             </h2>
 
@@ -327,7 +354,9 @@
             </p>
 
             <a href="./registro.html" class="cta-button">
+                <svg class="home-svg" aria-hidden="true"><use href="#home-icon-chart"/></svg>
                 Iniciar diagnóstico
+                <svg class="home-svg cta-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
             </a>
 
         </section>
@@ -336,20 +365,20 @@
 
 
     <!-- FOOTER -->
-    <footer id="sobre">
-        <button type="button" class="home-logout" data-member-action data-logout hidden>Sair da conta</button>
-
-        <div class="footer-logo">
-            FIN<span>PATH</span>
+    <footer class="home-footer" id="sobre">
+        <div class="home-footer-main">
+            <div class="home-footer-brand">
+                <a class="footer-logo" href="#inicio" aria-label="FINPATH — voltar ao início">FIN<span>PATH</span></a>
+                <p>Plataforma educacional de educação financeira.</p>
+            </div>
+            <button type="button" class="home-logout" data-member-action data-logout hidden>
+                <svg class="home-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v16h5m5-12 4 4-4 4M9 12h12"/></svg>
+                Sair da conta
+            </button>
         </div>
-
-        <p>
-            Plataforma educacional de educação financeira.
-        </p>
-
-        <p class="copyright">
-            © 2026 FINPATH — Projeto acadêmico
-        </p>
+        <div class="home-footer-bottom">
+            <p class="copyright">© 2026 FINPATH — Projeto acadêmico</p>
+        </div>
 
     </footer>
 
