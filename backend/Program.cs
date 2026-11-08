@@ -20,10 +20,11 @@ builder.Services.Configure<TutorOptions>(
 
 builder.Services.AddHttpClient<TutorService>(client =>
 {
-    client.Timeout = TimeSpan.FromSeconds(60);
+    client.Timeout = TimeSpan.FromSeconds(150);
 });
 
 builder.Services.AddMemoryCache();
+builder.Services.AddSingleton<TutorBaseConhecimento>();
 builder.Services.AddHttpClient<TutorReferenciasService>(client =>
 {
     client.Timeout = TimeSpan.FromSeconds(5);
@@ -1002,7 +1003,7 @@ app.MapPost("/api/tutor/perguntar", async (
     IAntiforgery antiforgery,
     AulaRepository aulas,
     TutorConteudoService conteudos,
-    TutorReferenciasService referencias,
+    TutorBaseConhecimento baseConhecimento,
     TutorService tutor,
     IOptions<TutorOptions> options,
     ILogger<Program> logger,
@@ -1079,17 +1080,19 @@ app.MapPost("/api/tutor/perguntar", async (
                 statusCode: StatusCodes.Status503ServiceUnavailable);
         }
 
-        var fontes = await referencias.ConsultarAsync(
-            await conteudos.ObterReferenciasAsync(aula.Id, aula.ModuloId, cancellationToken),
-            cancellationToken);
-
-        var resposta = await tutor.ResponderAsync(
-            conteudo + "\n\n" + fontes.Conteudo,
+        var inicioBusca = System.Diagnostics.Stopwatch.StartNew();
+        var trechos = baseConhecimento.Buscar(request.Pergunta.Trim(), conteudo);
+        logger.LogInformation("Busca RAG: {Milissegundos} ms, {Trechos} trechos, {Caracteres} caracteres.",
+            inicioBusca.ElapsedMilliseconds, trechos.Count, trechos.Sum(t => t.Texto.Length));
+        var inicioGeracao = System.Diagnostics.Stopwatch.StartNew();
+        var resposta = await tutor.ResponderComTrechosAsync(
+            trechos,
             request.Pergunta.Trim(),
             cancellationToken);
 
-        return Results.Ok(
-            new TutorRespostaResponse(aula.Id, resposta, fontes.Referencias));
+        logger.LogInformation("Geração do tutor: {Milissegundos} ms.", inicioGeracao.ElapsedMilliseconds);
+        return Results.Ok(new TutorRespostaResponse(aula.Id, resposta.Resposta,
+            baseConhecimento.ReferenciasUsadas(resposta.Trechos), resposta.Trechos));
     }
     catch (OperationCanceledException)
         when (!cancellationToken.IsCancellationRequested)
@@ -1111,7 +1114,7 @@ app.MapPost("/api/tutor/perguntar", async (
             System.Net.HttpStatusCode.Forbidden =>
                 "O Ollama recusou o acesso. Confira a configuração local.",
             System.Net.HttpStatusCode.NotFound =>
-                "Modelo local não encontrado. Execute: ollama pull qwen2.5:1.5b.",
+                "Modelo local não encontrado. Execute: ollama pull qwen2.5:7b.",
             System.Net.HttpStatusCode.TooManyRequests =>
                 "O serviço local está ocupado. Aguarde e tente novamente.",
             _ => "Não foi possível consultar a IA local. Verifique se o Ollama está aberto."

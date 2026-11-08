@@ -13,6 +13,8 @@ public sealed class TutorReferenciasService(HttpClient client, IMemoryCache cach
     {
         "https://www.gov.br/investidor/pt-br/investir/tipos-de-investimentos/derivativos",
         "https://www.gov.br/investidor/pt-br/investir/tipos-de-investimentos/derivativos/para-que-servem-os-derivativos",
+        "https://www.gov.br/investidor/pt-br/investir/tipos-de-investimentos/titulos-publicos",
+        "https://www.gov.br/investidor/pt-br/investir/antes-de-investir/entenda-as-caracteristicas-dos-investimentos",
         "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/derivative-instrument-market-features"
     };
 

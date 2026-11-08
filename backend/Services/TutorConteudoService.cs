@@ -76,8 +76,13 @@ public sealed class TutorConteudoService
         var texto = string.Join(
             "\n\n",
             partes.Select(parte =>
-                System.Text.RegularExpressions.Regex.Replace(
-                    HtmlEntity.DeEntitize(parte.InnerText), @"\s+", " ").Trim())
+            {
+                var secao = HtmlEntity.DeEntitize(parte.SelectSingleNode("preceding::h2[1]")?.InnerText ?? "").Trim();
+                if (secao.StartsWith("Referências")) return "";
+                var paragrafo = System.Text.RegularExpressions.Regex.Replace(
+                    HtmlEntity.DeEntitize(parte.InnerText), @"\s+", " ").Trim();
+                return secao.Length == 0 ? paragrafo : $"Seção: {secao}\n{paragrafo}";
+            })
                 .Where(parte => !string.IsNullOrWhiteSpace(parte)));
 
         if (string.IsNullOrWhiteSpace(texto))

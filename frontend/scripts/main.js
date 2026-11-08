@@ -63,7 +63,8 @@ function atualizarHome() {
             const usuario = yield response.json();
             const nome = typeof usuario.nome === "string" ? usuario.nome.trim().split(/\s+/) : [];
             const welcomeName = document.querySelector("[data-home-welcome-name]");
-            if (welcomeName) welcomeName.textContent = nome[0] ? `, ${nome[0]}` : "";
+            if (welcomeName)
+                welcomeName.textContent = nome[0] ? `, ${nome[0]}` : "";
             const avatar = document.querySelector("[data-home-initials]");
             if (avatar && nome[0]) {
                 avatar.textContent = (nome[0][0] + (nome.length > 1 ? nome[nome.length - 1][0] : ""))
@@ -1436,6 +1437,21 @@ function configurarProgressoAula(page, aulaId) {
     });
 }
 // Renderiza os elementos editoriais da aula sem interpretar HTML do servidor.
+function carregarTutorAula(aulaId) {
+    const pagina = document.querySelector("[data-lesson-page][data-lesson-id]");
+    if (!Number.isSafeInteger(aulaId) || aulaId <= 0 || Number(pagina === null || pagina === void 0 ? void 0 : pagina.dataset.lessonId) !== aulaId ||
+        document.getElementById("tutor-painel") ||
+        document.querySelector('script[src^="/scripts/tutor.js"]')) {
+        return;
+    }
+    const script = document.createElement("script");
+    script.src = "/scripts/tutor.js?v=10";
+    script.addEventListener("error", () => {
+        script.remove();
+        console.warn("Não foi possível carregar o painel do tutor.");
+    });
+    document.body.append(script);
+}
 function carregarAula() {
     return __awaiter(this, void 0, void 0, function* () {
         const page = document.querySelector("[data-lesson-page]");
@@ -1494,6 +1510,7 @@ function carregarAula() {
             back.textContent = "Voltar às aulas do módulo";
             document.title = `${aula.titulo} | FINPATH`;
             message.textContent = "";
+            carregarTutorAula(aula.id);
             yield configurarProgressoAula(page, aula.id);
         }
         catch (error) {

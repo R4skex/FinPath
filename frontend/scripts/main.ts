@@ -1641,6 +1641,23 @@ async function configurarProgressoAula(
 
 // Renderiza os elementos editoriais da aula sem interpretar HTML do servidor.
 
+function carregarTutorAula(aulaId: number): void {
+    const pagina = document.querySelector<HTMLElement>("[data-lesson-page][data-lesson-id]");
+    if (!Number.isSafeInteger(aulaId) || aulaId <= 0 || Number(pagina?.dataset.lessonId) !== aulaId ||
+        document.getElementById("tutor-painel") ||
+        document.querySelector('script[src^="/scripts/tutor.js"]')) {
+        return;
+    }
+
+    const script = document.createElement("script");
+    script.src = "/scripts/tutor.js?v=10";
+    script.addEventListener("error", () => {
+        script.remove();
+        console.warn("Não foi possível carregar o painel do tutor.");
+    });
+    document.body.append(script);
+}
+
 async function carregarAula(): Promise<void> {
     const page =
         document.querySelector<HTMLElement>("[data-lesson-page]");
@@ -1718,6 +1735,7 @@ async function carregarAula(): Promise<void> {
 
         document.title = `${aula.titulo} | FINPATH`;
         message.textContent = "";
+        carregarTutorAula(aula.id);
         await configurarProgressoAula(page, aula.id);
     } catch (error) {
         message.textContent = error instanceof Error

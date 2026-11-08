@@ -12,7 +12,6 @@
     <title>Fundamentos dos derivativos | FINPATH</title>
 
     <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
-    <link rel="stylesheet" href="/styles/tutor.css?v=1">
 </head>
 
 <body class="result-page lesson-page study-content-page">
@@ -649,34 +648,7 @@
                 </ul>
             </div>
 
-            <section class="lesson-tutor" aria-labelledby="tutor-title">
-                <h2 id="tutor-title">Tirar dúvida com IA</h2>
-                <p class="tutor-description">Encontre trechos da aula e das referências para esclarecer sua dúvida. Confira sempre o contexto na fonte.</p>
 
-                <form id="tutor-form">
-                    <label for="tutor-pergunta">Sua pergunta</label>
-                    <textarea
-                        id="tutor-pergunta"
-                        name="pergunta"
-                        rows="4"
-                        minlength="3"
-                        maxlength="1000"
-                        placeholder="Ex.: qual a diferença entre futuros e opções?"
-                        required
-                        aria-describedby="tutor-help"
-                    ></textarea>
-                    <div class="tutor-form-footer">
-                        <span id="tutor-help">De 3 a 1.000 caracteres.</span>
-                        <button id="tutor-enviar" class="primary-button" type="submit">Enviar pergunta</button>
-                    </div>
-                </form>
-
-                <p id="tutor-status" role="status" aria-live="polite"></p>
-                <div id="tutor-resultado" hidden>
-                    <h3>O que encontramos no material</h3>
-                    <div id="tutor-resposta"></div>
-                </div>
-            </section>
 
             <button
                 class="auth-submit"
@@ -709,6 +681,5 @@
     </main>
 
     <script src="/scripts/main.js?v=study-navigation-1"></script>
-    <script src="/scripts/tutor.js?v=3"></script>
 </body>
 </html>

@@ -6,5 +6,5 @@ public sealed class TutorOptions
 
     public bool Habilitado { get; set; }
 
-    public string Modelo { get; set; } = "qwen2.5:1.5b";
+    public string Modelo { get; set; } = "qwen2.5:7b";
 }

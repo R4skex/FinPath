@@ -1,4 +1,59 @@
 (() => {
+    const paginaAula = document.querySelector("[data-lesson-page][data-lesson-id]");
+    const idPagina = Number(paginaAula?.dataset.lessonId);
+    if (!Number.isInteger(idPagina) || idPagina <= 0 || document.getElementById("tutor-painel")) return;
+
+    if (!document.querySelector('link[href^="/styles/tutor.css"]')) {
+        const estilo = document.createElement("link");
+        estilo.rel = "stylesheet";
+        estilo.href = "/styles/tutor.css?v=5";
+        document.head.append(estilo);
+    }
+
+    // HTML fixo compartilhado; perguntas e respostas continuam usando textContent.
+    const estrutura = document.createElement("template");
+    estrutura.innerHTML = `
+<button id="tutor-abrir" class="tutor-launcher" type="button" aria-controls="tutor-painel" aria-expanded="false">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="7" width="14" height="13" rx="4"/><path d="M12 7V3m-2 0h4M5 12H3v4h2m14-4h2v4h-2M9 12v2m6-2v2m-6 3h6"/></svg>
+    Perguntar ao tutor
+</button>
+<aside id="tutor-painel" class="lesson-tutor tutor-panel" role="dialog" aria-labelledby="tutor-title" hidden>
+    <header class="tutor-panel-header">
+        <div class="tutor-panel-heading">
+            <span class="tutor-header-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="5" y="7" width="14" height="13" rx="4"/><path d="M12 7V3m-2 0h4M5 12H3v4h2m14-4h2v4h-2M9 12v2m6-2v2m-6 3h6"/></svg></span>
+            <div><span class="tutor-eyebrow">APOIO AO APRENDIZADO</span><h2 id="tutor-title">Tutor FinPath</h2></div>
+        </div>
+        <button id="tutor-fechar" class="tutor-close" type="button" aria-label="Fechar tutor"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+    </header>
+    <div class="tutor-panel-body">
+    <form id="tutor-form">
+        <label for="tutor-pergunta">Sua pergunta</label>
+        <textarea
+            id="tutor-pergunta"
+            name="pergunta"
+            rows="4"
+            minlength="3"
+            maxlength="1000"
+            placeholder="Ex.: pode explicar esse conceito de forma simples?"
+            required
+            aria-describedby="tutor-help"
+        ></textarea>
+        <div class="tutor-form-footer">
+            <span id="tutor-help">Até 1.000 caracteres. Cada pergunta é independente.</span>
+            <button id="tutor-enviar" class="primary-button" type="submit">Enviar pergunta</button>
+        </div>
+    </form>
+
+    <p id="tutor-status" role="status" aria-live="polite"></p>
+    <div id="tutor-resultado" hidden>
+        <h3>Explicação da IA</h3>
+        <p class="tutor-ai-notice">A IA pode cometer erros. Confira as informações no material de estudo.</p>
+        <div id="tutor-resposta"></div>
+    </div>
+    </div>
+</aside>
+    `;
+    document.body.append(estrutura.content);
     const form = document.getElementById("tutor-form");
     if (!form) return;
 
@@ -7,9 +62,69 @@
     const status = document.getElementById("tutor-status");
     const resultado = document.getElementById("tutor-resultado");
     const resposta = document.getElementById("tutor-resposta");
-    const aulaId = Number(
-        document.querySelector("[data-lesson-id]")?.dataset.lessonId
-    );
+    const painel = document.getElementById("tutor-painel");
+    const abrir = document.getElementById("tutor-abrir");
+    const fechar = document.getElementById("tutor-fechar");
+    const mobile = window.matchMedia("(max-width: 800px)");
+    let focoAnterior;
+    const inertes = new Map();
+    if (painel && abrir && fechar) {
+        function atualizarModal() {
+            for (const [elemento, anterior] of inertes) elemento.inert = anterior;
+            inertes.clear();
+            const modal = !painel.hidden && mobile.matches;
+            painel.setAttribute("aria-modal", String(modal));
+            document.body.classList.toggle("tutor-mobile-open", modal);
+            if (modal) {
+                for (const elemento of document.body.children) {
+                    if (elemento === painel || elemento === abrir || elemento.tagName === "SCRIPT") continue;
+                    inertes.set(elemento, elemento.inert);
+                    elemento.inert = true;
+                }
+                if (!painel.contains(document.activeElement)) fechar.focus();
+            }
+        }
+        abrir.addEventListener("click", () => {
+            focoAnterior = document.activeElement;
+            painel.hidden = false;
+            abrir.hidden = true;
+            abrir.setAttribute("aria-expanded", "true");
+            document.body.classList.add("tutor-panel-open");
+            atualizarModal();
+            fechar.focus();
+        });
+        function fecharPainel() {
+            painel.hidden = true;
+            abrir.hidden = false;
+            abrir.setAttribute("aria-expanded", "false");
+            document.body.classList.remove("tutor-panel-open");
+            atualizarModal();
+            (focoAnterior?.isConnected ? focoAnterior : abrir).focus();
+        }
+        fechar.addEventListener("click", fecharPainel);
+        document.addEventListener("keydown", event => {
+            if (event.key === "Escape" && !painel.hidden) {
+                event.preventDefault();
+                fecharPainel();
+            }
+        });
+        mobile.addEventListener("change", atualizarModal);
+        painel.addEventListener("keydown", event => {
+            if (event.key === "Escape") { event.preventDefault(); fecharPainel(); }
+            if (event.key !== "Tab" || !mobile.matches) return;
+            const elementos = [...painel.querySelectorAll("button, textarea, a[href], summary, [tabindex='0']")]
+                .filter(el => !el.disabled && el.getClientRects().length);
+            const primeiro = elementos[0];
+            const ultimo = elementos.at(-1);
+            if (event.shiftKey && document.activeElement === primeiro) {
+                event.preventDefault(); ultimo?.focus();
+            } else if (!event.shiftKey && document.activeElement === ultimo) {
+                event.preventDefault(); primeiro?.focus();
+            }
+        });
+
+    }
+    const aulaId = idPagina;
     let enviando = false;
     const fontes = document.createElement("details");
     fontes.className = "tutor-references";
@@ -33,39 +148,18 @@
         return elemento;
     }
 
-    function mostrarResposta(texto) {
+    function mostrarResposta(dados) {
         resposta.replaceChildren();
-        const trechos = texto.split(/\[Trecho \d+\]\s*/).slice(1);
-        if (!trechos.length) {
-            const mensagem = document.createElement("p");
-            mensagem.className = "tutor-empty";
-            mensagem.textContent = texto;
-            resposta.append(mensagem);
-            return;
+        const explicacao = document.createElement("div");
+        explicacao.className = "tutor-explanation";
+        for (const paragrafo of dados.resposta.split(/\n\s*\n/).filter(p => p.trim())) {
+            const texto = document.createElement("p");
+            texto.textContent = paragrafo.trim();
+            explicacao.append(texto);
         }
-        for (const trecho of trechos) {
-            const fonte = trecho.match(/^Fonte:\s*([^\n]+)\nURL:\s*(https:\/\/[^\s]+)\n([\s\S]*)$/);
-            const card = document.createElement("figure");
-            card.className = "tutor-excerpt";
-            const citacao = document.createElement("blockquote");
-            citacao.textContent = (fonte ? fonte[3] : trecho).trim();
-            const legenda = document.createElement("figcaption");
-            legenda.append(criarFonte(fonte ? fonte[1] : "Material desta aula", fonte?.[2]));
-            if (fonte) {
-                const orientacao = document.createElement("span");
-                orientacao.textContent = "Abrir fonte ↗";
-                orientacao.className = "tutor-source-hint";
-                legenda.append(orientacao);
-            }
-            card.append(citacao, legenda);
-            resposta.append(card);
-        }
-        if (texto.includes("[…]")) {
-            const nota = document.createElement("p");
-            nota.className = "tutor-truncation";
-            nota.textContent = "Exibimos citações curtas. Abra a fonte para continuar a leitura.";
-            resposta.append(nota);
-        }
+        resposta.append(explicacao);
+
+
     }
 
     form.addEventListener("submit", async (event) => {
@@ -90,11 +184,12 @@
         resposta.textContent = "";
         fontes.replaceChildren();
         fontes.open = false;
+        fontes.hidden = true;
         enviar.textContent = "Consultando…";
         status.textContent = "Preparando sua pergunta...";
 
         const controller = new AbortController();
-        const timeout = setTimeout(() => controller.abort(), 75000);
+        const timeout = setTimeout(() => controller.abort(), 165000);
 
         try {
             const csrfResponse = await fetch("/api/auth/csrf", {
@@ -137,13 +232,18 @@
             }
 
             // Texto simples impede executar HTML retornado pela IA.
-            mostrarResposta(dados.resposta);
-            if (Array.isArray(dados.referencias) && dados.referencias.length) {
+            mostrarResposta(dados);
+            const referenciasVisiveis = Array.isArray(dados.referencias)
+                ? dados.referencias.filter(referencia => {
+                    try { return new URL(referencia.url).protocol === "https:"; }
+                    catch { return false; }
+                })
+                : [];
+            if (referenciasVisiveis.length) {
                 const titulo = document.createElement("summary");
-                const consultadas = dados.referencias.filter(r => r.status?.startsWith("Consultada")).length;
-                titulo.textContent = `Referências consultadas (${consultadas} de ${dados.referencias.length})`;
+                titulo.textContent = "Referências consultadas";
                 const lista = document.createElement("ul");
-                for (const referencia of dados.referencias) {
+                for (const referencia of referenciasVisiveis) {
                     const item = document.createElement("li");
                     item.append(criarFonte(referencia.titulo, referencia.url));
                     const situacao = document.createElement("span");
@@ -155,6 +255,7 @@
                     lista.append(item);
                 }
                 fontes.append(titulo, lista);
+                fontes.hidden = false;
             }
             resultado.hidden = false;
             status.textContent = "Resposta recebida.";

@@ -6,6 +6,7 @@
     <UserSecretsId>finpath-api-development</UserSecretsId>
   </PropertyGroup>
   <ItemGroup>
+    <Content Update="Knowledge/**/*.json" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
     <PackageReference Include="HtmlAgilityPack" Version="1.13.1" />
     <PackageReference Include="Microsoft.Data.SqlClient" Version="6.1.7" />
   </ItemGroup>
