@@ -11,7 +11,7 @@ public sealed class TutorBaseConhecimento
     private readonly Entrada[] _entradas;
     private readonly Dictionary<string, DateTimeOffset> _datas;
     private static readonly HashSet<string> Ignorados = new(
-        "como para qual quais explique sobre isso essa esse esta este aula simples exemplo exemplos voce pode poderia fazer significa necessariamente quero saber seria pelo pela entre uma umas uns que sao tem nao mais menos tambem quando onde seus suas estou preciso".Split(' '));
+        "como para qual quais explique sobre isso essa esse esta este aula simples exemplo exemplos voce pode poderia fazer faco significa necessariamente quero saber seria pelo pela entre uma umas uns que sao tem nao mais menos tambem quando onde seus suas estou preciso".Split(' '));
 
     public TutorBaseConhecimento(IWebHostEnvironment environment, ILogger<TutorBaseConhecimento> logger)
     {

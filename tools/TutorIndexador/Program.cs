@@ -4,6 +4,7 @@ using System.Text.RegularExpressions;
 using FinPath.Api.Contracts;
 using FinPath.Api.Services;
 using Microsoft.Extensions.Caching.Memory;
+using FinPath.Indexador;
 
 var backend = Path.GetFullPath(args.FirstOrDefault() ?? Path.Combine(Directory.GetCurrentDirectory(), "backend"));
 var pasta = Path.Combine(backend, "Knowledge");
@@ -22,18 +23,32 @@ var leitor = new TutorReferenciasService(http, cache, logs.CreateLogger<TutorRef
 var documentos = new List<DocumentoTutor>();
 foreach (var fonte in fontes)
 {
-    var material = await leitor.ConsultarAsync([new TutorReferenciaResponse(fonte.Titulo, fonte.Url, "Pendente")], default);
-    if (material.Conteudo.Length == 0)
+    string[] trechos;
+    try
     {
-        Console.Error.WriteLine($"Falha ao importar {fonte.Titulo}: {material.Referencias[0].Status}");
+        if (fonte.Formato == "pdf")
+        {
+            var paginas = await LeitorPdf.LerAsync(http, fonte.Url, fonte.PaginaInicial, fonte.PaginaFinal);
+            trechos = paginas.SelectMany(p => Dividir(p.Texto).Select(t => $"[Página {p.Pagina} do PDF] {t}")).Distinct().ToArray();
+        }
+        else if (fonte.Formato == "html")
+        {
+            var material = await leitor.ConsultarAsync([new TutorReferenciaResponse(fonte.Titulo, fonte.Url, "Pendente")], default);
+            if (material.Conteudo.Length == 0) throw new InvalidOperationException(material.Referencias[0].Status);
+            trechos = material.Conteudo.Split("\n\n", StringSplitOptions.RemoveEmptyEntries)
+                .Select(p => string.Join('\n', p.Split('\n').Skip(2)))
+                .Where(p => p.Length > 0).SelectMany(Dividir).Distinct().ToArray();
+        }
+        else throw new InvalidOperationException("Formato de fonte não suportado.");
+        if (trechos.Length == 0) throw new InvalidOperationException("Nenhum trecho extraído.");
+    }
+    catch (Exception ex) when (ex is HttpRequestException or OperationCanceledException or InvalidOperationException or IOException)
+    {
+        Console.Error.WriteLine($"Falha ao importar {fonte.Titulo}: {ex.GetType().Name}.");
         Console.Error.WriteLine("A base anterior foi preservada. Confira o link, o leitor e a conexão antes de repetir.");
         Environment.ExitCode = 1;
         return;
     }
-    var trechos = material.Conteudo.Split("\n\n", StringSplitOptions.RemoveEmptyEntries)
-        .Select(p => string.Join('\n', p.Split('\n').Skip(2)))
-        .Where(p => p.Length > 0).SelectMany(Dividir).Distinct().ToArray();
-    if (trechos.Length == 0) throw new InvalidOperationException("Nenhum trecho extraído da página.");
     documentos.Add(new(fonte.Titulo, fonte.Url, fonte.Idioma, DateTimeOffset.UtcNow, trechos));
     Console.WriteLine($"Importado: {fonte.Titulo} — {trechos.Length} trechos.");
 }
@@ -72,4 +87,5 @@ static IEnumerable<string> Dividir(string paragrafo)
     if (bloco.Length > 0) yield return bloco.ToString().Trim();
 }
 
-record FonteImportacao(string Titulo, string Url, string Idioma);
+record FonteImportacao(string Titulo, string Url, string Idioma,
+    string Formato = "html", int PaginaInicial = 1, int? PaginaFinal = null);

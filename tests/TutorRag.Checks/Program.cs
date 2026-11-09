@@ -20,6 +20,14 @@ var titulo = busca.Buscar("O que são títulos públicos?", aula);
 Exigir(titulo.Any(t => t.Url?.EndsWith("titulos-publicos") == true), "Normalização de acentos e plurais");
 Exigir(busca.Buscar("Como faço um bolo de chocolate?", aula).Count == 0, "Pergunta fora do material");
 Exigir(busca.Buscar("O que é isso?", aula).Count == 0, "Pergunta sem termos úteis");
+var cet = busca.Buscar("O que é Custo Efetivo Total CET?", aula);
+Exigir(cet.Any(t => t.Url?.Contains("bcb.gov.br") == true && t.Texto.Contains("Página")), "PDF do Banco Central com página");
+var duration = busca.Buscar("O que é duration na classificação ANBIMA de fundos?", aula);
+Exigir(duration.Any(t => t.Url?.Contains("NovaClassificacaoDeFundos") == true && t.Texto.Contains("Página")), "PDF ANBIMA com página");
+var autorregulacao = busca.Buscar("O que é autorregulação?", aula);
+Exigir(autorregulacao.Any(t => t.Url?.Contains("definicao-de-autorregulacao") == true), "Página pública ANBIMA");
+foreach (var item in cet.Concat(duration).Concat(autorregulacao).Where(t => t.Url?.Contains("bcb.gov.br") == true || t.Url?.Contains("anbima.com.br") == true))
+    Console.WriteLine($"Nova fonte: {item.Fonte}: {item.Texto[..Math.Min(220, item.Texto.Length)]}");
 foreach (var resultado in new[] { renda, titulo, busca.Buscar("O que é um derivativo financeiro?", aula) })
 {
     Exigir(resultado.Count <= 5 && resultado.Sum(t => t.Texto.Length) <= 4220, "Orçamento de contexto");

@@ -15,6 +15,7 @@ public sealed class TutorReferenciasService(HttpClient client, IMemoryCache cach
         "https://www.gov.br/investidor/pt-br/investir/tipos-de-investimentos/derivativos/para-que-servem-os-derivativos",
         "https://www.gov.br/investidor/pt-br/investir/tipos-de-investimentos/titulos-publicos",
         "https://www.gov.br/investidor/pt-br/investir/antes-de-investir/entenda-as-caracteristicas-dos-investimentos",
+        "https://www.anbima.com.br/pt_br/autorregular/autorregulacao-e-adesao/definicao-de-autorregulacao.htm",
         "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/derivative-instrument-market-features"
     };
 
@@ -50,6 +51,8 @@ public sealed class TutorReferenciasService(HttpClient client, IMemoryCache cach
                 HtmlNode? artigo;
                 if (new Uri(referencia.Url).Host == "www.gov.br")
                     artigo = doc.DocumentNode.SelectSingleNode("//*[@id='parent-fieldname-text' or @id='page-document']");
+                else if (new Uri(referencia.Url).Host == "www.anbima.com.br")
+                    artigo = doc.DocumentNode.SelectSingleNode("//article | //*[@id='conteudo'] | //main");
                 else
                     artigo = doc.DocumentNode.SelectSingleNode("//main");
                 if (artigo is null) throw new InvalidOperationException("Conteúdo não localizado.");

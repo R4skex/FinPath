@@ -3,5 +3,9 @@
   { "titulo": "CVM — Para que servem os derivativos", "url": "https://www.gov.br/investidor/pt-br/investir/tipos-de-investimentos/derivativos/para-que-servem-os-derivativos", "idioma": "pt-BR" },
   { "titulo": "CVM — Títulos públicos", "url": "https://www.gov.br/investidor/pt-br/investir/tipos-de-investimentos/titulos-publicos", "idioma": "pt-BR" },
   { "titulo": "CVM — Características dos investimentos", "url": "https://www.gov.br/investidor/pt-br/investir/antes-de-investir/entenda-as-caracteristicas-dos-investimentos", "idioma": "pt-BR" },
-  { "titulo": "CFA Institute — Derivative Instrument and Derivative Market Features", "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/derivative-instrument-market-features", "idioma": "en" }
+  { "titulo": "CFA Institute — Derivative Instrument and Derivative Market Features", "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/derivative-instrument-market-features", "idioma": "en" },
+  { "titulo": "Banco Central — Caderno de Educação Financeira (edição 2026)", "url": "https://www.bcb.gov.br/content/cidadaniafinanceira/documentos_cidadania/Cuidando_do_seu_dinheiro_Gestao_de_Financas_Pessoais/caderno_cidadania_financeira.pdf", "idioma": "pt-BR", "formato": "pdf", "paginaInicial": 8, "paginaFinal": 90 },
+  { "titulo": "Banco Central — Glossário Simplificado de Termos Financeiros", "url": "https://www.bcb.gov.br/content/cidadaniafinanceira/documentos_cidadania/Informacoes_gerais/glossario_cidadania_financeira.pdf", "idioma": "pt-BR", "formato": "pdf", "paginaInicial": 9 },
+  { "titulo": "ANBIMA — Nova Classificação de Fundos: Perguntas e Respostas (2016, referência histórica)", "url": "https://www.anbima.com.br/data/files/2C/72/06/03/442085106351AF7569A80AC2/NovaClassificacaoDeFundos-Perguntas-e-Respostas_1_.pdf", "idioma": "pt-BR", "formato": "pdf", "paginaInicial": 4 },
+  { "titulo": "ANBIMA — Definição de autorregulação", "url": "https://www.anbima.com.br/pt_br/autorregular/autorregulacao-e-adesao/definicao-de-autorregulacao.htm", "idioma": "pt-BR" }
 ]
