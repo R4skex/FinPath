@@ -1,0 +1,594 @@
+.lesson-page.lesson-design.lesson-registro-custodia {
+  --aula-accent: #52649b;
+  --aula-soft: #f5f6ff;
+  --aula-border: #dce1f4;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #596d9b, transparent 75%), #293951;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-hero-panel .custody-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-hero-panel .custody-hero-total strong {
+  font-size: 25px;
+  color: #c7d6ff;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-registro-custodia .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-registro-custodia .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-registro-custodia .lesson-summary {
+  padding: 26px;
+  border-color: #293951;
+  background: #293951;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-registro-custodia .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-registro-custodia [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia a:focus-visible, .lesson-page.lesson-design.lesson-registro-custodia [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .lesson-objectives ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.lesson-page.lesson-design.lesson-registro-custodia .lesson-section h3 {
+  margin: 24px 0 12px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  line-height: 1.45;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-hero-panel > div {
+  flex-wrap: wrap;
+  gap: 5px 12px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-hero-panel strong {
+  font-size: 17px;
+  white-space: normal;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-hero-panel .custody-hero-total strong {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-answer {
+  margin-top: 22px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-answer > p {
+  margin-top: 18px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-note {
+  margin-top: 20px;
+  padding: 18px 20px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-registro-custodia .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-function {
+  padding: 28px;
+  border: 1px solid #dce1ef;
+  border-top: 3px solid #727cb2;
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-function > h2 {
+  margin-top: 10px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-function .custody-kicker {
+  color: #626fa1;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-control, .lesson-page.lesson-design.lesson-registro-custodia .custody-selic {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-control > div, .lesson-page.lesson-design.lesson-registro-custodia .custody-selic > div {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid #dce0f2;
+  border-radius: 14px;
+  background: #f7f7ff;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-control span, .lesson-page.lesson-design.lesson-registro-custodia .custody-selic span {
+  display: block;
+  color: #697297;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-control strong, .lesson-page.lesson-design.lesson-registro-custodia .custody-selic strong {
+  display: block;
+  margin: 12px 0 0;
+  color: #475689;
+  font-size: 21px;
+  line-height: 1.45;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-control p, .lesson-page.lesson-design.lesson-registro-custodia .custody-selic p {
+  margin: 12px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-selic > div {
+  background: #f2f8fc;
+  border-color: #d1e3ef;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-selic > div strong {
+  color: #2c657e;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-services, .lesson-page.lesson-design.lesson-registro-custodia .custody-check {
+  margin-top: 24px;
+  padding: 24px;
+  border: 1px solid #dce1f1;
+  border-radius: 14px;
+  background: #f8f9fe;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-services > span, .lesson-page.lesson-design.lesson-registro-custodia .custody-check > span {
+  color: #53648e;
+  font-size: 13px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-services ul, .lesson-page.lesson-design.lesson-registro-custodia .custody-check ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-services li, .lesson-page.lesson-design.lesson-registro-custodia .custody-check li {
+  margin: 0;
+  padding: 10px 13px;
+  border: 1px solid #dce1f1;
+  border-radius: 9px;
+  background: #fff;
+  color: #52618b;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-table {
+  margin: 24px 0;
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-table table {
+  width: 100%;
+  min-width: 0;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-table caption {
+  padding: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-align: left;
+  font-size: 17px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-table th, .lesson-page.lesson-design.lesson-registro-custodia .custody-table td {
+  padding: 16px 20px;
+  border: 0;
+  border-bottom: 1px solid #e2e6f1;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-table th:first-child {
+  width: 32%;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-table tbody td:first-child {
+  color: #4d5c8b;
+  font-weight: 600;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-table thead th {
+  background: #f2f5fb;
+  color: #4b5a7b;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-table tbody tr:nth-child(even) {
+  background: #f9faff;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-participants {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-participants > div {
+  padding: 20px;
+  border: 1px solid #dce1ef;
+  border-radius: 12px;
+  background: #f7f8fd;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-participants span {
+  display: block;
+  color: #697899;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-participants strong {
+  display: block;
+  margin-top: 12px;
+  color: #3c517b;
+  font-size: 18px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-risks {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-risks > div {
+  padding: 22px;
+  border: 1px solid #eedec4;
+  border-radius: 14px;
+  background: #fffaf2;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-risks span {
+  color: #977344;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-risks strong {
+  display: block;
+  margin: 12px 0;
+  color: #835c27;
+  font-size: 20px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-registro-custodia .custody-risks p {
+  margin: 0;
+  font-size: 14px;
+}
+@media (max-width: 700px) {
+  .lesson-page.lesson-design.lesson-registro-custodia .custody-participants {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-registro-custodia .custody-function {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-registro-custodia .custody-control, .lesson-page.lesson-design.lesson-registro-custodia .custody-selic, .lesson-page.lesson-design.lesson-registro-custodia .custody-risks {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-registro-custodia .custody-table table {
+    font-size: 13px;
+  }
+  .lesson-page.lesson-design.lesson-registro-custodia .custody-table th, .lesson-page.lesson-design.lesson-registro-custodia .custody-table td {
+    padding: 12px;
+  }
+  .lesson-page.lesson-design.lesson-registro-custodia .custody-table caption {
+    padding: 16px;
+    font-size: 15px;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-registro-custodia .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-registro-custodia .custody-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-registro-custodia .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-registro-custodia .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-registro-custodia .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-registro-custodia .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-registro-custodia .diagnostic-actions, .lesson-page.lesson-design.lesson-registro-custodia .result-actions, .lesson-page.lesson-design.lesson-registro-custodia [data-lesson-progress], .lesson-page.lesson-design.lesson-registro-custodia [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-registro-custodia .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-registro-custodia .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-registro-custodia .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-registro-custodia .lesson-example, .lesson-page.lesson-design.lesson-registro-custodia .lesson-summary, .lesson-page.lesson-design.lesson-registro-custodia .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-registro-custodia .lesson-concepts ul, .lesson-page.lesson-design.lesson-registro-custodia .custody-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-registro-custodia .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-registro-custodia .diagnostic-actions, .lesson-page.lesson-design.lesson-registro-custodia .result-actions, .lesson-page.lesson-design.lesson-registro-custodia [data-lesson-progress], .lesson-page.lesson-design.lesson-registro-custodia [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=08-registro-custodia-b3-e-sistema-selic.css.map */

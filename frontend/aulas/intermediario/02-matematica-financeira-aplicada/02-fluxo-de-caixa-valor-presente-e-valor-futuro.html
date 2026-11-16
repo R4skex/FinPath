@@ -6,10 +6,11 @@
 
     <title>Fluxo de caixa, valor presente e valor futuro | FINPATH</title>
 
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=mercado-intermediario-1">
+    <link rel="stylesheet" href="/styles/aulas/intermediario/02-matematica-financeira-aplicada/02-fluxo-de-caixa-valor-presente-e-valor-futuro.css?v=1">
 </head>
 
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-fluxos-vp-vf">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -57,14 +58,18 @@
             data-lesson-id="41"
             aria-labelledby="lesson-title"
         >
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>
                     Matemática financeira aplicada
                 </span>
 
                 <h1 id="lesson-title" data-lesson-title>
                     Fluxo de caixa, valor presente e valor futuro
-                </h1>
+                </h1><p class="lesson-hero-subtitle">Escolha uma data de referência e transporte cada fluxo pelo tempo certo para comparar valores.</p></div><div class="cashflow-hero-panel"><span>Um valor, duas datas</span>
+    <div><span>Valor presente · hoje</span><strong>R$ 1.000,00</strong></div>
+    <div><span>Taxa e prazo do exemplo</span><strong>5% a.m. · 2 meses</strong></div>
+    <div class="cashflow-hero-total"><span>Valor futuro</span><strong>R$ 1.102,50</strong></div>
+    <small>Taxa hipotética usada para ilustrar o cálculo, sem promessa de investimento.</small></div>
             </div>
 
             <p data-lesson-message role="status" aria-live="polite">
@@ -72,44 +77,90 @@
             </p>
 
 <div class="lesson-content" data-lesson-content hidden>
-<p><strong>Nível:</strong> Intermediário · <strong>Trilha:</strong> Mercado financeiro e base CPA · <strong>Módulo:</strong> Matemática financeira aplicada · <strong>Aula:</strong> 2 de 8.</p>
+<p class="lesson-meta"><strong>Nível:</strong> Intermediário · <strong>Trilha:</strong> Mercado financeiro e base CPA · <strong>Módulo:</strong> Matemática financeira aplicada · <strong>Aula:</strong> 2 de 8.</p>
 
-<p>Receber R$ 1.000 hoje e receber R$ 1.000 daqui a um ano são situações distintas. Para comparar alternativas, precisamos posicionar os pagamentos no tempo e transportá-los para uma mesma data com uma taxa coerente.</p>
-<h2>Objetivos da aula</h2><ul><li>Representar entradas e saídas em uma linha do tempo.</li><li>Calcular valor presente e valor futuro no regime composto.</li><li>Descontar fluxos que ocorrem em datas diferentes.</li><li>Comparar pagamento à vista e pagamento futuro sob hipóteses explícitas.</li></ul>
-<h2>Fluxo de caixa e ponto de vista</h2>
+<p class="lesson-intro">Receber R$ 1.000 hoje e receber R$ 1.000 daqui a um ano são situações distintas. Para comparar alternativas, precisamos posicionar os pagamentos no tempo e transportá-los para uma mesma data com uma taxa coerente.</p>
+<nav class="cashflow-index" aria-label="Nesta aula"><strong>Nesta aula</strong>
+<a href="#fluxos-vp-vf-section-2">Linha do tempo</a><a href="#fluxos-vp-vf-section-3">VP e VF</a>
+<a href="#fluxos-vp-vf-section-5">À vista ou a prazo</a><a href="#fluxos-vp-vf-section-10">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="fluxos-vp-vf-section-1">
+<h2 id="fluxos-vp-vf-section-1">Objetivos da aula</h2><ul><li>Representar entradas e saídas em uma linha do tempo.</li><li>Calcular valor presente e valor futuro no regime composto.</li><li>Descontar fluxos que ocorrem em datas diferentes.</li><li>Comparar pagamento à vista e pagamento futuro sob hipóteses explícitas.</li></ul>
+</section>
+<section class="lesson-section " aria-labelledby="fluxos-vp-vf-section-2">
+<h2 id="fluxos-vp-vf-section-2">Fluxo de caixa e ponto de vista</h2>
 <p>Um fluxo de caixa reúne valores e datas das movimentações. Pela perspectiva do investidor, o aporte costuma ser representado como saída negativa e o recebimento como entrada positiva. Para a contraparte, os sinais podem se inverter.</p>
 <p>O instante t = 0 é a data de referência, normalmente hoje. Se os períodos forem meses, t = 1 é o final do primeiro mês e t = 2 o final do segundo. Uma data sem movimentação não deve ser confundida com um recebimento.</p>
 <h3>Exemplo de linha do tempo</h3>
-<div class="lesson-table lesson-table--text"><table><caption>Perspectiva de quem aplica e recebe um único pagamento</caption><thead><tr><th scope="col">Data</th><th scope="col">Movimentação</th><th scope="col">Interpretação</th></tr></thead><tbody><tr><td>Hoje, t = 0</td><td>− R$ 1.000</td><td>Saída para realizar a aplicação</td></tr><tr><td>Final do mês 1</td><td>R$ 0</td><td>Sem recebimento intermediário</td></tr><tr><td>Final do mês 2</td><td>+ R$ 1.102,50</td><td>Recebimento final</td></tr></tbody></table></div>
-<h2>Valor futuro: transportar para uma data posterior</h2>
+<div class="lesson-table lesson-table--text cashflow-table"><table><caption>Perspectiva de quem aplica e recebe um único pagamento</caption><thead><tr><th scope="col">Data</th><th scope="col">Movimentação</th><th scope="col">Interpretação</th></tr></thead><tbody><tr><td>Hoje, t = 0</td><td>− R$ 1.000</td><td>Saída para realizar a aplicação</td></tr><tr><td>Final do mês 1</td><td>R$ 0</td><td>Sem recebimento intermediário</td></tr><tr><td>Final do mês 2</td><td>+ R$ 1.102,50</td><td>Recebimento final</td></tr></tbody></table></div>
+
+<ol class="cashflow-timeline" aria-label="Fluxo de caixa pela perspectiva do investidor">
+<li><span>Hoje · t = 0</span><strong>− R$ 1.000</strong><small>Saída para aplicar</small></li>
+<li><span>Final do mês 1</span><strong>R$ 0</strong><small>Sem recebimento</small></li>
+<li><span>Final do mês 2</span><strong>+ R$ 1.102,50</strong><small>Entrada final</small></li>
+</ol>
+</section>
+<section class="lesson-section cashflow-future " aria-labelledby="fluxos-vp-vf-section-3">
+<h2 id="fluxos-vp-vf-section-3">Valor futuro: transportar para uma data posterior</h2>
 <p>O valor futuro (VF) projeta um valor presente (VP) mediante uma taxa por período e um número de períodos. No regime composto:</p>
-<p><strong>VF = VP × (1 + i)<sup>n</sup></strong></p>
+<p class="cashflow-formula"><strong>VF = VP × (1 + i)<sup>n</sup></strong></p>
 <p>R$ 1.000 a uma taxa hipotética de 5% ao mês, por dois meses, resultam em VF = 1.000 × 1,05<sup>2</sup> = <strong>R$ 1.102,50.</strong> A taxa elevada é usada apenas para facilitar a visualização do cálculo, sem representar promessa de investimento.</p>
-<h2>Valor presente: transportar para uma data anterior</h2>
+
+<div class="cashflow-transport"><div><span>Hoje · VP</span><strong>R$ 1.000</strong></div>
+<div class="cashflow-direction"><b>× 1,05<sup>2</sup></b><span aria-hidden="true">→</span><small>Capitalizar por 2 meses</small></div>
+<div><span>Em 2 meses · VF</span><strong>R$ 1.102,50</strong></div></div>
+</section>
+<section class="lesson-section cashflow-present " aria-labelledby="fluxos-vp-vf-section-4">
+<h2 id="fluxos-vp-vf-section-4">Valor presente: transportar para uma data anterior</h2>
 <p>O valor presente é obtido descontando o fluxo futuro. No desconto racional composto, usamos a operação inversa da capitalização:</p>
-<p><strong>VP = VF ÷ (1 + i)<sup>n</sup></strong></p>
+<p class="cashflow-formula"><strong>VP = VF ÷ (1 + i)<sup>n</sup></strong></p>
 <p>Assim, R$ 1.102,50 recebidos em dois meses, à taxa de desconto de 5% ao mês, correspondem a VP = 1.102,50 ÷ 1,05<sup>2</sup> = <strong>R$ 1.000.</strong></p>
 <p>A diferença entre o valor futuro e seu valor presente é o desconto em reais. Neste exemplo, são R$ 102,50. Não calcule o valor presente simplesmente subtraindo i × n do valor futuro: isso representa outra convenção, não a inversa da capitalização composta.</p>
-<h2>Comparando à vista e a prazo</h2>
+
+<div class="cashflow-transport"><div><span>Hoje · VP</span><strong>R$ 1.000</strong></div>
+<div class="cashflow-direction"><b>÷ 1,05<sup>2</sup></b><span aria-hidden="true">←</span><small>Descontar por 2 meses</small></div>
+<div><span>Em 2 meses · VF</span><strong>R$ 1.102,50</strong></div></div>
+</section>
+<section class="lesson-section " aria-labelledby="fluxos-vp-vf-section-5">
+<h2 id="fluxos-vp-vf-section-5">Comparando à vista e a prazo</h2>
 <p>Um bem custa R$ 980 hoje ou R$ 1.000 daqui a um mês. Para uma taxa de oportunidade hipotética de 1% ao mês, o valor presente do pagamento futuro é:</p>
-<p><strong>VP = 1.000 ÷ 1,01 ≈ R$ 990,10.</strong></p>
+<p class="cashflow-formula"><strong>VP = 1.000 ÷ 1,01 ≈ R$ 990,10.</strong></p>
 <p>Nessa taxa e considerando apenas esses fluxos, pagar R$ 980 hoje tem menor custo em valor presente. Para inverter a análise, R$ 980 aplicados a 1% por um mês virariam R$ 989,80, insuficientes para quitar R$ 1.000.</p>
 <p>A decisão real também considera disponibilidade de caixa, risco, liquidez, impostos e custos. A taxa de oportunidade deve refletir uma alternativa comparável e efetivamente acessível; não é adequado usar um retorno arriscado como se fosse garantido.</p>
-<h2>Mais de um recebimento</h2>
+
+<div class="cashflow-options"><div><span>À vista · hoje</span><strong>R$ 980,00</strong><small>Custo na data de referência.</small></div>
+<div><span>R$ 1.000 em um mês</span><strong>≈ R$ 990,10</strong><small>Valor presente à taxa de 1% a.m.</small></div></div>
+<p class="cashflow-note">Compare na mesma data. Com a taxa e os fluxos deste exemplo, o menor custo em valor presente é R$ 980.</p>
+</section>
+<section class="lesson-section cashflow-multiple " aria-labelledby="fluxos-vp-vf-section-6">
+<h2 id="fluxos-vp-vf-section-6">Mais de um recebimento</h2>
 <p>Cada fluxo precisa ser descontado pelo número de períodos entre sua data e a data de referência. Para uma taxa constante, somamos os valores presentes: <strong>VP total = Σ [FC<sub>t</sub> ÷ (1 + i)<sup>t</sup>]</strong>.</p>
 <p>Considere R$ 500 no final do mês 1 e R$ 500 no final do mês 2, a 1% ao mês. O primeiro vale hoje R$ 495,0495…; o segundo, R$ 490,1480…. A soma, arredondada ao final, é <strong>R$ 985,20</strong>.</p>
 <p>Não desconte R$ 1.000 integralmente por dois meses, porque metade será recebida antes. Evite também arredondar cada etapa cedo demais: nesse exemplo, somar parcelas já arredondadas pode produzir diferença de um centavo.</p>
-<h2>Taxa de desconto e preço</h2>
+
+<div class="cashflow-discounts"><div><span>R$ 500 no final do mês 1</span><b>500 ÷ 1,01</b><strong>R$ 495,0495…</strong></div>
+<div><span>R$ 500 no final do mês 2</span><b>500 ÷ 1,01<sup>2</sup></b><strong>R$ 490,1480…</strong></div></div>
+<div class="cashflow-sum"><span>Somar os valores presentes, sem arredondar as etapas</span><strong>R$ 985,20</strong><small>Total arredondado ao final.</small></div>
+</section>
+<section class="lesson-section cashflow-discount-rate " aria-labelledby="fluxos-vp-vf-section-7">
+<h2 id="fluxos-vp-vf-section-7">Taxa de desconto e preço</h2>
 <p>Mantidos os mesmos fluxos futuros positivos, uma taxa de desconto maior reduz seu valor presente. Essa relação ajuda a compreender a precificação de títulos, que será aprofundada ao estudar marcação a mercado.</p>
 <p>As fórmulas desta aula pressupõem taxa constante e períodos compatíveis. Fluxos com datas irregulares e estruturas de taxas diferentes exigem convenções e fatores próprios.</p>
-<h2>Conceitos importantes</h2><ul><li><strong>Data focal:</strong> data para a qual os fluxos são transportados.</li><li><strong>Capitalizar:</strong> levar um valor para o futuro.</li><li><strong>Descontar:</strong> trazer um fluxo futuro para uma data anterior.</li><li><strong>Custo de oportunidade:</strong> retorno ou benefício da alternativa relevante à qual se renuncia.</li></ul>
-<h2>Resumo</h2><p>Desenhe os fluxos com seus sinais e datas. Para comparar valores, escolha uma data focal e uma taxa consistente. Capitalizar e descontar são operações inversas no mesmo regime; em vários pagamentos, trate cada data separadamente.</p>
-<h2>Atividade de reflexão</h2><p>Você receberá R$ 1.210 daqui a dois anos. Usando taxa de desconto hipotética de 10% ao ano, qual é o valor presente? E qual seria se o recebimento ocorresse em apenas um ano?</p>
-<details><summary>Conferir o cálculo</summary><p>Em dois anos: VP = 1.210 ÷ 1,10<sup>2</sup> = R$ 1.000. Em um ano: VP = 1.210 ÷ 1,10 = R$ 1.100.</p><p>Antecipar o mesmo recebimento aumenta seu valor presente quando a taxa é positiva. Os valores são equivalências matemáticas na taxa adotada, não garantias de que um crédito possa ser vendido por esses preços.</p></details>
-<h2>Referências e leitura complementar</h2><ul>
+</section>
+<section class="lesson-section lesson-concepts" aria-labelledby="fluxos-vp-vf-section-8">
+<h2 id="fluxos-vp-vf-section-8">Conceitos importantes</h2><ul><li><strong>Data focal:</strong> data para a qual os fluxos são transportados.</li><li><strong>Capitalizar:</strong> levar um valor para o futuro.</li><li><strong>Descontar:</strong> trazer um fluxo futuro para uma data anterior.</li><li><strong>Custo de oportunidade:</strong> retorno ou benefício da alternativa relevante à qual se renuncia.</li></ul>
+</section>
+<section class="lesson-section lesson-summary" aria-labelledby="fluxos-vp-vf-section-9">
+<h2 id="fluxos-vp-vf-section-9">Resumo</h2><p>Desenhe os fluxos com seus sinais e datas. Para comparar valores, escolha uma data focal e uma taxa consistente. Capitalizar e descontar são operações inversas no mesmo regime; em vários pagamentos, trate cada data separadamente.</p>
+</section>
+<section class="lesson-section lesson-activity" aria-labelledby="fluxos-vp-vf-section-10">
+<h2 id="fluxos-vp-vf-section-10">Atividade de reflexão</h2><p>Você receberá R$ 1.210 daqui a dois anos. Usando taxa de desconto hipotética de 10% ao ano, qual é o valor presente? E qual seria se o recebimento ocorresse em apenas um ano?</p>
+<details class="cashflow-answer"><summary>Conferir o cálculo</summary><p>Em dois anos: VP = 1.210 ÷ 1,10<sup>2</sup> = R$ 1.000. Em um ano: VP = 1.210 ÷ 1,10 = R$ 1.100.</p><p>Antecipar o mesmo recebimento aumenta seu valor presente quando a taxa é positiva. Os valores são equivalências matemáticas na taxa adotada, não garantias de que um crédito possa ser vendido por esses preços.</p></details>
+</section>
+<section class="lesson-section lesson-references" aria-labelledby="fluxos-vp-vf-section-11">
+<h2 id="fluxos-vp-vf-section-11">Referências e leitura complementar</h2><ul>
 <li>BANCO CENTRAL DO BRASIL. <a href="https://www3.bcb.gov.br/CALCIDADAO/publico/exibirMetodologiaValorFuturoCapital.do?method=exibirMetodologiaValorFuturoCapital">Calculadora do Cidadão: metodologia do valor futuro de um capital.</a></li>
 <li>COMISSÃO DE VALORES MOBILIÁRIOS. <a href="https://cvmweb.cvm.gov.br/SWB/Sistemas/SCW/CPublica/CAnalitica/Glossario/FormDescricaoTermo.aspx?termo=jurcomp">Glossário: juros compostos.</a></li>
 <li>Leitura complementar: ASSAF NETO, Alexandre. <cite>Mercado Financeiro</cite>. Atlas.</li></ul>
+</section>
 </div>
 
             <div class="diagnostic-actions">

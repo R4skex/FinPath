@@ -6,10 +6,11 @@
 
     <title>Sistemas de pagamento, compensação e liquidação | FINPATH</title>
 
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=mercado-intermediario-1">
+    <link rel="stylesheet" href="/styles/aulas/intermediario/01-estrutura-e-dinamica-do-mercado-financeiro/07-sistemas-de-pagamento-compensacao-e-liquidacao.css?v=1">
 </head>
 
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-pagamentos-liquidacao">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -57,14 +58,18 @@
             data-lesson-id="38"
             aria-labelledby="lesson-title"
         >
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>
                     Estrutura e dinâmica do mercado financeiro
                 </span>
 
                 <h1 id="lesson-title" data-lesson-title>
                     Sistemas de pagamento, compensação e liquidação
-                </h1>
+                </h1><p class="lesson-hero-subtitle">Acompanhe o caminho de uma obrigação: da informação sobre a operação à transferência dos recursos ou ativos.</p></div><div class="settle-hero-panel"><span>Três funções diferentes</span>
+    <div><span>Instrução</span><strong>Informar</strong></div>
+    <div><span>Compensação</span><strong>Apurar</strong></div>
+    <div class="settle-hero-total"><span>Liquidação</span><strong>Cumprir</strong></div>
+    <small>Receber uma ordem não equivale à sua liquidação final.</small></div>
             </div>
 
             <p data-lesson-message role="status" aria-live="polite">
@@ -72,41 +77,84 @@
             </p>
 
 <div class="lesson-content" data-lesson-content hidden>
-<p><strong>Nível:</strong> Intermediário · <strong>Trilha:</strong> Mercado financeiro e base CPA · <strong>Aula:</strong> 7 de 8 do módulo.</p>
+<p class="lesson-meta"><strong>Nível:</strong> Intermediário · <strong>Trilha:</strong> Mercado financeiro e base CPA · <strong>Aula:</strong> 7 de 8 do módulo.</p>
 
-<p>Uma compra ou transferência envolve mais do que uma mensagem na tela. Sistemas e instituições precisam transmitir informações, apurar obrigações e transferir os recursos ou ativos devidos.</p>
-<h2>Objetivos da aula</h2><ul><li>Reconhecer a função do Sistema de Pagamentos Brasileiro.</li><li>Distinguir instrução, compensação e liquidação.</li><li>Comparar liquidação bruta e líquida.</li><li>Entender a função das salvaguardas e da contraparte central.</li></ul>
-<h2>O que é o SPB?</h2>
+<p class="lesson-intro">Uma compra ou transferência envolve mais do que uma mensagem na tela. Sistemas e instituições precisam transmitir informações, apurar obrigações e transferir os recursos ou ativos devidos.</p>
+<nav class="settle-index" aria-label="Nesta aula"><strong>Nesta aula</strong>
+<a href="#pagamentos-liquidacao-section-3">Etapas</a><a href="#pagamentos-liquidacao-section-4">Bruta e líquida</a>
+<a href="#pagamentos-liquidacao-section-5">STR, SPI e Pix</a><a href="#pagamentos-liquidacao-section-10">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="pagamentos-liquidacao-section-1">
+<h2 id="pagamentos-liquidacao-section-1">Objetivos da aula</h2><ul><li>Reconhecer a função do Sistema de Pagamentos Brasileiro.</li><li>Distinguir instrução, compensação e liquidação.</li><li>Comparar liquidação bruta e líquida.</li><li>Entender a função das salvaguardas e da contraparte central.</li></ul>
+</section>
+<section class="lesson-section settle-overview " aria-labelledby="pagamentos-liquidacao-section-2">
+<h2 id="pagamentos-liquidacao-section-2">O que é o SPB?</h2>
 <p>O Sistema de Pagamentos Brasileiro reúne estruturas e procedimentos que permitem processar pagamentos e transferências de recursos e ativos. Inclui infraestruturas utilizadas em operações financeiras e no mercado de capitais.</p>
 <p>Seu funcionamento conecta instituições e permite cumprir obrigações entre participantes. Falhas em uma infraestrutura relevante podem afetar vários agentes, o que explica a importância da gestão de riscos e da continuidade operacional.</p>
-<h2>Da instrução à liquidação</h2>
-<ol><li><strong>Instrução:</strong> informação sobre o pagamento ou a operação a realizar.</li><li><strong>Compensação:</strong> processamento e apuração das obrigações, podendo incluir o cálculo de posições líquidas.</li><li><strong>Liquidação:</strong> cumprimento das obrigações mediante transferência dos recursos ou ativos.</li></ol>
-<p>Nem toda operação percorre uma etapa separada de compensação por saldo líquido. O desenho depende do sistema. A confirmação de uma ordem recebida também não deve ser confundida com a liquidação final.</p>
-<h2>Liquidação bruta e líquida</h2>
+</section>
+<section class="lesson-section " aria-labelledby="pagamentos-liquidacao-section-3">
+<h2 id="pagamentos-liquidacao-section-3">Da instrução à liquidação</h2>
+<ol class="settle-stages"><li><strong>Instrução:</strong> informação sobre o pagamento ou a operação a realizar.</li><li><strong>Compensação:</strong> processamento e apuração das obrigações, podendo incluir o cálculo de posições líquidas.</li><li><strong>Liquidação:</strong> cumprimento das obrigações mediante transferência dos recursos ou ativos.</li></ol>
+<p class="settle-note">Nem toda operação percorre uma etapa separada de compensação por saldo líquido. O desenho depende do sistema. A confirmação de uma ordem recebida também não deve ser confundida com a liquidação final.</p>
+</section>
+<section class="lesson-section " aria-labelledby="pagamentos-liquidacao-section-4">
+<h2 id="pagamentos-liquidacao-section-4">Liquidação bruta e líquida</h2>
 <p>Na liquidação bruta, cada obrigação é liquidada individualmente. Na liquidação líquida, obrigações elegíveis são compensadas para apurar o saldo a transferir, segundo as regras da infraestrutura.</p>
 <h3>Exemplo numérico</h3>
 <p>Em um exemplo bilateral simplificado, o participante A deve R$ 1.000 a B, e B deve R$ 700 a A. Sem compensação, as transferências somam R$ 1.700. Se as obrigações puderem ser compensadas, o saldo líquido é de R$ 300 de A para B.</p>
 <p>A economia de recursos a movimentar não elimina o risco. O sistema precisa de regras para situações em que um participante não cumpre sua obrigação.</p>
-<h2>STR, SPI e Pix</h2>
+
+<div class="settle-netting"><div><span class="settle-kicker">Sem compensação · exemplo bilateral</span>
+<div class="settle-transfer"><strong>A</strong><div><b>R$ 1.000</b><span aria-hidden="true">→</span><small>De A para B</small></div><strong>B</strong></div>
+<div class="settle-transfer"><strong>B</strong><div><b>R$ 700</b><span aria-hidden="true">→</span><small>De B para A</small></div><strong>A</strong></div>
+<p><span>Soma das transferências</span><strong>R$ 1.700</strong></p></div>
+<div><span class="settle-kicker">Se as obrigações forem elegíveis</span><h3>Saldo líquido</h3>
+<div class="settle-net-calculation">1.000 − 700</div><div class="settle-transfer"><strong>A</strong><div><b>R$ 300</b><span aria-hidden="true">→</span><small>De A para B</small></div><strong>B</strong></div>
+<p class="settle-net-caption">O saldo apurado ainda precisa ser efetivamente transferido para liquidar a obrigação.</p></div></div>
+</section>
+<section class="lesson-section " aria-labelledby="pagamentos-liquidacao-section-5">
+<h2 id="pagamentos-liquidacao-section-5">STR, SPI e Pix</h2>
 <p>O Sistema de Transferência de Reservas (STR) permite liquidar transferências entre instituições em contas no Banco Central. O Sistema de Pagamentos Instantâneos (SPI) é a infraestrutura central de liquidação das transferências entre participantes diretos do Pix.</p>
 <p>Pix é um arranjo de pagamentos; SPI é uma infraestrutura usada na sua liquidação. Uma transferência dentro da mesma instituição não precisa seguir exatamente o mesmo percurso de uma transferência entre instituições diferentes.</p>
-<h2>Operações com ativos e entrega contra pagamento</h2>
+
+<div class="settle-systems"><div><span>STR</span><strong>Transferência de reservas</strong><p>Liquidação de transferências entre instituições em contas no Banco Central.</p></div>
+<div><span>SPI</span><strong>Infraestrutura de liquidação</strong><p>Liquidação das transferências entre participantes diretos do Pix.</p></div>
+<div><span>Pix</span><strong>Arranjo de pagamentos</strong><p>O arranjo não é a mesma coisa que a infraestrutura SPI.</p></div></div>
+</section>
+<section class="lesson-section " aria-labelledby="pagamentos-liquidacao-section-6">
+<h2 id="pagamentos-liquidacao-section-6">Operações com ativos e entrega contra pagamento</h2>
 <p>Na compra de um título, existem obrigações financeiras e de entrega do ativo. O mecanismo de entrega contra pagamento vincula essas duas partes para reduzir o risco de alguém entregar o ativo e não receber o pagamento correspondente.</p>
 <p>Esse mecanismo não elimina o risco de preço do ativo após a compra, nem garante que o emissor pagará seus compromissos futuros.</p>
-<h2>Contraparte central e salvaguardas</h2>
+
+<div class="settle-dvp"><span>Entrega contra pagamento</span><h3>Duas obrigações vinculadas</h3>
+<div><strong>Vendedor</strong><div><span>Ativo <b aria-hidden="true">→</b></span><span><b aria-hidden="true">←</b> Pagamento</span></div><strong>Comprador</strong></div>
+<p>O mecanismo vincula a entrega do ativo ao pagamento correspondente.</p></div>
+</section>
+<section class="lesson-section " aria-labelledby="pagamentos-liquidacao-section-7">
+<h2 id="pagamentos-liquidacao-section-7">Contraparte central e salvaguardas</h2>
 <p>Nos mercados em que atua como contraparte central, uma câmara se interpõe entre os participantes para o cumprimento das operações aceitas. Margens, garantias, limites e procedimentos para inadimplência ajudam a administrar os riscos.</p>
 <p>Essa estrutura não existe da mesma forma em todas as operações. É necessário observar o mercado, as regras da câmara e a modalidade da contratação.</p>
-<h2>Conceitos importantes</h2><ul><li><strong>Compensação:</strong> apuração e processamento de obrigações.</li><li><strong>Liquidação:</strong> efetiva transferência para cumprir obrigações.</li><li><strong>Risco de liquidação:</strong> possibilidade de falha no cumprimento da operação.</li><li><strong>Risco sistêmico:</strong> possibilidade de problemas se propagarem entre participantes.</li></ul>
-<h2>Resumo</h2><p>Negociar, instruir, compensar e liquidar são funções diferentes. Infraestruturas e salvaguardas permitem processar operações com segurança e eficiência, mas não tornam os ativos livres de risco.</p>
-<h2>Atividade de reflexão</h2><p>A deve R$ 8.000 a B e B deve R$ 5.500 a A. Se as obrigações forem elegíveis para compensação bilateral, qual será o saldo? A mera apuração do saldo já significa que ele foi pago?</p>
-<details><summary>Conferir a explicação</summary><p>O saldo é de R$ 2.500 de A para B. Apurar o saldo não é o mesmo que transferi-lo. A liquidação ocorre quando a obrigação é efetivamente cumprida, conforme as regras do sistema.</p></details>
-<h2>Referências e leitura complementar</h2>
+
+<div class="settle-safeguards"><span>Instrumentos de gestão de riscos</span><ul><li>Margens</li><li>Garantias</li>
+<li>Limites</li><li>Procedimentos para inadimplência</li></ul><p>A estrutura depende do mercado, da câmara e da modalidade da operação.</p></div>
+</section>
+<section class="lesson-section lesson-concepts" aria-labelledby="pagamentos-liquidacao-section-8">
+<h2 id="pagamentos-liquidacao-section-8">Conceitos importantes</h2><ul><li><strong>Compensação:</strong> apuração e processamento de obrigações.</li><li><strong>Liquidação:</strong> efetiva transferência para cumprir obrigações.</li><li><strong>Risco de liquidação:</strong> possibilidade de falha no cumprimento da operação.</li><li><strong>Risco sistêmico:</strong> possibilidade de problemas se propagarem entre participantes.</li></ul>
+</section>
+<section class="lesson-section lesson-summary" aria-labelledby="pagamentos-liquidacao-section-9">
+<h2 id="pagamentos-liquidacao-section-9">Resumo</h2><p>Negociar, instruir, compensar e liquidar são funções diferentes. Infraestruturas e salvaguardas permitem processar operações com segurança e eficiência, mas não tornam os ativos livres de risco.</p>
+</section>
+<section class="lesson-section lesson-activity" aria-labelledby="pagamentos-liquidacao-section-10">
+<h2 id="pagamentos-liquidacao-section-10">Atividade de reflexão</h2><p>A deve R$ 8.000 a B e B deve R$ 5.500 a A. Se as obrigações forem elegíveis para compensação bilateral, qual será o saldo? A mera apuração do saldo já significa que ele foi pago?</p>
+<details class="settle-answer"><summary>Conferir a explicação</summary><p>O saldo é de R$ 2.500 de A para B. Apurar o saldo não é o mesmo que transferi-lo. A liquidação ocorre quando a obrigação é efetivamente cumprida, conforme as regras do sistema.</p></details>
+</section>
+<section class="lesson-section lesson-references" aria-labelledby="pagamentos-liquidacao-section-11">
+<h2 id="pagamentos-liquidacao-section-11">Referências e leitura complementar</h2>
 <ul>
 <li><a href="https://www.bcb.gov.br/estabilidadefinanceira/infraestruturamercado">Banco Central — Infraestruturas do mercado financeiro.</a></li>
 <li><a href="https://www.bcb.gov.br/estabilidadefinanceira/str">Banco Central — Sistema de Transferência de Reservas.</a></li>
 <li><a href="https://www.b3.com.br/pt_br/produtos-e-servicos/compensacao-e-liquidacao/">B3 — Compensação e liquidação.</a></li>
 <li>Leitura complementar: ASSAF NETO, Alexandre. <cite>Mercado Financeiro</cite>. Atlas.</li>
 </ul>
+</section>
 </div>
 
             <div class="diagnostic-actions">

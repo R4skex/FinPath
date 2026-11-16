@@ -4,9 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Valor presente e valor futuro | FINPATH</title>
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=matematica-personalizada-1">
+    <link rel="stylesheet" href="/styles/aulas/iniciante/02-matematica-financeira/04-valor-presente-e-valor-futuro.css?v=1">
 </head>
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-valor-tempo">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -48,70 +49,80 @@
         <nav class="study-breadcrumb" aria-label="Localização" data-study-breadcrumb hidden></nav>
         <article class="result-card" data-lesson-page data-lesson-static
                  data-lesson-id="9" aria-labelledby="lesson-title">
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>Matemática financeira básica</span>
-                <h1 id="lesson-title" data-lesson-title>Valor presente e valor futuro</h1>
+                <h1 id="lesson-title" data-lesson-title>Valor presente e valor futuro</h1><p class="lesson-hero-subtitle">Leve o dinheiro para a mesma data antes de comparar.</p></div>
+<div class="time-hero-panel"><span>O mesmo valor em datas diferentes</span><div><span>Hoje / valor presente</span><strong>R$ 1.000</strong></div><div class="time-hero-total"><span>Daqui a 2 anos / valor futuro</span><strong>R$ 1.210</strong></div><small>Exemplo a 10% ao ano, com capitalização composta e sem pagamentos intermediários.</small></div>
             </div>
             <p data-lesson-message role="status" aria-live="polite">Verificando sua sessão...</p>
             <!-- Conteúdo editorial da aula. O progresso é controlado pelo TypeScript compartilhado. -->
             <div class="lesson-content" data-lesson-content hidden>
-<p><strong>Nível:</strong> Iniciante · <strong>Trilha:</strong> Fundamentos financeiros · <strong>Aula:</strong> 4 de 6 do módulo.</p>
+<p class="lesson-meta"><strong>Nível:</strong> Iniciante · <strong>Trilha:</strong> Fundamentos financeiros · <strong>Aula:</strong> 4 de 6 do módulo.</p>
 
-<p>Relacione uma quantia de hoje a uma quantia futura e compare pagamentos usando a mesma data de referência.</p>
+<p class="lesson-intro">Relacione uma quantia de hoje a uma quantia futura e compare pagamentos usando a mesma data de referência.</p>
 
-<h2>Objetivos da aula</h2>
+<nav class="time-index" aria-label="Nesta aula"><strong>Nesta aula</strong><a href="#valor-tempo-section-2">Valor futuro</a><a href="#valor-tempo-section-3">Valor presente</a><a href="#valor-tempo-section-7">Compare pagamentos</a><a href="#valor-tempo-section-11">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="valor-tempo-section-1">
+<h2 id="valor-tempo-section-1">Objetivos da aula</h2>
 
 <ul>
 <li>Calcular valor presente e valor futuro de um pagamento único.</li>
 <li>Identificar a taxa e o prazo usados na comparação.</li>
 <li>Reconhecer que pagamentos em datas diferentes exigem considerar o valor do dinheiro no tempo.</li>
 </ul>
-
-<h2>Valor futuro</h2>
+</section>
+<section class="lesson-section time-future " aria-labelledby="valor-tempo-section-2">
+<span class="time-direction">Hoje → futuro</span><h2 id="valor-tempo-section-2">Valor futuro</h2>
 
 <p>É o valor acumulado após a capitalização:</p>
 
-<blockquote><strong>VF = VP x (1 + i)^n.</strong></blockquote>
-
-<h2>Valor presente</h2>
+<blockquote><strong>VF = VP x (1 + i)<sup>n</sup>.</strong></blockquote>
+</section>
+<section class="lesson-section time-present " aria-labelledby="valor-tempo-section-3">
+<span class="time-direction">Futuro → hoje</span><h2 id="valor-tempo-section-3">Valor presente</h2>
 
 <p>É o valor equivalente hoje a uma quantia futura:</p>
 
-<blockquote><strong>VP = VF / (1 + i)^n.</strong></blockquote>
+<blockquote><strong>VP = VF / (1 + i)<sup>n</sup>.</strong></blockquote>
 
 <p>A taxa deve corresponder ao período usado no prazo.</p>
 
 <p>VP é o valor presente, VF é o valor futuro, i é a taxa efetiva por período em formato decimal e n é o número de períodos. Nestas fórmulas, usamos capitalização composta.</p>
-
-<h2>Exemplo de valor futuro</h2>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="valor-tempo-section-4">
+<h2 id="valor-tempo-section-4">Exemplo de valor futuro</h2>
 
 <p>R$ 1.000 aplicados a 10% ao ano por dois anos:</p>
 
-<blockquote><strong>VF = 1.000 x (1,10)^2 = R$ 1.210.</strong></blockquote>
-
-<h2>Exemplo de valor presente</h2>
+<blockquote><strong>VF = 1.000 x (1,10)<sup>2</sup> = R$ 1.210.</strong></blockquote>
+<ol class="time-timeline"><li><span>Hoje / início</span><strong>R$ 1.000</strong><small>Valor presente</small></li><li><span>Após 1 ano</span><strong>R$ 1.100</strong><small>1.000 × 1,10</small></li><li><span>Após 2 anos</span><strong>R$ 1.210</strong><small>1.100 × 1,10</small></li></ol></section>
+<section class="lesson-section lesson-example " aria-labelledby="valor-tempo-section-5">
+<h2 id="valor-tempo-section-5">Exemplo de valor presente</h2>
 
 <p>Para obter R$ 1.210 em dois anos, com taxa de 10% ao ano:</p>
 
-<blockquote><strong>VP = 1.210 / (1,10)^2 = R$ 1.000.</strong></blockquote>
-
-<h2>Comparação entre datas</h2>
+<blockquote><strong>VP = 1.210 / (1,10)<sup>2</sup> = R$ 1.000.</strong></blockquote>
+<div class="time-discount"><div><span>Valor futuro desejado</span><strong>R$ 1.210</strong></div><span aria-hidden="true">÷</span><div><span>Fator em dois anos</span><strong>(1,10)²</strong></div><span aria-hidden="true">=</span><div><span>Equivalente hoje</span><strong>R$ 1.000</strong></div></div></section>
+<section class="lesson-section " aria-labelledby="valor-tempo-section-6">
+<h2 id="valor-tempo-section-6">Comparação entre datas</h2>
 
 <p>Comparar R$ 1.000 hoje com R$ 1.000 daqui a dois anos exige considerar o prazo e uma taxa adequada ao objetivo da análise.</p>
-
-<h2>Exemplo prático: comparar duas datas de pagamento</h2>
+<aside class="math-note"><strong>Escolha a data de referência.</strong><p>Valor, taxa e prazo precisam ser analisados em conjunto. Quantias iguais em datas diferentes não são automaticamente equivalentes.</p></aside></section>
+<section class="lesson-section lesson-example" aria-labelledby="valor-tempo-section-7">
+<h2 id="valor-tempo-section-7">Exemplo prático: comparar duas datas de pagamento</h2>
 
 <p>Um bem pode ser pago por R$ 1.000 hoje ou por R$ 1.100 daqui a um ano. Usando uma taxa efetiva hipotética de 10% ao ano, o valor presente do pagamento futuro é R$ 1.100 / 1,10 = R$ 1.000. Nessa hipótese, os valores são financeiramente equivalentes.</p>
 
 <p>Com uma taxa de 5% ao ano, o valor presente seria aproximadamente R$ 1.047,62. A comparação depende da taxa adotada e não decide, sozinha, se a compra cabe no orçamento.</p>
-
-<h2>Limites do exemplo</h2>
+<div class="time-options"><div><span>Opção de pagamento hoje</span><strong>R$ 1.000</strong><small>Data de referência: hoje</small></div><div><span>Opção de pagamento em 1 ano</span><strong>R$ 1.100</strong><small>Converter para a data de hoje</small></div></div><div class="time-table-wrap" role="region" aria-label="Valor presente do pagamento de 1.100 reais em um ano" tabindex="0"><table><caption>A taxa muda a comparação<small>Pagamento futuro de R$ 1.100, trazido para hoje.</small></caption><thead><tr><th scope="col">Taxa hipotética</th><th scope="col">Cálculo</th><th scope="col">Valor presente</th></tr></thead><tbody><tr><th scope="row">10% a.a.</th><td>1.100 / 1,10</td><td>R$ 1.000,00</td></tr><tr><th scope="row">5% a.a.</th><td>1.100 / 1,05</td><td>≈ R$ 1.047,62</td></tr></tbody></table></div><p class="time-small-note">A equivalência financeira depende da taxa adotada. Ela não determina, sozinha, se a compra cabe no orçamento.</p></section>
+<section class="lesson-section math-caution " aria-labelledby="valor-tempo-section-8">
+<h2 id="valor-tempo-section-8">Limites do exemplo</h2>
 
 <p>As fórmulas apresentadas consideram um único valor inicial e um único valor final, sem pagamentos intermediários, impostos ou taxas.</p>
 
 <p>Aportes mensais exigem considerar cada pagamento e sua data.</p>
-
-<h2>Conceitos importantes</h2>
+<div class="time-scope"><span>Um valor inicial</span><span>Um valor final</span><span>Sem pagamentos intermediários</span></div></section>
+<section class="lesson-section lesson-concepts" aria-labelledby="valor-tempo-section-9">
+<h2 id="valor-tempo-section-9">Conceitos importantes</h2>
 
 <ul>
 <li><strong>Valor presente:</strong> equivalente de uma quantia futura na data de hoje, para uma taxa definida.</li>
@@ -119,25 +130,31 @@
 <li><strong>Data de referência:</strong> momento para o qual os valores são levados antes de comparar.</li>
 <li><strong>Taxa de comparação:</strong> hipótese financeira usada para relacionar as datas.</li>
 </ul>
-
-<h2>Resumo</h2>
+</section>
+<section class="lesson-section lesson-summary" aria-labelledby="valor-tempo-section-10">
+<h2 id="valor-tempo-section-10">Resumo</h2>
 
 <p>Leve os valores para uma mesma data antes de compará-los. Defina taxa, prazo e regime de capitalização e verifique se o problema envolve um único pagamento ou vários fluxos.</p>
-
-<h2>Atividade</h2>
+</section>
+<section class="lesson-section lesson-activity" aria-labelledby="valor-tempo-section-11">
+<h2 id="valor-tempo-section-11">Atividade</h2>
 
 <p>Quanto é necessário hoje para obter R$ 1.100 em um ano, usando taxa de 10% ao ano?</p>
-
-<h2>Conferência</h2>
+</section>
+<section class="lesson-section lesson-answer" aria-labelledby="valor-tempo-section-12">
+<details class="math-answer"><summary>Ver conferência e cálculo</summary><h2 id="valor-tempo-section-12">Conferência</h2>
 
 <blockquote><strong>VP = 1.100 / 1,10 = R$ 1.000.</strong></blockquote>
-
-<h2>Referências e leitura complementar</h2>
+</details></section>
+<section class="lesson-section lesson-references" aria-labelledby="valor-tempo-section-13">
+<h2 id="valor-tempo-section-13">Referências e leitura complementar</h2>
 
 <ul>
 <li>Leitura complementar: ASSAF NETO, Alexandre. <a href="https://www.grupogen.com.br/livro-mercado-financeiro-alexandre-assaf-neto-editora-atlas-9786559776719"><cite>Mercado Financeiro</cite></a>. Atlas. Catálogo da editora.</li>
 <li>BANCO CENTRAL DO BRASIL. <a href="https://www.bcb.gov.br/acessoinformacao/calculadoradocidadao">Calculadora do Cidadão</a>. Simulações de valores, taxas e prazos.</li>
 </ul>
+</section>
+
             </div>
             <div class="diagnostic-actions">
                 <button class="auth-submit" type="button" data-complete-lesson disabled>Verificando progresso...</button>

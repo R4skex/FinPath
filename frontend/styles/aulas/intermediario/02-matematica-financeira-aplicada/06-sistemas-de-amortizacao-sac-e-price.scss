@@ -1,0 +1,98 @@
+// Aula 06 · Sistemas de amortização SAC e Price. Estilos exclusivos desta página.
+.lesson-page.lesson-design.lesson-amortizacao-aplicada {
+    --aula-accent: #526c9a;
+    --aula-soft: #f5f7ff;
+    --aula-border: #dce4f3;
+    .result-card { max-width: 1040px; padding: 0; overflow: hidden; border-radius: 24px; }
+    .study-breadcrumb { max-width: 1040px; }
+    .result-header { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); align-items: center; gap: 36px; padding: 40px; border: 0; background: radial-gradient(ellipse at top right, #5a719b, transparent 75%), #293d56; h1 { color: #fff; font-size: clamp(28px, 3.3vw, 39px); line-height: 1.18; } .auth-eyebrow { border-color: rgba(255,255,255,.25); background: rgba(255,255,255,.08); color: #edf3ff; } .lesson-hero-subtitle { margin: 18px 0 0; color: #d5dfea; font-size: 15px; line-height: 1.7; } }
+    .amort-hero-panel { padding: 22px; border: 1px solid rgba(255,255,255,.3); border-radius: 18px; background: rgba(255,255,255,.06); color: #edf3ff; > span { display: block; margin-bottom: 18px; font-size: 10px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; } > div:not(.goal-example-track) { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; font-size: 12px; } strong { color: #fff; font-size: 19px; white-space: nowrap; } .amort-hero-total { margin-top: 10px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.25); strong { font-size: 25px; color: #c8ddff; } } > small { display: block; margin-top: 12px; color: #d5dfea; font-size: 11px; line-height: 1.6; } }
+    .lesson-content { margin: 0; padding: 24px 40px 0; }
+    .lesson-meta { padding-bottom: 18px; border-bottom: 1px solid #e2eaf2; }
+    .lesson-intro { margin: 24px 0; }
+    .amort-index { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 22px 0; padding-bottom: 24px; border-bottom: 1px solid #e2eaf2; font-size: 12px; strong { margin-right: 6px; } a { padding: 7px 11px; border: 1px solid var(--aula-border); border-radius: 20px; background: var(--aula-soft); color: var(--aula-accent); text-decoration: none; &:hover { border-color: var(--aula-accent); } } }
+    .lesson-section { margin-top: 36px; scroll-margin-top: 24px; h2 { font-size: 25px; } }
+    .lesson-objectives { padding: 0; border: 0; background: none; h2 { color: #0f172a; font-size: 20px; } ul { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; padding: 0; list-style: none; counter-reset: goal; } li { margin: 0; padding: 18px; border: 1px solid var(--aula-border); border-radius: 14px; background: var(--aula-soft); font-size: 14px; counter-increment: goal; &::before { content: "0" counter(goal); display: block; margin-bottom: 10px; color: var(--aula-accent); font-size: 20px; font-weight: 700; } } }
+    .lesson-example { padding: 28px; border-color: #dce6f2; background: #fff; box-shadow: 0 6px 22px rgba(30,64,100,.04); h2 { color: #0f172a; font-size: 25px; } }
+    .lesson-concepts ul { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; padding: 0; list-style: none; li { margin: 0; padding: 18px; border: 1px solid var(--aula-border); border-radius: 12px; font-size: 14px; } strong { display: block; margin-bottom: 6px; color: var(--aula-accent); } }
+    .lesson-summary { padding: 26px; border-color: #293d56; background: #293d56; h2 { color: #fff; } p { color: #d5dfea; } }
+    .lesson-activity { padding: 26px; border-color: var(--aula-border); background: var(--aula-soft); h2 { color: var(--aula-accent); } }
+    .amort-route { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; margin: 22px 0 0; padding: 0; list-style: none; counter-reset: route; li { margin: 0; padding: 20px; border: 1px solid var(--aula-border); border-top: 3px solid var(--aula-accent); border-radius: 12px; background: var(--aula-soft); counter-increment: route; &::before { content: "0" counter(route); display: block; margin-bottom: 10px; color: var(--aula-accent); font-size: 11px; font-weight: 700; } } strong { display: block; margin-bottom: 8px; font-size: 17px; } span { display: block; font-size: 13px; line-height: 1.7; } }
+    .amort-small-note { margin-top: 14px; color: #64748b; font-size: 12px; line-height: 1.7; }
+    .lesson-references h2 { font-size: 17px; }
+    .diagnostic-actions { margin: 30px 40px 0; }
+    .result-actions { margin: 20px 40px 32px; }
+    [data-lesson-message]:not(:empty), [data-lesson-progress] { margin-inline: 40px; }
+    [data-lesson-message]:not(:empty) { margin-top: 20px; }
+    a:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--aula-accent); outline-offset: 3px; }
+
+    .lesson-answer { margin-top: 16px; }
+    .amort-answer {
+        overflow: hidden; border: 1px solid var(--aula-border); border-radius: 14px; background: #fff;
+        summary { padding: 16px 20px; background: var(--aula-soft); color: var(--aula-accent); font-size: 14px; font-weight: 700; cursor: pointer; &:hover { text-decoration: underline; text-underline-offset: 4px; } &:focus-visible { outline: 2px solid var(--aula-accent); outline-offset: -3px; } }
+        h2 { margin: 20px 20px 12px; font-size: 18px; }
+        > p { margin: 0 20px 20px; font-size: 14px; }
+    }
+
+    .lesson-objectives ul { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    .lesson-section h3 { margin: 24px 0 12px; color: var(--aula-accent); font-size: 20px; line-height: 1.45; }
+    .amort-hero-panel > div { flex-wrap: wrap; gap: 5px 12px; }
+    .amort-hero-panel strong { font-size: 17px; white-space: normal; }
+    .amort-hero-panel .amort-hero-total strong { font-size: 24px; }
+    .amort-answer { margin-top: 22px; > p { margin-top: 18px; } }
+    .amort-note { margin-top: 20px; padding: 18px 20px; border-left: 3px solid var(--aula-accent); border-radius: 0 12px 12px 0; background: var(--aula-soft); font-size: 14px; }
+    .amort-formula { margin: 22px 0; padding: 22px; border: 1px solid var(--aula-border); border-left: 4px solid var(--aula-accent); border-radius: 12px; background: var(--aula-soft); color: var(--aula-accent); font-size: 21px; line-height: 1.8; overflow-wrap: anywhere; strong { color: inherit; } }
+    .lesson-content sup, .lesson-content sub { font-size: .7em; line-height: 0; position: relative; vertical-align: baseline; }
+    .lesson-content sup { top: -.55em; } .lesson-content sub { bottom: -.2em; }
+    .lesson-content blockquote { border-color: var(--aula-border); border-left-color: var(--aula-accent); background: var(--aula-soft); color: var(--aula-accent); font-size: 16px; }
+    .amort-table { margin: 24px 0; overflow: hidden; border: 1px solid var(--aula-border); border-radius: 14px;
+        table { width: 100%; min-width: 0; table-layout: fixed; border-collapse: collapse; font-size: 14px; }
+        caption { padding: 20px; background: var(--aula-soft); color: var(--aula-accent); text-align: left; font-size: 17px; font-weight: 700; }
+        th,td { padding: 16px; border: 0; border-bottom: 1px solid #e1e7f0; white-space: normal; overflow-wrap: anywhere; text-align: left; }
+        thead th { background: #f4f7fc; color: #4c6280; font-size: 12px; }
+        tbody tr:nth-child(even) { background: #f9fbfe; } tbody tr:last-child td { border-bottom: 0; }
+    }
+    @media (max-width:600px) {
+        .lesson-objectives ul { grid-template-columns: minmax(0,1fr); }
+        .amort-formula { padding: 18px; font-size: 18px; }
+        .amort-table { table { font-size: 12px; } caption { padding: 16px; font-size: 15px; } th,td { padding: 12px 8px; } }
+    }
+
+    .amort-components { display: grid; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr); gap: 12px; align-items: center; margin-top: 24px;
+        > div { padding: 22px; align-self: stretch; border: 1px solid var(--aula-border); border-radius: 14px; background: var(--aula-soft); }
+        span { display: block; color: #687b98; font-size: 12px; }
+        strong { display: block; margin-top: 12px; color: #465e90; font-size: 18px; line-height: 1.5; }
+        > b { color: #7e97b4; font-size: 24px; }
+    }
+    .amort-sac, .amort-price { padding: 28px; border: 1px solid #cfe3e6; border-top: 3px solid #40838b; border-radius: 18px; }
+    .amort-price { border-color: #dce1f1; border-top-color: #7482b5; }
+    .amort-scroll-hint { display: none; color: #627a93; font-size: 12px; }
+    .amort-table { overflow-x: auto; margin: 24px 0; border: 1px solid #d9e4ef; border-radius: 14px;
+        table { width: 100%; min-width: 660px; table-layout: auto; border-collapse: collapse; font-size: 13px; }
+        caption { padding: 20px; background: var(--aula-soft); color: var(--aula-accent); text-align: left; font-size: 16px; font-weight: 700; }
+        th,td { padding: 14px 12px; border: 0; border-bottom: 1px solid #e0e7f0; text-align: right; white-space: nowrap; }
+        th:first-child,td:first-child { text-align: left; }
+        thead th { background: #f4f7fc; color: #4c6280; font-size: 11px; }
+        tbody tr:nth-child(even) { background: #f9fbfe; } tbody tr:last-child td { border-bottom: 0; }
+        &:focus-visible { outline: 3px solid #6f96d0; outline-offset: 3px; }
+    }
+    .amort-sac-summary, .amort-price-summary { margin-top: 24px; padding: 24px; border: 1px solid #cfe3e6; border-radius: 14px; background: #f3fafb;
+        span { display: block; color: #647e8d; font-size: 12px; }
+        strong { display: block; margin-top: 12px; color: #2e7180; font-size: 28px; line-height: 1.4; }
+        > div { margin-top: 20px; padding-top: 18px; border-top: 1px solid #d5e5e9; }
+        b { display: block; margin-top: 10px; color: #426a7e; font-size: 17px; font-weight: 500; line-height: 1.7; }
+    }
+    .amort-price-summary { border-color: #dce1f1; background: #f6f7ff; strong { color: #52649b; } }
+    .amort-comparison { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; margin-top: 24px;
+        > div { padding: 24px; border: 1px solid #cfe3e6; border-radius: 14px; background: #f3fafb; &:last-child { border-color: #dce1f1; background: #f6f7ff; } }
+        > div > span { color: #647e8d; font-size: 12px; }
+        h3 { margin: 12px 0 20px; color: #355a7c; font-size: 21px; }
+        dl > div { padding: 12px 0; border-top: 1px solid #d9e3ee; }
+        dt { color: #627994; font-size: 12px; }
+        dd { margin-top: 8px; color: #355a7c; font-size: 24px; font-weight: 700; }
+    }
+    @media (max-width:600px) { .amort-components, .amort-comparison { grid-template-columns: minmax(0,1fr); } .amort-components > b { justify-self: center; } .amort-sac, .amort-price { padding: 20px; } .amort-scroll-hint { display: block; margin-top: 20px; } }
+
+    @media (max-width:760px) { .result-header { grid-template-columns: minmax(0,1fr); gap: 24px; padding: 28px; } .amort-hero-panel { max-width: 440px; } .lesson-content { padding-inline: 24px; } .lesson-objectives ul { grid-template-columns: minmax(0,1fr); li { padding: 14px 18px; &::before { display: inline-block; margin: 0 12px 0 0; font-size: 15px; } } } .diagnostic-actions, .result-actions, [data-lesson-progress], [data-lesson-message]:not(:empty) { margin-inline: 24px; } }
+    @media (max-width:520px) { .result-header { padding: 24px 20px; } .lesson-content { padding-inline: 20px; } .lesson-section h2 { font-size: 22px; } .lesson-example, .lesson-summary, .lesson-activity { padding: 20px; } .lesson-concepts ul, .amort-route { grid-template-columns: minmax(0,1fr); } .lesson-references h2 { font-size: 17px; } .diagnostic-actions, .result-actions, [data-lesson-progress], [data-lesson-message]:not(:empty) { margin-inline: 20px; } }
+}

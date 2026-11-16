@@ -4,9 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Juros simples e compostos | FINPATH</title>
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=matematica-personalizada-1">
+    <link rel="stylesheet" href="/styles/aulas/iniciante/02-matematica-financeira/02-juros-simples-e-compostos.css?v=1">
 </head>
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-juros">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -48,26 +49,29 @@
         <nav class="study-breadcrumb" aria-label="Localização" data-study-breadcrumb hidden></nav>
         <article class="result-card" data-lesson-page data-lesson-static
                  data-lesson-id="7" aria-labelledby="lesson-title">
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>Matemática financeira básica</span>
-                <h1 id="lesson-title" data-lesson-title>Juros simples e compostos</h1>
+                <h1 id="lesson-title" data-lesson-title>Juros simples e compostos</h1><p class="lesson-hero-subtitle">A mesma taxa e o mesmo prazo. Duas formas de calcular a evolução do dinheiro.</p></div>
+<div class="interest-hero-panel"><span>Mesmo ponto de partida</span><p>R$ 1.000 · 2% ao mês · 3 meses</p><div><span>Montante simples</span><strong>R$ 1.060</strong></div><div class="interest-hero-total"><span>Montante composto</span><strong>≈ R$ 1.061,21</strong></div><small>Exemplo sem impostos, tarifas, aportes ou retiradas.</small></div>
             </div>
             <p data-lesson-message role="status" aria-live="polite">Verificando sua sessão...</p>
             <!-- Conteúdo editorial da aula. O progresso é controlado pelo TypeScript compartilhado. -->
             <div class="lesson-content" data-lesson-content hidden>
-<p><strong>Nível:</strong> Iniciante · <strong>Trilha:</strong> Fundamentos financeiros · <strong>Aula:</strong> 2 de 6 do módulo.</p>
+<p class="lesson-meta"><strong>Nível:</strong> Iniciante · <strong>Trilha:</strong> Fundamentos financeiros · <strong>Aula:</strong> 2 de 6 do módulo.</p>
 
-<p>Compare duas formas de calcular juros e entenda como a capitalização altera o crescimento de uma aplicação ou dívida ao longo do tempo.</p>
+<p class="lesson-intro">Compare duas formas de calcular juros e entenda como a capitalização altera o crescimento de uma aplicação ou dívida ao longo do tempo.</p>
 
-<h2>Objetivos da aula</h2>
+<nav class="interest-index" aria-label="Nesta aula"><strong>Nesta aula</strong><a href="#juros-section-2">Elementos do cálculo</a><a href="#juros-section-3">Regime simples</a><a href="#juros-section-5">Regime composto</a><a href="#juros-section-11">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="juros-section-1">
+<h2 id="juros-section-1">Objetivos da aula</h2>
 
 <ul>
 <li>Identificar capital, taxa, prazo, juros e montante.</li>
 <li>Calcular o montante nos regimes simples e composto.</li>
 <li>Usar a taxa e o prazo na mesma unidade de tempo.</li>
 </ul>
-
-<h2>Elementos do cálculo</h2>
+</section>
+<section class="lesson-section " aria-labelledby="juros-section-2">
+<h2 id="juros-section-2">Elementos do cálculo</h2>
 
 <p>C = capital inicial.<br>
 i = taxa por período, em formato decimal.<br>
@@ -77,20 +81,23 @@ M = montante final.</p>
 <p>A taxa e o prazo precisam usar a mesma unidade. Uma taxa mensal deve ser combinada com um prazo em meses.</p>
 
 <p>Para encontrar somente os juros, subtraia o capital inicial do montante: <strong>J = M - C</strong>. Uma taxa de 2% deve entrar nas fórmulas como 0,02.</p>
-
-<h2>Juros simples</h2>
+<div class="interest-symbols"><div><b>C</b><strong>Capital</strong><span>Ponto de partida</span></div><div><b>i</b><strong>Taxa decimal</strong><span>2% = 0,02</span></div><div><b>n</b><strong>Períodos</strong><span>Meses com taxa mensal</span></div><div><b>M</b><strong>Montante</strong><span>Capital + juros</span></div></div><aside class="math-note"><strong>Combine a unidade de tempo.</strong><p>Neste exemplo, a taxa é mensal e o prazo é de três meses.</p></aside></section>
+<section class="lesson-section interest-simple " aria-labelledby="juros-section-3">
+<h2 id="juros-section-3">Juros simples</h2>
 
 <p>Os juros são calculados sobre o capital inicial:</p>
 
 <blockquote><strong>M = C x (1 + i x n).</strong></blockquote>
-
-<h2>Exemplo prático: juros simples</h2>
+</section>
+<section class="lesson-section lesson-example" aria-labelledby="juros-section-4">
+<h2 id="juros-section-4">Exemplo prático: juros simples</h2>
 
 <p>R$ 1.000 a 2% ao mês durante três meses:</p>
 
 <blockquote><strong>M = 1.000 x (1 + 0,02 x 3) = R$ 1.060.</strong></blockquote>
-
-<h2>Juros compostos</h2>
+</section>
+<section class="lesson-section interest-compound " aria-labelledby="juros-section-5">
+<h2 id="juros-section-5">Juros compostos</h2>
 
 <p>Os juros de cada período são incorporados ao saldo:</p>
 
@@ -101,10 +108,11 @@ M = montante final.</p>
 <p>Com os mesmos dados:</p>
 
 <blockquote><strong>M = 1.000 x (1,02)^3 = R$ 1.061,21, aproximadamente.</strong></blockquote>
+</section>
+<section class="lesson-section lesson-example" aria-labelledby="juros-section-6">
+<h2 id="juros-section-6">Exemplo prático: a evolução do saldo composto</h2>
 
-<h2>Exemplo prático: a evolução do saldo composto</h2>
-
-<ul>
+<ul class="interest-timeline">
 <li>Início: R$ 1.000.</li>
 <li>Após um mês: R$ 1.000 x 1,02 = R$ 1.020.</li>
 <li>Após dois meses: R$ 1.020 x 1,02 = R$ 1.040,40.</li>
@@ -112,17 +120,20 @@ M = montante final.</p>
 </ul>
 
 <p>Os juros totais são aproximadamente R$ 61,21 no regime composto e R$ 60 no simples. Preserve as casas decimais durante o cálculo e arredonde o resultado apresentado; contratos podem ter regras próprias de arredondamento.</p>
-
-<h2>Por que os valores diferem?</h2>
+<div class="interest-table-wrap" role="region" aria-label="Comparação dos montantes por mês" tabindex="0"><table><caption>Os dois regimes, mês a mês<small>Capital de R$ 1.000 e taxa de 2% ao mês. Valores apresentados em reais.</small></caption><thead><tr><th scope="col">Período</th><th scope="col">Simples</th><th scope="col">Composto</th></tr></thead><tbody><tr><th scope="row">Início</th><td>R$ 1.000,00</td><td>R$ 1.000,00</td></tr><tr><th scope="row">Mês 1</th><td>R$ 1.020,00</td><td>R$ 1.020,00</td></tr><tr><th scope="row">Mês 2</th><td>R$ 1.040,00</td><td>R$ 1.040,40</td></tr><tr><th scope="row">Mês 3</th><td>R$ 1.060,00</td><td>R$ 1.061,21</td></tr></tbody></table></div><div class="interest-totals"><div><span>Juros totais no simples</span><strong>R$ 60</strong></div><div><span>Juros totais no composto</span><strong>≈ R$ 61,21</strong></div></div></section>
+<section class="lesson-section " aria-labelledby="juros-section-7">
+<h2 id="juros-section-7">Por que os valores diferem?</h2>
 
 <p>Nos juros simples, a base permanece em R$ 1.000.<br>
 Nos compostos, o saldo aumenta a cada período e passa a gerar novos juros.</p>
-
-<h2>Cuidados</h2>
+<div class="interest-bases"><div><span>Regime simples</span><h3>A base permanece</h3><p>Os juros usam o capital inicial de R$ 1.000 em cada mês.</p></div><div><span>Regime composto</span><h3>A base é atualizada</h3><p>O saldo de cada mês incorpora os juros do mês anterior.</p></div></div></section>
+<section class="lesson-section math-caution" aria-labelledby="juros-section-8">
+<h2 id="juros-section-8">Cuidados</h2>
 
 <p>Os exemplos desconsideram impostos, tarifas, aportes e retiradas. Em contratos reais, confira as condições da operação.</p>
-
-<h2>Conceitos importantes</h2>
+</section>
+<section class="lesson-section lesson-concepts" aria-labelledby="juros-section-9">
+<h2 id="juros-section-9">Conceitos importantes</h2>
 
 <ul>
 <li><strong>Capital:</strong> valor inicial da operação.</li>
@@ -130,26 +141,32 @@ Nos compostos, o saldo aumenta a cada período e passa a gerar novos juros.</p>
 <li><strong>Montante:</strong> capital somado aos juros.</li>
 <li><strong>Capitalização composta:</strong> incorporação dos juros ao saldo que servirá de base para o período seguinte.</li>
 </ul>
-
-<h2>Resumo</h2>
+</section>
+<section class="lesson-section lesson-summary" aria-labelledby="juros-section-10">
+<h2 id="juros-section-10">Resumo</h2>
 
 <p>Nos juros simples, o cálculo usa o capital inicial. Nos compostos, usa o saldo atualizado. Verifique o regime da operação e mantenha taxa e prazo na mesma unidade antes de aplicar a fórmula.</p>
-
-<h2>Atividade</h2>
+</section>
+<section class="lesson-section lesson-activity" aria-labelledby="juros-section-11">
+<h2 id="juros-section-11">Atividade</h2>
 
 <p>Calcule o montante de R$ 2.000 a 10% ao ano por dois anos nos dois regimes.</p>
-
-<h2>Conferência</h2>
+</section>
+<section class="lesson-section lesson-answer" aria-labelledby="juros-section-12">
+<details class="math-answer"><summary>Ver conferência e cálculos</summary><h2 id="juros-section-12">Conferência</h2>
 
 <p>Juros simples: R$ 2.400.<br>
 Juros compostos: R$ 2.420.</p>
-
-<h2>Referências e leitura complementar</h2>
+<div class="interest-answer-grid"><div><span>Simples</span><strong>2.000 × (1 + 0,10 × 2)</strong><p>Montante: R$ 2.400</p></div><div><span>Composto</span><strong>2.000 × (1,10)²</strong><p>Montante: R$ 2.420</p></div></div></details></section>
+<section class="lesson-section lesson-references" aria-labelledby="juros-section-13">
+<h2 id="juros-section-13">Referências e leitura complementar</h2>
 
 <ul>
 <li>BANCO CENTRAL DO BRASIL. <a href="https://www.bcb.gov.br/content/cidadaniafinanceira/documentos_cidadania/Cuidando_do_seu_dinheiro_Gestao_de_Financas_Pessoais/caderno_cidadania_financeira.pdf">Caderno de Educação Financeira</a>. Temas: valor do dinheiro no tempo e juros.</li>
 <li>Leitura complementar: ASSAF NETO, Alexandre. <a href="https://www.grupogen.com.br/livro-mercado-financeiro-alexandre-assaf-neto-editora-atlas-9786559776719"><cite>Mercado Financeiro</cite></a>. Atlas. Catálogo da editora.</li>
 </ul>
+</section>
+
             </div>
             <div class="diagnostic-actions">
                 <button class="auth-submit" type="button" data-complete-lesson disabled>Verificando progresso...</button>

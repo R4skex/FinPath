@@ -1,0 +1,90 @@
+// Aula 07 · Sistemas de pagamento, compensação e liquidação. Estilos exclusivos desta página.
+.lesson-page.lesson-design.lesson-pagamentos-liquidacao {
+    --aula-accent: #2c7182;
+    --aula-soft: #f2f9fb;
+    --aula-border: #d1e5eb;
+    .result-card { max-width: 1040px; padding: 0; overflow: hidden; border-radius: 24px; }
+    .study-breadcrumb { max-width: 1040px; }
+    .result-header { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); align-items: center; gap: 36px; padding: 40px; border: 0; background: radial-gradient(ellipse at top right, #36788c, transparent 75%), #1e3e50; h1 { color: #fff; font-size: clamp(28px, 3.3vw, 39px); line-height: 1.18; } .auth-eyebrow { border-color: rgba(255,255,255,.25); background: rgba(255,255,255,.08); color: #edf3ff; } .lesson-hero-subtitle { margin: 18px 0 0; color: #d5dfea; font-size: 15px; line-height: 1.7; } }
+    .settle-hero-panel { padding: 22px; border: 1px solid rgba(255,255,255,.3); border-radius: 18px; background: rgba(255,255,255,.06); color: #edf3ff; > span { display: block; margin-bottom: 18px; font-size: 10px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; } > div:not(.goal-example-track) { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; font-size: 12px; } strong { color: #fff; font-size: 19px; white-space: nowrap; } .settle-hero-total { margin-top: 10px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.25); strong { font-size: 25px; color: #b2e0e8; } } > small { display: block; margin-top: 12px; color: #d5dfea; font-size: 11px; line-height: 1.6; } }
+    .lesson-content { margin: 0; padding: 24px 40px 0; }
+    .lesson-meta { padding-bottom: 18px; border-bottom: 1px solid #e2eaf2; }
+    .lesson-intro { margin: 24px 0; }
+    .settle-index { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 22px 0; padding-bottom: 24px; border-bottom: 1px solid #e2eaf2; font-size: 12px; strong { margin-right: 6px; } a { padding: 7px 11px; border: 1px solid var(--aula-border); border-radius: 20px; background: var(--aula-soft); color: var(--aula-accent); text-decoration: none; &:hover { border-color: var(--aula-accent); } } }
+    .lesson-section { margin-top: 36px; scroll-margin-top: 24px; h2 { font-size: 25px; } }
+    .lesson-objectives { padding: 0; border: 0; background: none; h2 { color: #0f172a; font-size: 20px; } ul { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; padding: 0; list-style: none; counter-reset: goal; } li { margin: 0; padding: 18px; border: 1px solid var(--aula-border); border-radius: 14px; background: var(--aula-soft); font-size: 14px; counter-increment: goal; &::before { content: "0" counter(goal); display: block; margin-bottom: 10px; color: var(--aula-accent); font-size: 20px; font-weight: 700; } } }
+    .lesson-example { padding: 28px; border-color: #dce6f2; background: #fff; box-shadow: 0 6px 22px rgba(30,64,100,.04); h2 { color: #0f172a; font-size: 25px; } }
+    .lesson-concepts ul { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; padding: 0; list-style: none; li { margin: 0; padding: 18px; border: 1px solid var(--aula-border); border-radius: 12px; font-size: 14px; } strong { display: block; margin-bottom: 6px; color: var(--aula-accent); } }
+    .lesson-summary { padding: 26px; border-color: #1e3e50; background: #1e3e50; h2 { color: #fff; } p { color: #d5dfea; } }
+    .lesson-activity { padding: 26px; border-color: var(--aula-border); background: var(--aula-soft); h2 { color: var(--aula-accent); } }
+    .settle-route { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; margin: 22px 0 0; padding: 0; list-style: none; counter-reset: route; li { margin: 0; padding: 20px; border: 1px solid var(--aula-border); border-top: 3px solid var(--aula-accent); border-radius: 12px; background: var(--aula-soft); counter-increment: route; &::before { content: "0" counter(route); display: block; margin-bottom: 10px; color: var(--aula-accent); font-size: 11px; font-weight: 700; } } strong { display: block; margin-bottom: 8px; font-size: 17px; } span { display: block; font-size: 13px; line-height: 1.7; } }
+    .settle-small-note { margin-top: 14px; color: #64748b; font-size: 12px; line-height: 1.7; }
+    .lesson-references h2 { font-size: 17px; }
+    .diagnostic-actions { margin: 30px 40px 0; }
+    .result-actions { margin: 20px 40px 32px; }
+    [data-lesson-message]:not(:empty), [data-lesson-progress] { margin-inline: 40px; }
+    [data-lesson-message]:not(:empty) { margin-top: 20px; }
+    a:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--aula-accent); outline-offset: 3px; }
+
+    .lesson-answer { margin-top: 16px; }
+    .settle-answer {
+        overflow: hidden; border: 1px solid var(--aula-border); border-radius: 14px; background: #fff;
+        summary { padding: 16px 20px; background: var(--aula-soft); color: var(--aula-accent); font-size: 14px; font-weight: 700; cursor: pointer; &:hover { text-decoration: underline; text-underline-offset: 4px; } &:focus-visible { outline: 2px solid var(--aula-accent); outline-offset: -3px; } }
+        h2 { margin: 20px 20px 12px; font-size: 18px; }
+        > p { margin: 0 20px 20px; font-size: 14px; }
+    }
+
+    .lesson-objectives ul { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    .lesson-section h3 { margin: 24px 0 12px; color: var(--aula-accent); font-size: 20px; line-height: 1.45; }
+    .settle-hero-panel > div { flex-wrap: wrap; gap: 5px 12px; }
+    .settle-hero-panel strong { font-size: 17px; white-space: normal; }
+    .settle-hero-panel .settle-hero-total strong { font-size: 23px; }
+    .settle-answer { margin-top: 22px; > p { margin-top: 18px; } }
+    .settle-note { margin-top: 20px; padding: 18px 20px; border-left: 3px solid var(--aula-accent); border-radius: 0 12px 12px 0; background: var(--aula-soft); font-size: 14px; }
+    @media (max-width:600px) { .lesson-objectives ul { grid-template-columns: minmax(0,1fr); } }
+
+    .settle-overview { padding: 26px; border: 1px solid var(--aula-border); border-radius: 16px; background: var(--aula-soft); }
+    .settle-stages { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; padding: 0; list-style: none; counter-reset: stage;
+        li { position: relative; margin: 0; padding: 24px; border: 1px solid var(--aula-border); border-top: 3px solid var(--aula-accent); border-radius: 14px; background: var(--aula-soft); font-size: 14px; counter-increment: stage;
+            &::before { content: '0' counter(stage); display: block; margin-bottom: 14px; color: #7096a3; font-size: 12px; font-weight: 700; }
+        }
+        strong { display: block; margin-bottom: 12px; color: #256777; font-size: 20px; }
+    }
+    .settle-netting { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; margin-top: 24px;
+        > div { min-width: 0; padding: 24px; border: 1px solid #d9e3ed; border-radius: 16px; background: #f7faff; &:last-child { border-color: #c9e4df; background: #f1faf7; } }
+        .settle-kicker { display: block; color: #567684; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .5px; }
+        h3 { margin: 20px 0 8px; color: #286b61; font-size: 24px; }
+        > div > p:not(.settle-net-caption) { margin: 18px 0 0; padding-top: 16px; border-top: 1px solid #d9e3ed; span { display: block; color: #63798b; font-size: 12px; } strong { display: block; margin-top: 8px; color: #315875; font-size: 28px; } }
+        .settle-net-caption { margin: 18px 0 0; color: #557c75; font-size: 12px; }
+    }
+    .settle-transfer { display: grid; grid-template-columns: auto minmax(0,1fr) auto; align-items: center; gap: 12px; margin-top: 20px;
+        > strong { display: grid; place-items: center; width: 42px; height: 42px; border: 1px solid #d5e3eb; border-radius: 12px; background: #fff; color: #30596c; font-size: 20px; }
+        > div { text-align: center; } b,span,small { display: block; } b { color: #2f6274; font-size: 20px; } span { color: #779aa5; font-size: 24px; line-height: 1.2; } small { color: #67818d; font-size: 11px; }
+    }
+    .settle-net-calculation { margin: 10px 0 16px; color: #487c70; font-size: 20px; }
+    .settle-systems { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; margin-top: 24px;
+        > div { padding: 24px; border: 1px solid #d7e2f0; border-radius: 14px; background: #f5f8fe; &:last-child { border-color: #cce5df; background: #f1faf7; } }
+        span { display: block; color: #30688b; font-size: 28px; font-weight: 700; }
+        strong { display: block; margin: 12px 0; color: #284f68; font-size: 18px; line-height: 1.4; }
+        p { margin: 0; font-size: 14px; }
+    }
+    .settle-dvp { margin-top: 24px; padding: 26px; border-radius: 16px; background: #1d4151;
+        > span { color: #b4d8e3; font-size: 12px; } h3 { margin: 10px 0 22px; color: #fff; font-size: 24px; }
+        > div { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr) minmax(0,1fr); align-items: center; gap: 18px; text-align: center;
+            > strong { padding: 20px 12px; border: 1px solid #587b89; border-radius: 12px; color: #fff; font-size: 18px; }
+            span { display: flex; justify-content: space-between; align-items: center; gap: 10px; color: #d3e9ec; font-size: 13px; } b { color: #a8d9e1; font-size: 25px; }
+        }
+        p { margin: 22px 0 0; color: #c0dce3; font-size: 12px; }
+    }
+    .settle-safeguards { margin-top: 24px; padding: 24px; border: 1px solid #d7e6e9; border-radius: 14px; background: #f5fafb;
+        > span { color: #386c7b; font-size: 14px; font-weight: 700; }
+        ul { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; padding: 0; list-style: none; } li { margin: 0; padding: 9px 12px; border: 1px solid #d7e6e9; border-radius: 8px; background: #fff; color: #426e7c; font-size: 12px; }
+        p { margin: 16px 0 0; color: #647e8b; font-size: 12px; }
+    }
+    @media (max-width:760px) { .settle-stages, .settle-systems { grid-template-columns: minmax(0,1fr); } }
+    @media (max-width:640px) { .settle-netting { grid-template-columns: minmax(0,1fr); } .settle-overview { padding: 20px; } }
+    @media (max-width:600px) { .settle-dvp { padding: 20px; > div { gap: 8px; > strong { padding: 16px 6px; font-size: 13px; } span { gap: 4px; font-size: 11px; } b { font-size: 19px; } } } }
+
+    @media (max-width:760px) { .result-header { grid-template-columns: minmax(0,1fr); gap: 24px; padding: 28px; } .settle-hero-panel { max-width: 440px; } .lesson-content { padding-inline: 24px; } .lesson-objectives ul { grid-template-columns: minmax(0,1fr); li { padding: 14px 18px; &::before { display: inline-block; margin: 0 12px 0 0; font-size: 15px; } } } .diagnostic-actions, .result-actions, [data-lesson-progress], [data-lesson-message]:not(:empty) { margin-inline: 24px; } }
+    @media (max-width:520px) { .result-header { padding: 24px 20px; } .lesson-content { padding-inline: 20px; } .lesson-section h2 { font-size: 22px; } .lesson-example, .lesson-summary, .lesson-activity { padding: 20px; } .lesson-concepts ul, .settle-route { grid-template-columns: minmax(0,1fr); } .lesson-references h2 { font-size: 17px; } .diagnostic-actions, .result-actions, [data-lesson-progress], [data-lesson-message]:not(:empty) { margin-inline: 20px; } }
+}

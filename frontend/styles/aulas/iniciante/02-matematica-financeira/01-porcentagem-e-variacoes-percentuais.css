@@ -1,0 +1,643 @@
+.lesson-page.lesson-design.lesson-percentuais {
+  --aula-accent: #285ca8;
+  --aula-soft: #f2f7ff;
+  --aula-border: #d4e3fa;
+}
+.lesson-page.lesson-design.lesson-percentuais .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-percentuais .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-percentuais .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #28598c, transparent 75%), #142c49;
+}
+.lesson-page.lesson-design.lesson-percentuais .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-percentuais .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-percentuais .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-hero-panel .percent-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-hero-panel .percent-hero-total strong {
+  font-size: 25px;
+  color: #a9d7ff;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-percentuais .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-percentuais .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-percentuais .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-percentuais .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-percentuais .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-percentuais .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-percentuais .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-percentuais .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-percentuais .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-percentuais .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-percentuais .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-percentuais .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-percentuais .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-percentuais .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-percentuais .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-percentuais .lesson-summary {
+  padding: 26px;
+  border-color: #142c49;
+  background: #142c49;
+}
+.lesson-page.lesson-design.lesson-percentuais .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-percentuais .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-percentuais .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-percentuais .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-percentuais .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-percentuais .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-percentuais .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-percentuais [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-percentuais [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-percentuais [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-percentuais a:focus-visible, .lesson-page.lesson-design.lesson-percentuais [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-percentuais .math-kicker {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-percentuais .math-note, .lesson-page.lesson-design.lesson-percentuais .math-caution {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #efdcb6;
+  border-radius: 14px;
+  background: #fff9ed;
+}
+.lesson-page.lesson-design.lesson-percentuais .math-note strong, .lesson-page.lesson-design.lesson-percentuais .math-note h2, .lesson-page.lesson-design.lesson-percentuais .math-caution strong, .lesson-page.lesson-design.lesson-percentuais .math-caution h2 {
+  color: #8f5b1a;
+}
+.lesson-page.lesson-design.lesson-percentuais .math-note h2, .lesson-page.lesson-design.lesson-percentuais .math-caution h2 {
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-percentuais .math-note p, .lesson-page.lesson-design.lesson-percentuais .math-caution p {
+  margin: 8px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-percentuais .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-percentuais .math-answer {
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+  overflow: hidden;
+}
+.lesson-page.lesson-design.lesson-percentuais .math-answer summary {
+  padding: 16px 20px;
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-percentuais .math-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-percentuais .math-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-percentuais .math-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-percentuais .math-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-percentuais .math-answer .math-answer-calc {
+  padding: 14px;
+  border-radius: 10px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-weight: 600;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-hero-panel .percent-hero-rate {
+  justify-content: flex-start;
+  gap: 18px;
+  margin-bottom: 8px;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-hero-panel .percent-hero-rate strong {
+  color: #a9d7ff;
+  font-size: 48px;
+  line-height: 1;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-hero-panel .percent-hero-rate span {
+  font-size: 22px;
+  color: #d1e6ff;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-part {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 24px;
+  margin-top: 24px;
+  padding: 24px;
+  border: 1px solid #d7e5fb;
+  border-radius: 16px;
+  background: #f4f8ff;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-part strong {
+  display: block;
+  color: #1f4c94;
+  font-size: 24px;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-part p {
+  margin: 10px 0 0;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-grid {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  gap: 5px;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-grid span {
+  min-width: 0;
+  aspect-ratio: 1;
+  border: 1px solid #c5d8f4;
+  border-radius: 4px;
+  background: #e0ebfc;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-grid .is-part {
+  background: #2e6ddd;
+  border-color: #2e6ddd;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-conversion {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+  text-align: center;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-conversion > span {
+  padding: 18px 10px;
+  border: 1px solid #e0e8f5;
+  border-radius: 12px;
+  color: #64748b;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-conversion strong {
+  display: block;
+  margin-top: 8px;
+  color: #2456a8;
+  font-size: 24px;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-conversion b {
+  color: #8c9fb9;
+  font-size: 22px;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-factors {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 22px;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-factors > div {
+  padding: 24px;
+  border: 1px solid #d1e3f4;
+  border-radius: 16px;
+  background: #f0f7ff;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-factors > div:last-child {
+  border-color: #cce7dc;
+  background: #f0faf5;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-factors span {
+  color: #64748b;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-factors h3 {
+  margin: 12px 0;
+  color: #2456a8;
+  font-size: 22px;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-factors > div:last-child h3 {
+  color: #147551;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-factors p {
+  margin: 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-price {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 22px;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-price > div {
+  padding: 22px 16px;
+  border: 1px solid #e2e9f4;
+  border-radius: 14px;
+  background: #f8faff;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-price > div:last-child {
+  background: #145541;
+  border-color: #145541;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-price > div:last-child span {
+  color: #c5e9da;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-price > div:last-child strong {
+  color: #a0efc5;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-price span {
+  display: block;
+  color: #64748b;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-price strong {
+  display: block;
+  margin-top: 10px;
+  color: #274467;
+  font-size: 27px;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-change {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 14px;
+  margin-top: 22px;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-change > div {
+  padding: 20px 16px;
+  border: 1px solid #dce7f8;
+  border-radius: 14px;
+  background: #f6f9ff;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-change div span {
+  display: block;
+  color: #64748b;
+  font-size: 11px;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-change strong {
+  display: block;
+  margin-top: 10px;
+  color: #2456a8;
+  font-size: 26px;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-change > span {
+  color: #8c9fb9;
+  text-align: center;
+  font-size: 22px;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-change .percent-change-result {
+  background: #e8f0ff;
+  border-color: #b7cff5;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-points {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 22px;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-points > div {
+  padding: 24px;
+  border: 1px solid #d9e5f8;
+  border-radius: 16px;
+  background: #f2f7ff;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-points > div:last-child {
+  background: #f7f3ff;
+  border-color: #e2d8f4;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-points > div:last-child strong {
+  color: #7146a5;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-points span {
+  display: block;
+  color: #64748b;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-points strong {
+  display: block;
+  margin: 10px 0;
+  color: #2456a8;
+  font-size: 34px;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-points p {
+  margin: 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-sequence {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-sequence li {
+  margin: 0;
+  padding: 22px;
+  border: 1px solid #d8e5fa;
+  border-top: 3px solid #5180cb;
+  border-radius: 12px;
+  background: #f4f8ff;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-sequence li:last-child {
+  background: #fff6ed;
+  border-color: #efd8bd;
+  border-top-color: #c98c42;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-sequence span, .lesson-page.lesson-design.lesson-percentuais .percent-sequence small {
+  display: block;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-percentuais .percent-sequence strong {
+  display: block;
+  margin: 12px 0 8px;
+  color: #274467;
+  font-size: 27px;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-percentuais .percent-part {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-percentuais .percent-factors, .lesson-page.lesson-design.lesson-percentuais .percent-price, .lesson-page.lesson-design.lesson-percentuais .percent-change, .lesson-page.lesson-design.lesson-percentuais .percent-points, .lesson-page.lesson-design.lesson-percentuais .percent-sequence, .lesson-page.lesson-design.lesson-percentuais .percent-conversion {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-percentuais .percent-conversion, .lesson-page.lesson-design.lesson-percentuais .percent-change {
+    gap: 8px;
+  }
+  .lesson-page.lesson-design.lesson-percentuais .percent-part {
+    padding: 20px;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-percentuais .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-percentuais .percent-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-percentuais .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-percentuais .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-percentuais .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-percentuais .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-percentuais .diagnostic-actions, .lesson-page.lesson-design.lesson-percentuais .result-actions, .lesson-page.lesson-design.lesson-percentuais [data-lesson-progress], .lesson-page.lesson-design.lesson-percentuais [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-percentuais .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-percentuais .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-percentuais .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-percentuais .lesson-example, .lesson-page.lesson-design.lesson-percentuais .lesson-summary, .lesson-page.lesson-design.lesson-percentuais .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-percentuais .lesson-concepts ul, .lesson-page.lesson-design.lesson-percentuais .percent-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-percentuais .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-percentuais .diagnostic-actions, .lesson-page.lesson-design.lesson-percentuais .result-actions, .lesson-page.lesson-design.lesson-percentuais [data-lesson-progress], .lesson-page.lesson-design.lesson-percentuais [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=01-porcentagem-e-variacoes-percentuais.css.map */

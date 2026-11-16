@@ -1,0 +1,84 @@
+// Aula 01 · Para que serve o Sistema Financeiro Nacional. Estilos exclusivos desta página.
+.lesson-page.lesson-design.lesson-sfn {
+    --aula-accent: #315d87;
+    --aula-soft: #f2f7fd;
+    --aula-border: #cedff0;
+    .result-card { max-width: 1040px; padding: 0; overflow: hidden; border-radius: 24px; }
+    .study-breadcrumb { max-width: 1040px; }
+    .result-header { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); align-items: center; gap: 36px; padding: 40px; border: 0; background: radial-gradient(ellipse at top right, #496e92, transparent 75%), #20344e; h1 { color: #fff; font-size: clamp(28px, 3.3vw, 39px); line-height: 1.18; } .auth-eyebrow { border-color: rgba(255,255,255,.25); background: rgba(255,255,255,.08); color: #edf3ff; } .lesson-hero-subtitle { margin: 18px 0 0; color: #d5dfea; font-size: 15px; line-height: 1.7; } }
+    .sfn-hero-panel { padding: 22px; border: 1px solid rgba(255,255,255,.3); border-radius: 18px; background: rgba(255,255,255,.06); color: #edf3ff; > span { display: block; margin-bottom: 18px; font-size: 10px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; } > div:not(.goal-example-track) { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; font-size: 12px; } strong { color: #fff; font-size: 19px; white-space: nowrap; } .sfn-hero-total { margin-top: 10px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.25); strong { font-size: 25px; color: #addbff; } } > small { display: block; margin-top: 12px; color: #d5dfea; font-size: 11px; line-height: 1.6; } }
+    .lesson-content { margin: 0; padding: 24px 40px 0; }
+    .lesson-meta { padding-bottom: 18px; border-bottom: 1px solid #e2eaf2; }
+    .lesson-intro { margin: 24px 0; }
+    .sfn-index { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 22px 0; padding-bottom: 24px; border-bottom: 1px solid #e2eaf2; font-size: 12px; strong { margin-right: 6px; } a { padding: 7px 11px; border: 1px solid var(--aula-border); border-radius: 20px; background: var(--aula-soft); color: var(--aula-accent); text-decoration: none; &:hover { border-color: var(--aula-accent); } } }
+    .lesson-section { margin-top: 36px; scroll-margin-top: 24px; h2 { font-size: 25px; } }
+    .lesson-objectives { padding: 0; border: 0; background: none; h2 { color: #0f172a; font-size: 20px; } ul { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; padding: 0; list-style: none; counter-reset: goal; } li { margin: 0; padding: 18px; border: 1px solid var(--aula-border); border-radius: 14px; background: var(--aula-soft); font-size: 14px; counter-increment: goal; &::before { content: "0" counter(goal); display: block; margin-bottom: 10px; color: var(--aula-accent); font-size: 20px; font-weight: 700; } } }
+    .lesson-example { padding: 28px; border-color: #dce6f2; background: #fff; box-shadow: 0 6px 22px rgba(30,64,100,.04); h2 { color: #0f172a; font-size: 25px; } }
+    .lesson-concepts ul { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; padding: 0; list-style: none; li { margin: 0; padding: 18px; border: 1px solid var(--aula-border); border-radius: 12px; font-size: 14px; } strong { display: block; margin-bottom: 6px; color: var(--aula-accent); } }
+    .lesson-summary { padding: 26px; border-color: #20344e; background: #20344e; h2 { color: #fff; } p { color: #d5dfea; } }
+    .lesson-activity { padding: 26px; border-color: var(--aula-border); background: var(--aula-soft); h2 { color: var(--aula-accent); } }
+    .sfn-route { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; margin: 22px 0 0; padding: 0; list-style: none; counter-reset: route; li { margin: 0; padding: 20px; border: 1px solid var(--aula-border); border-top: 3px solid var(--aula-accent); border-radius: 12px; background: var(--aula-soft); counter-increment: route; &::before { content: "0" counter(route); display: block; margin-bottom: 10px; color: var(--aula-accent); font-size: 11px; font-weight: 700; } } strong { display: block; margin-bottom: 8px; font-size: 17px; } span { display: block; font-size: 13px; line-height: 1.7; } }
+    .sfn-small-note { margin-top: 14px; color: #64748b; font-size: 12px; line-height: 1.7; }
+    .lesson-references h2 { font-size: 17px; }
+    .diagnostic-actions { margin: 30px 40px 0; }
+    .result-actions { margin: 20px 40px 32px; }
+    [data-lesson-message]:not(:empty), [data-lesson-progress] { margin-inline: 40px; }
+    [data-lesson-message]:not(:empty) { margin-top: 20px; }
+    a:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--aula-accent); outline-offset: 3px; }
+
+    .lesson-answer { margin-top: 16px; }
+    .sfn-answer {
+        overflow: hidden; border: 1px solid var(--aula-border); border-radius: 14px; background: #fff;
+        summary { padding: 16px 20px; background: var(--aula-soft); color: var(--aula-accent); font-size: 14px; font-weight: 700; cursor: pointer; &:hover { text-decoration: underline; text-underline-offset: 4px; } &:focus-visible { outline: 2px solid var(--aula-accent); outline-offset: -3px; } }
+        h2 { margin: 20px 20px 12px; font-size: 18px; }
+        > p { margin: 0 20px 20px; font-size: 14px; }
+    }
+
+    .sfn-hero-path {
+        margin: 0; padding: 0; list-style: none;
+        li { position: relative; padding: 12px 0 12px 24px; border-left: 1px solid #809bb7; &::before { content: ""; position: absolute; left: -5px; top: 23px; width: 9px; height: 9px; border-radius: 50%; background: #a9d7ff; } }
+        li:last-child { border-left-color: transparent; }
+        small { display: block; color: #d5dfea; font-size: 11px; }
+        strong { display: block; margin-top: 4px; font-size: 18px; white-space: normal; }
+    }
+    .sfn-label { display: block; color: #526c89; font-size: 10px; font-weight: 700; letter-spacing: .6px; text-transform: uppercase; }
+    .sfn-agents, .sfn-paths, .sfn-contract-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; margin-top: 24px; }
+    .sfn-agents {
+        > div { padding: 24px; border: 1px solid #cce2da; border-radius: 16px; background: #f1faf6; &:last-child { border-color: #d2def0; background: #f3f7ff; h3 { color: #355f93; } } }
+        h3 { margin: 12px 0; color: #286d55; font-size: 23px; }
+        p { margin: 0; font-size: 14px; }
+    }
+    .sfn-note { margin-top: 20px; padding: 20px 22px; border: 1px solid #e6d7bb; border-radius: 14px; background: #fff9ed; strong { color: #815a25; } p { margin: 8px 0 0; font-size: 14px; } }
+    .sfn-paths {
+        > div { padding: 24px; border: 1px solid var(--aula-border); border-top: 3px solid #789ac0; border-radius: 14px; background: var(--aula-soft); &:last-child { border-top-color: #8d85b3; background: #f8f6fd; } }
+        span { color: #64748b; font-size: 11px; }
+        h3 { margin: 12px 0; color: #2c5278; font-size: 21px; }
+        p { margin: 0; font-size: 14px; }
+    }
+    .sfn-contracts { margin: 24px 0 0; figcaption { color: #2c5278; font-size: 17px; font-weight: 700; } }
+    .sfn-contract-grid {
+        margin-top: 16px;
+        > div { padding: 22px; border: 1px dashed #a6c3d9; border-radius: 16px; background: #f2f8ff; &:last-child { border-color: #c4b7db; background: #f8f5fd; } }
+        h3 { margin: 14px 0 20px; color: #284e75; font-size: 22px; span { color: #8097b0; font-weight: 400; } }
+        dl { margin: 0; }
+        dl div + div { margin-top: 18px; padding-top: 18px; border-top: 1px solid #dce5ef; }
+        dt { margin-bottom: 6px; color: #64748b; font-size: 12px; }
+        dd { margin: 0; color: #334155; font-size: 15px; font-weight: 600; }
+    }
+    .sfn-capital-route {
+        display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; margin: 24px 0 0; padding: 0; list-style: none; counter-reset: capital;
+        li { margin: 0; padding: 20px; border: 1px solid #dfd6ee; border-radius: 14px; background: #f8f5fd; counter-increment: capital; &::before { content: "0" counter(capital); display: block; margin-bottom: 14px; color: #7b6a9a; font-size: 12px; font-weight: 700; } }
+        span { display: block; margin-bottom: 8px; color: #64748b; font-size: 12px; }
+        strong { color: #594c72; font-size: 17px; }
+    }
+    .sfn-functions {
+        display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; margin-top: 24px; padding: 0; list-style: none;
+        li { margin: 0; padding: 22px; border: 1px solid var(--aula-border); border-top: 3px solid #789ac0; border-radius: 14px; background: var(--aula-soft); font-size: 14px; }
+        strong { display: block; margin-bottom: 12px; color: var(--aula-accent); font-size: 18px; }
+    }
+    .sfn-risk { padding: 24px; border: 1px solid #ecd9b6; border-radius: 16px; background: #fff9ee; h2 { color: #8d6028; font-size: 21px; } blockquote { margin: 0; padding: 0; border: 0; background: transparent; color: #805924; font-size: 18px; } }
+    @media (max-width:600px) { .sfn-agents, .sfn-paths, .sfn-contract-grid, .sfn-capital-route, .sfn-functions { grid-template-columns: minmax(0,1fr); } }
+
+    @media (max-width:760px) { .result-header { grid-template-columns: minmax(0,1fr); gap: 24px; padding: 28px; } .sfn-hero-panel { max-width: 440px; } .lesson-content { padding-inline: 24px; } .lesson-objectives ul { grid-template-columns: minmax(0,1fr); li { padding: 14px 18px; &::before { display: inline-block; margin: 0 12px 0 0; font-size: 15px; } } } .diagnostic-actions, .result-actions, [data-lesson-progress], [data-lesson-message]:not(:empty) { margin-inline: 24px; } }
+    @media (max-width:520px) { .result-header { padding: 24px 20px; } .lesson-content { padding-inline: 20px; } .lesson-section h2 { font-size: 22px; } .lesson-example, .lesson-summary, .lesson-activity { padding: 20px; } .lesson-concepts ul, .sfn-route { grid-template-columns: minmax(0,1fr); } .lesson-references h2 { font-size: 17px; } .diagnostic-actions, .result-actions, [data-lesson-progress], [data-lesson-message]:not(:empty) { margin-inline: 20px; } }
+}

@@ -4,9 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Taxas e equivalência | FINPATH</title>
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=matematica-personalizada-1">
+    <link rel="stylesheet" href="/styles/aulas/iniciante/02-matematica-financeira/03-taxas-e-equivalencia.css?v=1">
 </head>
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-taxas">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -48,70 +49,82 @@
         <nav class="study-breadcrumb" aria-label="Localização" data-study-breadcrumb hidden></nav>
         <article class="result-card" data-lesson-page data-lesson-static
                  data-lesson-id="8" aria-labelledby="lesson-title">
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>Matemática financeira básica</span>
-                <h1 id="lesson-title" data-lesson-title>Taxas e equivalência</h1>
+                <h1 id="lesson-title" data-lesson-title>Taxas e equivalência</h1><p class="lesson-hero-subtitle">Antes de comparar os números, coloque o tempo na mesma base.</p></div>
+<div class="rate-hero-panel"><span>Equivalência no regime composto</span><div><span>Taxa efetiva mensal</span><strong>1% a.m.</strong></div><div class="rate-hero-total"><span>Taxa efetiva anual equivalente</span><strong>≈ 12,68% a.a.</strong></div><small>12 períodos de capitalização. O resultado não é simplesmente 1% × 12.</small></div>
             </div>
             <p data-lesson-message role="status" aria-live="polite">Verificando sua sessão...</p>
             <!-- Conteúdo editorial da aula. O progresso é controlado pelo TypeScript compartilhado. -->
             <div class="lesson-content" data-lesson-content hidden>
-<p><strong>Nível:</strong> Iniciante · <strong>Trilha:</strong> Fundamentos financeiros · <strong>Aula:</strong> 3 de 6 do módulo.</p>
+<p class="lesson-meta"><strong>Nível:</strong> Iniciante · <strong>Trilha:</strong> Fundamentos financeiros · <strong>Aula:</strong> 3 de 6 do módulo.</p>
 
-<p>Aprenda a colocar taxas na mesma base de tempo para comparar operações e interpretar como a capitalização foi informada.</p>
+<p class="lesson-intro">Aprenda a colocar taxas na mesma base de tempo para comparar operações e interpretar como a capitalização foi informada.</p>
 
-<h2>Objetivos da aula</h2>
+<nav class="rate-index" aria-label="Nesta aula"><strong>Nesta aula</strong><a href="#taxas-section-4">Mensal → anual</a><a href="#taxas-section-6">Anual → mensal</a><a href="#taxas-section-8">Compare taxas</a><a href="#taxas-section-13">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="taxas-section-1">
+<h2 id="taxas-section-1">Objetivos da aula</h2>
 
 <ul>
 <li>Distinguir taxa nominal com capitalização definida e taxa efetiva.</li>
 <li>Converter taxas efetivas mensais e anuais no regime composto.</li>
 <li>Comparar taxas equivalentes no mesmo horizonte.</li>
 </ul>
-
-<h2>Taxa efetiva</h2>
+</section>
+<div class="rate-definitions"><section class="lesson-section rate-effective " aria-labelledby="taxas-section-2">
+<h2 id="taxas-section-2">Taxa efetiva</h2>
 
 <p>É a taxa que representa a capitalização no período informado.</p>
-
-<h2>Taxas equivalentes</h2>
+</section>
+<section class="lesson-section rate-equivalent " aria-labelledby="taxas-section-3">
+<h2 id="taxas-section-3">Taxas equivalentes</h2>
 
 <p>Em juros compostos, duas taxas são equivalentes quando produzem o mesmo fator de crescimento no mesmo horizonte.</p>
+</section>
+</div><section class="lesson-section " aria-labelledby="taxas-section-4">
+<h2 id="taxas-section-4">Conversão de mensal para anual</h2>
 
-<h2>Conversão de mensal para anual</h2>
-
-<blockquote><strong>Taxa anual = (1 + taxa mensal)^12 - 1.</strong></blockquote>
+<blockquote><strong>Taxa anual = (1 + taxa mensal)<sup>12</sup> - 1.</strong></blockquote>
 
 <p>Para 1% ao mês:</p>
 
-<blockquote><strong>(1,01)^12 - 1 = aproximadamente 12,68% ao ano.</strong></blockquote>
-
-<h2>Não basta multiplicar por 12</h2>
+<blockquote><strong>(1,01)<sup>12</sup> - 1 = aproximadamente 12,68% ao ano.</strong></blockquote>
+<div class="rate-conversion"><div><span>Taxa mensal decimal</span><strong>0,01</strong></div><span aria-hidden="true">→</span><div><span>Fator em 12 meses</span><strong>(1,01)¹²</strong></div><span aria-hidden="true">→</span><div><span>Taxa anual equivalente</span><strong>≈ 12,68%</strong></div></div><div class="rate-calendar"><span>12 capitalizações no ano</span><ol aria-label="Doze períodos mensais de capitalização"><li><small>Mês</small><strong>01</strong></li><li><small>Mês</small><strong>02</strong></li><li><small>Mês</small><strong>03</strong></li><li><small>Mês</small><strong>04</strong></li><li><small>Mês</small><strong>05</strong></li><li><small>Mês</small><strong>06</strong></li><li><small>Mês</small><strong>07</strong></li><li><small>Mês</small><strong>08</strong></li><li><small>Mês</small><strong>09</strong></li><li><small>Mês</small><strong>10</strong></li><li><small>Mês</small><strong>11</strong></li><li><small>Mês</small><strong>12</strong></li></ol><p>A cada mês, o fator de 1,01 é aplicado ao saldo atualizado.</p></div></section>
+<section class="lesson-section math-caution " aria-labelledby="taxas-section-5">
+<h2 id="taxas-section-5">Não basta multiplicar por 12</h2>
 
 <p>Multiplicar 1% por 12 resulta em 12%, mas não considera a capitalização composta.</p>
+<div class="rate-shortcut"><div><span>Multiplicação proporcional</span><strong>1% × 12 = 12%</strong></div><div><span>Equivalência composta</span><strong>(1,01)¹² − 1 ≈ 12,68%</strong></div></div></section>
+<section class="lesson-section " aria-labelledby="taxas-section-6">
+<h2 id="taxas-section-6">Conversão de anual para mensal</h2>
 
-<h2>Conversão de anual para mensal</h2>
-
-<blockquote><strong>Taxa mensal = (1 + taxa anual)^(1/12) - 1.</strong></blockquote>
-
-<h2>Taxa nominal com capitalização mensal</h2>
+<blockquote><strong>Taxa mensal = (1 + taxa anual)<sup>1/12</sup> - 1.</strong></blockquote>
+<div class="rate-reverse"><span>O caminho inverso</span><h3>Da taxa anual ao fator mensal</h3><ol><li>Some 1 à taxa anual na forma decimal.</li><li>Eleve o fator à potência 1/12.</li><li>Subtraia 1 para encontrar a taxa mensal decimal.</li></ol></div></section>
+<section class="lesson-section " aria-labelledby="taxas-section-7">
+<h2 id="taxas-section-7">Taxa nominal com capitalização mensal</h2>
 
 <p>Se um contrato informa taxa nominal de 12% ao ano com capitalização mensal proporcional, a taxa periódica é de 1% ao mês.</p>
 
 <p>Nesse caso, a taxa efetiva anual é aproximadamente 12,68%. A interpretação depende de como a taxa e a capitalização são definidas no contrato.</p>
-
-<h2>Exemplo prático: comparar duas taxas</h2>
+<div class="rate-contract"><div><span>Como foi informada</span><strong>12% a.a. nominal</strong><small>Capitalização mensal proporcional</small></div><div><span>Taxa em cada mês</span><strong>1% a.m.</strong><small>12% / 12</small></div><div><span>Efeito em um ano</span><strong>≈ 12,68% a.a.</strong><small>Taxa efetiva anual</small></div></div></section>
+<section class="lesson-section lesson-example" aria-labelledby="taxas-section-8">
+<h2 id="taxas-section-8">Exemplo prático: comparar duas taxas</h2>
 
 <p>Considere R$ 1.000 por um ano, sem pagamentos intermediários, impostos ou custos. A 1% efetivo ao mês, o montante é aproximadamente R$ 1.126,83. A 12% efetivos ao ano, é R$ 1.120.</p>
 
 <p>As taxas não são equivalentes: 1% ao mês corresponde a aproximadamente 12,68% efetivos ao ano. Comparar apenas os números 1 e 12, sem observar o período, leva a uma interpretação incorreta.</p>
-
-<h2>O contexto da palavra nominal</h2>
+<div class="rate-comparison"><div><span>1% efetivo ao mês</span><strong>R$ 1.126,83</strong><p>Montante aproximado ao final de um ano.</p></div><div><span>12% efetivos ao ano</span><strong>R$ 1.120,00</strong><p>Montante ao final do mesmo ano.</p></div></div><p class="rate-small-note">Nos dois casos: capital inicial de R$ 1.000, sem pagamentos intermediários, impostos ou custos.</p><aside class="math-note"><strong>Mesmo horizonte, resultados diferentes.</strong><p>Essas duas taxas não são equivalentes. O período e a capitalização fazem parte da comparação.</p></aside></section>
+<section class="lesson-section rate-context " aria-labelledby="taxas-section-9">
+<h2 id="taxas-section-9">O contexto da palavra nominal</h2>
 
 <p>Nesta aula, taxa nominal descreve uma forma de informar a taxa em relação à capitalização. Na aula sobre inflação, rentabilidade nominal descreve o resultado em dinheiro antes de descontar a inflação. Observe o contexto ao ler esses termos.</p>
-
-<h2>Cuidados</h2>
+</section>
+<section class="lesson-section math-caution math-caution" aria-labelledby="taxas-section-10">
+<h2 id="taxas-section-10">Cuidados</h2>
 
 <p>Compare taxas no mesmo período e regime. Uma taxa nominal anual não deve ser comparada diretamente com uma taxa efetiva anual sem conversão.</p>
-
-<h2>Conceitos importantes</h2>
+</section>
+<section class="lesson-section lesson-concepts" aria-labelledby="taxas-section-11">
+<h2 id="taxas-section-11">Conceitos importantes</h2>
 
 <ul>
 <li><strong>Taxa periódica:</strong> taxa aplicada em cada intervalo de capitalização.</li>
@@ -119,25 +132,31 @@
 <li><strong>Taxa nominal:</strong> taxa cuja interpretação exige observar a convenção e a periodicidade de capitalização indicadas.</li>
 <li><strong>Taxas equivalentes:</strong> taxas que produzem o mesmo crescimento no mesmo horizonte e regime.</li>
 </ul>
-
-<h2>Resumo</h2>
+</section>
+<section class="lesson-section lesson-summary" aria-labelledby="taxas-section-12">
+<h2 id="taxas-section-12">Resumo</h2>
 
 <p>Compare taxas efetivas para o mesmo prazo. Em juros compostos, a equivalência é calculada pelos fatores de capitalização; multiplicar a taxa mensal por 12 não produz, em geral, a taxa efetiva anual.</p>
-
-<h2>Atividade</h2>
+</section>
+<section class="lesson-section lesson-activity" aria-labelledby="taxas-section-13">
+<h2 id="taxas-section-13">Atividade</h2>
 
 <p>Qual é a taxa efetiva anual equivalente a 2% ao mês?</p>
+</section>
+<section class="lesson-section lesson-answer" aria-labelledby="taxas-section-14">
+<details class="math-answer"><summary>Ver conferência e cálculo</summary><h2 id="taxas-section-14">Conferência</h2>
 
-<h2>Conferência</h2>
-
-<blockquote><strong>(1,02)^12 - 1 = aproximadamente 26,82% ao ano.</strong></blockquote>
-
-<h2>Referências e leitura complementar</h2>
+<blockquote><strong>(1,02)<sup>12</sup> - 1 = aproximadamente 26,82% ao ano.</strong></blockquote>
+</details></section>
+<section class="lesson-section lesson-references" aria-labelledby="taxas-section-15">
+<h2 id="taxas-section-15">Referências e leitura complementar</h2>
 
 <ul>
 <li>Leitura complementar: ASSAF NETO, Alexandre. <a href="https://www.grupogen.com.br/livro-mercado-financeiro-alexandre-assaf-neto-editora-atlas-9786559776719"><cite>Mercado Financeiro</cite></a>. Atlas. Catálogo da editora.</li>
 <li>BANCO CENTRAL DO BRASIL. <a href="https://www.bcb.gov.br/acessoinformacao/calculadoradocidadao">Calculadora do Cidadão</a>. Ferramenta complementar de simulação.</li>
 </ul>
+</section>
+
             </div>
             <div class="diagnostic-actions">
                 <button class="auth-submit" type="button" data-complete-lesson disabled>Verificando progresso...</button>

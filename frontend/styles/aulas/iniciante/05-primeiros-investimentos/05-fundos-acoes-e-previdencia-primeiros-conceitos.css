@@ -1,0 +1,693 @@
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia {
+  --aula-accent: #6b538a;
+  --aula-soft: #f8f5fd;
+  --aula-border: #ddd4ee;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #716589, transparent 75%), #302c49;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-hero-panel .basics-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-hero-panel .basics-hero-total strong {
+  font-size: 25px;
+  color: #e2cbff;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .lesson-summary {
+  padding: 26px;
+  border-color: #302c49;
+  background: #302c49;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-fundos-acoes-previdencia [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia a:focus-visible, .lesson-page.lesson-design.lesson-fundos-acoes-previdencia [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-hero-structures {
+  margin: 0;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-hero-structures > div {
+  padding: 13px 0;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-hero-structures > div + div {
+  border-top: 1px solid rgba(255, 255, 255, 0.1882352941);
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-hero-structures dt {
+  margin-bottom: 5px;
+  color: #ddd9ec;
+  font-size: 11px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-hero-structures dd {
+  margin: 0;
+  color: #fff;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-hero-structures > div:last-child dd {
+  color: #e2cbff;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-label {
+  display: block;
+  margin-bottom: 12px;
+  color: #64748b;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-funds, .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-stocks {
+  padding: 26px;
+  border: 1px solid #ccdfeb;
+  border-left: 4px solid #7c9fbd;
+  border-radius: 16px;
+  background: #f3f9ff;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-funds h2, .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-stocks h2 {
+  color: #355f89;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-stocks {
+  border-color: #ddd4ee;
+  border-left-color: #9c88ba;
+  background: #f8f5fd;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-stocks h2 {
+  color: #6b538a;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-stocks p:last-child {
+  margin-bottom: 0;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-fund-roles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 24px 0 0;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-fund-roles > div {
+  padding: 20px;
+  border: 1px solid #ccdfeb;
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-fund-roles dt {
+  margin-bottom: 10px;
+  color: #355f89;
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-fund-roles dd {
+  margin: 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-quotas, .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-stock-result, .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-contributions {
+  margin: 24px 0 0;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-quotas figcaption, .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-stock-result figcaption, .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-contributions figcaption {
+  margin-bottom: 18px;
+  color: #334155;
+  font-size: 18px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-quota-start {
+  padding: 22px;
+  border: 1px solid #ccdfeb;
+  border-radius: 14px;
+  background: #f3f9ff;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-quota-start span {
+  display: block;
+  color: #64748b;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-quota-start strong {
+  display: block;
+  margin-top: 10px;
+  color: #355f89;
+  font-size: 24px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-quota-scenarios {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-quota-scenarios > div {
+  padding: 24px;
+  border: 1px solid #cce1d7;
+  border-radius: 16px;
+  background: #f3faf6;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-quota-scenarios > div:last-child {
+  border-color: #ead5c4;
+  background: #fff6ee;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-quota-scenarios > div:last-child strong {
+  color: #965c35;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-quota-scenarios span {
+  color: #64748b;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-quota-scenarios h3 {
+  margin: 12px 0;
+  color: #334155;
+  font-size: 19px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-quota-scenarios strong {
+  display: block;
+  color: #2d6b53;
+  font-size: 32px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-stock-purchase {
+  padding: 22px;
+  border: 1px solid #ddd4ee;
+  border-radius: 14px;
+  background: #f8f5fd;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-stock-purchase span {
+  display: block;
+  color: #64748b;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-stock-purchase strong {
+  display: block;
+  margin-top: 10px;
+  color: #6b538a;
+  font-size: 24px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-stock-receipts {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  margin-top: 18px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-stock-receipts > div {
+  padding: 20px 16px;
+  border: 1px solid #d5e0ec;
+  border-radius: 14px;
+  background: #f5f9fe;
+  text-align: center;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-stock-receipts div span {
+  display: block;
+  color: #64748b;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-stock-receipts strong {
+  display: block;
+  margin-top: 12px;
+  color: #334b68;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-stock-receipts > span {
+  color: #8299b0;
+  text-align: center;
+  font-size: 26px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-stock-loss {
+  margin-top: 18px;
+  padding: 22px;
+  border: 1px solid #ead5c4;
+  border-radius: 14px;
+  background: #fff6ee;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-stock-loss > span {
+  color: #64748b;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-stock-loss strong {
+  display: block;
+  margin: 10px 0;
+  color: #965c35;
+  font-size: 32px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-stock-loss strong span {
+  display: inline-block;
+  font-size: 24px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-stock-loss p {
+  margin: 0;
+  color: #805c40;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-pension-types {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-pension-types > div {
+  padding: 24px;
+  border: 1px solid #cce1d7;
+  border-radius: 16px;
+  background: #f3faf6;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-pension-types > div:last-child {
+  border-color: #ccdfeb;
+  background: #f3f9ff;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-pension-types > div:last-child dt {
+  color: #355f89;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-pension-types dt {
+  margin-bottom: 12px;
+  color: #2d6b53;
+  font-size: 26px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-pension-types dd {
+  margin: 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-contributions {
+  padding: 24px;
+  border: 1px solid #cce1d7;
+  border-radius: 16px;
+  background: #f3faf6;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-months {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 10px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-months > span {
+  padding: 14px 8px;
+  border: 1px solid #cce1d7;
+  border-radius: 10px;
+  background: #fff;
+  color: #2d6b53;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-months small {
+  display: block;
+  margin-bottom: 8px;
+  color: #64748b;
+  font-size: 10px;
+  font-weight: 400;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-contribution-total {
+  margin-top: 18px;
+  padding: 22px;
+  border-radius: 14px;
+  background: #294b43;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-contribution-total span {
+  display: block;
+  color: #d9e9e1;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-contribution-total strong {
+  display: block;
+  margin-top: 10px;
+  color: #c6ead6;
+  font-size: 26px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-comparison {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-comparison li {
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-comparison strong {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--aula-accent);
+  font-size: 19px;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-note {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #ead9bb;
+  border-radius: 14px;
+  background: #fff9ef;
+}
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-note p {
+  margin: 0;
+  color: #805c40;
+  font-size: 14px;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-fund-roles, .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-quota-scenarios, .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-stock-receipts, .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-pension-types, .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-comparison {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-months {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-funds, .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-stocks, .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-contributions {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-quota-start strong, .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-stock-purchase strong {
+    font-size: 22px;
+  }
+}
+@media (max-width: 400px) {
+  .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-months {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .diagnostic-actions, .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .result-actions, .lesson-page.lesson-design.lesson-fundos-acoes-previdencia [data-lesson-progress], .lesson-page.lesson-design.lesson-fundos-acoes-previdencia [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .lesson-example, .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .lesson-summary, .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .lesson-concepts ul, .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .basics-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .diagnostic-actions, .lesson-page.lesson-design.lesson-fundos-acoes-previdencia .result-actions, .lesson-page.lesson-design.lesson-fundos-acoes-previdencia [data-lesson-progress], .lesson-page.lesson-design.lesson-fundos-acoes-previdencia [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=05-fundos-acoes-e-previdencia-primeiros-conceitos.css.map */

@@ -1,0 +1,662 @@
+.lesson-page.lesson-design.lesson-politicas-economicas {
+  --aula-accent: #2d7184;
+  --aula-soft: #f2f9fb;
+  --aula-border: #d0e5ec;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #3c7284, transparent 75%), #233e50;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-hero-panel .policy-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-hero-panel .policy-hero-total strong {
+  font-size: 25px;
+  color: #b1e0e6;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .lesson-summary {
+  padding: 26px;
+  border-color: #233e50;
+  background: #233e50;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-politicas-economicas [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas a:focus-visible, .lesson-page.lesson-design.lesson-politicas-economicas [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .lesson-objectives ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .lesson-section h3 {
+  margin: 24px 0 12px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  line-height: 1.45;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-hero-panel > div {
+  flex-wrap: wrap;
+  gap: 5px 12px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-hero-panel strong {
+  font-size: 17px;
+  white-space: normal;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-answer {
+  margin-top: 22px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-answer > p {
+  margin-top: 18px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-note {
+  margin-top: 20px;
+  padding: 18px 20px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-politicas-economicas .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-panel {
+  --policy-color: #246e7b;
+  --policy-bg: #f0f8fa;
+  padding: 28px;
+  border: 1px solid #d6e4eb;
+  border-top: 3px solid var(--policy-color);
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-panel > h2 {
+  margin-top: 10px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-panel .policy-kicker {
+  color: var(--policy-color);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-fiscal {
+  --policy-color: #5d60a0;
+  --policy-bg: #f7f6ff;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-currency {
+  --policy-color: #95651f;
+  --policy-bg: #fff9ef;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-transmission {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 10px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-transmission > div {
+  align-self: stretch;
+  padding: 20px;
+  border: 1px solid #d0e4e8;
+  border-radius: 12px;
+  background: #f1f9fa;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-transmission span {
+  display: block;
+  color: #557a86;
+  font-size: 11px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-transmission strong {
+  display: block;
+  margin-top: 10px;
+  color: #235f70;
+  font-size: 17px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-transmission > b {
+  color: #6a98a6;
+  font-size: 24px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-definition {
+  margin-top: 24px;
+  padding: 22px;
+  border: 1px solid #deddf0;
+  border-radius: 14px;
+  background: #f7f6ff;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-definition h3 {
+  margin: 0 0 12px;
+  color: #55558e;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-definition p {
+  margin: 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-currency-cases {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-currency-cases > div {
+  padding: 22px;
+  border: 1px solid #eadcbf;
+  border-radius: 14px;
+  background: #fffbf3;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-currency-cases span {
+  display: block;
+  color: #8e6f3f;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-currency-cases strong {
+  display: block;
+  margin-top: 12px;
+  color: #855d24;
+  font-size: 20px;
+  line-height: 1.45;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-currency .policy-note {
+  border-left-color: #a77e3b;
+  background: #fff9ef;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-table {
+  margin: 24px 0;
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-table table {
+  width: 100%;
+  min-width: 0;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-table caption {
+  padding: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-align: left;
+  font-size: 17px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-table th, .lesson-page.lesson-design.lesson-politicas-economicas .policy-table td {
+  padding: 16px;
+  border: 0;
+  border-bottom: 1px solid #e0e7f0;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-table th:nth-child(1) {
+  width: 38%;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-table th:nth-child(2) {
+  width: 24%;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-table thead th {
+  background: #f2f6fb;
+  color: #465b78;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-table tbody tr:nth-child(even) {
+  background: #f9fbff;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-budget {
+  margin-top: 24px;
+  padding: 26px;
+  border: 1px solid #e0e2ef;
+  border-radius: 16px;
+  background: #fafbff;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-budget .policy-budget-label {
+  display: block;
+  color: #66718b;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-budget > p {
+  margin: 18px 0 0;
+  color: #69758a;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-budget-inputs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 18px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-budget-inputs > div {
+  padding: 18px;
+  border: 1px solid #e0e5ef;
+  border-radius: 12px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-budget-inputs span {
+  display: block;
+  color: #68748b;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-budget-inputs strong {
+  display: block;
+  margin-top: 10px;
+  color: #304765;
+  font-size: 29px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-budget-results {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 14px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-budget-results > div {
+  padding: 24px;
+  border: 1px solid #cde5da;
+  border-radius: 14px;
+  background: #f0faf5;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-budget-results > div:last-child {
+  border-color: #efd8c5;
+  background: #fff6ef;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-budget-results > div:last-child strong {
+  color: #a3612e;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-budget-results span, .lesson-page.lesson-design.lesson-politicas-economicas .policy-budget-results b, .lesson-page.lesson-design.lesson-politicas-economicas .policy-budget-results small {
+  display: block;
+  color: #586e7c;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-budget-results b {
+  margin-top: 14px;
+  font-size: 17px;
+  font-weight: 500;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-budget-results strong {
+  display: block;
+  margin: 10px 0;
+  color: #267558;
+  font-size: 29px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-connections {
+  margin-top: 24px;
+  padding: 26px;
+  border-radius: 16px;
+  background: #263d59;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-connections > span {
+  display: block;
+  color: #bbd2e9;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-connections > div {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 18px;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-connections strong {
+  padding: 18px;
+  border: 1px solid #58718e;
+  border-radius: 12px;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-politicas-economicas .policy-connections p {
+  margin: 18px 0 0;
+  color: #c5d8e9;
+  font-size: 12px;
+}
+@media (max-width: 640px) {
+  .lesson-page.lesson-design.lesson-politicas-economicas .policy-transmission, .lesson-page.lesson-design.lesson-politicas-economicas .policy-currency-cases, .lesson-page.lesson-design.lesson-politicas-economicas .policy-budget-inputs, .lesson-page.lesson-design.lesson-politicas-economicas .policy-budget-results, .lesson-page.lesson-design.lesson-politicas-economicas .policy-connections > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-politicas-economicas .policy-transmission > b {
+    justify-self: center;
+    transform: rotate(90deg);
+  }
+  .lesson-page.lesson-design.lesson-politicas-economicas .policy-panel, .lesson-page.lesson-design.lesson-politicas-economicas .policy-budget {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-politicas-economicas .policy-table table {
+    font-size: 12px;
+  }
+  .lesson-page.lesson-design.lesson-politicas-economicas .policy-table th, .lesson-page.lesson-design.lesson-politicas-economicas .policy-table td {
+    padding: 10px 8px;
+  }
+  .lesson-page.lesson-design.lesson-politicas-economicas .policy-table caption {
+    padding: 16px;
+    font-size: 15px;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-politicas-economicas .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-politicas-economicas .policy-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-politicas-economicas .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-politicas-economicas .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-politicas-economicas .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-politicas-economicas .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-politicas-economicas .diagnostic-actions, .lesson-page.lesson-design.lesson-politicas-economicas .result-actions, .lesson-page.lesson-design.lesson-politicas-economicas [data-lesson-progress], .lesson-page.lesson-design.lesson-politicas-economicas [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-politicas-economicas .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-politicas-economicas .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-politicas-economicas .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-politicas-economicas .lesson-example, .lesson-page.lesson-design.lesson-politicas-economicas .lesson-summary, .lesson-page.lesson-design.lesson-politicas-economicas .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-politicas-economicas .lesson-concepts ul, .lesson-page.lesson-design.lesson-politicas-economicas .policy-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-politicas-economicas .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-politicas-economicas .diagnostic-actions, .lesson-page.lesson-design.lesson-politicas-economicas .result-actions, .lesson-page.lesson-design.lesson-politicas-economicas [data-lesson-progress], .lesson-page.lesson-design.lesson-politicas-economicas [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=05-politicas-monetaria-fiscal-e-cambial.css.map */

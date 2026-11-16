@@ -1,0 +1,60 @@
+// Aula 06 · Introdução aos sistemas SAC e Price. Estilos exclusivos desta página.
+.lesson-page.lesson-design.lesson-sac-price {
+    --aula-accent: #315f98;
+    --aula-soft: #f3f8ff;
+    --aula-border: #d2e1f4;
+    .result-card { max-width: 1040px; padding: 0; overflow: hidden; border-radius: 24px; }
+    .study-breadcrumb { max-width: 1040px; }
+    .result-header { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); align-items: center; gap: 36px; padding: 40px; border: 0; background: radial-gradient(ellipse at top right, #345d95, transparent 75%), #192e4b; h1 { color: #fff; font-size: clamp(28px, 3.3vw, 39px); line-height: 1.18; } .auth-eyebrow { border-color: rgba(255,255,255,.25); background: rgba(255,255,255,.08); color: #edf3ff; } .lesson-hero-subtitle { margin: 18px 0 0; color: #d5dfea; font-size: 15px; line-height: 1.7; } }
+    .loan-hero-panel { padding: 22px; border: 1px solid rgba(255,255,255,.3); border-radius: 18px; background: rgba(255,255,255,.06); color: #edf3ff; > span { display: block; margin-bottom: 18px; font-size: 10px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; } > div:not(.goal-example-track) { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; font-size: 12px; } strong { color: #fff; font-size: 19px; white-space: nowrap; } .loan-hero-total { margin-top: 10px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.25); strong { font-size: 25px; color: #b6d7ff; } } > small { display: block; margin-top: 12px; color: #d5dfea; font-size: 11px; line-height: 1.6; } }
+    .lesson-content { margin: 0; padding: 24px 40px 0; }
+    .lesson-meta { padding-bottom: 18px; border-bottom: 1px solid #e2eaf2; }
+    .lesson-intro { margin: 24px 0; }
+    .loan-index { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 22px 0; padding-bottom: 24px; border-bottom: 1px solid #e2eaf2; font-size: 12px; strong { margin-right: 6px; } a { padding: 7px 11px; border: 1px solid var(--aula-border); border-radius: 20px; background: var(--aula-soft); color: var(--aula-accent); text-decoration: none; &:hover { border-color: var(--aula-accent); } } }
+    .lesson-section { margin-top: 36px; scroll-margin-top: 24px; h2 { font-size: 25px; } }
+    .lesson-objectives { padding: 0; border: 0; background: none; h2 { color: #0f172a; font-size: 20px; } ul { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; padding: 0; list-style: none; counter-reset: goal; } li { margin: 0; padding: 18px; border: 1px solid var(--aula-border); border-radius: 14px; background: var(--aula-soft); font-size: 14px; counter-increment: goal; &::before { content: "0" counter(goal); display: block; margin-bottom: 10px; color: var(--aula-accent); font-size: 20px; font-weight: 700; } } }
+    .lesson-example { padding: 28px; border-color: #dce6f2; background: #fff; box-shadow: 0 6px 22px rgba(30,64,100,.04); h2 { color: #0f172a; font-size: 25px; } }
+    .lesson-concepts ul { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; padding: 0; list-style: none; li { margin: 0; padding: 18px; border: 1px solid var(--aula-border); border-radius: 12px; font-size: 14px; } strong { display: block; margin-bottom: 6px; color: var(--aula-accent); } }
+    .lesson-summary { padding: 26px; border-color: #192e4b; background: #192e4b; h2 { color: #fff; } p { color: #d5dfea; } }
+    .lesson-activity { padding: 26px; border-color: var(--aula-border); background: var(--aula-soft); h2 { color: var(--aula-accent); } }
+    .loan-route { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; margin: 22px 0 0; padding: 0; list-style: none; counter-reset: route; li { margin: 0; padding: 20px; border: 1px solid var(--aula-border); border-top: 3px solid var(--aula-accent); border-radius: 12px; background: var(--aula-soft); counter-increment: route; &::before { content: "0" counter(route); display: block; margin-bottom: 10px; color: var(--aula-accent); font-size: 11px; font-weight: 700; } } strong { display: block; margin-bottom: 8px; font-size: 17px; } span { display: block; font-size: 13px; line-height: 1.7; } }
+    .loan-small-note { margin-top: 14px; color: #64748b; font-size: 12px; line-height: 1.7; }
+    .lesson-references h2 { font-size: 17px; }
+    .diagnostic-actions { margin: 30px 40px 0; }
+    .result-actions { margin: 20px 40px 32px; }
+    [data-lesson-message]:not(:empty), [data-lesson-progress] { margin-inline: 40px; }
+    [data-lesson-message]:not(:empty) { margin-top: 20px; }
+    a:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--aula-accent); outline-offset: 3px; }
+
+    .math-kicker { display: block; margin-bottom: 10px; color: var(--aula-accent); font-size: 10px; font-weight: 700; letter-spacing: .8px; text-transform: uppercase; }
+    .math-note, .math-caution { margin-top: 22px; padding: 22px; border: 1px solid #efdcb6; border-radius: 14px; background: #fff9ed; strong, h2 { color: #8f5b1a; } h2 { font-size: 20px; } p { margin: 8px 0 0; font-size: 14px; } }
+    .lesson-answer { margin-top: 16px; }
+    .math-answer { border: 1px solid var(--aula-border); border-radius: 14px; background: #fff; overflow: hidden; summary { padding: 16px 20px; color: var(--aula-accent); font-size: 14px; font-weight: 700; cursor: pointer; background: var(--aula-soft); &:hover { text-decoration: underline; text-underline-offset: 4px; } &:focus-visible { outline: 2px solid var(--aula-accent); outline-offset: -3px; } } h2 { margin: 20px 20px 12px; font-size: 18px; } > p { margin: 0 20px 20px; font-size: 14px; } .math-answer-calc { padding: 14px; border-radius: 10px; background: var(--aula-soft); color: var(--aula-accent); font-weight: 600; } }
+
+    .loan-components { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; margin-top: 22px; > div { padding: 24px; border: 1px solid #c9e4d8; border-radius: 16px; background: #f0faf5; &:last-child { border-color: #e8d7bd; background: #fff8ed; } } span { color: #64748b; font-size: 11px; font-weight: 600; text-transform: uppercase; } h3 { margin: 12px 0; font-size: 23px; } p { margin: 0; font-size: 14px; } }
+    .loan-payment { margin-top: 24px; padding: 24px; border: 1px solid #d4e3f2; border-radius: 16px; background: #f5f9ff; > span { color: #47617e; font-size: 13px; font-weight: 600; } }
+    .loan-payment-bar { display: flex; height: 20px; margin: 18px 0 14px; border-radius: 8px; overflow: hidden; span:first-child { width: 97.0873786408%; background: #379373; } span:last-child { width: 2.9126213592%; background: #b7863c; } }
+    .loan-payment-labels { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; strong { font-size: 12px; color: #217052; &:last-child { color: #966525; } } }
+    .loan-conditions { padding: 22px; border-left: 3px solid #698eb4; border-radius: 0 14px 14px 0; background: #f2f7fc; h2 { color: #355b7d; font-size: 20px; } p { font-size: 14px; } }
+    .loan-sac, .loan-price { padding: 28px; border: 1px solid #cde5d9; border-radius: 18px; background: #f5fbf8; h2 { color: #1d7252; } }
+    .loan-price { border-color: #dbd1ee; background: #faf7ff; h2 { color: #74529e; } }
+    .loan-system-label { display: inline-block; margin-bottom: 14px; padding: 6px 10px; border: 1px solid #c9e3d6; border-radius: 8px; background: #e7f5ed; color: #217052; font-size: 10px; font-weight: 700; letter-spacing: .4px; }
+    .loan-price .loan-system-label { border-color: #ded2f0; background: #f0e9fb; color: #74529e; }
+    .lesson-content blockquote { border-color: #d2e1f3; border-left-color: #527eb4; background: #f2f7ff; color: #315b8e; sup { font-size: .7em; line-height: 0; vertical-align: super; } }
+    .loan-sac blockquote { border-color: #c1decf; border-left-color: #379373; background: #fff; color: #217052; }
+    .loan-price blockquote { border-color: #d9ccec; border-left-color: #8e69bb; background: #fff; color: #74529e; }
+    .lesson-table { border-color: #d6e2ee; background: #fff; table { min-width: 620px; font-size: 13px; } caption { color: #315b8e; background: #f0f6fd; font-size: 14px; line-height: 1.6; } th,td { padding: 13px 14px; border-top-color: #e3eaf4; white-space: nowrap; text-align: right; } th:first-child { text-align: left; } thead { color: #64748b; font-size: 11px; background: #f9fbff; } tbody th { font-weight: 500; } tbody tr:last-child { background: #f3f8ff; } }
+    .loan-sac .lesson-table { caption { background: #eaf6ef; color: #217052; } tbody td:nth-child(3) { background: #f0faf5; color: #217052; font-weight: 600; } }
+    .loan-price .lesson-table { caption { background: #f3ecfc; color: #74529e; } tbody td:nth-child(4) { background: #f7f1ff; color: #74529e; font-weight: 600; } }
+    .loan-scroll-note { display: none; }
+    .loan-sac-payments, .loan-price-payments { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; margin-top: 24px; > div { padding: 18px 14px; border: 1px solid #cde5d9; border-radius: 12px; background: #fff; } span { display: block; color: #64748b; font-size: 11px; } strong { display: block; margin-top: 10px; color: #217052; font-size: 21px; } }
+    .loan-price-payments { > div { border-color: #dfd3ef; } strong { color: #74529e; font-size: 20px; } }
+    .loan-comparison { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; margin-top: 24px; > div { padding: 24px; border: 1px solid #cde5d9; border-radius: 16px; background: #f0faf5; &:last-child { border-color: #dfd3ef; background: #f8f3ff; strong { color: #74529e; } } } span,small { color: #64748b; font-size: 12px; line-height: 1.7; } strong { display: block; margin: 12px 0; color: #217052; font-size: 29px; } p { margin: 0 0 8px; font-size: 15px; } }
+    .loan-price p sup { font-size: .7em; line-height: 0; vertical-align: super; }
+    @media(max-width:760px) { .loan-sac-payments, .loan-price-payments { grid-template-columns: minmax(0,1fr); } .loan-scroll-note { display: block; margin: 18px 0 10px; color: #64748b; font-size: 11px; line-height: 1.6; } }
+    @media(max-width:600px) { .loan-components, .loan-comparison { grid-template-columns: minmax(0,1fr); } .loan-sac, .loan-price { padding: 20px; } .loan-system-label { line-height: 1.6; } .lesson-table { th,td { padding: 11px; } } }
+    @media(max-width:400px) { .loan-hero-panel > div { flex-direction: column; align-items: flex-start; gap: 6px; } }
+
+    @media (max-width:760px) { .result-header { grid-template-columns: minmax(0,1fr); gap: 24px; padding: 28px; } .loan-hero-panel { max-width: 440px; } .lesson-content { padding-inline: 24px; } .lesson-objectives ul { grid-template-columns: minmax(0,1fr); li { padding: 14px 18px; &::before { display: inline-block; margin: 0 12px 0 0; font-size: 15px; } } } .diagnostic-actions, .result-actions, [data-lesson-progress], [data-lesson-message]:not(:empty) { margin-inline: 24px; } }
+    @media (max-width:520px) { .result-header { padding: 24px 20px; } .lesson-content { padding-inline: 20px; } .lesson-section h2 { font-size: 22px; } .lesson-example, .lesson-summary, .lesson-activity { padding: 20px; } .lesson-concepts ul, .loan-route { grid-template-columns: minmax(0,1fr); } .lesson-references h2 { font-size: 17px; } .diagnostic-actions, .result-actions, [data-lesson-progress], [data-lesson-message]:not(:empty) { margin-inline: 20px; } }
+}

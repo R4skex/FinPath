@@ -1,0 +1,661 @@
+.lesson-page.lesson-design.lesson-cartao-fatura {
+  --aula-accent: #58618d;
+  --aula-soft: #f5f6fd;
+  --aula-border: #d7dbef;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #677299, transparent 75%), #2c3550;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-hero-panel .invoice-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-hero-panel .invoice-hero-total strong {
+  font-size: 25px;
+  color: #d4ddff;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .lesson-summary {
+  padding: 26px;
+  border-color: #2c3550;
+  background: #2c3550;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-cartao-fatura [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura a:focus-visible, .lesson-page.lesson-design.lesson-cartao-fatura [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-hero-panel > div {
+  flex-wrap: wrap;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-hero-panel strong {
+  white-space: normal;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-label {
+  display: block;
+  margin-bottom: 12px;
+  color: #64748b;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-limit {
+  padding: 24px;
+  border: 1px solid #e6d8bf;
+  border-radius: 16px;
+  background: #fffbf3;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-limit h2 {
+  color: #805c2c;
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-limit blockquote {
+  margin: 0 0 18px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #805c2c;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-limit p {
+  margin-bottom: 0;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-dates {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-dates > div {
+  padding: 24px;
+  border: 1px solid #ddd4ee;
+  border-top: 3px solid #9c88ba;
+  border-radius: 16px;
+  background: #f8f5fd;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-dates > div:last-child {
+  border-color: #ccdfeb;
+  border-top-color: #7c9fbd;
+  background: #f3f9ff;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-dates > div:last-child dt {
+  color: #355f89;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-dates dt {
+  margin-bottom: 12px;
+  color: #6b538a;
+  font-size: 23px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-dates dd {
+  margin: 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-payment-types {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 24px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-payment-types li {
+  margin: 0;
+  padding: 22px;
+  border: 1px solid #cce1d7;
+  border-top: 3px solid #7baa98;
+  border-radius: 14px;
+  background: #f3faf6;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-payment-types li:nth-child(2) {
+  border-color: #e6d8bf;
+  border-top-color: #b89966;
+  background: #fffbf3;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-payment-types li:nth-child(2) strong {
+  color: #805c2c;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-payment-types li:nth-child(3) {
+  border-color: #ead5c4;
+  border-top-color: #ba967d;
+  background: #fff6ee;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-payment-types li:nth-child(3) strong {
+  color: #965c35;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-payment-types strong {
+  display: block;
+  margin-bottom: 14px;
+  color: #356b53;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-installments {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-installments > div {
+  padding: 24px;
+  border: 1px solid #ccdfeb;
+  border-radius: 16px;
+  background: #f3f9ff;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-installments > div:last-child {
+  border-color: #ddd4ee;
+  background: #f8f5fd;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-installments > div:last-child h3 {
+  color: #6b538a;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-installments h3 {
+  margin: 0 0 14px;
+  color: #355f89;
+  font-size: 22px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-installments p {
+  margin: 14px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-purchase-parts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-purchase-parts span {
+  padding: 8px 10px;
+  border: 1px solid #ccdfeb;
+  border-radius: 8px;
+  background: #fff;
+  color: #355f89;
+  font-size: 12px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-statement {
+  margin: 24px 0 0;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-statement figcaption {
+  margin-bottom: 18px;
+  color: #334155;
+  font-size: 18px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-statement-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-statement-paper {
+  padding: 24px;
+  border: 1px solid #d5e0eb;
+  border-top: 4px solid #7c9fbd;
+  border-radius: 16px;
+  background: #f7faff;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-statement-paper dl {
+  margin: 0;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-statement-paper dl > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 0;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-statement-paper dl > div + div {
+  border-top: 1px solid #dce5ef;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-statement-paper dt {
+  color: #526176;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-statement-paper dd {
+  margin: 0;
+  color: #334b68;
+  font-size: 19px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-statement-paper .invoice-statement-total {
+  margin-top: 8px;
+  border-top: 2px solid #b4c9df;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-statement-paper .invoice-statement-total dt {
+  color: #355f89;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-statement-paper .invoice-statement-total dd {
+  color: #355f89;
+  font-size: 26px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-payment-balance {
+  padding: 24px;
+  border: 1px solid #e6d8bf;
+  border-radius: 16px;
+  background: #fffbf3;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-payment-balance span, .lesson-page.lesson-design.lesson-cartao-fatura .invoice-payment-balance small {
+  display: block;
+  color: #805c2c;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-payment-balance strong {
+  display: block;
+  margin: 12px 0;
+  color: #805c2c;
+  font-size: 32px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-payment-balance > div {
+  margin-top: 22px;
+  padding-top: 20px;
+  border-top: 1px solid #e6d8bf;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-payment-balance > div strong {
+  font-size: 38px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-payment-balance p {
+  margin: 18px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-records {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-records > div {
+  padding: 24px;
+  border: 1px solid #ccdfeb;
+  border-radius: 16px;
+  background: #f3f9ff;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-records > div:last-child {
+  border-color: #cce1d7;
+  background: #f3faf6;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-records > div:last-child h3 {
+  color: #356b53;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-records h3 {
+  margin: 0 0 12px;
+  color: #355f89;
+  font-size: 22px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-records p {
+  margin: 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-review {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: review;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-review li {
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: review;
+}
+.lesson-page.lesson-design.lesson-cartao-fatura .invoice-review li::before {
+  content: "0" counter(review);
+  display: block;
+  margin-bottom: 14px;
+  color: var(--aula-accent);
+  font-size: 22px;
+  font-weight: 700;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-cartao-fatura .invoice-dates, .lesson-page.lesson-design.lesson-cartao-fatura .invoice-payment-types, .lesson-page.lesson-design.lesson-cartao-fatura .invoice-installments, .lesson-page.lesson-design.lesson-cartao-fatura .invoice-statement-grid, .lesson-page.lesson-design.lesson-cartao-fatura .invoice-records, .lesson-page.lesson-design.lesson-cartao-fatura .invoice-review {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-cartao-fatura .invoice-limit, .lesson-page.lesson-design.lesson-cartao-fatura .invoice-statement-paper, .lesson-page.lesson-design.lesson-cartao-fatura .invoice-payment-balance {
+    padding: 20px;
+  }
+}
+@media (max-width: 400px) {
+  .lesson-page.lesson-design.lesson-cartao-fatura .invoice-hero-panel > div {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+  .lesson-page.lesson-design.lesson-cartao-fatura .invoice-statement-paper dd {
+    font-size: 17px;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-cartao-fatura .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-cartao-fatura .invoice-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-cartao-fatura .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-cartao-fatura .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-cartao-fatura .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-cartao-fatura .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-cartao-fatura .diagnostic-actions, .lesson-page.lesson-design.lesson-cartao-fatura .result-actions, .lesson-page.lesson-design.lesson-cartao-fatura [data-lesson-progress], .lesson-page.lesson-design.lesson-cartao-fatura [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-cartao-fatura .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-cartao-fatura .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-cartao-fatura .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-cartao-fatura .lesson-example, .lesson-page.lesson-design.lesson-cartao-fatura .lesson-summary, .lesson-page.lesson-design.lesson-cartao-fatura .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-cartao-fatura .lesson-concepts ul, .lesson-page.lesson-design.lesson-cartao-fatura .invoice-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-cartao-fatura .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-cartao-fatura .diagnostic-actions, .lesson-page.lesson-design.lesson-cartao-fatura .result-actions, .lesson-page.lesson-design.lesson-cartao-fatura [data-lesson-progress], .lesson-page.lesson-design.lesson-cartao-fatura [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=02-cartao-de-credito-e-controle-da-fatura.css.map */

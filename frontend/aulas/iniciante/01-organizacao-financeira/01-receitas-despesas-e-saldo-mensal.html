@@ -4,9 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Receitas, despesas e saldo mensal | FINPATH</title>
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=aula-modelo-1">
+    <link rel="stylesheet" href="/styles/aulas/iniciante/01-organizacao-financeira/01-receitas-despesas-e-saldo-mensal.css?v=1">
 </head>
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-saldo">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -49,51 +50,95 @@
         <article class="result-card" data-lesson-page data-lesson-static
                  data-lesson-id="1" aria-labelledby="lesson-title">
             <div class="result-header">
+                <div class="saldo-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>Organização financeira pessoal</span>
                 <h1 id="lesson-title" data-lesson-title>Receitas, despesas e saldo mensal</h1>
+                <p>Entenda o que entra, o que sai e o que fica.</p>
+                </div>
+                <div class="saldo-hero-wallet" aria-label="Exemplo: receitas de 3 mil reais menos despesas de 2.600 reais resultam em saldo de 400 reais">
+                    <span>Um mês em números</span>
+                    <div><span>Receitas</span><strong>+ R$ 3.000</strong></div>
+                    <div><span>Despesas</span><strong>− R$ 2.600</strong></div>
+                    <div class="saldo-wallet-total"><span>Saldo do mês</span><strong>R$ 400</strong></div>
+                </div>
             </div>
             <p data-lesson-message role="status" aria-live="polite">Verificando sua sessão...</p>
             <!-- Conteúdo editorial da aula. O progresso é controlado pelo TypeScript compartilhado. -->
             <div class="lesson-content" data-lesson-content hidden>
-<p><strong>Nível:</strong> Iniciante · <strong>Trilha:</strong> Fundamentos financeiros · <strong>Aula:</strong> 1 de 5 do módulo.</p>
+<p class="lesson-meta"><strong>Nível:</strong> Iniciante · <strong>Trilha:</strong> Fundamentos financeiros · <strong>Aula:</strong> 1 de 5 do módulo.</p>
 
-<p>Conheça as entradas e saídas de dinheiro e acompanhe o saldo ao longo do mês, considerando também as datas dos pagamentos.</p>
+<p class="lesson-intro">Conheça as entradas e saídas de dinheiro e acompanhe o saldo ao longo do mês, considerando também as datas dos pagamentos.</p>
 
-<h2>Objetivos da aula</h2>
+<nav class="saldo-index" aria-label="Nesta aula">
+    <strong>Nesta aula</strong>
+    <a href="#lesson-section-2">Entradas e saídas</a>
+    <a href="#lesson-section-5">Saldo mensal</a>
+    <a href="#lesson-section-8">Datas dos pagamentos</a>
+    <a href="#lesson-section-11">Pratique</a>
+</nav>
+
+<section class="lesson-section lesson-objectives" aria-labelledby="lesson-section-1">
+<h2 id="lesson-section-1">Objetivos da aula</h2>
 
 <ul>
 <li>Identificar receitas e despesas no cotidiano.</li>
 <li>Distinguir despesas fixas de variáveis.</li>
 <li>Calcular o saldo mensal e interpretar um fluxo de caixa pessoal.</li>
 </ul>
+</section>
 
-<h2>O que são receitas?</h2>
+<div class="saldo-concepts-grid">
+<section class="lesson-section saldo-income" aria-labelledby="lesson-section-2">
+<span class="saldo-concept-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18m-6-6 6 6 6-6"/></svg>Dinheiro que entra</span>
+<h2 id="lesson-section-2">O que são receitas?</h2>
 
 <p>Receitas são os valores recebidos durante um período, como salário, aposentadoria e pagamentos por serviços. No orçamento, registre o valor líquido disponível.</p>
+</section>
 
-<h2>O que são despesas?</h2>
+<section class="lesson-section saldo-expense" aria-labelledby="lesson-section-3">
+<span class="saldo-concept-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3m-6 6 6-6 6 6"/></svg>Dinheiro que sai</span>
+<h2 id="lesson-section-3">O que são despesas?</h2>
 
 <p>Despesas são os gastos realizados no período. Exemplos: moradia, alimentação, transporte e lazer.</p>
+</section>
+</div>
 
-<h2>Despesas fixas e variáveis</h2>
+<section class="lesson-section " aria-labelledby="lesson-section-4">
+<h2 id="lesson-section-4">Despesas fixas e variáveis</h2>
 
 <p>As despesas fixas costumam ter valores previsíveis, como um aluguel contratado. As variáveis mudam conforme o consumo, como alimentação e energia. Ser variável não significa ser desnecessária.</p>
+<div class="saldo-expense-types">
+    <div><span>01 / Valor previsível</span><h3>Despesa fixa</h3><p>Aluguel contratado</p></div>
+    <div><span>02 / Varia com o consumo</span><h3>Despesa variável</h3><p>Alimentação e energia</p></div>
+</div>
+</section>
 
-<h2>Como calcular o saldo mensal?</h2>
+<section class="lesson-section " aria-labelledby="lesson-section-5">
+<h2 id="lesson-section-5">Como calcular o saldo mensal?</h2>
 
 <blockquote><strong>Saldo = receitas - despesas.</strong></blockquote>
+<div class="saldo-equation" aria-label="Receitas menos despesas é igual ao saldo mensal">
+    <div><span>Receitas</span><strong>O que entra</strong></div><span aria-hidden="true">−</span>
+    <div><span>Despesas</span><strong>O que sai</strong></div><span aria-hidden="true">=</span>
+    <div><span>Saldo mensal</span><strong>O resultado</strong></div>
+</div>
 
 <p>Essa diferença mostra o resultado do período. Para saber quanto dinheiro haverá na conta, some também o saldo que já existia no início do mês.</p>
+</section>
 
-<h2>Fluxo de caixa pessoal</h2>
+<section class="lesson-section " aria-labelledby="lesson-section-6">
+<h2 id="lesson-section-6">Fluxo de caixa pessoal</h2>
 
 <p>É o registro das entradas e saídas de dinheiro por data. Enquanto o resultado mensal compara os totais, o fluxo de caixa permite verificar se haverá recursos no dia de cada pagamento.</p>
 
 <blockquote><strong>Saldo final = saldo inicial + entradas - saídas.</strong></blockquote>
 
-<p>Nesse controle, um empréstimo recebido é uma entrada de dinheiro acompanhada de uma dívida. Não o trate como renda ganha. Uma transferência entre suas próprias contas também não é uma nova receita.</p>
+<aside class="saldo-attention"><strong>Entrada de dinheiro não é sempre renda.</strong><p>Nesse controle, um empréstimo recebido é uma entrada de dinheiro acompanhada de uma dívida. Não o trate como renda ganha. Uma transferência entre suas próprias contas também não é uma nova receita.</p></aside>
+</section>
 
-<h2>Exemplo prático: resultado do mês</h2>
+<section class="lesson-section lesson-example" aria-labelledby="lesson-section-7">
+<h2 id="lesson-section-7">Exemplo prático: resultado do mês</h2>
+<span class="saldo-section-label">Veja a conta acontecer</span>
 
 <p>Uma pessoa recebe R$ 3.000 líquidos no mês e tem:</p>
 
@@ -106,16 +151,32 @@
 
 <p><strong>As despesas somam R$ 2.600.</strong><br>
 O saldo mensal é R$ 3.000 - R$ 2.600 = R$ 400.</p>
+<div class="saldo-month-result">
+    <div><span>Receitas</span><strong>R$ 3.000</strong></div>
+    <span aria-hidden="true">−</span>
+    <div><span>Despesas</span><strong>R$ 2.600</strong></div>
+    <span aria-hidden="true">=</span>
+    <div><span>Saldo positivo</span><strong>R$ 400</strong></div>
+</div>
 
 <p>Se as despesas fossem R$ 3.200, o saldo seria negativo em R$ 200. Isso indica a necessidade de revisar o orçamento e identificar como cobrir o déficit sem tratá-lo como renda.</p>
+</section>
 
-<h2>Exemplo prático: as datas também importam</h2>
+<section class="lesson-section lesson-example" aria-labelledby="lesson-section-8">
+<h2 id="lesson-section-8">Exemplo prático: as datas também importam</h2>
 
 <p>Ana começa o mês com R$ 500, precisa pagar R$ 800 no dia 5 e receberá R$ 3.000 apenas no dia 10. Antes do recebimento, faltariam R$ 300 para aquele pagamento. Mesmo um mês com resultado positivo pode apresentar uma falta temporária de dinheiro.</p>
+<ol class="saldo-timeline" aria-label="Calendário financeiro da Ana">
+    <li><span class="saldo-timeline-date">Início do mês</span><strong>R$ 500</strong><span>Disponíveis na conta</span></li>
+    <li class="saldo-timeline-warning"><span class="saldo-timeline-date">Dia 5</span><strong>R$ 800</strong><span>Pagamento a vencer</span><em>Faltam R$ 300</em></li>
+    <li><span class="saldo-timeline-date">Dia 10</span><strong>R$ 3.000</strong><span>Recebimento previsto</span></li>
+</ol>
 
 <p>Ao identificar isso antes do vencimento, Ana pode revisar o calendário e negociar uma data compatível com seus recebimentos, sem considerar o limite bancário como saldo próprio.</p>
+</section>
 
-<h2>Conceitos importantes</h2>
+<section class="lesson-section lesson-concepts" aria-labelledby="lesson-section-9">
+<h2 id="lesson-section-9">Conceitos importantes</h2>
 
 <ul>
 <li><strong>Receita:</strong> valor recebido como renda, como salário líquido ou pagamento por um serviço.</li>
@@ -123,20 +184,29 @@ O saldo mensal é R$ 3.000 - R$ 2.600 = R$ 400.</p>
 <li><strong>Despesa variável:</strong> gasto que varia com o consumo ou outras condições; ele também pode ser essencial.</li>
 <li><strong>Fluxo de caixa:</strong> acompanhamento do dinheiro que entra e sai em cada data.</li>
 </ul>
+</section>
 
-<h2>Resumo</h2>
+<section class="lesson-section lesson-summary" aria-labelledby="lesson-section-10">
+<h2 id="lesson-section-10">Resumo</h2>
 
 <p>Registre receitas e despesas, calcule a diferença e observe quando cada valor entra ou sai. O resultado do mês e o saldo disponível em um dia respondem a perguntas diferentes.</p>
+</section>
 
-<h2>Atividade</h2>
+<section class="lesson-section lesson-activity" aria-labelledby="lesson-section-11">
+<h2 id="lesson-section-11">Atividade</h2>
 
 <p>Em um caderno ou planilha, registre data, descrição, entrada, saída e saldo. Classifique as despesas como fixas ou variáveis e calcule o resultado do mês. Depois verifique se existe algum pagamento anterior ao recebimento necessário para cobri-lo. Você pode usar valores fictícios.</p>
+</section>
 
-<h2>Referências e leitura complementar</h2>
+<section class="lesson-section lesson-references" aria-labelledby="lesson-section-12">
+<h2 id="lesson-section-12">Referências e leitura complementar</h2>
 
 <ul>
 <li>BANCO CENTRAL DO BRASIL. <a href="https://www.bcb.gov.br/content/cidadaniafinanceira/documentos_cidadania/Cuidando_do_seu_dinheiro_Gestao_de_Financas_Pessoais/caderno_cidadania_financeira.pdf">Caderno de Educação Financeira: Gestão de Finanças Pessoais</a>. Temas: orçamento e registro das receitas e despesas.</li>
 </ul>
+</section>
+
+
             </div>
             <div class="diagnostic-actions">
                 <button class="auth-submit" type="button" data-complete-lesson disabled>Verificando progresso...</button>

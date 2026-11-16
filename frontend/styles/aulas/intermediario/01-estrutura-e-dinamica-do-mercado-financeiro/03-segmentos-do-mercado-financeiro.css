@@ -1,0 +1,678 @@
+.lesson-page.lesson-design.lesson-segmentos-mercado {
+  --aula-accent: #2b6893;
+  --aula-soft: #f2f8ff;
+  --aula-border: #d1e3f3;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #326b97, transparent 75%), #1a3550;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-hero-panel .segments-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-hero-panel .segments-hero-total strong {
+  font-size: 25px;
+  color: #b8dfff;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .lesson-summary {
+  padding: 26px;
+  border-color: #1a3550;
+  background: #1a3550;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-segmentos-mercado [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado a:focus-visible, .lesson-page.lesson-design.lesson-segmentos-mercado [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-table {
+  margin: 24px 0;
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-table table {
+  width: 100%;
+  min-width: 0;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-table caption {
+  padding: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-align: left;
+  font-size: 17px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-table th, .lesson-page.lesson-design.lesson-segmentos-mercado .segments-table td {
+  padding: 16px;
+  border: 0;
+  border-bottom: 1px solid var(--aula-border);
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.65;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-table th:first-child {
+  width: 25%;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-table thead th {
+  background: #f4f7fb;
+  color: #455a75;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-table tbody tr:nth-child(even) {
+  background: #f9fbfd;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .lesson-objectives ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .lesson-section h3 {
+  margin: 24px 0 12px;
+  font-size: 20px;
+  line-height: 1.45;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-answer {
+  margin-top: 22px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-answer > p, .lesson-page.lesson-design.lesson-segmentos-mercado .segments-answer > ol {
+  margin: 18px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-cautions {
+  padding: 26px;
+  border: 1px solid #efdfbf;
+  border-radius: 16px;
+  background: #fffbf2;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-cautions h2 {
+  color: #855819;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-cautions li {
+  font-size: 14px;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-segmentos-mercado .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-segmentos-mercado .segments-table table {
+    font-size: 12px;
+  }
+  .lesson-page.lesson-design.lesson-segmentos-mercado .segments-table caption {
+    padding: 16px;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-segmentos-mercado .segments-table th, .lesson-page.lesson-design.lesson-segmentos-mercado .segments-table td {
+    padding: 10px 8px;
+  }
+  .lesson-page.lesson-design.lesson-segmentos-mercado .segments-cautions {
+    padding: 20px;
+  }
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-hero-panel > div {
+  flex-wrap: wrap;
+  gap: 4px 12px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-hero-panel strong {
+  font-size: 16px;
+  white-space: normal;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-map {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-map a {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid #d2e2f5;
+  border-top: 3px solid #3979ad;
+  border-radius: 14px;
+  background: #f2f8ff;
+  text-decoration: none;
+  transition: box-shadow 0.18s, border-color 0.18s;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-map a:nth-child(2) {
+  border-top-color: #278575;
+  background: #f0faf7;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-map a:nth-child(3) {
+  border-top-color: #7363aa;
+  background: #f7f5fd;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-map a:nth-child(4) {
+  border-top-color: #b27b29;
+  background: #fff9ef;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-map a:hover {
+  color: #193f63;
+  border-color: #6496c7;
+  box-shadow: 0 6px 18px rgba(30, 64, 100, 0.08);
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-map span {
+  color: #58718e;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-map strong {
+  color: #193f63;
+  font-size: 20px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-map small {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+  color: #52677e;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-map b {
+  color: #3879ad;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-market {
+  --segment-color: #3074a3;
+  --segment-bg: #f1f8ff;
+  padding: 28px;
+  border: 1px solid #dce6f0;
+  border-top: 3px solid var(--segment-color);
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-market > h2 {
+  margin-top: 10px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-market .segments-kicker {
+  color: var(--segment-color);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-market h3 {
+  color: var(--segment-color);
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-market blockquote {
+  border-color: #d6e4ed;
+  border-left-color: var(--segment-color);
+  background: var(--segment-bg);
+  color: var(--segment-color);
+  font-size: 16px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-credit {
+  --segment-color: #247665;
+  --segment-bg: #f1faf6;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-capital {
+  --segment-color: #6a559f;
+  --segment-bg: #f7f5fd;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-currency {
+  --segment-color: #95631e;
+  --segment-bg: #fff9ef;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-credit-types {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-credit-types li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid #d5e7de;
+  border-radius: 12px;
+  background: #f1faf6;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-credit-types strong {
+  display: block;
+  margin-bottom: 8px;
+  color: #247665;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-instruments {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 22px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-instruments > div {
+  padding: 22px;
+  border: 1px solid #e2dced;
+  border-radius: 14px;
+  background: #faf8ff;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-instruments > div:last-child {
+  grid-column: 1/-1;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-instruments h3 {
+  margin: 0 0 14px;
+  font-size: 19px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-instruments p {
+  margin: 12px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-exchange {
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-exchange > div {
+  padding: 22px;
+  border: 1px solid #ead7b8;
+  border-radius: 14px;
+  background: #fffaf1;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-exchange span, .lesson-page.lesson-design.lesson-segmentos-mercado .segments-exchange small {
+  display: block;
+  color: #776341;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-exchange strong {
+  display: block;
+  margin: 10px 0;
+  color: #85591b;
+  font-size: 28px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-exchange > p {
+  grid-column: 1/-1;
+  margin: 0;
+  padding: 18px 22px;
+  border-radius: 12px;
+  background: #f8edda;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-exchange > p strong {
+  margin: 0 0 4px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-project {
+  margin-top: 24px;
+  padding: 26px;
+  border-radius: 16px;
+  background: #1b3a56;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-project > span {
+  color: #bbd5eb;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-project > div {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 18px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-project > div > div {
+  padding: 18px;
+  border: 1px solid #53748e;
+  border-radius: 12px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-project strong, .lesson-page.lesson-design.lesson-segmentos-mercado .segments-project small {
+  display: block;
+  color: #fff;
+  font-size: 16px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-project small {
+  margin-top: 8px;
+  color: #c6d9e9;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-segmentos-mercado .segments-project p {
+  margin: 18px 0 0;
+  color: #bbd5eb;
+  font-size: 12px;
+}
+@media (max-width: 640px) {
+  .lesson-page.lesson-design.lesson-segmentos-mercado .segments-map, .lesson-page.lesson-design.lesson-segmentos-mercado .segments-credit-types, .lesson-page.lesson-design.lesson-segmentos-mercado .segments-instruments, .lesson-page.lesson-design.lesson-segmentos-mercado .segments-exchange, .lesson-page.lesson-design.lesson-segmentos-mercado .segments-project > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-segmentos-mercado .segments-market {
+    padding: 22px;
+  }
+}
+@media (max-width: 400px) {
+  .lesson-page.lesson-design.lesson-segmentos-mercado .segments-market {
+    padding: 18px;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-segmentos-mercado .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-segmentos-mercado .segments-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-segmentos-mercado .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-segmentos-mercado .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-segmentos-mercado .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-segmentos-mercado .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-segmentos-mercado .diagnostic-actions, .lesson-page.lesson-design.lesson-segmentos-mercado .result-actions, .lesson-page.lesson-design.lesson-segmentos-mercado [data-lesson-progress], .lesson-page.lesson-design.lesson-segmentos-mercado [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-segmentos-mercado .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-segmentos-mercado .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-segmentos-mercado .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-segmentos-mercado .lesson-example, .lesson-page.lesson-design.lesson-segmentos-mercado .lesson-summary, .lesson-page.lesson-design.lesson-segmentos-mercado .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-segmentos-mercado .lesson-concepts ul, .lesson-page.lesson-design.lesson-segmentos-mercado .segments-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-segmentos-mercado .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-segmentos-mercado .diagnostic-actions, .lesson-page.lesson-design.lesson-segmentos-mercado .result-actions, .lesson-page.lesson-design.lesson-segmentos-mercado [data-lesson-progress], .lesson-page.lesson-design.lesson-segmentos-mercado [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=03-segmentos-do-mercado-financeiro.css.map */

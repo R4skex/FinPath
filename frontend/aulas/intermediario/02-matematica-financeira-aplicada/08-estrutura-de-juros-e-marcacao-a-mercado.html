@@ -6,10 +6,11 @@
 
     <title>Estrutura de juros e introdução à marcação a mercado | FINPATH</title>
 
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=mercado-intermediario-1">
+    <link rel="stylesheet" href="/styles/aulas/intermediario/02-matematica-financeira-aplicada/08-estrutura-de-juros-e-marcacao-a-mercado.css?v=1">
 </head>
 
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-marcacao-aplicada">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -57,14 +58,18 @@
             data-lesson-id="47"
             aria-labelledby="lesson-title"
         >
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>
                     Matemática financeira aplicada
                 </span>
 
                 <h1 id="lesson-title" data-lesson-title>
                     Estrutura de juros e introdução à marcação a mercado
-                </h1>
+                </h1><p class="lesson-hero-subtitle">Observe os fluxos, os prazos e as taxas exigidas para entender por que o preço de um título pode mudar.</p></div><div class="pricing-hero-panel"><span>Mesmo pagamento: R$ 1.000 em dois anos</span>
+    <div><span>Taxa exigida: 8% a.a.</span><strong>R$ 857,34</strong></div>
+    <div><span>Taxa exigida: 10% a.a.</span><strong>R$ 826,45</strong></div>
+    <div class="pricing-hero-total"><span>Taxa exigida: 12% a.a.</span><strong>R$ 797,19</strong></div>
+    <small>Cenários hipotéticos na mesma data de avaliação, com o mesmo fluxo e prazo restante.</small></div>
             </div>
 
             <p data-lesson-message role="status" aria-live="polite">
@@ -72,25 +77,66 @@
             </p>
 
 <div class="lesson-content" data-lesson-content hidden>
-<p><strong>Nível:</strong> Intermediário · <strong>Trilha:</strong> Mercado financeiro e base CPA · <strong>Módulo:</strong> Matemática financeira aplicada · <strong>Aula:</strong> 8 de 8.</p>
+<p class="lesson-meta"><strong>Nível:</strong> Intermediário · <strong>Trilha:</strong> Mercado financeiro e base CPA · <strong>Módulo:</strong> Matemática financeira aplicada · <strong>Aula:</strong> 8 de 8.</p>
 
-<p>A taxa de um título com vencimento em cinco anos não precisa ser igual à taxa de um título que vence amanhã. As condições exigidas para cada prazo ajudam a determinar o valor dos fluxos futuros e explicam oscilações de preços.</p>
-<h2>Objetivos da aula</h2><ul><li>Reconhecer a estrutura a termo das taxas de juros.</li><li>Relacionar taxa de desconto e preço de fluxos fixos.</li><li>Distinguir marcação a mercado e evolução na curva.</li><li>Interpretar o efeito de prazo, risco e liquidez na avaliação.</li></ul>
-<h2>Estrutura a termo</h2><p>A estrutura a termo relaciona taxas a diferentes vencimentos em uma mesma data de observação, para instrumentos e convenções comparáveis. Sua representação é frequentemente chamada de curva de juros.</p><p>A curva pode ser crescente, decrescente ou apresentar outros formatos. Sua forma reflete expectativas, prêmios e condições de mercado. Não é uma previsão garantida da trajetória da Selic, nem deve misturar títulos de riscos diferentes como se fossem equivalentes.</p>
-<h2>Preço de um pagamento futuro</h2><p>Para um título hipotético que paga apenas R$ 1.000 daqui a dois anos, sem cupons, seu preço na taxa efetiva anual i é <strong>P = 1.000 ÷ (1 + i)²</strong>.</p>
-<div class="lesson-table"><table><caption>Mesma data de avaliação, mesmo fluxo e mesmo prazo restante</caption><thead><tr><th scope="col">Taxa exigida</th><th scope="col">Preço calculado</th></tr></thead><tbody><tr><td>8% ao ano</td><td>R$ 857,34</td></tr><tr><td>10% ao ano</td><td>R$ 826,45</td></tr><tr><td>12% ao ano</td><td>R$ 797,19</td></tr></tbody></table></div><p>Mantidos os fluxos fixos positivos e as demais condições, elevar a taxa exigida reduz o preço. Reduzir a taxa aumenta o preço. A comparação acima isola a taxa: não representa a passagem de um ano para outro.</p>
-<h2>Marcação a mercado</h2><p>Marcar a mercado é atualizar a avaliação de um ativo a partir das condições de mercado, usando preços observados ou metodologias de avaliação adequadas. Mudanças nos juros, no risco de crédito e na liquidez podem alterar seu valor.</p><p>O valor estimado no extrato não é uma promessa de venda imediata exatamente por aquele preço. Ofertas de compra, spreads, custos e disponibilidade de negociação podem produzir um valor efetivo diferente.</p>
-<h2>Marcação na curva e vencimento</h2><p>A evolução na curva acompanha a apropriação da remuneração segundo as condições da aquisição. Ela não descreve necessariamente o preço disponível para vender naquele dia.</p><p>Em um título prefixado sem eventos que alterem o contrato, manter até o vencimento preserva o fluxo contratado <strong>se o emissor pagar integralmente</strong>. Uma oscilação de preço antes disso não muda, por si só, o valor contratual do vencimento. Já vender antecipadamente realiza o resultado nas condições da venda, antes de custos e impostos.</p>
-<h2>Prazo e sensibilidade</h2><p>Em títulos de pagamento único, com taxa positiva e demais condições equivalentes, um prazo maior costuma ampliar a sensibilidade percentual a uma mesma alteração de taxa. Títulos com cupons exigem analisar a distribuição dos fluxos, não apenas a data final.</p><p>Na avaliação de vários pagamentos, cada fluxo pode ser descontado pela taxa correspondente ao seu prazo: <strong>P = Σ [FC<sub>t</sub> ÷ (1 + i<sub>t</sub>)<sup>t</sup>]</strong>, com convenções consistentes. Duration e convexidade serão assuntos do nível avançado.</p>
-<h2>Não é apenas a Selic</h2><p>Uma piora na percepção sobre o emissor pode elevar o prêmio exigido mesmo com a Selic estável. Um título indexado à inflação ou a uma taxa flutuante também possui condições específicas: a relação do exemplo de fluxo fixo não deve ser aplicada mecanicamente a todos os produtos.</p>
-<h2>Conceitos importantes</h2><ul><li><strong>Taxa exigida:</strong> retorno utilizado para avaliar o fluxo nas condições consideradas.</li><li><strong>Curva de juros:</strong> relação entre taxas e prazos.</li><li><strong>Spread de crédito:</strong> prêmio associado ao risco em relação a uma referência comparável.</li><li><strong>Marcação a mercado:</strong> avaliação com base nas condições correntes.</li></ul>
-<h2>Resumo</h2><p>O valor de um título depende dos fluxos, dos prazos e das taxas utilizadas. Renda fixa pode oscilar antes do vencimento. Separar preço de mercado, remuneração contratada e risco de pagamento evita interpretações equivocadas do extrato.</p>
-<h2>Atividade de reflexão</h2><p>Um título paga R$ 1.100 daqui a um ano. Quanto vale à taxa de 10% ao ano? E à taxa de 20%, mantendo a mesma data e o mesmo fluxo?</p><details><summary>Conferir o cálculo</summary><p>A 10%: 1.100 ÷ 1,10 = <strong>R$ 1.000</strong>. A 20%: 1.100 ÷ 1,20 ≈ <strong>R$ 916,67</strong>. O fluxo prometido permanece R$ 1.100; o preço equivalente hoje muda com a taxa exigida, sem considerar custos ou inadimplência.</p></details>
-<h2>Referências e leitura complementar</h2><ul>
+<p class="lesson-intro">A taxa de um título com vencimento em cinco anos não precisa ser igual à taxa de um título que vence amanhã. As condições exigidas para cada prazo ajudam a determinar o valor dos fluxos futuros e explicam oscilações de preços.</p>
+<nav class="pricing-index" aria-label="Nesta aula"><strong>Nesta aula</strong>
+<a href="#marcacao-aplicada-section-2">Curva de juros</a><a href="#marcacao-aplicada-section-3">Taxa e preço</a>
+<a href="#marcacao-aplicada-section-4">Mercado e curva</a><a href="#marcacao-aplicada-section-10">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="marcacao-aplicada-section-1">
+<h2 id="marcacao-aplicada-section-1">Objetivos da aula</h2><ul><li>Reconhecer a estrutura a termo das taxas de juros.</li><li>Relacionar taxa de desconto e preço de fluxos fixos.</li><li>Distinguir marcação a mercado e evolução na curva.</li><li>Interpretar o efeito de prazo, risco e liquidez na avaliação.</li></ul>
+</section>
+<section class="lesson-section " aria-labelledby="marcacao-aplicada-section-2">
+<h2 id="marcacao-aplicada-section-2">Estrutura a termo</h2><p>A estrutura a termo relaciona taxas a diferentes vencimentos em uma mesma data de observação, para instrumentos e convenções comparáveis. Sua representação é frequentemente chamada de curva de juros.</p><p>A curva pode ser crescente, decrescente ou apresentar outros formatos. Sua forma reflete expectativas, prêmios e condições de mercado. Não é uma previsão garantida da trajetória da Selic, nem deve misturar títulos de riscos diferentes como se fossem equivalentes.</p>
+<div class="pricing-curves"><div><svg viewBox="0 0 160 74" role="img" aria-label="Esquema ilustrativo de curva: crescente" focusable="false">
+<path class="pricing-axis" d="M10 6v58h142"/><path class="pricing-curve" d="M16 58 C50 54 88 20 146 14"/></svg><strong>Crescente</strong></div><div><svg viewBox="0 0 160 74" role="img" aria-label="Esquema ilustrativo de curva: decrescente" focusable="false">
+<path class="pricing-axis" d="M10 6v58h142"/><path class="pricing-curve" d="M16 14 C64 18 100 50 146 58"/></svg><strong>Decrescente</strong></div><div><svg viewBox="0 0 160 74" role="img" aria-label="Esquema ilustrativo de curva: outros formatos" focusable="false">
+<path class="pricing-axis" d="M10 6v58h142"/><path class="pricing-curve" d="M16 54 C48 8 82 10 104 32 S132 48 146 26"/></svg><strong>Outros formatos</strong></div></div><p class="pricing-small-note">Esquemas ilustrativos de taxas por prazo, sem cotações de mercado. O formato da curva não garante a trajetória futura da Selic.</p>
+</section>
+<section class="lesson-section " aria-labelledby="marcacao-aplicada-section-3">
+<h2 id="marcacao-aplicada-section-3">Preço de um pagamento futuro</h2><p>Para um título hipotético que paga apenas R$ 1.000 daqui a dois anos, sem cupons, seu preço na taxa efetiva anual i é <strong>P = 1.000 ÷ (1 + i)²</strong>.</p>
+<div class="lesson-table pricing-table"><table><caption>Mesma data de avaliação, mesmo fluxo e mesmo prazo restante</caption><thead><tr><th scope="col">Taxa exigida</th><th scope="col">Preço calculado</th></tr></thead><tbody><tr><td>8% ao ano</td><td>R$ 857,34</td></tr><tr><td>10% ao ano</td><td>R$ 826,45</td></tr><tr><td>12% ao ano</td><td>R$ 797,19</td></tr></tbody></table></div><p>Mantidos os fluxos fixos positivos e as demais condições, elevar a taxa exigida reduz o preço. Reduzir a taxa aumenta o preço. A comparação acima isola a taxa: não representa a passagem de um ano para outro.</p>
+
+<p class="pricing-formula"><strong>P = 1.000 ÷ (1 + i)<sup>2</sup></strong></p>
+<div class="pricing-inverse"><div><span>Se a taxa exigida aumenta</span><strong>Preço menor</strong></div>
+<div><span>Se a taxa exigida diminui</span><strong>Preço maior</strong></div></div>
+<p class="pricing-note">Relação para os mesmos fluxos fixos positivos e demais condições mantidas. Os cenários não representam a passagem do tempo.</p>
+</section>
+<section class="lesson-section pricing-market " aria-labelledby="marcacao-aplicada-section-4">
+<h2 id="marcacao-aplicada-section-4">Marcação a mercado</h2><p>Marcar a mercado é atualizar a avaliação de um ativo a partir das condições de mercado, usando preços observados ou metodologias de avaliação adequadas. Mudanças nos juros, no risco de crédito e na liquidez podem alterar seu valor.</p><p>O valor estimado no extrato não é uma promessa de venda imediata exatamente por aquele preço. Ofertas de compra, spreads, custos e disponibilidade de negociação podem produzir um valor efetivo diferente.</p>
+</section>
+<section class="lesson-section pricing-accrual " aria-labelledby="marcacao-aplicada-section-5">
+<h2 id="marcacao-aplicada-section-5">Marcação na curva e vencimento</h2><p>A evolução na curva acompanha a apropriação da remuneração segundo as condições da aquisição. Ela não descreve necessariamente o preço disponível para vender naquele dia.</p><p>Em um título prefixado sem eventos que alterem o contrato, manter até o vencimento preserva o fluxo contratado <strong>se o emissor pagar integralmente</strong>. Uma oscilação de preço antes disso não muda, por si só, o valor contratual do vencimento. Já vender antecipadamente realiza o resultado nas condições da venda, antes de custos e impostos.</p>
+
+<div class="pricing-views"><div><span>Marcação a mercado</span><strong>Condições atuais de avaliação</strong><p>Considera preços ou metodologias de mercado. O preço efetivo de venda pode ser diferente.</p></div>
+<div><span>Evolução na curva</span><strong>Condições da aquisição</strong><p>Apropria a remuneração contratada. Pode diferir do preço disponível para venda no dia.</p></div></div>
+<p class="pricing-note"><strong>No vencimento:</strong> o fluxo contratado depende de o emissor pagar integralmente. A infraestrutura e a avaliação não eliminam o risco de pagamento.</p>
+</section>
+<section class="lesson-section " aria-labelledby="marcacao-aplicada-section-6">
+<h2 id="marcacao-aplicada-section-6">Prazo e sensibilidade</h2><p>Em títulos de pagamento único, com taxa positiva e demais condições equivalentes, um prazo maior costuma ampliar a sensibilidade percentual a uma mesma alteração de taxa. Títulos com cupons exigem analisar a distribuição dos fluxos, não apenas a data final.</p><p>Na avaliação de vários pagamentos, cada fluxo pode ser descontado pela taxa correspondente ao seu prazo: <strong>P = Σ [FC<sub>t</sub> ÷ (1 + i<sub>t</sub>)<sup>t</sup>]</strong>, com convenções consistentes. Duration e convexidade serão assuntos do nível avançado.</p>
+
+<p class="pricing-formula"><strong>P = Σ [FC<sub>t</sub> ÷ (1 + i<sub>t</sub>)<sup>t</sup>]</strong></p>
+<div class="pricing-flow-keys"><div><b>FC<sub>t</sub></b><span>Fluxo em cada data</span></div><div><b>i<sub>t</sub></b><span>Taxa correspondente ao prazo</span></div>
+<div><b>t</b><span>Tempo até o pagamento</span></div></div>
+</section>
+<section class="lesson-section pricing-factors " aria-labelledby="marcacao-aplicada-section-7">
+<h2 id="marcacao-aplicada-section-7">Não é apenas a Selic</h2><p>Uma piora na percepção sobre o emissor pode elevar o prêmio exigido mesmo com a Selic estável. Um título indexado à inflação ou a uma taxa flutuante também possui condições específicas: a relação do exemplo de fluxo fixo não deve ser aplicada mecanicamente a todos os produtos.</p>
+</section>
+<section class="lesson-section lesson-concepts" aria-labelledby="marcacao-aplicada-section-8">
+<h2 id="marcacao-aplicada-section-8">Conceitos importantes</h2><ul><li><strong>Taxa exigida:</strong> retorno utilizado para avaliar o fluxo nas condições consideradas.</li><li><strong>Curva de juros:</strong> relação entre taxas e prazos.</li><li><strong>Spread de crédito:</strong> prêmio associado ao risco em relação a uma referência comparável.</li><li><strong>Marcação a mercado:</strong> avaliação com base nas condições correntes.</li></ul>
+</section>
+<section class="lesson-section lesson-summary" aria-labelledby="marcacao-aplicada-section-9">
+<h2 id="marcacao-aplicada-section-9">Resumo</h2><p>O valor de um título depende dos fluxos, dos prazos e das taxas utilizadas. Renda fixa pode oscilar antes do vencimento. Separar preço de mercado, remuneração contratada e risco de pagamento evita interpretações equivocadas do extrato.</p>
+</section>
+<section class="lesson-section lesson-activity" aria-labelledby="marcacao-aplicada-section-10">
+<h2 id="marcacao-aplicada-section-10">Atividade de reflexão</h2><p>Um título paga R$ 1.100 daqui a um ano. Quanto vale à taxa de 10% ao ano? E à taxa de 20%, mantendo a mesma data e o mesmo fluxo?</p><details class="pricing-answer"><summary>Conferir o cálculo</summary><p>A 10%: 1.100 ÷ 1,10 = <strong>R$ 1.000</strong>. A 20%: 1.100 ÷ 1,20 ≈ <strong>R$ 916,67</strong>. O fluxo prometido permanece R$ 1.100; o preço equivalente hoje muda com a taxa exigida, sem considerar custos ou inadimplência.</p></details>
+</section>
+<section class="lesson-section lesson-references" aria-labelledby="marcacao-aplicada-section-11">
+<h2 id="marcacao-aplicada-section-11">Referências e leitura complementar</h2><ul>
 <li>BANCO CENTRAL DO BRASIL. <a href="https://www3.bcb.gov.br/CALCIDADAO/publico/exibirMetodologiaFinanciamentoPrestacoesFixas.do?method=exibirMetodologiaFinanciamentoPrestacoesFixas">Metodologia do financiamento com prestações fixas.</a></li>
 <li>BANCO CENTRAL DO BRASIL. <a href="https://www3.bcb.gov.br/CALCIDADAO/publico/exibirMetodologiaValorFuturoCapital.do?method=exibirMetodologiaValorFuturoCapital">Metodologia do valor futuro de um capital.</a></li>
 <li>ANBIMA. <a href="https://data.anbima.com.br/regra-de-marcacao-a-mercado">Marcação a mercado.</a></li>
 <li>Leitura complementar: ASSAF NETO, Alexandre. <cite>Mercado Financeiro</cite>. Atlas.</li></ul>
+</section>
 </div>
 
             <div class="diagnostic-actions">

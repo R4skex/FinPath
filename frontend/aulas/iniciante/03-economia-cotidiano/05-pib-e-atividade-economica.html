@@ -4,9 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PIB e atividade econômica | FINPATH</title>
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=economia-personalizada-1">
+    <link rel="stylesheet" href="/styles/aulas/iniciante/03-economia-cotidiano/05-pib-e-atividade-economica.css?v=1">
 </head>
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-pib">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -48,40 +49,46 @@
         <nav class="study-breadcrumb" aria-label="Localização" data-study-breadcrumb hidden></nav>
         <article class="result-card" data-lesson-page data-lesson-static
                  data-lesson-id="15" aria-labelledby="lesson-title">
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>Economia para o cotidiano</span>
-                <h1 id="lesson-title" data-lesson-title>PIB e atividade econômica</h1>
+                <h1 id="lesson-title" data-lesson-title>PIB e atividade econômica</h1><p class="lesson-hero-subtitle">Acompanhe o que a economia produz. Entenda o que o indicador revela — e o que ele não mostra.</p></div>
+<div class="pib-hero-panel"><span>Uma produção, duas leituras</span><div><span>Quantidade produzida</span><strong>10 unidades</strong></div><div><span>Preço de cada unidade</span><strong>R$ 10 → R$ 11</strong></div><div class="pib-hero-total"><span>Valor nominal</span><strong>R$ 100 → R$ 110</strong></div><small>Exemplo hipotético: o preço mudou, mas o volume produzido permaneceu igual.</small></div>
             </div>
             <p data-lesson-message role="status" aria-live="polite">Verificando sua sessão...</p>
             <!-- Conteúdo editorial da aula. O progresso é controlado pelo TypeScript compartilhado. -->
             <div class="lesson-content" data-lesson-content hidden>
-<p><strong>Nível:</strong> Iniciante · <strong>Trilha:</strong> Fundamentos financeiros · <strong>Aula:</strong> 5 de 5 do módulo.</p>
+<p class="lesson-meta"><strong>Nível:</strong> Iniciante · <strong>Trilha:</strong> Fundamentos financeiros · <strong>Aula:</strong> 5 de 5 do módulo.</p>
 
-<p>Entenda o que a produção de uma economia representa, como o PIB evita contagens repetidas e por que crescimento agregado não descreve a situação de cada família.</p>
+<p class="lesson-intro">Entenda o que a produção de uma economia representa, como o PIB evita contagens repetidas e por que crescimento agregado não descreve a situação de cada família.</p>
 
-<h2>Objetivos da aula</h2>
+<nav class="pib-index" aria-label="Nesta aula"><strong>Nesta aula</strong><a href="#pib-section-2">O que o PIB mede</a><a href="#pib-section-4">Cadeia de produção</a><a href="#pib-section-6">Nominal e real</a><a href="#pib-section-11">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="pib-section-1">
+<h2 id="pib-section-1">Objetivos da aula</h2>
 
 <ul>
 <li>Reconhecer o PIB como uma medida de produção em um território e período.</li>
 <li>Distinguir valor nominal e crescimento real da produção.</li>
 <li>Interpretar o PIB por habitante e reconhecer seus limites.</li>
 </ul>
-
-<h2>O que é PIB?</h2>
+</section>
+<section class="lesson-section " aria-labelledby="pib-section-2">
+<h2 id="pib-section-2">O que é PIB?</h2>
 
 <p>O Produto Interno Bruto mede o valor dos bens e serviços finais produzidos em um território durante determinado período.</p>
 
 <blockquote><strong>Ele representa produção ao longo do tempo, não o estoque de riqueza acumulada do país.</strong></blockquote>
 
-<h2>Por que considerar bens e serviços finais?</h2>
+<dl class="pib-definition"><div><dt>O que mede</dt><dd>Bens e serviços finais</dd></div><div><dt>Onde</dt><dd>Em um território</dd></div><div><dt>Quando</dt><dd>Durante um período</dd></div></dl></section>
+<section class="lesson-section " aria-labelledby="pib-section-3">
+<h2 id="pib-section-3">Por que considerar bens e serviços finais?</h2>
 
 <p>Isso evita contar repetidamente os insumos incorporados ao produto final. Outra forma de medir a produção é somar o valor adicionado nas etapas produtivas.</p>
-
-<h2>Exemplo prático: uma cadeia de produção</h2>
+</section>
+<section class="lesson-section lesson-example" aria-labelledby="pib-section-4">
+<h2 id="pib-section-4">Exemplo prático: uma cadeia de produção</h2>
 
 <p>Em uma cadeia simplificada, produzida no mesmo território e período e sem outros insumos intermediários, o trigo é vendido por R$ 20, a farinha produzida com ele por R$ 35 e o pão feito com essa farinha por R$ 50 ao consumidor.</p>
 
-<ul>
+<ul class="pib-added-list">
 <li>Primeira etapa: R$ 20 de valor adicionado.</li>
 <li>Segunda etapa: R$ 35 - R$ 20 = R$ 15 de valor adicionado.</li>
 <li>Terceira etapa: R$ 50 - R$ 35 = R$ 15 de valor adicionado.</li>
@@ -89,31 +96,42 @@
 
 <p>A soma é R$ 50, igual ao valor do produto final. Somar as três vendas como se fossem produtos finais resultaria em R$ 105 e repetiria os valores já incorporados nas etapas seguintes.</p>
 
-<h2>PIB nominal e real</h2>
+<figure class="pib-production"><figcaption>O valor adicionado em cada etapa</figcaption><ol class="pib-chain"><li><span class="pib-stage">01 · Trigo</span><span>Venda: R$ 20</span><strong>+ R$ 20</strong><small>Valor adicionado</small></li><li><span class="pib-stage">02 · Farinha</span><span>Venda: R$ 35</span><strong>+ R$ 15</strong><small>35 − 20</small></li><li><span class="pib-stage">03 · Pão</span><span>Venda final: R$ 50</span><strong>+ R$ 15</strong><small>50 − 35</small></li></ol><div class="pib-chain-total"><span>20 + 15 + 15</span><strong>R$ 50</strong><span>Igual ao valor do pão vendido ao consumidor.</span></div></figure>
+<aside class="pib-note"><strong>Evite a dupla contagem.</strong><p>R$ 20 + R$ 35 + R$ 50 = R$ 105. Essa soma repete valores dos insumos que já estão no produto final.</p></aside></section>
+<section class="lesson-section " aria-labelledby="pib-section-5">
+<h2 id="pib-section-5">PIB nominal e real</h2>
 
 <p>O nominal usa preços correntes. A análise do crescimento real procura separar a mudança de volume produzido do efeito dos preços.</p>
 
 <p>Se o PIB nominal aumenta, isso não significa necessariamente que a produção aumentou na mesma proporção.</p>
 
-<h2>Exemplo prático: preço maior com a mesma produção</h2>
+<div class="pib-readings"><div><span class="pib-kicker">Preços correntes</span><h3>Leitura nominal</h3><p>O valor pode mudar porque os preços, as quantidades ou ambos mudaram.</p></div><div><span class="pib-kicker">Volume produzido</span><h3>Crescimento real</h3><p>Procura separar o efeito dos preços para analisar a mudança da produção.</p></div></div></section>
+<section class="lesson-section lesson-example" aria-labelledby="pib-section-6">
+<h2 id="pib-section-6">Exemplo prático: preço maior com a mesma produção</h2>
 
 <p>Imagine uma economia de um único produto: ela produz dez unidades a R$ 10 cada em um período e as mesmas dez unidades a R$ 11 no seguinte. O valor nominal passa de R$ 100 para R$ 110, uma alta de 10%, mas a quantidade produzida continua igual.</p>
 
 <p>Na estatística real da economia, muitos produtos e serviços são considerados. A medição de volume usa métodos e índices de preços adequados aos componentes do PIB.</p>
 
-<h2>PIB por habitante</h2>
+<figure class="pib-comparison"><figcaption>A mesma quantidade, com outro preço</figcaption><div class="pib-periods"><div><h3>Primeiro período</h3><div class="pib-units" role="img" aria-label="Dez unidades produzidas no primeiro período"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><p>10 unidades × R$ 10</p><strong>R$ 100</strong></div><div><h3>Período seguinte</h3><div class="pib-units" role="img" aria-label="Dez unidades produzidas no período seguinte"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><p>10 unidades × R$ 11</p><strong>R$ 110</strong></div></div><div class="pib-changes"><div><span>Variação nominal</span><strong>+10%</strong></div><div><span>Variação do volume</span><strong>0%</strong></div></div><p class="pib-small-note">Cada bloco representa uma unidade. Neste exemplo de um único produto, as dez unidades foram mantidas.</p></figure></section>
+<section class="lesson-section " aria-labelledby="pib-section-7">
+<h2 id="pib-section-7">PIB por habitante</h2>
 
 <p>O PIB per capita divide o PIB pela população. É uma média e não mostra como a renda é distribuída.</p>
 
 <p>Um PIB hipotético de R$ 100 milhões para uma população de 10 mil habitantes resulta em R$ 10 mil por habitante no período. Esse número não significa que cada pessoa recebeu esse valor como renda.</p>
 
-<h2>Economia e vida financeira</h2>
+<div class="pib-capita"><div><span>PIB hipotético</span><strong>R$ 100 milhões</strong></div><span class="pib-operator" aria-hidden="true">÷</span><div><span>População</span><strong>10 mil habitantes</strong></div><span class="pib-operator" aria-hidden="true">=</span><div class="pib-capita-total"><span>PIB por habitante</span><strong>R$ 10 mil</strong><small>No período considerado</small></div></div><aside class="pib-note"><strong>Uma média não mostra a distribuição.</strong><p>O resultado não é um pagamento para cada morador e não informa quanto cada pessoa ganhou.</p></aside></section>
+<section class="lesson-section " aria-labelledby="pib-section-8">
+<h2 id="pib-section-8">Economia e vida financeira</h2>
 
 <p>Mudanças na atividade podem afetar emprego, vendas e investimentos. Os efeitos variam entre setores e pessoas.</p>
 
 <p>Por isso, acompanhe o indicador junto de outras informações, como emprego, renda e preços. Um crescimento da produção pode coexistir com dificuldades em setores ou regiões específicos.</p>
 
-<h2>Conceitos importantes</h2>
+<ul class="pib-context"><li><span>01</span><strong>Emprego e renda</strong><p>Acompanhe para entender como a atividade chega às famílias.</p></li><li><span>02</span><strong>Preços</strong><p>Observe o que mudou no custo de vida.</p></li><li><span>03</span><strong>Setores e regiões</strong><p>Considere que os efeitos podem ser diferentes.</p></li></ul></section>
+<section class="lesson-section lesson-concepts" aria-labelledby="pib-section-9">
+<h2 id="pib-section-9">Conceitos importantes</h2>
 
 <ul>
 <li><strong>PIB:</strong> valor dos bens e serviços finais produzidos no território durante um período.</li>
@@ -122,24 +140,31 @@
 <li><strong>Crescimento real:</strong> variação do volume produzido, separando o efeito dos preços.</li>
 <li><strong>PIB per capita:</strong> PIB dividido pela população.</li>
 </ul>
-
-<h2>Resumo</h2>
+</section>
+<section class="lesson-section lesson-summary" aria-labelledby="pib-section-10">
+<h2 id="pib-section-10">Resumo</h2>
 
 <p>O PIB mede um fluxo de produção, e não a riqueza acumulada. Observe se a notícia trata de valores nominais ou crescimento real e use outros indicadores para compreender renda, distribuição e condições de vida.</p>
-<h2>Atividade</h2>
+</section>
+<section class="lesson-section lesson-activity" aria-labelledby="pib-section-11">
+<h2 id="pib-section-11">Atividade</h2>
 
 <p>O crescimento do PIB garante que todas as famílias tiveram aumento de renda?</p>
-
-<h2>Conferência</h2>
+</section>
+<section class="lesson-section lesson-answer" aria-labelledby="pib-section-12">
+<details class="pib-answer"><summary>Ver conferência</summary><h2 id="pib-section-12">Conferência</h2>
 
 <p>Não. O indicador agregado não descreve a situação individual nem a distribuição dos ganhos.</p>
-
-<h2>Referências e leitura complementar</h2>
+</details></section>
+<section class="lesson-section lesson-references" aria-labelledby="pib-section-13">
+<h2 id="pib-section-13">Referências e leitura complementar</h2>
 
 <ul>
 <li>IBGE. <a href="https://www.ibge.gov.br/explica/pib.php">Produto Interno Bruto: IBGE Explica</a>.</li>
 <li>IBGE EDUCA. <a href="https://educa.ibge.gov.br/professores/educa-atividades/23171-conhecendo-o-pib.html">Conhecendo o PIB</a>.</li>
 </ul>
+</section>
+
             </div>
             <div class="diagnostic-actions">
                 <button class="auth-submit" type="button" data-complete-lesson disabled>Verificando progresso...</button>

@@ -6,10 +6,11 @@
 
     <title>Sistemas de amortização SAC e Price | FINPATH</title>
 
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=mercado-intermediario-1">
+    <link rel="stylesheet" href="/styles/aulas/intermediario/02-matematica-financeira-aplicada/06-sistemas-de-amortizacao-sac-e-price.css?v=1">
 </head>
 
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-amortizacao-aplicada">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -57,14 +58,17 @@
             data-lesson-id="45"
             aria-labelledby="lesson-title"
         >
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>
                     Matemática financeira aplicada
                 </span>
 
                 <h1 id="lesson-title" data-lesson-title>
                     Sistemas de amortização SAC e Price
-                </h1>
+                </h1><p class="lesson-hero-subtitle">Separe juros e amortização para acompanhar a dívida e entender o que permanece constante em cada sistema.</p></div><div class="amort-hero-panel"><span>Condições do exemplo</span>
+    <div><span>Capital financiado</span><strong>R$ 3.000</strong></div><div><span>Prazo</span><strong>3 meses</strong></div>
+    <div class="amort-hero-total"><span>Taxa fixa</span><strong>1% a.m.</strong></div>
+    <small>Primeiro pagamento em um mês. Sem correção monetária, seguros, tarifas, tributos ou carência.</small></div>
             </div>
 
             <p data-lesson-message role="status" aria-live="polite">
@@ -72,24 +76,62 @@
             </p>
 
 <div class="lesson-content" data-lesson-content hidden>
-<p><strong>Nível:</strong> Intermediário · <strong>Trilha:</strong> Mercado financeiro e base CPA · <strong>Módulo:</strong> Matemática financeira aplicada · <strong>Aula:</strong> 6 de 8.</p>
+<p class="lesson-meta"><strong>Nível:</strong> Intermediário · <strong>Trilha:</strong> Mercado financeiro e base CPA · <strong>Módulo:</strong> Matemática financeira aplicada · <strong>Aula:</strong> 6 de 8.</p>
 
-<p>Uma prestação combina pagamento de juros e devolução do principal. Identificar essas partes permite compreender a evolução da dívida e comparar cronogramas sem confundir prestação constante com juros constantes.</p>
-<h2>Objetivos da aula</h2><ul><li>Separar juros, amortização e prestação.</li><li>Construir um cronograma SAC.</li><li>Interpretar a prestação constante da Price.</li><li>Comparar os sistemas sob condições equivalentes.</li></ul>
-<h2>Identidades básicas</h2><p><strong>Prestação = amortização + juros</strong>. Os juros do período são calculados sobre o saldo devedor anterior, no modelo adotado. A amortização reduz o principal: <strong>saldo final = saldo inicial − amortização</strong>.</p><p>Os exemplos usam R$ 3.000 financiados, três pagamentos mensais, taxa fixa de 1% ao mês, primeiro pagamento em um mês e ausência de correção monetária, seguros, tarifas, tributos ou carência.</p>
-<h2>SAC: amortização constante</h2><p>No Sistema de Amortização Constante, a amortização de cada período é C ÷ n. Aqui, 3.000 ÷ 3 = R$ 1.000. Como o saldo diminui, os juros e as prestações também diminuem, nas condições simplificadas do exemplo.</p>
-<div class="lesson-table"><table><caption>Cronograma SAC a 1% ao mês</caption><thead><tr><th scope="col">Mês</th><th scope="col">Saldo inicial</th><th scope="col">Juros</th><th scope="col">Amortização</th><th scope="col">Prestação</th><th scope="col">Saldo final</th></tr></thead><tbody><tr><td>1</td><td>R$ 3.000</td><td>R$ 30</td><td>R$ 1.000</td><td>R$ 1.030</td><td>R$ 2.000</td></tr><tr><td>2</td><td>R$ 2.000</td><td>R$ 20</td><td>R$ 1.000</td><td>R$ 1.020</td><td>R$ 1.000</td></tr><tr><td>3</td><td>R$ 1.000</td><td>R$ 10</td><td>R$ 1.000</td><td>R$ 1.010</td><td>R$ 0</td></tr></tbody></table></div><p>Total de juros: R$ 60. Total pago: R$ 3.060.</p>
-<h2>Price: prestação constante</h2><p>No sistema francês, conhecido como Price, a prestação é constante quando a taxa é fixa e não há outros componentes variáveis. Para i diferente de zero: <strong>P = C × i ÷ [1 − (1 + i)<sup>−n</sup>]</strong>.</p><p>Com os dados do exemplo: P = 3.000 × 0,01 ÷ [1 − 1,01<sup>−3</sup>] ≈ <strong>R$ 1.020,07</strong>. A cada pagamento, juros diminuem e amortização aumenta, pois uma parcela menor da prestação é usada para juros.</p>
-<div class="lesson-table"><table><caption>Price: valores exibidos arredondados, cálculo interno sem arredondamento</caption><thead><tr><th scope="col">Mês</th><th scope="col">Juros</th><th scope="col">Amortização</th><th scope="col">Prestação</th><th scope="col">Saldo final</th></tr></thead><tbody><tr><td>1</td><td>R$ 30,00</td><td>R$ 990,07</td><td>R$ 1.020,07</td><td>R$ 2.009,93</td></tr><tr><td>2</td><td>R$ 20,10</td><td>R$ 999,97</td><td>R$ 1.020,07</td><td>R$ 1.009,97</td></tr><tr><td>3</td><td>R$ 10,10</td><td>R$ 1.009,97</td><td>R$ 1.020,07</td><td>R$ 0,00</td></tr></tbody></table></div><p>O total teórico é aproximadamente R$ 3.060,20, com juros de R$ 60,20. Somar prestações já arredondadas pode gerar diferença de centavos. Contratos podem ajustar a última parcela conforme a regra de arredondamento.</p>
-<h2>Como comparar?</h2><p>Com o mesmo capital, taxa positiva, prazo e datas, o SAC amortiza mais cedo e apresenta menor soma nominal de juros que a Price. Isso não significa taxa de juros menor: os fluxos de amortização são diferentes e ambos têm o mesmo valor presente quando descontados à taxa contratada.</p><p>Na prática, compare CET, indexadores, seguros, entrada, carência e capacidade de pagamento. Uma prestação Price pode variar se o contrato incluir correção ou outros componentes. Não escolha apenas pela soma das parcelas ou pelo nome do sistema.</p>
-<h2>Conceitos importantes</h2><ul><li><strong>Amortização:</strong> devolução do principal.</li><li><strong>Saldo devedor:</strong> principal ainda não amortizado no modelo.</li><li><strong>Prestação:</strong> pagamento que reúne amortização e juros, além de eventuais componentes contratuais.</li></ul>
-<h2>Resumo</h2><p>No SAC, a amortização é constante; na Price, a prestação do modelo é constante. Em ambos, os juros dependem do saldo anterior. Para entender o custo, observe o cronograma e todas as condições da operação.</p>
-<h2>Atividade de reflexão</h2><p>Um financiamento SAC de R$ 6.000 será pago em três meses, a 2% ao mês. Qual é a amortização mensal e quais são as prestações?</p><details><summary>Conferir o cálculo</summary><p>A amortização é R$ 2.000. Os juros são R$ 120, R$ 80 e R$ 40. As prestações são <strong>R$ 2.120, R$ 2.080 e R$ 2.040</strong>. O total de juros é R$ 240.</p></details>
-<h2>Referências e leitura complementar</h2><ul>
+<p class="lesson-intro">Uma prestação combina pagamento de juros e devolução do principal. Identificar essas partes permite compreender a evolução da dívida e comparar cronogramas sem confundir prestação constante com juros constantes.</p>
+<nav class="amort-index" aria-label="Nesta aula"><strong>Nesta aula</strong>
+<a href="#amortizacao-aplicada-section-2">Partes da prestação</a><a href="#amortizacao-aplicada-section-3">SAC</a>
+<a href="#amortizacao-aplicada-section-4">Price</a><a href="#amortizacao-aplicada-section-8">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="amortizacao-aplicada-section-1">
+<h2 id="amortizacao-aplicada-section-1">Objetivos da aula</h2><ul><li>Separar juros, amortização e prestação.</li><li>Construir um cronograma SAC.</li><li>Interpretar a prestação constante da Price.</li><li>Comparar os sistemas sob condições equivalentes.</li></ul>
+</section>
+<section class="lesson-section " aria-labelledby="amortizacao-aplicada-section-2">
+<h2 id="amortizacao-aplicada-section-2">Identidades básicas</h2><p><strong>Prestação = amortização + juros</strong>. Os juros do período são calculados sobre o saldo devedor anterior, no modelo adotado. A amortização reduz o principal: <strong>saldo final = saldo inicial − amortização</strong>.</p><p>Os exemplos usam R$ 3.000 financiados, três pagamentos mensais, taxa fixa de 1% ao mês, primeiro pagamento em um mês e ausência de correção monetária, seguros, tarifas, tributos ou carência.</p>
+
+<div class="amort-components"><div><span>Amortização</span><strong>Devolve o principal</strong></div><b aria-hidden="true">+</b>
+<div><span>Juros</span><strong>Custo sobre o saldo anterior</strong></div><b aria-hidden="true">=</b>
+<div><span>Prestação</span><strong>Pagamento do período</strong></div></div>
+<p class="amort-formula"><strong>Saldo final = saldo inicial − amortização</strong></p>
+</section>
+<section class="lesson-section amort-sac " aria-labelledby="amortizacao-aplicada-section-3">
+<h2 id="amortizacao-aplicada-section-3">SAC: amortização constante</h2><p>No Sistema de Amortização Constante, a amortização de cada período é C ÷ n. Aqui, 3.000 ÷ 3 = R$ 1.000. Como o saldo diminui, os juros e as prestações também diminuem, nas condições simplificadas do exemplo.</p>
+<p class="amort-scroll-hint">Em telas pequenas, deslize a tabela para consultar todas as colunas.</p><div class="lesson-table amort-table" role="region" aria-label="Cronograma SAC; role horizontalmente para consultar as colunas" tabindex="0"><table><caption>Cronograma SAC a 1% ao mês</caption><thead><tr><th scope="col">Mês</th><th scope="col">Saldo inicial</th><th scope="col">Juros</th><th scope="col">Amortização</th><th scope="col">Prestação</th><th scope="col">Saldo final</th></tr></thead><tbody><tr><td>1</td><td>R$ 3.000</td><td>R$ 30</td><td>R$ 1.000</td><td>R$ 1.030</td><td>R$ 2.000</td></tr><tr><td>2</td><td>R$ 2.000</td><td>R$ 20</td><td>R$ 1.000</td><td>R$ 1.020</td><td>R$ 1.000</td></tr><tr><td>3</td><td>R$ 1.000</td><td>R$ 10</td><td>R$ 1.000</td><td>R$ 1.010</td><td>R$ 0</td></tr></tbody></table></div><p>Total de juros: R$ 60. Total pago: R$ 3.060.</p>
+
+<div class="amort-sac-summary"><span>Amortização constante</span><strong>R$ 1.000 por mês</strong>
+<div><span>Prestações do exemplo</span><b>R$ 1.030 → R$ 1.020 → R$ 1.010</b></div></div>
+</section>
+<section class="lesson-section amort-price " aria-labelledby="amortizacao-aplicada-section-4">
+<h2 id="amortizacao-aplicada-section-4">Price: prestação constante</h2><p>No sistema francês, conhecido como Price, a prestação é constante quando a taxa é fixa e não há outros componentes variáveis. Para i diferente de zero: <strong>P = C × i ÷ [1 − (1 + i)<sup>−n</sup>]</strong>.</p><p>Com os dados do exemplo: P = 3.000 × 0,01 ÷ [1 − 1,01<sup>−3</sup>] ≈ <strong>R$ 1.020,07</strong>. A cada pagamento, juros diminuem e amortização aumenta, pois uma parcela menor da prestação é usada para juros.</p>
+<p class="amort-scroll-hint">Em telas pequenas, deslize a tabela para consultar todas as colunas.</p><div class="lesson-table amort-table" role="region" aria-label="Cronograma Price; role horizontalmente para consultar as colunas" tabindex="0"><table><caption>Price: valores exibidos arredondados, cálculo interno sem arredondamento</caption><thead><tr><th scope="col">Mês</th><th scope="col">Juros</th><th scope="col">Amortização</th><th scope="col">Prestação</th><th scope="col">Saldo final</th></tr></thead><tbody><tr><td>1</td><td>R$ 30,00</td><td>R$ 990,07</td><td>R$ 1.020,07</td><td>R$ 2.009,93</td></tr><tr><td>2</td><td>R$ 20,10</td><td>R$ 999,97</td><td>R$ 1.020,07</td><td>R$ 1.009,97</td></tr><tr><td>3</td><td>R$ 10,10</td><td>R$ 1.009,97</td><td>R$ 1.020,07</td><td>R$ 0,00</td></tr></tbody></table></div><p>O total teórico é aproximadamente R$ 3.060,20, com juros de R$ 60,20. Somar prestações já arredondadas pode gerar diferença de centavos. Contratos podem ajustar a última parcela conforme a regra de arredondamento.</p>
+
+<p class="amort-formula"><strong>P = C × i ÷ [1 − (1 + i)<sup>−n</sup>]</strong></p>
+<div class="amort-price-summary"><span>Prestação constante no modelo</span><strong>≈ R$ 1.020,07 por mês</strong>
+<div><span>Amortizações exibidas arredondadas</span><b>R$ 990,07 → R$ 999,97 → R$ 1.009,97</b></div></div>
+</section>
+<section class="lesson-section " aria-labelledby="amortizacao-aplicada-section-5">
+<h2 id="amortizacao-aplicada-section-5">Como comparar?</h2><p>Com o mesmo capital, taxa positiva, prazo e datas, o SAC amortiza mais cedo e apresenta menor soma nominal de juros que a Price. Isso não significa taxa de juros menor: os fluxos de amortização são diferentes e ambos têm o mesmo valor presente quando descontados à taxa contratada.</p><p>Na prática, compare CET, indexadores, seguros, entrada, carência e capacidade de pagamento. Uma prestação Price pode variar se o contrato incluir correção ou outros componentes. Não escolha apenas pela soma das parcelas ou pelo nome do sistema.</p>
+
+<div class="amort-comparison"><div><span>SAC · no exemplo</span><h3>Amortização constante</h3><dl>
+<div><dt>Total nominal de juros</dt><dd>R$ 60,00</dd></div><div><dt>Total pago</dt><dd>R$ 3.060,00</dd></div></dl></div>
+<div><span>Price · no exemplo</span><h3>Prestação constante</h3><dl><div><dt>Total teórico de juros</dt><dd>≈ R$ 60,20</dd></div>
+<div><dt>Total teórico pago</dt><dd>≈ R$ 3.060,20</dd></div></dl></div></div>
+<p class="amort-note">Mesmo capital, taxa, prazo e datas. Os cronogramas diferem, mas os dois fluxos têm valor presente de R$ 3.000 à taxa contratada.</p>
+</section>
+<section class="lesson-section lesson-concepts" aria-labelledby="amortizacao-aplicada-section-6">
+<h2 id="amortizacao-aplicada-section-6">Conceitos importantes</h2><ul><li><strong>Amortização:</strong> devolução do principal.</li><li><strong>Saldo devedor:</strong> principal ainda não amortizado no modelo.</li><li><strong>Prestação:</strong> pagamento que reúne amortização e juros, além de eventuais componentes contratuais.</li></ul>
+</section>
+<section class="lesson-section lesson-summary" aria-labelledby="amortizacao-aplicada-section-7">
+<h2 id="amortizacao-aplicada-section-7">Resumo</h2><p>No SAC, a amortização é constante; na Price, a prestação do modelo é constante. Em ambos, os juros dependem do saldo anterior. Para entender o custo, observe o cronograma e todas as condições da operação.</p>
+</section>
+<section class="lesson-section lesson-activity" aria-labelledby="amortizacao-aplicada-section-8">
+<h2 id="amortizacao-aplicada-section-8">Atividade de reflexão</h2><p>Um financiamento SAC de R$ 6.000 será pago em três meses, a 2% ao mês. Qual é a amortização mensal e quais são as prestações?</p><details class="amort-answer"><summary>Conferir o cálculo</summary><p>A amortização é R$ 2.000. Os juros são R$ 120, R$ 80 e R$ 40. As prestações são <strong>R$ 2.120, R$ 2.080 e R$ 2.040</strong>. O total de juros é R$ 240.</p></details>
+</section>
+<section class="lesson-section lesson-references" aria-labelledby="amortizacao-aplicada-section-9">
+<h2 id="amortizacao-aplicada-section-9">Referências e leitura complementar</h2><ul>
 <li>BANCO CENTRAL DO BRASIL. <a href="https://www3.bcb.gov.br/CALCIDADAO/publico/exibirMetodologiaFinanciamentoPrestacoesFixas.do?method=exibirMetodologiaFinanciamentoPrestacoesFixas">Metodologia do financiamento com prestações fixas.</a></li>
 <li>BANCO CENTRAL DO BRASIL. <a href="https://www3.bcb.gov.br/CALCIDADAO/publico/exibirMetodologiaValorFuturoCapital.do?method=exibirMetodologiaValorFuturoCapital">Metodologia do valor futuro de um capital.</a></li>
 <li>ANBIMA. <a href="https://data.anbima.com.br/regra-de-marcacao-a-mercado">Marcação a mercado.</a></li>
 <li>Leitura complementar: ASSAF NETO, Alexandre. <cite>Mercado Financeiro</cite>. Atlas.</li></ul>
+</section>
 </div>
 
             <div class="diagnostic-actions">

@@ -1,0 +1,498 @@
+.lesson-page.lesson-design.lesson-orcamento .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-orcamento .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-orcamento .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #236e76, transparent 75%), #102d3a;
+}
+.lesson-page.lesson-design.lesson-orcamento .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-orcamento .result-header .auth-eyebrow {
+  background: #274c57;
+  border-color: #4c7480;
+  color: #d0f3f4;
+}
+.lesson-page.lesson-design.lesson-orcamento .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #c1dde1;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-cycle {
+  padding: 22px;
+  border: 1px solid #547f86;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-cycle > span {
+  color: #c5e6e9;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-cycle ol {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 18px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-cycle li {
+  padding: 14px;
+  border: 1px solid #4a737d;
+  border-radius: 12px;
+  color: #fff;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-cycle b {
+  display: block;
+  margin-bottom: 8px;
+  color: #88e6ce;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-orcamento .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-orcamento .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-orcamento .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-index a {
+  padding: 7px 11px;
+  border: 1px solid #cfe5e7;
+  border-radius: 20px;
+  background: #f1faf9;
+  color: #16646a;
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-index a:hover {
+  background: #dff3ee;
+}
+.lesson-page.lesson-design.lesson-orcamento .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-orcamento .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-orcamento .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-orcamento .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-orcamento .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  counter-reset: goal;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-orcamento .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid #d7eae8;
+  border-radius: 14px;
+  background: #f2faf8;
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-orcamento .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: #087f72;
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-priorities {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 22px;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-priorities > div {
+  padding: 22px;
+  border: 1px solid #cfe5e1;
+  border-radius: 16px;
+  background: #eff9f5;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-priorities > div:last-child {
+  background: #f7f5fe;
+  border-color: #e3ddf4;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-priorities span {
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 600;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-priorities h3 {
+  margin: 10px 0;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-priorities p {
+  margin: 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-steps {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 36px;
+  counter-reset: step;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-steps .lesson-section {
+  margin: 0;
+  padding: 24px;
+  border: 1px solid #e0e8f3;
+  border-radius: 16px;
+  background: #f8faff;
+  counter-increment: step;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-steps .lesson-section::before {
+  content: "ETAPA 0" counter(step);
+  display: inline-block;
+  margin-bottom: 14px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: #e2efef;
+  color: #16646a;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-steps h2 {
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-steps p {
+  font-size: 14px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-orcamento .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-orcamento .lesson-example h2 {
+  color: #102d3a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-table-wrap {
+  margin: 24px 0;
+  overflow-x: auto;
+  border: 1px solid #dbe7eb;
+  border-radius: 14px;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-table-wrap table {
+  width: 100%;
+  min-width: 440px;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-table-wrap caption {
+  padding: 18px;
+  background: #f2f8f9;
+  color: #164956;
+  text-align: left;
+  font-size: 17px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-table-wrap caption small {
+  display: block;
+  margin-top: 5px;
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 400;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-table-wrap th, .lesson-page.lesson-design.lesson-orcamento .budget-table-wrap td {
+  padding: 12px 16px;
+  border-top: 1px solid #e2ebef;
+  text-align: right;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-table-wrap th:first-child {
+  text-align: left;
+  white-space: normal;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-table-wrap thead {
+  color: #526487;
+  background: #f8fafc;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-table-wrap tbody th {
+  font-weight: 500;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-table-wrap tfoot {
+  color: #164956;
+  background: #edf7f5;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-table-wrap td small {
+  display: block;
+  color: #975516;
+  font-size: 11px;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-table-wrap .budget-changed {
+  background: #fff7ec;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-allocation {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-allocation > div {
+  padding: 18px;
+  border: 1px solid #dce7f1;
+  border-radius: 12px;
+  background: #f6f9ff;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-allocation > div:nth-child(2) {
+  background: #edf9f3;
+  border-color: #cce8dc;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-allocation span {
+  display: block;
+  color: #64748b;
+  font-size: 11px;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-allocation strong {
+  display: block;
+  margin-top: 10px;
+  color: #164956;
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-impact, .lesson-page.lesson-design.lesson-orcamento .lesson-caution {
+  margin-top: 24px;
+  padding: 22px;
+  border: 1px solid #f0dbb7;
+  border-radius: 14px;
+  background: #fff9ef;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-impact strong, .lesson-page.lesson-design.lesson-orcamento .budget-impact h2, .lesson-page.lesson-design.lesson-orcamento .lesson-caution strong, .lesson-page.lesson-design.lesson-orcamento .lesson-caution h2 {
+  color: #8c571d;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-impact p, .lesson-page.lesson-design.lesson-orcamento .lesson-caution p {
+  margin: 8px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-impact h2, .lesson-page.lesson-design.lesson-orcamento .lesson-caution h2 {
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-annual {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  margin-top: 22px;
+  padding: 22px;
+  border-radius: 16px;
+  background: #123d46;
+  color: #bce2e4;
+  text-align: center;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-annual div span {
+  display: block;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-annual strong {
+  display: block;
+  margin-top: 8px;
+  color: #fff;
+  font-size: 24px;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-annual > div:last-child strong {
+  color: #95e9c8;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-annual > span {
+  font-size: 22px;
+}
+.lesson-page.lesson-design.lesson-orcamento .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-orcamento .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid #e0e8f3;
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-orcamento .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: #16646a;
+}
+.lesson-page.lesson-design.lesson-orcamento .lesson-summary {
+  padding: 26px;
+  border-color: #123d46;
+  background: #123d46;
+}
+.lesson-page.lesson-design.lesson-orcamento .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-orcamento .lesson-summary p {
+  color: #cee5e8;
+}
+.lesson-page.lesson-design.lesson-orcamento .lesson-activity {
+  padding: 26px;
+  border-color: #d2e5e9;
+  background: #f4fafb;
+}
+.lesson-page.lesson-design.lesson-orcamento .lesson-activity h2 {
+  color: #164956;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-practice {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) repeat(2, minmax(0, 1fr));
+  margin-top: 20px;
+  border: 1px solid #d3e4e9;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-practice span {
+  min-width: 0;
+  padding: 12px 10px;
+  border-bottom: 1px solid #e4edf0;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-practice span:nth-child(-n+3) {
+  background: #e8f2f4;
+  color: #164956;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-orcamento .budget-practice-note {
+  margin-top: 12px;
+  font-size: 12px;
+  color: #64748b;
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-orcamento .budget-table-wrap table {
+    min-width: 340px;
+    font-size: 12px;
+  }
+  .lesson-page.lesson-design.lesson-orcamento .budget-table-wrap th, .lesson-page.lesson-design.lesson-orcamento .budget-table-wrap td {
+    padding: 10px;
+  }
+}
+.lesson-page.lesson-design.lesson-orcamento .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-orcamento .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-orcamento .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-orcamento [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-orcamento [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-orcamento [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-orcamento a:focus-visible, .lesson-page.lesson-design.lesson-orcamento [tabindex]:focus-visible {
+  outline: 2px solid #087f72;
+  outline-offset: 3px;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-orcamento .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-orcamento .budget-cycle {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-orcamento .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-orcamento .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-orcamento .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-orcamento .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-orcamento .diagnostic-actions, .lesson-page.lesson-design.lesson-orcamento .result-actions, .lesson-page.lesson-design.lesson-orcamento [data-lesson-progress], .lesson-page.lesson-design.lesson-orcamento [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-orcamento .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-orcamento .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-orcamento .budget-priorities, .lesson-page.lesson-design.lesson-orcamento .budget-steps, .lesson-page.lesson-design.lesson-orcamento .budget-allocation, .lesson-page.lesson-design.lesson-orcamento .lesson-concepts ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-orcamento .lesson-example, .lesson-page.lesson-design.lesson-orcamento .lesson-summary, .lesson-page.lesson-design.lesson-orcamento .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-orcamento .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-orcamento .budget-steps h2 {
+    font-size: 20px;
+  }
+  .lesson-page.lesson-design.lesson-orcamento .budget-annual {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+  .lesson-page.lesson-design.lesson-orcamento .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-orcamento .diagnostic-actions, .lesson-page.lesson-design.lesson-orcamento .result-actions, .lesson-page.lesson-design.lesson-orcamento [data-lesson-progress], .lesson-page.lesson-design.lesson-orcamento [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=02-como-montar-e-acompanhar-um-orcamento.css.map */

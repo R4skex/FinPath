@@ -1,0 +1,616 @@
+.lesson-page.lesson-design.lesson-valor-tempo {
+  --aula-accent: #70529d;
+  --aula-soft: #f8f4ff;
+  --aula-border: #e0d5f0;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #51447e, transparent 75%), #27223f;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-hero-panel .time-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-hero-panel .time-hero-total strong {
+  font-size: 25px;
+  color: #dfcbff;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-valor-tempo .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-valor-tempo .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-valor-tempo .lesson-summary {
+  padding: 26px;
+  border-color: #27223f;
+  background: #27223f;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-valor-tempo .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-valor-tempo [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-valor-tempo [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-valor-tempo [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-valor-tempo a:focus-visible, .lesson-page.lesson-design.lesson-valor-tempo [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .math-kicker {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .math-note, .lesson-page.lesson-design.lesson-valor-tempo .math-caution {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #efdcb6;
+  border-radius: 14px;
+  background: #fff9ed;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .math-note strong, .lesson-page.lesson-design.lesson-valor-tempo .math-note h2, .lesson-page.lesson-design.lesson-valor-tempo .math-caution strong, .lesson-page.lesson-design.lesson-valor-tempo .math-caution h2 {
+  color: #8f5b1a;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .math-note h2, .lesson-page.lesson-design.lesson-valor-tempo .math-caution h2 {
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .math-note p, .lesson-page.lesson-design.lesson-valor-tempo .math-caution p {
+  margin: 8px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .math-answer {
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+  overflow: hidden;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .math-answer summary {
+  padding: 16px 20px;
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-valor-tempo .math-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .math-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .math-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .math-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .math-answer .math-answer-calc {
+  padding: 14px;
+  border-radius: 10px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-weight: 600;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-direction {
+  display: inline-block;
+  margin-bottom: 14px;
+  padding: 5px 9px;
+  border-radius: 7px;
+  background: #dcefe8;
+  color: #17684e;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-future, .lesson-page.lesson-design.lesson-valor-tempo .time-present {
+  padding: 26px;
+  border: 1px solid #cce5d9;
+  border-radius: 18px;
+  background: #f0faf5;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-future h2, .lesson-page.lesson-design.lesson-valor-tempo .time-present h2 {
+  color: #17684e;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-present {
+  border-color: #ded4ef;
+  background: #f7f3ff;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-present .time-direction {
+  color: #73529d;
+  background: #e9dff8;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-present h2 {
+  color: #73529d;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .lesson-content blockquote {
+  border-color: #dbd0f0;
+  border-left-color: #7c5aae;
+  background: #f7f2ff;
+  color: #694a96;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-future blockquote {
+  border-color: #badfce;
+  border-left-color: #238665;
+  background: #fff;
+  color: #17684e;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-present blockquote {
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-timeline {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-timeline li {
+  position: relative;
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid #d1e5db;
+  border-top: 3px solid #439a76;
+  border-radius: 12px;
+  background: #f2faf6;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-timeline li:last-child {
+  border-color: #d9cef0;
+  border-top-color: #8862bf;
+  background: #f7f2ff;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-timeline li:last-child strong {
+  color: #73529d;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-timeline span, .lesson-page.lesson-design.lesson-valor-tempo .time-timeline small {
+  display: block;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-timeline strong {
+  display: block;
+  margin: 14px 0 10px;
+  color: #216c53;
+  font-size: 27px;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-discount {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+  padding: 22px;
+  border-radius: 16px;
+  background: #302849;
+  text-align: center;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-discount div span {
+  display: block;
+  color: #d3c7e9;
+  font-size: 11px;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-discount strong {
+  display: block;
+  margin-top: 10px;
+  color: #e1d1ff;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-discount > span {
+  color: #bcaed1;
+  font-size: 24px;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-options > div {
+  padding: 24px;
+  border: 1px solid #d2e2ef;
+  border-radius: 16px;
+  background: #f3f8ff;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-options > div:last-child {
+  border-color: #e0d5f0;
+  background: #f8f4ff;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-options > div:last-child strong {
+  color: #73529d;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-options span, .lesson-page.lesson-design.lesson-valor-tempo .time-options small {
+  display: block;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-options strong {
+  display: block;
+  margin: 12px 0;
+  color: #2c5c8d;
+  font-size: 30px;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-table-wrap {
+  margin-top: 24px;
+  border: 1px solid #dfd7ef;
+  border-radius: 14px;
+  overflow-x: auto;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-table-wrap table {
+  width: 100%;
+  min-width: 390px;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-table-wrap caption {
+  padding: 18px;
+  background: #f6f2fd;
+  color: #694a96;
+  font-size: 17px;
+  font-weight: 700;
+  text-align: left;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-table-wrap caption small {
+  display: block;
+  margin-top: 6px;
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-table-wrap th, .lesson-page.lesson-design.lesson-valor-tempo .time-table-wrap td {
+  padding: 14px 16px;
+  border-top: 1px solid #e7dff2;
+  text-align: left;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-table-wrap thead {
+  color: #64748b;
+  background: #fcfaff;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-table-wrap tbody th {
+  font-weight: 500;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-table-wrap td:last-child {
+  color: #694a96;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-scope {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+.lesson-page.lesson-design.lesson-valor-tempo .time-scope span {
+  padding: 8px 12px;
+  border: 1px solid #e8d5b0;
+  border-radius: 9px;
+  background: #fff;
+  color: #8f5b1a;
+  font-size: 12px;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-valor-tempo .time-timeline, .lesson-page.lesson-design.lesson-valor-tempo .time-options {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-valor-tempo .time-discount {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+  .lesson-page.lesson-design.lesson-valor-tempo .time-table-wrap table {
+    min-width: 340px;
+    font-size: 12px;
+  }
+  .lesson-page.lesson-design.lesson-valor-tempo .time-table-wrap th, .lesson-page.lesson-design.lesson-valor-tempo .time-table-wrap td {
+    padding: 10px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-valor-tempo .time-future, .lesson-page.lesson-design.lesson-valor-tempo .time-present {
+    padding: 20px;
+  }
+}
+@media (max-width: 400px) {
+  .lesson-page.lesson-design.lesson-valor-tempo .time-hero-panel > div {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-valor-tempo .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-valor-tempo .time-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-valor-tempo .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-valor-tempo .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-valor-tempo .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-valor-tempo .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-valor-tempo .diagnostic-actions, .lesson-page.lesson-design.lesson-valor-tempo .result-actions, .lesson-page.lesson-design.lesson-valor-tempo [data-lesson-progress], .lesson-page.lesson-design.lesson-valor-tempo [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-valor-tempo .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-valor-tempo .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-valor-tempo .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-valor-tempo .lesson-example, .lesson-page.lesson-design.lesson-valor-tempo .lesson-summary, .lesson-page.lesson-design.lesson-valor-tempo .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-valor-tempo .lesson-concepts ul, .lesson-page.lesson-design.lesson-valor-tempo .time-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-valor-tempo .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-valor-tempo .diagnostic-actions, .lesson-page.lesson-design.lesson-valor-tempo .result-actions, .lesson-page.lesson-design.lesson-valor-tempo [data-lesson-progress], .lesson-page.lesson-design.lesson-valor-tempo [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=04-valor-presente-e-valor-futuro.css.map */

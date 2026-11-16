@@ -6,10 +6,11 @@
 
     <title>Séries de pagamentos e acumulação | FINPATH</title>
 
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=mercado-intermediario-1">
+    <link rel="stylesheet" href="/styles/aulas/intermediario/02-matematica-financeira-aplicada/05-series-de-pagamentos-e-acumulacao.css?v=1">
 </head>
 
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-series-aplicadas">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -57,14 +58,17 @@
             data-lesson-id="44"
             aria-labelledby="lesson-title"
         >
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>
                     Matemática financeira aplicada
                 </span>
 
                 <h1 id="lesson-title" data-lesson-title>
                     Séries de pagamentos e acumulação
-                </h1>
+                </h1><p class="lesson-hero-subtitle">O valor de cada pagamento depende da sua data. Visualize os aportes e leve todos à mesma data focal.</p></div><div class="series-hero-panel"><span>Três aportes de R$ 100 · 1% a.m.</span>
+    <div><span>No fim dos meses 1, 2 e 3</span><strong>R$ 303,01</strong></div>
+    <div class="series-hero-total"><span>Nos instantes 0, 1 e 2</span><strong>R$ 306,04</strong></div>
+    <small>Ambas as séries avaliadas em t = 3. Taxa hipotética constante e pagamentos iguais.</small></div>
             </div>
 
             <p data-lesson-message role="status" aria-live="polite">
@@ -72,23 +76,68 @@
             </p>
 
 <div class="lesson-content" data-lesson-content hidden>
-<p><strong>Nível:</strong> Intermediário · <strong>Trilha:</strong> Mercado financeiro e base CPA · <strong>Módulo:</strong> Matemática financeira aplicada · <strong>Aula:</strong> 5 de 8.</p>
+<p class="lesson-meta"><strong>Nível:</strong> Intermediário · <strong>Trilha:</strong> Mercado financeiro e base CPA · <strong>Módulo:</strong> Matemática financeira aplicada · <strong>Aula:</strong> 5 de 8.</p>
 
-<p>Parcelamentos e aportes periódicos são sequências de fluxos. Cada parcela permanece aplicada ou descontada por um tempo diferente; por isso, a soma dos pagamentos não substitui o cálculo do seu valor em uma data focal.</p>
-<h2>Objetivos da aula</h2><ul><li>Distinguir séries postecipadas e antecipadas.</li><li>Calcular valor presente de parcelas iguais.</li><li>Calcular acumulação de aportes periódicos.</li><li>Identificar hipóteses necessárias às fórmulas.</li></ul>
-<h2>Quando ocorre cada pagamento?</h2><p>Uma série <strong>postecipada</strong> tem pagamentos no final de cada período: t = 1, 2, …, n. Uma série <strong>antecipada</strong> tem pagamentos no início: t = 0, 1, …, n − 1. O número de pagamentos pode ser igual, mas a posição no tempo muda seu valor.</p><p>Usaremos pagamentos iguais P, taxa efetiva constante i por período e intervalos regulares. As fórmulas a seguir pressupõem i diferente de zero; a taxa zero reduz os valores à soma dos pagamentos.</p>
-<h2>Valor presente de uma série postecipada</h2><p><strong>VP = P × [1 − (1 + i)<sup>−n</sup>] ÷ i</strong>.</p><p>A fórmula soma o valor presente de cada parcela. Para três pagamentos mensais de R$ 100, com o primeiro em um mês, a 1% ao mês: VP = 100 ÷ 1,01 + 100 ÷ 1,01² + 100 ÷ 1,01³ ≈ <strong>R$ 294,10</strong>.</p><p>Esse valor é menor que os R$ 300 nominais porque os pagamentos são futuros e a taxa de desconto é positiva. O VP é uma equivalência na taxa adotada, não necessariamente o preço à vista divulgado pelo vendedor.</p>
-<h2>Valor futuro de aportes postecipados</h2><p><strong>VF = P × [(1 + i)<sup>n</sup> − 1] ÷ i</strong>.</p><p>Com três depósitos de R$ 100 nos finais dos meses 1, 2 e 3, a 1% ao mês, avaliados logo após o último depósito: VF = 100 × 1,01² + 100 × 1,01 + 100 = <strong>R$ 303,01</strong>.</p><p>O primeiro depósito rende por dois meses; o segundo, por um; o último ainda não rendeu. Aplicar R$ 300 por três meses seria outro fluxo.</p>
-<h2>Série antecipada</h2><p>Deslocar todos os pagamentos da série um período para trás dá a cada aporte um período adicional de rendimento até a mesma data final. Nas mesmas hipóteses: <strong>VF antecipado = VF postecipado × (1 + i)</strong>. O valor presente antecipado também é o VP postecipado multiplicado por (1 + i).</p><p>Depósitos de R$ 100 em t = 0, 1 e 2, avaliados em t = 3, acumulam R$ 306,0401, ou <strong>R$ 306,04</strong>. São R$ 3,0301 a mais que na série postecipada, antes do arredondamento.</p>
-<h2>Entrada, carência e parcelas diferentes</h2><p>Uma entrada hoje deve ser adicionada separadamente ao VP das parcelas futuras. Se houver carência, primeiro encontre o valor da série na data apropriada e depois transporte-o até a data focal.</p><p>Para parcelas de valores diferentes ou datas irregulares, desconte cada fluxo individualmente. Não force uma sequência irregular na fórmula de uma série uniforme. Em situações reais, inclua taxas, impostos e regras de vencimento.</p>
-<h2>Conceitos importantes</h2><ul><li><strong>Série uniforme:</strong> pagamentos iguais em intervalos regulares.</li><li><strong>Postecipada:</strong> pagamentos no final dos períodos.</li><li><strong>Antecipada:</strong> pagamentos no início dos períodos.</li><li><strong>Carência:</strong> intervalo até o início dos pagamentos, conforme o contrato.</li></ul>
-<h2>Resumo</h2><p>Valores, datas e taxa definem a equivalência de uma série. Para parcelas iguais e regulares, fatores de séries simplificam a soma. Deslocar um pagamento no tempo altera seu valor econômico.</p>
-<h2>Atividade de reflexão</h2><p>Você deposita R$ 200 no fim dos meses 1 e 2, a 2% ao mês. Qual é o saldo logo após o segundo depósito? Quanto teria na mesma data depositando em t = 0 e t = 1?</p><details><summary>Conferir o cálculo</summary><p>Postecipada: 200 × 1,02 + 200 = <strong>R$ 404</strong>. Antecipada: 200 × 1,02² + 200 × 1,02 = <strong>R$ 412,08</strong>. O segundo resultado também é 404 × 1,02.</p></details>
-<h2>Referências e leitura complementar</h2><ul>
+<p class="lesson-intro">Parcelamentos e aportes periódicos são sequências de fluxos. Cada parcela permanece aplicada ou descontada por um tempo diferente; por isso, a soma dos pagamentos não substitui o cálculo do seu valor em uma data focal.</p>
+<nav class="series-index" aria-label="Nesta aula"><strong>Nesta aula</strong>
+<a href="#series-aplicadas-section-2">Datas dos pagamentos</a><a href="#series-aplicadas-section-3">Valor presente</a>
+<a href="#series-aplicadas-section-4">Acumulação</a><a href="#series-aplicadas-section-9">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="series-aplicadas-section-1">
+<h2 id="series-aplicadas-section-1">Objetivos da aula</h2><ul><li>Distinguir séries postecipadas e antecipadas.</li><li>Calcular valor presente de parcelas iguais.</li><li>Calcular acumulação de aportes periódicos.</li><li>Identificar hipóteses necessárias às fórmulas.</li></ul>
+</section>
+<section class="lesson-section " aria-labelledby="series-aplicadas-section-2">
+<h2 id="series-aplicadas-section-2">Quando ocorre cada pagamento?</h2><p>Uma série <strong>postecipada</strong> tem pagamentos no final de cada período: t = 1, 2, …, n. Uma série <strong>antecipada</strong> tem pagamentos no início: t = 0, 1, …, n − 1. O número de pagamentos pode ser igual, mas a posição no tempo muda seu valor.</p><p>Usaremos pagamentos iguais P, taxa efetiva constante i por período e intervalos regulares. As fórmulas a seguir pressupõem i diferente de zero; a taxa zero reduz os valores à soma dos pagamentos.</p>
+
+<div class="series-timelines"><div><h3>Postecipada · final dos períodos</h3><ol aria-label="Depósitos postecipados do exemplo">
+<li><span>t = 0</span><strong>—</strong><small>Sem aporte</small></li><li><span>t = 1</span><strong>R$ 100</strong><small>1º aporte</small></li>
+<li><span>t = 2</span><strong>R$ 100</strong><small>2º aporte</small></li><li><span>t = 3</span><strong>R$ 100</strong><small>3º aporte</small></li></ol></div>
+<div><h3>Antecipada · início dos períodos</h3><ol aria-label="Depósitos antecipados do exemplo">
+<li><span>t = 0</span><strong>R$ 100</strong><small>1º aporte</small></li><li><span>t = 1</span><strong>R$ 100</strong><small>2º aporte</small></li>
+<li><span>t = 2</span><strong>R$ 100</strong><small>3º aporte</small></li><li><span>t = 3</span><strong>—</strong><small>Avaliação final</small></li></ol></div>
+<p>As duas séries têm três pagamentos. A posição de cada aporte no tempo é diferente.</p></div>
+</section>
+<section class="lesson-section series-calculation series-present " aria-labelledby="series-aplicadas-section-3">
+<h2 id="series-aplicadas-section-3">Valor presente de uma série postecipada</h2><p class="series-formula"><strong>VP = P × [1 − (1 + i)<sup>−n</sup>] ÷ i</strong>.</p><p>A fórmula soma o valor presente de cada parcela. Para três pagamentos mensais de R$ 100, com o primeiro em um mês, a 1% ao mês: VP = 100 ÷ 1,01 + 100 ÷ 1,01² + 100 ÷ 1,01³ ≈ <strong>R$ 294,10</strong>.</p><p>Esse valor é menor que os R$ 300 nominais porque os pagamentos são futuros e a taxa de desconto é positiva. O VP é uma equivalência na taxa adotada, não necessariamente o preço à vista divulgado pelo vendedor.</p>
+
+<div class="series-present-sum"><span>Transportar cada parcela para hoje</span>
+<div><b>100 ÷ 1,01</b><b>100 ÷ 1,01<sup>2</sup></b><b>100 ÷ 1,01<sup>3</sup></b></div>
+<p><span>Valor presente total · t = 0</span><strong>≈ R$ 294,10</strong></p></div>
+</section>
+<section class="lesson-section series-calculation series-future " aria-labelledby="series-aplicadas-section-4">
+<h2 id="series-aplicadas-section-4">Valor futuro de aportes postecipados</h2><p class="series-formula"><strong>VF = P × [(1 + i)<sup>n</sup> − 1] ÷ i</strong>.</p><p>Com três depósitos de R$ 100 nos finais dos meses 1, 2 e 3, a 1% ao mês, avaliados logo após o último depósito: VF = 100 × 1,01² + 100 × 1,01 + 100 = <strong>R$ 303,01</strong>.</p><p>O primeiro depósito rende por dois meses; o segundo, por um; o último ainda não rendeu. Aplicar R$ 300 por três meses seria outro fluxo.</p>
+
+<div class="series-accumulation"><div><span>Aporte em t = 1</span><b>100 × 1,01<sup>2</sup></b><strong>R$ 102,01</strong><small>Rende por 2 meses.</small></div>
+<div><span>Aporte em t = 2</span><b>100 × 1,01</b><strong>R$ 101,00</strong><small>Rende por 1 mês.</small></div>
+<div><span>Aporte em t = 3</span><b>100</b><strong>R$ 100,00</strong><small>Ainda não rendeu.</small></div></div>
+<div class="series-total"><span>Soma na data final · t = 3</span><strong>R$ 303,01</strong></div>
+</section>
+<section class="lesson-section " aria-labelledby="series-aplicadas-section-5">
+<h2 id="series-aplicadas-section-5">Série antecipada</h2><p>Deslocar todos os pagamentos da série um período para trás dá a cada aporte um período adicional de rendimento até a mesma data final. Nas mesmas hipóteses: <strong>VF antecipado = VF postecipado × (1 + i)</strong>. O valor presente antecipado também é o VP postecipado multiplicado por (1 + i).</p><p>Depósitos de R$ 100 em t = 0, 1 e 2, avaliados em t = 3, acumulam R$ 306,0401, ou <strong>R$ 306,04</strong>. São R$ 3,0301 a mais que na série postecipada, antes do arredondamento.</p>
+
+<p class="series-formula"><strong>VF antecipado = VF postecipado × (1 + i)</strong></p>
+<div class="series-shift"><div><span>Postecipada · t = 3</span><strong>R$ 303,01</strong></div>
+<div><b>× 1,01</b><span aria-hidden="true">→</span><small>Um período adicional para cada aporte</small></div>
+<div><span>Antecipada · t = 3</span><strong>R$ 306,04</strong></div></div>
+<p class="series-small-note">Antes do arredondamento: 303,01 × 1,01 = 306,0401. A diferença é de R$ 3,0301.</p>
+</section>
+<section class="lesson-section series-conditions " aria-labelledby="series-aplicadas-section-6">
+<h2 id="series-aplicadas-section-6">Entrada, carência e parcelas diferentes</h2><p>Uma entrada hoje deve ser adicionada separadamente ao VP das parcelas futuras. Se houver carência, primeiro encontre o valor da série na data apropriada e depois transporte-o até a data focal.</p><p>Para parcelas de valores diferentes ou datas irregulares, desconte cada fluxo individualmente. Não force uma sequência irregular na fórmula de uma série uniforme. Em situações reais, inclua taxas, impostos e regras de vencimento.</p>
+</section>
+<section class="lesson-section lesson-concepts" aria-labelledby="series-aplicadas-section-7">
+<h2 id="series-aplicadas-section-7">Conceitos importantes</h2><ul><li><strong>Série uniforme:</strong> pagamentos iguais em intervalos regulares.</li><li><strong>Postecipada:</strong> pagamentos no final dos períodos.</li><li><strong>Antecipada:</strong> pagamentos no início dos períodos.</li><li><strong>Carência:</strong> intervalo até o início dos pagamentos, conforme o contrato.</li></ul>
+</section>
+<section class="lesson-section lesson-summary" aria-labelledby="series-aplicadas-section-8">
+<h2 id="series-aplicadas-section-8">Resumo</h2><p>Valores, datas e taxa definem a equivalência de uma série. Para parcelas iguais e regulares, fatores de séries simplificam a soma. Deslocar um pagamento no tempo altera seu valor econômico.</p>
+</section>
+<section class="lesson-section lesson-activity" aria-labelledby="series-aplicadas-section-9">
+<h2 id="series-aplicadas-section-9">Atividade de reflexão</h2><p>Você deposita R$ 200 no fim dos meses 1 e 2, a 2% ao mês. Qual é o saldo logo após o segundo depósito? Quanto teria na mesma data depositando em t = 0 e t = 1?</p><details class="series-answer"><summary>Conferir o cálculo</summary><p>Postecipada: 200 × 1,02 + 200 = <strong>R$ 404</strong>. Antecipada: 200 × 1,02² + 200 × 1,02 = <strong>R$ 412,08</strong>. O segundo resultado também é 404 × 1,02.</p></details>
+</section>
+<section class="lesson-section lesson-references" aria-labelledby="series-aplicadas-section-10">
+<h2 id="series-aplicadas-section-10">Referências e leitura complementar</h2><ul>
 <li>BANCO CENTRAL DO BRASIL. <a href="https://www3.bcb.gov.br/CALCIDADAO/publico/exibirMetodologiaFinanciamentoPrestacoesFixas.do?method=exibirMetodologiaFinanciamentoPrestacoesFixas">Metodologia do financiamento com prestações fixas.</a></li>
 <li>BANCO CENTRAL DO BRASIL. <a href="https://www3.bcb.gov.br/CALCIDADAO/publico/exibirMetodologiaValorFuturoCapital.do?method=exibirMetodologiaValorFuturoCapital">Metodologia do valor futuro de um capital.</a></li>
 <li>ANBIMA. <a href="https://data.anbima.com.br/regra-de-marcacao-a-mercado">Marcação a mercado.</a></li>
 <li>Leitura complementar: ASSAF NETO, Alexandre. <cite>Mercado Financeiro</cite>. Atlas.</li></ul>
+</section>
 </div>
 
             <div class="diagnostic-actions">

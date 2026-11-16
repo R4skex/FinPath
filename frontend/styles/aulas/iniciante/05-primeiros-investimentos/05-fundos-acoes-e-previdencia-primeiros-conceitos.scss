@@ -1,0 +1,103 @@
+// Aula 05 · Fundos, ações e previdência: primeiros conceitos. Estilos exclusivos desta página.
+.lesson-page.lesson-design.lesson-fundos-acoes-previdencia {
+    --aula-accent: #6b538a;
+    --aula-soft: #f8f5fd;
+    --aula-border: #ddd4ee;
+    .result-card { max-width: 1040px; padding: 0; overflow: hidden; border-radius: 24px; }
+    .study-breadcrumb { max-width: 1040px; }
+    .result-header { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); align-items: center; gap: 36px; padding: 40px; border: 0; background: radial-gradient(ellipse at top right, #716589, transparent 75%), #302c49; h1 { color: #fff; font-size: clamp(28px, 3.3vw, 39px); line-height: 1.18; } .auth-eyebrow { border-color: rgba(255,255,255,.25); background: rgba(255,255,255,.08); color: #edf3ff; } .lesson-hero-subtitle { margin: 18px 0 0; color: #d5dfea; font-size: 15px; line-height: 1.7; } }
+    .basics-hero-panel { padding: 22px; border: 1px solid rgba(255,255,255,.3); border-radius: 18px; background: rgba(255,255,255,.06); color: #edf3ff; > span { display: block; margin-bottom: 18px; font-size: 10px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; } > div:not(.goal-example-track) { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; font-size: 12px; } strong { color: #fff; font-size: 19px; white-space: nowrap; } .basics-hero-total { margin-top: 10px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.25); strong { font-size: 25px; color: #e2cbff; } } > small { display: block; margin-top: 12px; color: #d5dfea; font-size: 11px; line-height: 1.6; } }
+    .lesson-content { margin: 0; padding: 24px 40px 0; }
+    .lesson-meta { padding-bottom: 18px; border-bottom: 1px solid #e2eaf2; }
+    .lesson-intro { margin: 24px 0; }
+    .basics-index { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 22px 0; padding-bottom: 24px; border-bottom: 1px solid #e2eaf2; font-size: 12px; strong { margin-right: 6px; } a { padding: 7px 11px; border: 1px solid var(--aula-border); border-radius: 20px; background: var(--aula-soft); color: var(--aula-accent); text-decoration: none; &:hover { border-color: var(--aula-accent); } } }
+    .lesson-section { margin-top: 36px; scroll-margin-top: 24px; h2 { font-size: 25px; } }
+    .lesson-objectives { padding: 0; border: 0; background: none; h2 { color: #0f172a; font-size: 20px; } ul { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; padding: 0; list-style: none; counter-reset: goal; } li { margin: 0; padding: 18px; border: 1px solid var(--aula-border); border-radius: 14px; background: var(--aula-soft); font-size: 14px; counter-increment: goal; &::before { content: "0" counter(goal); display: block; margin-bottom: 10px; color: var(--aula-accent); font-size: 20px; font-weight: 700; } } }
+    .lesson-example { padding: 28px; border-color: #dce6f2; background: #fff; box-shadow: 0 6px 22px rgba(30,64,100,.04); h2 { color: #0f172a; font-size: 25px; } }
+    .lesson-concepts ul { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; padding: 0; list-style: none; li { margin: 0; padding: 18px; border: 1px solid var(--aula-border); border-radius: 12px; font-size: 14px; } strong { display: block; margin-bottom: 6px; color: var(--aula-accent); } }
+    .lesson-summary { padding: 26px; border-color: #302c49; background: #302c49; h2 { color: #fff; } p { color: #d5dfea; } }
+    .lesson-activity { padding: 26px; border-color: var(--aula-border); background: var(--aula-soft); h2 { color: var(--aula-accent); } }
+    .basics-route { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; margin: 22px 0 0; padding: 0; list-style: none; counter-reset: route; li { margin: 0; padding: 20px; border: 1px solid var(--aula-border); border-top: 3px solid var(--aula-accent); border-radius: 12px; background: var(--aula-soft); counter-increment: route; &::before { content: "0" counter(route); display: block; margin-bottom: 10px; color: var(--aula-accent); font-size: 11px; font-weight: 700; } } strong { display: block; margin-bottom: 8px; font-size: 17px; } span { display: block; font-size: 13px; line-height: 1.7; } }
+    .basics-small-note { margin-top: 14px; color: #64748b; font-size: 12px; line-height: 1.7; }
+    .lesson-references h2 { font-size: 17px; }
+    .diagnostic-actions { margin: 30px 40px 0; }
+    .result-actions { margin: 20px 40px 32px; }
+    [data-lesson-message]:not(:empty), [data-lesson-progress] { margin-inline: 40px; }
+    [data-lesson-message]:not(:empty) { margin-top: 20px; }
+    a:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--aula-accent); outline-offset: 3px; }
+
+    .lesson-answer { margin-top: 16px; }
+    .basics-answer {
+        overflow: hidden; border: 1px solid var(--aula-border); border-radius: 14px; background: #fff;
+        summary { padding: 16px 20px; background: var(--aula-soft); color: var(--aula-accent); font-size: 14px; font-weight: 700; cursor: pointer; &:hover { text-decoration: underline; text-underline-offset: 4px; } &:focus-visible { outline: 2px solid var(--aula-accent); outline-offset: -3px; } }
+        h2 { margin: 20px 20px 12px; font-size: 18px; }
+        > p { margin: 0 20px 20px; font-size: 14px; }
+    }
+
+    .basics-hero-structures { margin: 0;
+        > div { padding: 13px 0; }
+        > div + div { border-top: 1px solid #ffffff30; }
+        dt { margin-bottom: 5px; color: #ddd9ec; font-size: 11px; }
+        dd { margin: 0; color: #fff; font-size: 17px; font-weight: 700; line-height: 1.5; }
+        > div:last-child dd { color: #e2cbff; }
+    }
+    .basics-label { display: block; margin-bottom: 12px; color: #64748b; font-size: 10px; font-weight: 700; letter-spacing: .6px; text-transform: uppercase; }
+    .basics-funds, .basics-stocks { padding: 26px; border: 1px solid #ccdfeb; border-left: 4px solid #7c9fbd; border-radius: 16px; background: #f3f9ff; h2 { color: #355f89; } }
+    .basics-stocks { border-color: #ddd4ee; border-left-color: #9c88ba; background: #f8f5fd; h2 { color: #6b538a; } p:last-child { margin-bottom: 0; } }
+    .basics-fund-roles { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; margin: 24px 0 0;
+        > div { padding: 20px; border: 1px solid #ccdfeb; border-radius: 14px; background: #fff; }
+        dt { margin-bottom: 10px; color: #355f89; font-size: 20px; font-weight: 700; }
+        dd { margin: 0; font-size: 14px; }
+    }
+    .basics-quotas, .basics-stock-result, .basics-contributions { margin: 24px 0 0; figcaption { margin-bottom: 18px; color: #334155; font-size: 18px; font-weight: 700; } }
+    .basics-quota-start { padding: 22px; border: 1px solid #ccdfeb; border-radius: 14px; background: #f3f9ff;
+        span { display: block; color: #64748b; font-size: 12px; }
+        strong { display: block; margin-top: 10px; color: #355f89; font-size: 24px; line-height: 1.5; }
+    }
+    .basics-quota-scenarios { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; margin-top: 16px;
+        > div { padding: 24px; border: 1px solid #cce1d7; border-radius: 16px; background: #f3faf6; &:last-child { border-color: #ead5c4; background: #fff6ee; strong { color: #965c35; } } }
+        span { color: #64748b; font-size: 12px; }
+        h3 { margin: 12px 0; color: #334155; font-size: 19px; }
+        strong { display: block; color: #2d6b53; font-size: 32px; }
+    }
+    .basics-stock-purchase { padding: 22px; border: 1px solid #ddd4ee; border-radius: 14px; background: #f8f5fd;
+        span { display: block; color: #64748b; font-size: 12px; }
+        strong { display: block; margin-top: 10px; color: #6b538a; font-size: 24px; line-height: 1.5; }
+    }
+    .basics-stock-receipts { display: grid; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr); align-items: center; gap: 12px; margin-top: 18px;
+        > div { padding: 20px 16px; border: 1px solid #d5e0ec; border-radius: 14px; background: #f5f9fe; text-align: center; }
+        div span { display: block; color: #64748b; font-size: 12px; }
+        strong { display: block; margin-top: 12px; color: #334b68; font-size: 25px; }
+        > span { color: #8299b0; text-align: center; font-size: 26px; }
+    }
+    .basics-stock-loss { margin-top: 18px; padding: 22px; border: 1px solid #ead5c4; border-radius: 14px; background: #fff6ee;
+        > span { color: #64748b; font-size: 12px; }
+        strong { display: block; margin: 10px 0; color: #965c35; font-size: 32px; span { display: inline-block; font-size: 24px; } }
+        p { margin: 0; color: #805c40; font-size: 13px; }
+    }
+    .basics-pension-types { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; margin-top: 24px;
+        > div { padding: 24px; border: 1px solid #cce1d7; border-radius: 16px; background: #f3faf6; &:last-child { border-color: #ccdfeb; background: #f3f9ff; dt { color: #355f89; } } }
+        dt { margin-bottom: 12px; color: #2d6b53; font-size: 26px; font-weight: 700; }
+        dd { margin: 0; font-size: 14px; }
+    }
+    .basics-contributions { padding: 24px; border: 1px solid #cce1d7; border-radius: 16px; background: #f3faf6; }
+    .basics-months { display: grid; grid-template-columns: repeat(6,minmax(0,1fr)); gap: 10px;
+        > span { padding: 14px 8px; border: 1px solid #cce1d7; border-radius: 10px; background: #fff; color: #2d6b53; text-align: center; font-size: 14px; font-weight: 700; }
+        small { display: block; margin-bottom: 8px; color: #64748b; font-size: 10px; font-weight: 400; }
+    }
+    .basics-contribution-total { margin-top: 18px; padding: 22px; border-radius: 14px; background: #294b43;
+        span { display: block; color: #d9e9e1; font-size: 12px; }
+        strong { display: block; margin-top: 10px; color: #c6ead6; font-size: 26px; line-height: 1.5; }
+    }
+    .basics-comparison { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; margin-top: 24px; padding: 0; list-style: none;
+        li { margin: 0; padding: 22px; border: 1px solid var(--aula-border); border-radius: 14px; background: var(--aula-soft); font-size: 14px; }
+        strong { display: block; margin-bottom: 12px; color: var(--aula-accent); font-size: 19px; }
+    }
+    .basics-note { margin-top: 22px; padding: 22px; border: 1px solid #ead9bb; border-radius: 14px; background: #fff9ef; p { margin: 0; color: #805c40; font-size: 14px; } }
+    @media(max-width:600px) { .basics-fund-roles, .basics-quota-scenarios, .basics-stock-receipts, .basics-pension-types, .basics-comparison { grid-template-columns: minmax(0,1fr); } .basics-months { grid-template-columns: repeat(4,minmax(0,1fr)); } }
+    @media(max-width:520px) { .basics-funds, .basics-stocks, .basics-contributions { padding: 20px; } .basics-quota-start strong, .basics-stock-purchase strong { font-size: 22px; } }
+    @media(max-width:400px) { .basics-months { grid-template-columns: repeat(3,minmax(0,1fr)); } }
+
+    @media (max-width:760px) { .result-header { grid-template-columns: minmax(0,1fr); gap: 24px; padding: 28px; } .basics-hero-panel { max-width: 440px; } .lesson-content { padding-inline: 24px; } .lesson-objectives ul { grid-template-columns: minmax(0,1fr); li { padding: 14px 18px; &::before { display: inline-block; margin: 0 12px 0 0; font-size: 15px; } } } .diagnostic-actions, .result-actions, [data-lesson-progress], [data-lesson-message]:not(:empty) { margin-inline: 24px; } }
+    @media (max-width:520px) { .result-header { padding: 24px 20px; } .lesson-content { padding-inline: 20px; } .lesson-section h2 { font-size: 22px; } .lesson-example, .lesson-summary, .lesson-activity { padding: 20px; } .lesson-concepts ul, .basics-route { grid-template-columns: minmax(0,1fr); } .lesson-references h2 { font-size: 17px; } .diagnostic-actions, .result-actions, [data-lesson-progress], [data-lesson-message]:not(:empty) { margin-inline: 20px; } }
+}

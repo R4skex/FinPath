@@ -1,0 +1,543 @@
+.lesson-page.lesson-design.lesson-saldo {
+  --saldo-blue: #245ae8;
+  --saldo-green: #087f5b;
+  --saldo-red: #be4257;
+}
+.lesson-page.lesson-design.lesson-saldo .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-saldo .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-saldo .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  position: relative;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #294c83, transparent 75%), #101e37;
+}
+.lesson-page.lesson-design.lesson-saldo .result-header .auth-eyebrow {
+  border-color: #48628a;
+  background: #243a5c;
+  color: #c9ddff;
+}
+.lesson-page.lesson-design.lesson-saldo .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.4vw, 40px);
+  line-height: 1.15;
+  letter-spacing: -1px;
+}
+.lesson-page.lesson-design.lesson-saldo .result-header p {
+  margin-top: 18px;
+  color: #bcd0eb;
+  font-size: 15px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-hero-wallet {
+  padding: 22px;
+  border: 1px solid #536d93;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.07);
+  color: #dbe8ff;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-hero-wallet > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-hero-wallet > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-hero-wallet strong {
+  color: #fff;
+  font-size: 17px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-hero-wallet .saldo-wallet-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid #536d93;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-hero-wallet .saldo-wallet-total strong {
+  color: #92efc6;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-saldo [data-lesson-message]:not(:empty) {
+  margin: 24px 40px;
+}
+.lesson-page.lesson-design.lesson-saldo .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-saldo .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e7edf6;
+}
+.lesson-page.lesson-design.lesson-saldo .lesson-intro {
+  max-width: 780px;
+  margin: 24px 0;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 0 24px;
+  border-bottom: 1px solid #e7edf6;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-index strong {
+  margin-right: 6px;
+  color: #526487;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-index a {
+  padding: 7px 11px;
+  border: 1px solid #dce6f7;
+  border-radius: 20px;
+  color: #34558d;
+  text-decoration: none;
+  background: #f6f9ff;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-index a:hover {
+  background: #e8f0ff;
+  border-color: #a8c1ed;
+  color: #1d4ed8;
+}
+.lesson-page.lesson-design.lesson-saldo .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-saldo .lesson-section h2 {
+  font-size: 25px;
+  letter-spacing: -0.5px;
+}
+.lesson-page.lesson-design.lesson-saldo .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-saldo .lesson-objectives h2 {
+  font-size: 20px;
+  color: #0f172a;
+}
+.lesson-page.lesson-design.lesson-saldo .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goals;
+}
+.lesson-page.lesson-design.lesson-saldo .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid #e0e9f8;
+  border-radius: 14px;
+  background: #f5f8ff;
+  font-size: 14px;
+  line-height: 1.65;
+  counter-increment: goals;
+}
+.lesson-page.lesson-design.lesson-saldo .lesson-objectives li::before {
+  content: "0" counter(goals);
+  display: block;
+  margin-bottom: 10px;
+  color: #245ae8;
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-concepts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 36px;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-concepts-grid .lesson-section {
+  margin-top: 0;
+  padding: 24px;
+  border: 1px solid;
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-concepts-grid .lesson-section h2 {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-concepts-grid .lesson-section p {
+  font-size: 15px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-concept-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 18px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-concept-label svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-concepts-grid .saldo-income {
+  background: #effaf5;
+  border-color: #cfe9dd;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-concepts-grid .saldo-income .saldo-concept-label {
+  color: var(--saldo-green);
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-concepts-grid .saldo-expense {
+  background: #fff3f5;
+  border-color: #f2dbe0;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-concepts-grid .saldo-expense .saldo-concept-label {
+  color: var(--saldo-red);
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-expense-types {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-expense-types > div {
+  padding: 20px;
+  border: 1px solid #e0e7f3;
+  border-radius: 14px;
+  background: #f8faff;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-expense-types span {
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 600;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-expense-types h3 {
+  margin: 8px 0;
+  font-size: 19px;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-expense-types p {
+  margin: 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-equation, .lesson-page.lesson-design.lesson-saldo .saldo-month-result {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  margin: 20px 0;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-equation > div, .lesson-page.lesson-design.lesson-saldo .saldo-month-result > div {
+  min-width: 0;
+  padding: 20px 14px;
+  border: 1px solid #dae5fa;
+  border-radius: 14px;
+  text-align: center;
+  background: #f4f7ff;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-equation > span, .lesson-page.lesson-design.lesson-saldo .saldo-month-result > span {
+  font-size: 24px;
+  color: #8194b4;
+  text-align: center;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-equation div span, .lesson-page.lesson-design.lesson-saldo .saldo-month-result div span {
+  display: block;
+  margin-bottom: 8px;
+  color: #64748b;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-equation strong, .lesson-page.lesson-design.lesson-saldo .saldo-month-result strong {
+  color: #1e40af;
+  font-size: 19px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-equation > div:last-child, .lesson-page.lesson-design.lesson-saldo .saldo-month-result > div:last-child {
+  border-color: #bce5d4;
+  background: #ecf9f2;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-equation > div:last-child strong, .lesson-page.lesson-design.lesson-saldo .saldo-month-result > div:last-child strong {
+  color: #087f5b;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-attention {
+  margin-top: 22px;
+  padding: 20px 22px;
+  border-left: 3px solid #df9c30;
+  border-radius: 0 12px 12px 0;
+  background: #fff9ed;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-attention > strong {
+  color: #885719;
+  font-size: 15px;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-attention p {
+  margin: 8px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-saldo .lesson-example {
+  padding: 28px;
+  background: #fff;
+  border-color: #dbe5f4;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-saldo .lesson-example h2 {
+  color: #0f172a;
+  font-size: 24px;
+}
+.lesson-page.lesson-design.lesson-saldo .lesson-example ul {
+  gap: 12px;
+}
+.lesson-page.lesson-design.lesson-saldo .lesson-example li {
+  padding: 14px 16px;
+  border-color: #e2eaf6;
+  background: #f8faff;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-section-label {
+  display: inline-block;
+  margin: 0 0 16px;
+  color: #245ae8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-month-result {
+  padding: 18px;
+  border-radius: 16px;
+  background: #142541;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-month-result > div {
+  padding: 10px 4px;
+  border: 0;
+  background: transparent;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-month-result div span {
+  color: #bfcee5;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-month-result strong {
+  color: #fff;
+  font-size: 22px;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-month-result > div:last-child {
+  border: 1px solid #456f6c;
+  background: #223f45;
+}
+.lesson-page.lesson-design.lesson-saldo .saldo-month-result > div:last-child strong {
+  color: #9aefc6;
+}
+.lesson-page.lesson-design.lesson-saldo .lesson-example .saldo-timeline {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  position: relative;
+  margin: 26px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-saldo .lesson-example .saldo-timeline li {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+  margin: 0;
+  padding: 18px;
+  border: 1px solid #dae5f6;
+  border-top: 3px solid #6f98e6;
+  border-radius: 12px;
+  background: #f5f8ff;
+}
+.lesson-page.lesson-design.lesson-saldo .lesson-example .saldo-timeline strong {
+  display: block;
+  margin: 12px 0 6px;
+  color: #15356a;
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-saldo .lesson-example .saldo-timeline span {
+  font-size: 12px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-saldo .lesson-example .saldo-timeline .saldo-timeline-date {
+  color: #526487;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+.lesson-page.lesson-design.lesson-saldo .lesson-example .saldo-timeline .saldo-timeline-warning {
+  background: #fff7ed;
+  border-color: #f2d6ad;
+  border-top-color: #d78b2c;
+}
+.lesson-page.lesson-design.lesson-saldo .lesson-example .saldo-timeline .saldo-timeline-warning strong {
+  color: #945719;
+}
+.lesson-page.lesson-design.lesson-saldo .lesson-example .saldo-timeline em {
+  display: block;
+  margin-top: 12px;
+  padding: 4px 8px;
+  border-radius: 7px;
+  background: #ffe9cb;
+  color: #8a5016;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-saldo .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-saldo .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid #e1e8f4;
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-saldo .lesson-concepts ul li strong {
+  display: block;
+  margin-bottom: 6px;
+  color: #245ae8;
+}
+.lesson-page.lesson-design.lesson-saldo .lesson-summary {
+  padding: 26px;
+  background: #172b4b;
+  border-color: #172b4b;
+}
+.lesson-page.lesson-design.lesson-saldo .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-saldo .lesson-summary p {
+  color: #cfddf0;
+}
+.lesson-page.lesson-design.lesson-saldo .lesson-activity {
+  position: relative;
+  padding: 26px;
+  border-color: #cfdff9;
+  background: repeating-linear-gradient(#f5f9ff, #f5f9ff 31px, #e8f0fd 32px);
+}
+.lesson-page.lesson-design.lesson-saldo .lesson-activity h2 {
+  color: #1e40af;
+}
+.lesson-page.lesson-design.lesson-saldo .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-saldo .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-saldo [data-lesson-progress] {
+  margin-right: 40px;
+  margin-left: 40px;
+}
+.lesson-page.lesson-design.lesson-saldo .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-saldo a:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 3px;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-saldo .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-saldo .saldo-hero-wallet {
+    max-width: 440px;
+    width: 100%;
+  }
+  .lesson-page.lesson-design.lesson-saldo .lesson-content {
+    padding: 22px 24px 0;
+  }
+  .lesson-page.lesson-design.lesson-saldo .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-saldo .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-saldo .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-saldo .saldo-concepts-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-saldo .diagnostic-actions {
+    margin-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-saldo [data-lesson-progress] {
+    margin-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-saldo .result-actions {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-saldo .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-saldo .result-header h1 {
+    font-size: 30px;
+  }
+  .lesson-page.lesson-design.lesson-saldo .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-saldo .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-saldo .saldo-concepts-grid .lesson-section, .lesson-page.lesson-design.lesson-saldo .lesson-example, .lesson-page.lesson-design.lesson-saldo .lesson-summary, .lesson-page.lesson-design.lesson-saldo .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-saldo .saldo-expense-types, .lesson-page.lesson-design.lesson-saldo .lesson-concepts ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-saldo .saldo-equation, .lesson-page.lesson-design.lesson-saldo .saldo-month-result {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+  .lesson-page.lesson-design.lesson-saldo .saldo-equation > div, .lesson-page.lesson-design.lesson-saldo .saldo-month-result > div {
+    padding: 14px;
+  }
+  .lesson-page.lesson-design.lesson-saldo .saldo-equation > span, .lesson-page.lesson-design.lesson-saldo .saldo-month-result > span {
+    line-height: 1;
+  }
+  .lesson-page.lesson-design.lesson-saldo .lesson-example .saldo-timeline {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-saldo .lesson-example .saldo-timeline li {
+    border-top: 1px solid #dae5f6;
+    border-left: 3px solid #6f98e6;
+  }
+  .lesson-page.lesson-design.lesson-saldo .lesson-example .saldo-timeline .saldo-timeline-warning {
+    border-color: #f2d6ad;
+    border-left-color: #d78b2c;
+  }
+  .lesson-page.lesson-design.lesson-saldo .diagnostic-actions, .lesson-page.lesson-design.lesson-saldo .result-actions, .lesson-page.lesson-design.lesson-saldo [data-lesson-progress] {
+    margin-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-saldo .lesson-references h2 {
+    font-size: 17px;
+  }
+}
+
+/*# sourceMappingURL=01-receitas-despesas-e-saldo-mensal.css.map */

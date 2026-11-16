@@ -1,0 +1,625 @@
+.lesson-page.lesson-design.lesson-protecao {
+  --aula-accent: #356b53;
+  --aula-soft: #f3faf6;
+  --aula-border: #cfe1d9;
+}
+.lesson-page.lesson-design.lesson-protecao .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-protecao .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-protecao .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #627f74, transparent 75%), #2b4544;
+}
+.lesson-page.lesson-design.lesson-protecao .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-protecao .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-protecao .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-hero-panel .protection-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-protecao .protection-hero-panel .protection-hero-total strong {
+  font-size: 25px;
+  color: #c4e6ce;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-protecao .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-protecao .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-protecao .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-protecao .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-protecao .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-protecao .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-protecao .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-protecao .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-protecao .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-protecao .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-protecao .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-protecao .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-protecao .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-protecao .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-protecao .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-protecao .lesson-summary {
+  padding: 26px;
+  border-color: #2b4544;
+  background: #2b4544;
+}
+.lesson-page.lesson-design.lesson-protecao .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-protecao .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-protecao .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-protecao .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-protecao .protection-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-protecao .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-protecao .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-protecao .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-protecao [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-protecao [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-protecao [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-protecao a:focus-visible, .lesson-page.lesson-design.lesson-protecao [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-protecao .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-hero-panel > div {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-hero-panel strong {
+  white-space: normal;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-hero-panel .protection-hero-total strong {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-label {
+  display: block;
+  margin-bottom: 12px;
+  color: #596d79;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-public, .lesson-page.lesson-design.lesson-protecao .protection-private {
+  padding: 26px;
+  border: 1px solid #cbddec;
+  border-left: 4px solid #7399bd;
+  border-radius: 16px;
+  background: #f3f8ff;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-public h2, .lesson-page.lesson-design.lesson-protecao .protection-private h2 {
+  color: #355f89;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-public p, .lesson-page.lesson-design.lesson-protecao .protection-private p {
+  margin-bottom: 0;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-private {
+  border-color: #cfe1d9;
+  border-left-color: #79a28f;
+  background: #f3faf6;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-private h2 {
+  color: #356b53;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-scope {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-scope > div {
+  padding: 24px;
+  border: 1px solid #cfe1d9;
+  border-radius: 16px;
+  background: #f3faf6;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-scope > div:last-child {
+  border-color: #cbddec;
+  background: #f3f8ff;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-scope > div:last-child h3 {
+  color: #355f89;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-scope h3 {
+  margin: 0 0 12px;
+  color: #356b53;
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-scope p {
+  margin: 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-risk {
+  padding: 24px;
+  border: 1px solid #e8d8b9;
+  border-radius: 16px;
+  background: #fff9ee;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-risk h2 {
+  color: #805b27;
+  font-size: 21px;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-risk blockquote {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #805b27;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-information {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 24px;
+  counter-reset: info;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-information > div {
+  grid-column: span 2;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  counter-increment: info;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-information > div:nth-child(n+4) {
+  grid-column: span 3;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-information dt {
+  margin-bottom: 12px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-information dt::before {
+  content: "0" counter(info);
+  display: block;
+  margin-bottom: 10px;
+  color: #64748b;
+  font-size: 11px;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-information dd {
+  margin: 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-offer {
+  margin: 24px 0 0;
+  padding: 22px;
+  border: 1px solid #d3e0e8;
+  border-radius: 18px;
+  background: #f5f8fb;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-offer figcaption {
+  margin-bottom: 18px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #d7e2eb;
+  color: #334b68;
+  font-size: 18px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-offer-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-offer-grid > div {
+  padding: 22px;
+  border: 1px solid #cbddec;
+  border-top: 3px solid #7399bd;
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-offer-grid > div:last-child {
+  border-color: #cfe1d9;
+  border-top-color: #79a28f;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-offer-grid > div:last-child h3 {
+  color: #356b53;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-offer-grid h3 {
+  margin: 0 0 14px;
+  color: #355f89;
+  font-size: 22px;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-offer-grid p {
+  margin: 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-offer-grid ul {
+  display: block;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-offer-grid ul li {
+  margin: 0;
+  padding: 9px 0;
+  border: 0;
+  border-bottom: 1px solid #e1eae5;
+  border-radius: 0;
+  background: transparent;
+  color: #526176;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-offer-grid ul li:last-child {
+  border-bottom: 0;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-offer-conclusion {
+  margin-top: 16px;
+  padding: 20px;
+  border-radius: 14px;
+  background: #2b4544;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-offer-conclusion strong {
+  color: #d7eadc;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-offer-conclusion p {
+  margin: 8px 0 0;
+  color: #e0e8eb;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-contact {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: contact;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-contact li {
+  margin: 0;
+  padding: 22px;
+  border: 1px solid #d4e2dc;
+  border-radius: 14px;
+  background: #f5faf7;
+  counter-increment: contact;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-contact li::before {
+  content: "0" counter(contact);
+  display: block;
+  margin-bottom: 14px;
+  color: #6f947e;
+  font-size: 22px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-contact span {
+  color: #64748b;
+  font-size: 11px;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-contact strong {
+  display: block;
+  margin: 10px 0;
+  color: #356b53;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-contact p {
+  margin: 0;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-documents {
+  margin-top: 20px;
+  padding: 22px;
+  border: 1px dashed #adc5b8;
+  border-radius: 14px;
+  background: #f5faf7;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-documents strong {
+  color: #356b53;
+}
+.lesson-page.lesson-design.lesson-protecao .protection-documents p {
+  margin: 8px 0 0;
+  font-size: 14px;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-protecao .protection-scope, .lesson-page.lesson-design.lesson-protecao .protection-offer-grid, .lesson-page.lesson-design.lesson-protecao .protection-contact, .lesson-page.lesson-design.lesson-protecao .protection-information {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-protecao .protection-information > div, .lesson-page.lesson-design.lesson-protecao .protection-information > div:nth-child(n+4) {
+    grid-column: auto;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-protecao .protection-public, .lesson-page.lesson-design.lesson-protecao .protection-private, .lesson-page.lesson-design.lesson-protecao .protection-risk {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-protecao .protection-offer {
+    padding: 16px;
+  }
+  .lesson-page.lesson-design.lesson-protecao .protection-offer-grid > div {
+    padding: 18px;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-protecao .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-protecao .protection-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-protecao .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-protecao .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-protecao .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-protecao .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-protecao .diagnostic-actions, .lesson-page.lesson-design.lesson-protecao .result-actions, .lesson-page.lesson-design.lesson-protecao [data-lesson-progress], .lesson-page.lesson-design.lesson-protecao [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-protecao .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-protecao .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-protecao .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-protecao .lesson-example, .lesson-page.lesson-design.lesson-protecao .lesson-summary, .lesson-page.lesson-design.lesson-protecao .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-protecao .lesson-concepts ul, .lesson-page.lesson-design.lesson-protecao .protection-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-protecao .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-protecao .diagnostic-actions, .lesson-page.lesson-design.lesson-protecao .result-actions, .lesson-page.lesson-design.lesson-protecao [data-lesson-progress], .lesson-page.lesson-design.lesson-protecao [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=05-autorregulacao-e-protecao-do-investidor.css.map */

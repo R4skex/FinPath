@@ -1,0 +1,92 @@
+// Aula 01 · Organização financeira pessoal
+// Estilos exclusivos. Compilar este arquivo para o CSS de mesmo nome.
+.lesson-page.lesson-design.lesson-saldo {
+    --saldo-blue: #245ae8;
+    --saldo-green: #087f5b;
+    --saldo-red: #be4257;
+    .result-card { max-width: 1040px; padding: 0; overflow: hidden; border-radius: 24px; }
+    .study-breadcrumb { max-width: 1040px; }
+    .result-header {
+        display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); align-items: center; gap: 36px;
+        position: relative; padding: 40px; border: 0;
+        background: radial-gradient(ellipse at top right, #294c83, transparent 75%), #101e37;
+        .auth-eyebrow { border-color: #48628a; background: #243a5c; color: #c9ddff; }
+        h1 { color: #fff; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.15; letter-spacing: -1px; }
+        p { margin-top: 18px; color: #bcd0eb; font-size: 15px; line-height: 1.6; }
+    }
+    .saldo-hero-wallet {
+        padding: 22px; border: 1px solid #536d93; border-radius: 18px; background: rgba(255, 255, 255, 0.07); color: #dbe8ff;
+        > span { display: block; margin-bottom: 18px; font-size: 10px; font-weight: 700; letter-spacing: 1.3px; text-transform: uppercase; }
+        > div { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; font-size: 12px; }
+        strong { color: #fff; font-size: 17px; white-space: nowrap; }
+        .saldo-wallet-total { margin-top: 10px; padding-top: 16px; border-top: 1px solid #536d93; strong { color: #92efc6; font-size: 25px; } }
+    }
+    [data-lesson-message]:not(:empty) { margin: 24px 40px; }
+    .lesson-content { margin: 0; padding: 24px 40px 0; }
+    .lesson-meta { padding-bottom: 18px; border-bottom: 1px solid #e7edf6; }
+    .lesson-intro { max-width: 780px; margin: 24px 0; font-size: 18px; }
+    .saldo-index { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 14px 0 24px; border-bottom: 1px solid #e7edf6; font-size: 12px; strong { margin-right: 6px; color: #526487; } a { padding: 7px 11px; border: 1px solid #dce6f7; border-radius: 20px; color: #34558d; text-decoration: none; background: #f6f9ff; &:hover { background: #e8f0ff; border-color: #a8c1ed; color: #1d4ed8; } } }
+    .lesson-section { margin-top: 36px; scroll-margin-top: 24px; h2 { font-size: 25px; letter-spacing: -0.5px; } }
+    .lesson-objectives {
+        padding: 0; border: 0; background: none;
+        h2 { font-size: 20px; color: #0f172a; }
+        ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; padding: 0; list-style: none; counter-reset: goals; }
+        li { margin: 0; padding: 18px; border: 1px solid #e0e9f8; border-radius: 14px; background: #f5f8ff; font-size: 14px; line-height: 1.65; counter-increment: goals; &::before { content: "0" counter(goals); display: block; margin-bottom: 10px; color: #245ae8; font-size: 20px; font-weight: 700; } }
+    }
+    .saldo-concepts-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 36px; }
+    .saldo-concepts-grid .lesson-section { margin-top: 0; padding: 24px; border: 1px solid; border-radius: 18px; h2 { font-size: 23px; } p { font-size: 15px; line-height: 1.8; } }
+    .saldo-concept-label { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 18px; font-size: 11px; font-weight: 700; letter-spacing: 0.7px; text-transform: uppercase; svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; } }
+    .saldo-concepts-grid .saldo-income { background: #effaf5; border-color: #cfe9dd; .saldo-concept-label { color: var(--saldo-green); } }
+    .saldo-concepts-grid .saldo-expense { background: #fff3f5; border-color: #f2dbe0; .saldo-concept-label { color: var(--saldo-red); } }
+    .saldo-expense-types { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; > div { padding: 20px; border: 1px solid #e0e7f3; border-radius: 14px; background: #f8faff; } span { color: #64748b; font-size: 11px; font-weight: 600; } h3 { margin: 8px 0; font-size: 19px; } p { margin: 0; font-size: 14px; } }
+    .saldo-equation, .saldo-month-result {
+        display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 12px; margin: 20px 0;
+        > div { min-width: 0; padding: 20px 14px; border: 1px solid #dae5fa; border-radius: 14px; text-align: center; background: #f4f7ff; }
+        > span { font-size: 24px; color: #8194b4; text-align: center; }
+        div span { display: block; margin-bottom: 8px; color: #64748b; font-size: 12px; }
+        strong { color: #1e40af; font-size: 19px; line-height: 1.4; }
+        > div:last-child { border-color: #bce5d4; background: #ecf9f2; strong { color: #087f5b; } }
+    }
+    .saldo-attention { margin-top: 22px; padding: 20px 22px; border-left: 3px solid #df9c30; border-radius: 0 12px 12px 0; background: #fff9ed; > strong { color: #885719; font-size: 15px; } p { margin: 8px 0 0; font-size: 14px; } }
+    .lesson-example { padding: 28px; background: #fff; border-color: #dbe5f4; box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04); h2 { color: #0f172a; font-size: 24px; } ul { gap: 12px; } li { padding: 14px 16px; border-color: #e2eaf6; background: #f8faff; font-size: 14px; } }
+    .saldo-section-label { display: inline-block; margin: 0 0 16px; color: #245ae8; font-size: 11px; font-weight: 700; letter-spacing: 0.7px; text-transform: uppercase; }
+    .saldo-month-result { padding: 18px; border-radius: 16px; background: #142541; > div { padding: 10px 4px; border: 0; background: transparent; } div span { color: #bfcee5; } strong { color: #fff; font-size: 22px; } > div:last-child { border: 1px solid #456f6c; background: #223f45; strong { color: #9aefc6; } } }
+    .lesson-example .saldo-timeline {
+        display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; position: relative; margin: 26px 0; padding: 0; list-style: none;
+        li { display: flex; flex-direction: column; align-items: flex-start; position: relative; margin: 0; padding: 18px; border: 1px solid #dae5f6; border-top: 3px solid #6f98e6; border-radius: 12px; background: #f5f8ff; }
+        strong { display: block; margin: 12px 0 6px; color: #15356a; font-size: 23px; }
+        span { font-size: 12px; line-height: 1.5; }
+        .saldo-timeline-date { color: #526487; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; }
+        .saldo-timeline-warning { background: #fff7ed; border-color: #f2d6ad; border-top-color: #d78b2c; strong { color: #945719; } }
+        em { display: block; margin-top: 12px; padding: 4px 8px; border-radius: 7px; background: #ffe9cb; color: #8a5016; font-size: 11px; font-style: normal; font-weight: 700; }
+    }
+    .lesson-concepts ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; padding: 0; list-style: none; li { margin: 0; padding: 18px; border: 1px solid #e1e8f4; border-radius: 12px; font-size: 14px; strong { display: block; margin-bottom: 6px; color: #245ae8; } } }
+    .lesson-summary { padding: 26px; background: #172b4b; border-color: #172b4b; h2 { color: #fff; } p { color: #cfddf0; } }
+    .lesson-activity { position: relative; padding: 26px; border-color: #cfdff9; background: repeating-linear-gradient(#f5f9ff, #f5f9ff 31px, #e8f0fd 32px); h2 { color: #1e40af; } }
+    .lesson-references h2 { font-size: 17px; }
+    .diagnostic-actions { margin: 30px 40px 0; }
+    [data-lesson-progress] { margin-right: 40px; margin-left: 40px; }
+    .result-actions { margin: 20px 40px 32px; }
+    a:focus-visible { outline: 2px solid #2563eb; outline-offset: 3px; }
+    @media (max-width: 760px) {
+        .result-header { grid-template-columns: minmax(0, 1fr); gap: 24px; padding: 28px; }
+        .saldo-hero-wallet { max-width: 440px; width: 100%; }
+        .lesson-content { padding: 22px 24px 0; }
+        .lesson-objectives ul { grid-template-columns: minmax(0, 1fr); li { padding: 14px 18px; &::before { display: inline-block; margin: 0 12px 0 0; font-size: 15px; } } }
+        .saldo-concepts-grid { grid-template-columns: minmax(0, 1fr); }
+        .diagnostic-actions { margin-inline: 24px; }
+        [data-lesson-progress] { margin-inline: 24px; }
+        .result-actions { margin-inline: 24px; }
+    }
+    @media (max-width: 520px) {
+        .result-header { padding: 24px 20px; h1 { font-size: 30px; } }
+        .lesson-content { padding-inline: 20px; }
+        .lesson-section h2 { font-size: 22px; }
+        .saldo-concepts-grid .lesson-section, .lesson-example, .lesson-summary, .lesson-activity { padding: 20px; }
+        .saldo-expense-types, .lesson-concepts ul { grid-template-columns: minmax(0, 1fr); }
+        .saldo-equation, .saldo-month-result { grid-template-columns: minmax(0, 1fr); gap: 8px; > div { padding: 14px; } > span { line-height: 1; } }
+        .lesson-example .saldo-timeline { grid-template-columns: minmax(0, 1fr); li { border-top: 1px solid #dae5f6; border-left: 3px solid #6f98e6; } .saldo-timeline-warning { border-color: #f2d6ad; border-left-color: #d78b2c; } }
+        .diagnostic-actions, .result-actions, [data-lesson-progress] { margin-inline: 20px; }
+        .lesson-references h2 { font-size: 17px; }
+    }
+}

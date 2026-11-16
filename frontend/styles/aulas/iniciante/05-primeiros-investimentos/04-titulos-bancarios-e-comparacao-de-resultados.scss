@@ -1,0 +1,105 @@
+// Aula 04 · Títulos bancários e comparação de resultados. Estilos exclusivos desta página.
+.lesson-page.lesson-design.lesson-titulos-bancarios {
+    --aula-accent: #355f89;
+    --aula-soft: #f3f9ff;
+    --aula-border: #ccdfeb;
+    .result-card { max-width: 1040px; padding: 0; overflow: hidden; border-radius: 24px; }
+    .study-breadcrumb { max-width: 1040px; }
+    .result-header { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); align-items: center; gap: 36px; padding: 40px; border: 0; background: radial-gradient(ellipse at top right, #526f99, transparent 75%), #283851; h1 { color: #fff; font-size: clamp(28px, 3.3vw, 39px); line-height: 1.18; } .auth-eyebrow { border-color: rgba(255,255,255,.25); background: rgba(255,255,255,.08); color: #edf3ff; } .lesson-hero-subtitle { margin: 18px 0 0; color: #d5dfea; font-size: 15px; line-height: 1.7; } }
+    .banknote-hero-panel { padding: 22px; border: 1px solid rgba(255,255,255,.3); border-radius: 18px; background: rgba(255,255,255,.06); color: #edf3ff; > span { display: block; margin-bottom: 18px; font-size: 10px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; } > div:not(.goal-example-track) { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; font-size: 12px; } strong { color: #fff; font-size: 19px; white-space: nowrap; } .banknote-hero-total { margin-top: 10px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.25); strong { font-size: 25px; color: #cce8ff; } } > small { display: block; margin-top: 12px; color: #d5dfea; font-size: 11px; line-height: 1.6; } }
+    .lesson-content { margin: 0; padding: 24px 40px 0; }
+    .lesson-meta { padding-bottom: 18px; border-bottom: 1px solid #e2eaf2; }
+    .lesson-intro { margin: 24px 0; }
+    .banknote-index { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 22px 0; padding-bottom: 24px; border-bottom: 1px solid #e2eaf2; font-size: 12px; strong { margin-right: 6px; } a { padding: 7px 11px; border: 1px solid var(--aula-border); border-radius: 20px; background: var(--aula-soft); color: var(--aula-accent); text-decoration: none; &:hover { border-color: var(--aula-accent); } } }
+    .lesson-section { margin-top: 36px; scroll-margin-top: 24px; h2 { font-size: 25px; } }
+    .lesson-objectives { padding: 0; border: 0; background: none; h2 { color: #0f172a; font-size: 20px; } ul { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; padding: 0; list-style: none; counter-reset: goal; } li { margin: 0; padding: 18px; border: 1px solid var(--aula-border); border-radius: 14px; background: var(--aula-soft); font-size: 14px; counter-increment: goal; &::before { content: "0" counter(goal); display: block; margin-bottom: 10px; color: var(--aula-accent); font-size: 20px; font-weight: 700; } } }
+    .lesson-example { padding: 28px; border-color: #dce6f2; background: #fff; box-shadow: 0 6px 22px rgba(30,64,100,.04); h2 { color: #0f172a; font-size: 25px; } }
+    .lesson-concepts ul { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; padding: 0; list-style: none; li { margin: 0; padding: 18px; border: 1px solid var(--aula-border); border-radius: 12px; font-size: 14px; } strong { display: block; margin-bottom: 6px; color: var(--aula-accent); } }
+    .lesson-summary { padding: 26px; border-color: #283851; background: #283851; h2 { color: #fff; } p { color: #d5dfea; } }
+    .lesson-activity { padding: 26px; border-color: var(--aula-border); background: var(--aula-soft); h2 { color: var(--aula-accent); } }
+    .banknote-route { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; margin: 22px 0 0; padding: 0; list-style: none; counter-reset: route; li { margin: 0; padding: 20px; border: 1px solid var(--aula-border); border-top: 3px solid var(--aula-accent); border-radius: 12px; background: var(--aula-soft); counter-increment: route; &::before { content: "0" counter(route); display: block; margin-bottom: 10px; color: var(--aula-accent); font-size: 11px; font-weight: 700; } } strong { display: block; margin-bottom: 8px; font-size: 17px; } span { display: block; font-size: 13px; line-height: 1.7; } }
+    .banknote-small-note { margin-top: 14px; color: #64748b; font-size: 12px; line-height: 1.7; }
+    .lesson-references h2 { font-size: 17px; }
+    .diagnostic-actions { margin: 30px 40px 0; }
+    .result-actions { margin: 20px 40px 32px; }
+    [data-lesson-message]:not(:empty), [data-lesson-progress] { margin-inline: 40px; }
+    [data-lesson-message]:not(:empty) { margin-top: 20px; }
+    a:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--aula-accent); outline-offset: 3px; }
+
+    .lesson-answer { margin-top: 16px; }
+    .banknote-answer {
+        overflow: hidden; border: 1px solid var(--aula-border); border-radius: 14px; background: #fff;
+        summary { padding: 16px 20px; background: var(--aula-soft); color: var(--aula-accent); font-size: 14px; font-weight: 700; cursor: pointer; &:hover { text-decoration: underline; text-underline-offset: 4px; } &:focus-visible { outline: 2px solid var(--aula-accent); outline-offset: -3px; } }
+        h2 { margin: 20px 20px 12px; font-size: 18px; }
+        > p { margin: 0 20px 20px; font-size: 14px; }
+    }
+
+    .banknote-hero-panel > div { flex-wrap: wrap; }
+    .banknote-hero-panel strong { font-size: 28px; white-space: normal; }
+    .banknote-hero-panel .banknote-hero-total strong { font-size: 32px; }
+    .banknote-label { display: block; margin-bottom: 12px; color: #64748b; font-size: 10px; font-weight: 700; letter-spacing: .6px; text-transform: uppercase; }
+    .banknote-products, .banknote-measures { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; margin-top: 24px; padding: 0; list-style: none;
+        li { margin: 0; padding: 22px; border: 1px solid #ccdfeb; border-top: 3px solid #7c9fbd; border-radius: 14px; background: #f3f9ff; font-size: 14px; }
+        strong { display: block; margin-bottom: 14px; color: #355f89; font-size: 18px; }
+    }
+    .banknote-products li { &:nth-child(2) { border-color: #cce1db; border-top-color: #7baa98; background: #f3faf7; strong { color: #2d6b59; } } &:nth-child(3) { border-color: #e5d8c0; border-top-color: #b89966; background: #fffbf3; strong { color: #85622e; } } }
+    .banknote-participants { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; margin-top: 24px;
+        > div { padding: 24px; border: 1px solid #ded5ee; border-radius: 16px; background: #f8f5fd; &:last-child { border-color: #ccdfeb; background: #f3f9ff; h3 { color: #355f89; } } }
+        h3 { margin: 0 0 12px; color: #6b538a; font-size: 23px; }
+        p { margin: 0; font-size: 14px; }
+    }
+    .banknote-dates { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; margin-top: 24px;
+        > div { padding: 22px; border: 1px solid var(--aula-border); border-radius: 14px; background: var(--aula-soft); }
+        dt { margin-bottom: 12px; color: var(--aula-accent); font-size: 20px; font-weight: 700; }
+        dd { margin: 0; font-size: 14px; }
+    }
+    .banknote-note { margin-top: 22px; padding: 22px; border: 1px solid #ead9bb; border-radius: 14px; background: #fff9ef; strong { color: #815c2a; } p { margin: 0; font-size: 14px; } strong + p { margin-top: 8px; } }
+    .banknote-formula { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 24px; padding: 24px; border-radius: 16px; background: #2c405b; color: #e0e8f0;
+        strong { color: #cce8ff; font-size: 18px; }
+        span { font-size: 14px; }
+        [aria-hidden] { color: #a7bcd1; font-size: 22px; }
+    }
+    .banknote-table { margin-top: 24px; overflow-x: auto; border: 1px solid #d2e0ed; border-radius: 16px;
+        table { width: 100%; min-width: 0; table-layout: fixed; margin: 0; border-collapse: collapse; font-size: 14px; }
+        caption { padding: 20px; background: #eef5fc; color: #355f89; font-size: 17px; font-weight: 700; text-align: left; }
+        th,td { padding: 16px 20px; border: 0; border-top: 1px solid #dce5ef; vertical-align: middle; white-space: normal; overflow-wrap: anywhere; }
+        th { text-align: left; }
+        td { text-align: right; color: #334b68; font-weight: 700; }
+        thead th { background: #f8fbff; color: #64748b; font-size: 12px; text-align: right; &:first-child { width: 42%; text-align: left; } }
+        tbody th { font-weight: 500; }
+        tbody tr:nth-child(even) { background: #f8fbff; }
+        tbody tr:nth-last-child(-n+3) { background: #f1f8f5; td { color: #2d6b59; } }
+    }
+    .banknote-net-results { margin: 24px 0 0; figcaption { margin-bottom: 16px; color: #334155; font-size: 18px; font-weight: 700; } }
+    .banknote-result-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px;
+        > div { padding: 24px; border: 1px solid #ccdfeb; border-radius: 16px; background: #f3f9ff; &:last-child { border-color: #cce1db; background: #f3faf7; strong { color: #2d6b59; } } }
+        span,small { display: block; color: #64748b; font-size: 12px; }
+        h3 { margin: 12px 0; color: #334155; font-size: 19px; }
+        strong { display: block; margin: 12px 0; color: #355f89; font-size: 30px; }
+    }
+    .banknote-fgc-scope { margin: 24px 0; padding: 24px; border: 1px solid #ccdfeb; border-radius: 16px; background: #f3f9ff;
+        p { margin: 0; font-size: 15px; }
+        strong { color: #355f89; }
+    }
+    .banknote-conglomerate { margin: 24px 0 0; padding: 24px; border: 1px solid #d6e1eb; border-radius: 16px; background: #f5f8fc; figcaption { margin-bottom: 20px; color: #334b68; font-size: 18px; font-weight: 700; } }
+    .banknote-balance-sum { display: grid; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr); align-items: center; gap: 12px;
+        > div { text-align: center; }
+        div span { display: block; color: #64748b; font-size: 12px; }
+        strong { display: block; margin-top: 12px; color: #355f89; font-size: 24px; }
+        > span { color: #8299b0; text-align: center; font-size: 25px; }
+    }
+    .banknote-answer-totals { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 10px; margin: 0 20px 20px;
+        > div { padding: 16px; border: 1px solid var(--aula-border); border-radius: 10px; background: var(--aula-soft); }
+        dt { margin-bottom: 10px; color: #64748b; font-size: 12px; }
+        dd { margin: 0; color: var(--aula-accent); font-size: 22px; font-weight: 700; }
+    }
+    @media(max-width:600px) {
+        .banknote-products, .banknote-measures, .banknote-participants, .banknote-dates, .banknote-result-grid, .banknote-balance-sum, .banknote-answer-totals { grid-template-columns: minmax(0,1fr); }
+        .banknote-table { table { font-size: 12px; } th,td { padding: 14px 10px; } caption { font-size: 16px; } }
+    }
+    @media(max-width:520px) { .banknote-fgc-scope, .banknote-conglomerate { padding: 20px; } }
+    @media(max-width:400px) { .banknote-hero-panel > div { flex-direction: column; align-items: flex-start; gap: 6px; } }
+
+    @media (max-width:760px) { .result-header { grid-template-columns: minmax(0,1fr); gap: 24px; padding: 28px; } .banknote-hero-panel { max-width: 440px; } .lesson-content { padding-inline: 24px; } .lesson-objectives ul { grid-template-columns: minmax(0,1fr); li { padding: 14px 18px; &::before { display: inline-block; margin: 0 12px 0 0; font-size: 15px; } } } .diagnostic-actions, .result-actions, [data-lesson-progress], [data-lesson-message]:not(:empty) { margin-inline: 24px; } }
+    @media (max-width:520px) { .result-header { padding: 24px 20px; } .lesson-content { padding-inline: 20px; } .lesson-section h2 { font-size: 22px; } .lesson-example, .lesson-summary, .lesson-activity { padding: 20px; } .lesson-concepts ul, .banknote-route { grid-template-columns: minmax(0,1fr); } .lesson-references h2 { font-size: 17px; } .diagnostic-actions, .result-actions, [data-lesson-progress], [data-lesson-message]:not(:empty) { margin-inline: 20px; } }
+}

@@ -1,0 +1,620 @@
+.lesson-page.lesson-design.lesson-participantes-sfn {
+  --aula-accent: #4b59a0;
+  --aula-soft: #f4f5ff;
+  --aula-border: #d9def4;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #4e5a9a, transparent 75%), #242e50;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-hero-panel .roles-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-hero-panel .roles-hero-total strong {
+  font-size: 25px;
+  color: #c4d0ff;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .lesson-summary {
+  padding: 26px;
+  border-color: #242e50;
+  background: #242e50;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-participantes-sfn [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn a:focus-visible, .lesson-page.lesson-design.lesson-participantes-sfn [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .lesson-objectives ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-functions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-functions li {
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-functions strong {
+  display: block;
+  margin-bottom: 12px;
+  color: #424c93;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-entities {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 22px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-entities > div {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid #dbe0f3;
+  border-radius: 16px;
+  background: #f7f8ff;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-entities h3 {
+  margin: 0 0 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #dbe0f3;
+  color: #3c4683;
+  font-size: 19px;
+  line-height: 1.45;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-entities p {
+  margin: 12px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-councils > div:first-child {
+  grid-column: 1/-1;
+  border-top: 3px solid #6875bc;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-supervisors > div {
+  background: #f2f9fc;
+  border-color: #d1e5ee;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-supervisors > div h3 {
+  border-color: #d1e5ee;
+  color: #1d647d;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-map {
+  margin: 24px 0;
+  border: 1px solid #dbe0f3;
+  border-radius: 14px;
+  overflow: hidden;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-map table {
+  width: 100%;
+  min-width: 0;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-map caption {
+  padding: 20px;
+  background: #eef1fc;
+  color: #3f4b8d;
+  text-align: left;
+  font-size: 17px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-map th, .lesson-page.lesson-design.lesson-participantes-sfn .roles-map td {
+  padding: 16px;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  border: 0;
+  border-bottom: 1px solid #e2e7f3;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-map th:first-child {
+  width: 40%;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-map thead {
+  background: #f8f9ff;
+  color: #46538f;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-map tbody tr:nth-child(even) {
+  background: #f8faff;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-map tbody tr:last-child td {
+  border-bottom: 0;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-operators {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-operators li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid #dbe0f3;
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-operators strong {
+  display: block;
+  margin-bottom: 10px;
+  color: #414e8d;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-complement {
+  margin-top: 24px;
+  padding: 26px;
+  border-radius: 16px;
+  background: #233554;
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-complement > span {
+  color: #bacdeb;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-complement > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 20px;
+  align-items: center;
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-complement > div > div {
+  padding: 18px;
+  border: 1px solid #526585;
+  border-radius: 12px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-complement > div > span {
+  color: #a2bdf0;
+  font-size: 24px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-complement b {
+  display: block;
+  margin-bottom: 8px;
+  color: #b1d7ff;
+  font-size: 26px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-complement strong {
+  display: block;
+  color: #fff;
+  font-size: 14px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-complement p {
+  margin: 18px 0 0;
+  color: #c9d7eb;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-scenarios {
+  display: grid;
+  gap: 14px;
+  margin-top: 22px;
+  counter-reset: scenario;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-scenarios > div {
+  position: relative;
+  padding: 24px 24px 24px 76px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fafbff;
+  counter-increment: scenario;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-scenarios > div::before {
+  content: "0" counter(scenario);
+  position: absolute;
+  top: 24px;
+  left: 22px;
+  color: #6573ba;
+  font-size: 21px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-scenarios h3 {
+  margin: 0 0 10px;
+  color: #344477;
+  font-size: 19px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-scenarios p {
+  margin: 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-mistakes {
+  padding: 26px;
+  border: 1px solid #efdfbf;
+  border-radius: 16px;
+  background: #fffbf2;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-mistakes h2 {
+  color: #855819;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-mistakes li {
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .lesson-content blockquote {
+  border-color: #d9ddf3;
+  border-left-color: #6875bc;
+  background: #f2f4ff;
+  color: #404d8c;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-answer {
+  margin-top: 22px;
+}
+.lesson-page.lesson-design.lesson-participantes-sfn .roles-answer > p {
+  margin-top: 18px;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-participantes-sfn .roles-functions {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-participantes-sfn .lesson-objectives ul, .lesson-page.lesson-design.lesson-participantes-sfn .roles-entities, .lesson-page.lesson-design.lesson-participantes-sfn .roles-operators {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-participantes-sfn .roles-map table {
+    font-size: 12px;
+  }
+  .lesson-page.lesson-design.lesson-participantes-sfn .roles-map caption {
+    padding: 16px;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-participantes-sfn .roles-map th, .lesson-page.lesson-design.lesson-participantes-sfn .roles-map td {
+    padding: 10px 8px;
+    line-height: 1.6;
+  }
+  .lesson-page.lesson-design.lesson-participantes-sfn .roles-complement {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-participantes-sfn .roles-complement > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+  .lesson-page.lesson-design.lesson-participantes-sfn .roles-complement > div > span {
+    text-align: center;
+  }
+  .lesson-page.lesson-design.lesson-participantes-sfn .roles-scenarios > div {
+    padding: 22px;
+  }
+  .lesson-page.lesson-design.lesson-participantes-sfn .roles-scenarios > div::before {
+    position: static;
+    display: block;
+    margin-bottom: 12px;
+  }
+  .lesson-page.lesson-design.lesson-participantes-sfn .roles-mistakes {
+    padding: 20px;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-participantes-sfn .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-participantes-sfn .roles-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-participantes-sfn .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-participantes-sfn .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-participantes-sfn .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-participantes-sfn .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-participantes-sfn .diagnostic-actions, .lesson-page.lesson-design.lesson-participantes-sfn .result-actions, .lesson-page.lesson-design.lesson-participantes-sfn [data-lesson-progress], .lesson-page.lesson-design.lesson-participantes-sfn [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-participantes-sfn .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-participantes-sfn .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-participantes-sfn .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-participantes-sfn .lesson-example, .lesson-page.lesson-design.lesson-participantes-sfn .lesson-summary, .lesson-page.lesson-design.lesson-participantes-sfn .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-participantes-sfn .lesson-concepts ul, .lesson-page.lesson-design.lesson-participantes-sfn .roles-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-participantes-sfn .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-participantes-sfn .diagnostic-actions, .lesson-page.lesson-design.lesson-participantes-sfn .result-actions, .lesson-page.lesson-design.lesson-participantes-sfn [data-lesson-progress], .lesson-page.lesson-design.lesson-participantes-sfn [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=02-orgaos-normativos-supervisores-e-operadores.css.map */

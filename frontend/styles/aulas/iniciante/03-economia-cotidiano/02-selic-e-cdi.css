@@ -1,0 +1,585 @@
+.lesson-page.lesson-design.lesson-selic-cdi {
+  --aula-accent: #286582;
+  --aula-soft: #f1f8fc;
+  --aula-border: #cde1ed;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #286b79, transparent 75%), #183443;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-hero-panel .benchmark-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-hero-panel .benchmark-hero-total strong {
+  font-size: 25px;
+  color: #a6e7d2;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-selic-cdi .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-selic-cdi .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-selic-cdi .lesson-summary {
+  padding: 26px;
+  border-color: #183443;
+  background: #183443;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-selic-cdi .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-selic-cdi [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-selic-cdi [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-selic-cdi [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-selic-cdi a:focus-visible, .lesson-page.lesson-design.lesson-selic-cdi [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .math-kicker {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .math-note, .lesson-page.lesson-design.lesson-selic-cdi .math-caution {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #efdcb6;
+  border-radius: 14px;
+  background: #fff9ed;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .math-note strong, .lesson-page.lesson-design.lesson-selic-cdi .math-note h2, .lesson-page.lesson-design.lesson-selic-cdi .math-caution strong, .lesson-page.lesson-design.lesson-selic-cdi .math-caution h2 {
+  color: #8f5b1a;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .math-note h2, .lesson-page.lesson-design.lesson-selic-cdi .math-caution h2 {
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .math-note p, .lesson-page.lesson-design.lesson-selic-cdi .math-caution p {
+  margin: 8px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .math-answer {
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+  overflow: hidden;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .math-answer summary {
+  padding: 16px 20px;
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-selic-cdi .math-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .math-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .math-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .math-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .math-answer .math-answer-calc {
+  padding: 14px;
+  border-radius: 10px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-weight: 600;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-definitions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 36px;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-definitions .lesson-section {
+  min-width: 0;
+  margin: 0;
+  padding: 24px;
+  border: 1px solid #d0e0f3;
+  border-radius: 18px;
+  background: #f2f7ff;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-definitions .lesson-section h2 {
+  font-size: 25px;
+  color: #315d8e;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-definitions .lesson-section p {
+  font-size: 14px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-definitions .benchmark-di {
+  border-color: #cee4df;
+  background: #f1faf7;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-definitions .benchmark-di h2 {
+  color: #206e59;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-definitions blockquote {
+  padding: 18px;
+  background: #fff;
+  border-color: #cce4d8;
+  border-left-color: #4b9c7e;
+  color: #206e59;
+  font-size: 16px;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-label {
+  display: block;
+  margin-bottom: 14px;
+  color: #64748b;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-meaning {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-meaning > div {
+  padding: 24px;
+  border: 1px solid #d0e3ed;
+  border-radius: 16px;
+  background: #f1f8fd;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-meaning > div:last-child {
+  border-color: #ecd8bc;
+  background: #fff8ed;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-meaning > div:last-child strong {
+  color: #8b5b22;
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-meaning span {
+  color: #64748b;
+  font-size: 11px;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-meaning strong {
+  display: block;
+  margin: 14px 0;
+  color: #255a85;
+  font-size: 28px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-meaning p {
+  margin: 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-assumptions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 24px;
+  padding: 18px;
+  border: 1px solid #d6e3ef;
+  border-radius: 12px;
+  background: #f5f9ff;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-assumptions span {
+  padding: 5px 9px;
+  border: 1px solid #dce5f1;
+  border-radius: 7px;
+  background: #fff;
+  color: #526487;
+  font-size: 11px;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-returns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-returns > div {
+  padding: 24px;
+  border: 1px solid #d0e0f3;
+  border-radius: 16px;
+  background: #f2f7ff;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-returns > div:last-child {
+  border-color: #cce4d8;
+  background: #eff9f4;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-returns > div:last-child strong {
+  color: #217454;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-returns span, .lesson-page.lesson-design.lesson-selic-cdi .benchmark-returns small {
+  display: block;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-returns h3 {
+  margin: 12px 0;
+  color: #334d6b;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-returns strong {
+  display: block;
+  margin: 14px 0;
+  color: #315d8e;
+  font-size: 36px;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-credit-flow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: influence;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-credit-flow li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid #d0e0f3;
+  border-top: 3px solid #5d8cb4;
+  border-radius: 12px;
+  background: #f5f9ff;
+  counter-increment: influence;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-credit-flow li::before {
+  content: "0" counter(influence);
+  display: block;
+  margin-bottom: 12px;
+  color: #5d8cb4;
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-credit-flow strong {
+  display: block;
+  margin-bottom: 10px;
+  color: #315d8e;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-credit-flow span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-checklist {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-selic-cdi .benchmark-checklist li {
+  margin: 0;
+  padding: 12px 16px;
+  border: 1px solid #cfe4df;
+  border-radius: 10px;
+  background: #f1faf7;
+  color: #206e59;
+  font-size: 14px;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-selic-cdi .benchmark-definitions {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-selic-cdi .benchmark-meaning, .lesson-page.lesson-design.lesson-selic-cdi .benchmark-returns, .lesson-page.lesson-design.lesson-selic-cdi .benchmark-credit-flow {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-selic-cdi .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-selic-cdi .benchmark-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-selic-cdi .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-selic-cdi .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-selic-cdi .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-selic-cdi .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-selic-cdi .diagnostic-actions, .lesson-page.lesson-design.lesson-selic-cdi .result-actions, .lesson-page.lesson-design.lesson-selic-cdi [data-lesson-progress], .lesson-page.lesson-design.lesson-selic-cdi [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-selic-cdi .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-selic-cdi .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-selic-cdi .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-selic-cdi .lesson-example, .lesson-page.lesson-design.lesson-selic-cdi .lesson-summary, .lesson-page.lesson-design.lesson-selic-cdi .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-selic-cdi .lesson-concepts ul, .lesson-page.lesson-design.lesson-selic-cdi .benchmark-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-selic-cdi .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-selic-cdi .diagnostic-actions, .lesson-page.lesson-design.lesson-selic-cdi .result-actions, .lesson-page.lesson-design.lesson-selic-cdi [data-lesson-progress], .lesson-page.lesson-design.lesson-selic-cdi [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=02-selic-e-cdi.css.map */

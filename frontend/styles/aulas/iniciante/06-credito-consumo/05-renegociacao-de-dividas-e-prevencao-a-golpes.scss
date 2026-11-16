@@ -1,0 +1,96 @@
+// Aula 05 · Renegociação de dívidas e prevenção a golpes. Estilos exclusivos desta página.
+.lesson-page.lesson-design.lesson-renegociacao-seguranca {
+    --aula-accent: #3c6e76;
+    --aula-soft: #f3f9fa;
+    --aula-border: #cfe1e5;
+    .result-card { max-width: 1040px; padding: 0; overflow: hidden; border-radius: 24px; }
+    .study-breadcrumb { max-width: 1040px; }
+    .result-header { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); align-items: center; gap: 36px; padding: 40px; border: 0; background: radial-gradient(ellipse at top right, #597a85, transparent 75%), #253b45; h1 { color: #fff; font-size: clamp(28px, 3.3vw, 39px); line-height: 1.18; } .auth-eyebrow { border-color: rgba(255,255,255,.25); background: rgba(255,255,255,.08); color: #edf3ff; } .lesson-hero-subtitle { margin: 18px 0 0; color: #d5dfea; font-size: 15px; line-height: 1.7; } }
+    .agreement-hero-panel { padding: 22px; border: 1px solid rgba(255,255,255,.3); border-radius: 18px; background: rgba(255,255,255,.06); color: #edf3ff; > span { display: block; margin-bottom: 18px; font-size: 10px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; } > div:not(.goal-example-track) { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; font-size: 12px; } strong { color: #fff; font-size: 19px; white-space: nowrap; } .agreement-hero-total { margin-top: 10px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.25); strong { font-size: 25px; color: #c5e3e7; } } > small { display: block; margin-top: 12px; color: #d5dfea; font-size: 11px; line-height: 1.6; } }
+    .lesson-content { margin: 0; padding: 24px 40px 0; }
+    .lesson-meta { padding-bottom: 18px; border-bottom: 1px solid #e2eaf2; }
+    .lesson-intro { margin: 24px 0; }
+    .agreement-index { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 22px 0; padding-bottom: 24px; border-bottom: 1px solid #e2eaf2; font-size: 12px; strong { margin-right: 6px; } a { padding: 7px 11px; border: 1px solid var(--aula-border); border-radius: 20px; background: var(--aula-soft); color: var(--aula-accent); text-decoration: none; &:hover { border-color: var(--aula-accent); } } }
+    .lesson-section { margin-top: 36px; scroll-margin-top: 24px; h2 { font-size: 25px; } }
+    .lesson-objectives { padding: 0; border: 0; background: none; h2 { color: #0f172a; font-size: 20px; } ul { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; padding: 0; list-style: none; counter-reset: goal; } li { margin: 0; padding: 18px; border: 1px solid var(--aula-border); border-radius: 14px; background: var(--aula-soft); font-size: 14px; counter-increment: goal; &::before { content: "0" counter(goal); display: block; margin-bottom: 10px; color: var(--aula-accent); font-size: 20px; font-weight: 700; } } }
+    .lesson-example { padding: 28px; border-color: #dce6f2; background: #fff; box-shadow: 0 6px 22px rgba(30,64,100,.04); h2 { color: #0f172a; font-size: 25px; } }
+    .lesson-concepts ul { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; padding: 0; list-style: none; li { margin: 0; padding: 18px; border: 1px solid var(--aula-border); border-radius: 12px; font-size: 14px; } strong { display: block; margin-bottom: 6px; color: var(--aula-accent); } }
+    .lesson-summary { padding: 26px; border-color: #253b45; background: #253b45; h2 { color: #fff; } p { color: #d5dfea; } }
+    .lesson-activity { padding: 26px; border-color: var(--aula-border); background: var(--aula-soft); h2 { color: var(--aula-accent); } }
+    .agreement-route { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; margin: 22px 0 0; padding: 0; list-style: none; counter-reset: route; li { margin: 0; padding: 20px; border: 1px solid var(--aula-border); border-top: 3px solid var(--aula-accent); border-radius: 12px; background: var(--aula-soft); counter-increment: route; &::before { content: "0" counter(route); display: block; margin-bottom: 10px; color: var(--aula-accent); font-size: 11px; font-weight: 700; } } strong { display: block; margin-bottom: 8px; font-size: 17px; } span { display: block; font-size: 13px; line-height: 1.7; } }
+    .agreement-small-note { margin-top: 14px; color: #64748b; font-size: 12px; line-height: 1.7; }
+    .lesson-references h2 { font-size: 17px; }
+    .diagnostic-actions { margin: 30px 40px 0; }
+    .result-actions { margin: 20px 40px 32px; }
+    [data-lesson-message]:not(:empty), [data-lesson-progress] { margin-inline: 40px; }
+    [data-lesson-message]:not(:empty) { margin-top: 20px; }
+    a:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--aula-accent); outline-offset: 3px; }
+
+    .lesson-answer { margin-top: 16px; }
+    .agreement-answer {
+        overflow: hidden; border: 1px solid var(--aula-border); border-radius: 14px; background: #fff;
+        summary { padding: 16px 20px; background: var(--aula-soft); color: var(--aula-accent); font-size: 14px; font-weight: 700; cursor: pointer; &:hover { text-decoration: underline; text-underline-offset: 4px; } &:focus-visible { outline: 2px solid var(--aula-accent); outline-offset: -3px; } }
+        h2 { margin: 20px 20px 12px; font-size: 18px; }
+        > p { margin: 0 20px 20px; font-size: 14px; }
+    }
+
+    .agreement-hero-panel > div { flex-direction: column; align-items: flex-start; gap: 6px; }
+    .agreement-hero-panel strong { font-size: 24px; white-space: normal; }
+    .agreement-hero-panel .agreement-hero-total strong { font-size: 30px; }
+    .agreement-label { display: block; margin-bottom: 12px; color: #64748b; font-size: 10px; font-weight: 700; letter-spacing: .6px; text-transform: uppercase; }
+    .agreement-inventory { margin-top: 24px; padding: 24px; border: 1px solid var(--aula-border); border-radius: 16px; background: var(--aula-soft);
+        ul { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+        li { margin: 0; padding: 9px 13px; border: 1px solid var(--aula-border); border-radius: 9px; background: #fff; color: var(--aula-accent); font-size: 13px; }
+    }
+    .agreement-terms { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; margin-top: 24px;
+        > div { padding: 22px; border: 1px solid var(--aula-border); border-radius: 14px; background: var(--aula-soft); }
+        dt { margin-bottom: 12px; color: var(--aula-accent); font-size: 19px; font-weight: 700; }
+        dd { margin: 0; font-size: 14px; }
+    }
+    .agreement-budget { margin: 24px 0 0; figcaption { margin-bottom: 18px; color: #334155; font-size: 18px; font-weight: 700; } }
+    .agreement-budget-grid { display: grid; grid-template-columns: minmax(0,1.15fr) minmax(0,1fr); gap: 16px; }
+    .agreement-budget-receipt { margin: 0; padding: 22px; border: 1px solid #d5e0eb; border-radius: 16px; background: #f7faff;
+        > div { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: 12px; padding: 16px 0; }
+        > div + div { border-top: 1px solid #dce5ef; }
+        dt { color: #526176; font-size: 13px; }
+        dd { margin: 0; color: #334b68; font-size: 19px; font-weight: 700; white-space: nowrap; }
+        .agreement-budget-balance { dt,dd { color: #356b53; font-weight: 700; } }
+    }
+    .agreement-proposal { padding: 24px; border: 1px solid #ead5c4; border-radius: 16px; background: #fff6ee;
+        span,small { display: block; color: #805c40; font-size: 12px; }
+        strong { display: block; margin: 12px 0; color: #965c35; font-size: 30px; }
+        p { margin: 0; font-size: 14px; }
+        > div { margin-top: 24px; padding-top: 22px; border-top: 1px solid #ead5c4; strong { font-size: 38px; } }
+    }
+    .agreement-confirmation { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; margin: 24px 0 0; padding: 0; list-style: none; counter-reset: confirmation;
+        li { margin: 0; padding: 22px; border: 1px solid #cde0d9; border-radius: 14px; background: #f3faf6; counter-increment: confirmation;
+            &::before { content: "0" counter(confirmation); display: block; margin-bottom: 14px; color: #729b86; font-size: 22px; font-weight: 700; }
+        }
+        span { color: #64748b; font-size: 11px; }
+        strong { display: block; margin: 12px 0; color: #356b53; font-size: 18px; }
+        p { margin: 0; font-size: 13px; }
+    }
+    .agreement-fraud-signals { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; margin-top: 24px; padding: 0; list-style: none; counter-reset: signal;
+        li { margin: 0; padding: 22px; border: 1px solid #e6d8bf; border-top: 3px solid #bd9b67; border-radius: 14px; background: #fffbf3; font-size: 14px; counter-increment: signal;
+            &::before { content: "0" counter(signal); display: block; margin-bottom: 12px; color: #94713e; font-size: 11px; font-weight: 700; }
+            &:last-child { grid-column: 1 / -1; }
+        }
+        strong { display: block; margin-bottom: 12px; color: #805c2c; font-size: 18px; }
+    }
+    .lesson-content .agreement-secret-warning { margin: 22px 0 0; padding: 24px; border: 1px solid #2c4056; border-radius: 14px; background: #2c4056; color: #fff; font-size: 20px; }
+    .agreement-security { padding: 26px; border: 1px solid #ccdfeb; border-radius: 16px; background: #f3f9ff; h2 { color: #355f89; } }
+    .agreement-code-note { margin-top: 22px; padding: 20px; border: 1px solid #ccdfeb; border-radius: 12px; background: #fff; p { margin: 0; font-size: 14px; } }
+    .agreement-response { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; margin: 24px 0 0; padding: 0; list-style: none; counter-reset: response;
+        li { margin: 0; padding: 22px; border: 1px solid var(--aula-border); border-radius: 14px; background: var(--aula-soft); counter-increment: response;
+            &::before { content: "0" counter(response); display: block; margin-bottom: 14px; color: var(--aula-accent); font-size: 22px; font-weight: 700; }
+        }
+        strong { display: block; margin-bottom: 10px; color: var(--aula-accent); font-size: 19px; }
+        span { display: block; font-size: 14px; line-height: 1.7; }
+    }
+    @media(max-width:600px) { .agreement-terms, .agreement-budget-grid, .agreement-confirmation, .agreement-fraud-signals, .agreement-response { grid-template-columns: minmax(0,1fr); } .agreement-fraud-signals li:last-child { grid-column: auto; } }
+    @media(max-width:520px) { .agreement-inventory, .agreement-budget-receipt, .agreement-security { padding: 20px; } }
+    @media(max-width:400px) { .agreement-budget-receipt dd { font-size: 17px; } }
+
+    @media (max-width:760px) { .result-header { grid-template-columns: minmax(0,1fr); gap: 24px; padding: 28px; } .agreement-hero-panel { max-width: 440px; } .lesson-content { padding-inline: 24px; } .lesson-objectives ul { grid-template-columns: minmax(0,1fr); li { padding: 14px 18px; &::before { display: inline-block; margin: 0 12px 0 0; font-size: 15px; } } } .diagnostic-actions, .result-actions, [data-lesson-progress], [data-lesson-message]:not(:empty) { margin-inline: 24px; } }
+    @media (max-width:520px) { .result-header { padding: 24px 20px; } .lesson-content { padding-inline: 20px; } .lesson-section h2 { font-size: 22px; } .lesson-example, .lesson-summary, .lesson-activity { padding: 20px; } .lesson-concepts ul, .agreement-route { grid-template-columns: minmax(0,1fr); } .lesson-references h2 { font-size: 17px; } .diagnostic-actions, .result-actions, [data-lesson-progress], [data-lesson-message]:not(:empty) { margin-inline: 20px; } }
+}
