@@ -1,0 +1,561 @@
+.lesson-page.lesson-design.lesson-progressiva-previdencia {
+  --aula-accent: #6b7f9d;
+  --aula-soft: #f3f6fb;
+  --aula-border: #d6dfed;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #8298b5, transparent 75%), #3c4966;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-hero-panel .withholding-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-hero-panel .withholding-hero-total strong {
+  font-size: 25px;
+  color: #dce7f8;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-summary {
+  padding: 26px;
+  border-color: #3c4966;
+  background: #3c4966;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-progressiva-previdencia [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia a:focus-visible, .lesson-page.lesson-design.lesson-progressiva-previdencia [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-hero-copy {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-hero-panel > div {
+  align-items: flex-start;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-hero-panel strong {
+  max-width: 72%;
+  white-space: normal;
+  text-align: right;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-hero-panel .withholding-hero-total strong {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-note {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-caution {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #edddc3;
+  border-radius: 14px;
+  background: #fffaf1;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-caution strong {
+  color: #8a612b;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-caution p {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-document {
+  padding: 28px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-section h3 {
+  line-height: 1.4;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-document {
+    padding: 20px;
+  }
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-events, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-bases, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-calculations, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-outcomes, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-concepts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0 0;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-events > div, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-bases > div, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-calculations > div, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-outcomes > div, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-concepts > div {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-radius: 15px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-events span, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-bases span, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-calculations span, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-outcomes span, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-concepts span {
+  color: #6b7f9d;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-events h3, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-events dt, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-bases h3, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-bases dt, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-calculations h3, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-calculations dt, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-outcomes h3, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-outcomes dt, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-concepts h3, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-concepts dt {
+  margin: 14px 0;
+  color: #526b90;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-events strong, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-bases strong, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-calculations strong, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-outcomes strong, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-concepts strong {
+  display: block;
+  margin-top: 18px;
+  color: #526b90;
+  font-size: 31px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-events p, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-events dd, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-bases p, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-bases dd, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-calculations p, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-calculations dd, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-outcomes p, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-outcomes dd, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-concepts p, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-concepts dd {
+  margin: 12px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-bases > div:first-child, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-calculations > div:first-child {
+  background: #f1f6fc;
+  border-color: #d1deed;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-bases > div:last-child, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-calculations > div:last-child {
+  background: #f1f8f4;
+  border-color: #d1e3d9;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-bases > div:last-child span, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-calculations > div:last-child span {
+  color: #6c8b7b;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-bases > div:last-child h3, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-bases > div:last-child strong, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-calculations > div:last-child h3, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-calculations > div:last-child strong {
+  color: #4e7a65;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-bases > div > span {
+  display: inline-block;
+  padding: 7px 12px;
+  border-radius: 8px;
+  background: #e1ebf8;
+  color: #526b90;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-bases > div:last-child > span {
+  background: #deeee5;
+  color: #4e7a65;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-balance {
+  margin: 26px 0 0;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-radius: 15px;
+  background: #fcfdff;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-balance figcaption {
+  color: #526b90;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-balance-bar {
+  display: flex;
+  min-height: 50px;
+  margin: 22px 0 12px;
+  overflow: hidden;
+  border-radius: 9px;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-balance-bar > span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 75%;
+  padding: 10px 4px;
+  background: #607da2;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-balance-bar > span:last-child {
+  width: 25%;
+  background: #739785;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-balance-legend {
+  display: flex;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-balance-legend > span {
+  width: 75%;
+  color: #607590;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-balance-legend > span:last-child {
+  width: 25%;
+  text-align: center;
+  color: #60816f;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-calculations h3 {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #d5e0ec;
+  font-size: clamp(18px, 2.3vw, 23px);
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-example-limit {
+  margin-top: 24px;
+  padding: 26px;
+  border-radius: 15px;
+  background: #3c4966;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-example-limit strong {
+  color: #fff;
+  font-size: 21px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-example-limit p {
+  margin: 14px 0 0;
+  color: #d4dff0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-outcomes > div {
+  border-top: 3px solid #96a8c1;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-outcomes > div h3 {
+  margin-bottom: 0;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-outcomes > div:last-child {
+  border-color: #d9e5de;
+  border-top-color: #89a793;
+}
+.lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-outcomes > div:last-child h3 {
+  color: #567d65;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-events, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-bases, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-calculations, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-outcomes, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-concepts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-balance, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-example-limit {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-balance-bar > span {
+    font-size: 11px;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-progressiva-previdencia .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-progressiva-previdencia .diagnostic-actions, .lesson-page.lesson-design.lesson-progressiva-previdencia .result-actions, .lesson-page.lesson-design.lesson-progressiva-previdencia [data-lesson-progress], .lesson-page.lesson-design.lesson-progressiva-previdencia [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-progressiva-previdencia .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-example, .lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-summary, .lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-concepts ul, .lesson-page.lesson-design.lesson-progressiva-previdencia .withholding-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-progressiva-previdencia .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-progressiva-previdencia .diagnostic-actions, .lesson-page.lesson-design.lesson-progressiva-previdencia .result-actions, .lesson-page.lesson-design.lesson-progressiva-previdencia [data-lesson-progress], .lesson-page.lesson-design.lesson-progressiva-previdencia [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=05-tributacao-progressiva-e-ajuste-anual.css.map */

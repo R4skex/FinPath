@@ -1,0 +1,102 @@
+// Aula 03 · CDB, RDB e captação bancária. Estilos exclusivos desta página.
+.lesson-page.lesson-design.lesson-captacao-bancaria {
+    --aula-accent: #326f85;
+    --aula-soft: #f3f9fc;
+    --aula-border: #d2e5ee;
+    .result-card { max-width: 1040px; padding: 0; overflow: hidden; border-radius: 24px; }
+    .study-breadcrumb { max-width: 1040px; }
+    .result-header { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); align-items: center; gap: 36px; padding: 40px; border: 0; background: radial-gradient(ellipse at top right, #437b91, transparent 75%), #223e52; h1 { color: #fff; font-size: clamp(28px, 3.3vw, 39px); line-height: 1.18; } .auth-eyebrow { border-color: rgba(255,255,255,.25); background: rgba(255,255,255,.08); color: #edf3ff; } .lesson-hero-subtitle { margin: 18px 0 0; color: #d5dfea; font-size: 15px; line-height: 1.7; } }
+    .bank-hero-panel { padding: 22px; border: 1px solid rgba(255,255,255,.3); border-radius: 18px; background: rgba(255,255,255,.06); color: #edf3ff; > span { display: block; margin-bottom: 18px; font-size: 10px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; } > div:not(.goal-example-track) { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; font-size: 12px; } strong { color: #fff; font-size: 19px; white-space: nowrap; } .bank-hero-total { margin-top: 10px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.25); strong { font-size: 25px; color: #bfdfea; } } > small { display: block; margin-top: 12px; color: #d5dfea; font-size: 11px; line-height: 1.6; } }
+    .lesson-content { margin: 0; padding: 24px 40px 0; }
+    .lesson-meta { padding-bottom: 18px; border-bottom: 1px solid #e2eaf2; }
+    .lesson-intro { margin: 24px 0; }
+    .bank-index { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 22px 0; padding-bottom: 24px; border-bottom: 1px solid #e2eaf2; font-size: 12px; strong { margin-right: 6px; } a { padding: 7px 11px; border: 1px solid var(--aula-border); border-radius: 20px; background: var(--aula-soft); color: var(--aula-accent); text-decoration: none; &:hover { border-color: var(--aula-accent); } } }
+    .lesson-section { margin-top: 36px; scroll-margin-top: 24px; h2 { font-size: 25px; } }
+    .lesson-objectives { padding: 0; border: 0; background: none; h2 { color: #0f172a; font-size: 20px; } ul { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; padding: 0; list-style: none; counter-reset: goal; } li { margin: 0; padding: 18px; border: 1px solid var(--aula-border); border-radius: 14px; background: var(--aula-soft); font-size: 14px; counter-increment: goal; &::before { content: "0" counter(goal); display: block; margin-bottom: 10px; color: var(--aula-accent); font-size: 20px; font-weight: 700; } } }
+    .lesson-example { padding: 28px; border-color: #dce6f2; background: #fff; box-shadow: 0 6px 22px rgba(30,64,100,.04); h2 { color: #0f172a; font-size: 25px; } }
+    .lesson-concepts ul { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; padding: 0; list-style: none; li { margin: 0; padding: 18px; border: 1px solid var(--aula-border); border-radius: 12px; font-size: 14px; } strong { display: block; margin-bottom: 6px; color: var(--aula-accent); } }
+    .lesson-summary { padding: 26px; border-color: #223e52; background: #223e52; h2 { color: #fff; } p { color: #d5dfea; } }
+    .lesson-activity { padding: 26px; border-color: var(--aula-border); background: var(--aula-soft); h2 { color: var(--aula-accent); } }
+    .bank-route { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; margin: 22px 0 0; padding: 0; list-style: none; counter-reset: route; li { margin: 0; padding: 20px; border: 1px solid var(--aula-border); border-top: 3px solid var(--aula-accent); border-radius: 12px; background: var(--aula-soft); counter-increment: route; &::before { content: "0" counter(route); display: block; margin-bottom: 10px; color: var(--aula-accent); font-size: 11px; font-weight: 700; } } strong { display: block; margin-bottom: 8px; font-size: 17px; } span { display: block; font-size: 13px; line-height: 1.7; } }
+    .bank-small-note { margin-top: 14px; color: #64748b; font-size: 12px; line-height: 1.7; }
+    .lesson-references h2 { font-size: 17px; }
+    .diagnostic-actions { margin: 30px 40px 0; }
+    .result-actions { margin: 20px 40px 32px; }
+    [data-lesson-message]:not(:empty), [data-lesson-progress] { margin-inline: 40px; }
+    [data-lesson-message]:not(:empty) { margin-top: 20px; }
+    a:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--aula-accent); outline-offset: 3px; }
+
+    .lesson-answer { margin-top: 16px; }
+    .bank-answer {
+        overflow: hidden; border: 1px solid var(--aula-border); border-radius: 14px; background: #fff;
+        summary { padding: 16px 20px; background: var(--aula-soft); color: var(--aula-accent); font-size: 14px; font-weight: 700; cursor: pointer; &:hover { text-decoration: underline; text-underline-offset: 4px; } &:focus-visible { outline: 2px solid var(--aula-accent); outline-offset: -3px; } }
+        h2 { margin: 20px 20px 12px; font-size: 18px; }
+        > p { margin: 0 20px 20px; font-size: 14px; }
+    }
+
+    .lesson-objectives ul { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    .lesson-section h3 { margin: 24px 0 12px; color: var(--aula-accent); font-size: 20px; line-height: 1.45; }
+    .bank-hero-panel > div { flex-wrap: wrap; gap: 5px 12px; }
+    .bank-hero-panel strong { font-size: 17px; white-space: normal; }
+    .bank-hero-panel .bank-hero-total strong { font-size: 24px; }
+    .bank-answer { margin-top: 22px; > p { margin-top: 18px; } }
+    .bank-note { margin-top: 20px; padding: 18px 20px; border-left: 3px solid var(--aula-accent); border-radius: 0 12px 12px 0; background: var(--aula-soft); font-size: 14px; }
+    .bank-formula { margin: 22px 0; padding: 22px; border: 1px solid var(--aula-border); border-left: 4px solid var(--aula-accent); border-radius: 12px; background: var(--aula-soft); color: var(--aula-accent); font-size: 21px; line-height: 1.8; overflow-wrap: anywhere; strong { color: inherit; } }
+    .lesson-content sup, .lesson-content sub { font-size: .7em; line-height: 0; position: relative; vertical-align: baseline; }
+    .lesson-content sup { top: -.55em; } .lesson-content sub { bottom: -.2em; }
+    .lesson-content blockquote { border-color: var(--aula-border); border-left-color: var(--aula-accent); background: var(--aula-soft); color: var(--aula-accent); font-size: 16px; }
+    .bank-table { margin: 24px 0; overflow: hidden; border: 1px solid var(--aula-border); border-radius: 14px;
+        table { width: 100%; min-width: 0; table-layout: fixed; border-collapse: collapse; font-size: 14px; }
+        caption { padding: 20px; background: var(--aula-soft); color: var(--aula-accent); text-align: left; font-size: 17px; font-weight: 700; }
+        th,td { padding: 16px; border: 0; border-bottom: 1px solid #e1e7f0; white-space: normal; overflow-wrap: anywhere; text-align: left; }
+        thead th { background: #f4f7fc; color: #4c6280; font-size: 12px; }
+        tbody tr:nth-child(even) { background: #f9fbfe; } tbody tr:last-child td { border-bottom: 0; }
+    }
+    @media (max-width:600px) {
+        .lesson-objectives ul { grid-template-columns: minmax(0,1fr); }
+        .bank-formula { padding: 18px; font-size: 18px; }
+        .bank-table { table { font-size: 12px; } caption { padding: 16px; font-size: 15px; } th,td { padding: 12px 8px; } }
+    }
+
+    .lesson-objectives ul { grid-template-columns: repeat(3,minmax(0,1fr)); }
+    .bank-hero-panel strong { font-size: 15px; }
+    .bank-hero-panel .bank-hero-total strong { font-size: 22px; }
+    .bank-instruments, .bank-questions, .bank-roles { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; margin-top: 24px;
+        > div { padding: 24px; border: 1px solid var(--aula-border); border-radius: 14px; background: var(--aula-soft); &:last-child { background: #f6f7ff; border-color: #dce1f2; } }
+        span { display: block; color: #647d92; font-size: 12px; }
+        strong { display: block; margin: 12px 0; color: #346d84; font-size: 27px; line-height: 1.4; }
+        p { margin: 0; font-size: 14px; }
+    }
+    .bank-questions { margin-top: 14px; > div { background: #fff; } strong { font-size: 19px; } }
+    .bank-roles strong { font-size: 21px; }
+    .bank-reference { display: grid; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr); gap: 12px; align-items: center; margin-top: 24px;
+        > div { align-self: stretch; padding: 22px; border: 1px solid var(--aula-border); border-radius: 14px; background: var(--aula-soft); }
+        span,small { display: block; color: #657d91; font-size: 12px; }
+        strong { display: block; margin: 12px 0; color: #2f6d83; font-size: 29px; }
+        > b { color: #84a6b5; font-size: 24px; }
+    }
+    .bank-example { margin-top: 24px; }
+    .bank-principal { padding: 24px; border: 1px solid #d6e4ee; border-radius: 14px; background: #f5f9fd; span,small { display: block; color: #647e91; font-size: 12px; } strong { display: block; margin: 12px 0; color: #315e7b; font-size: 30px; } }
+    .bank-gain { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; margin-top: 14px;
+        > div { padding: 22px; border: 1px solid #d2e6e3; border-radius: 14px; background: #f3faf8; &:nth-child(2) { border-color: #ecddc7; background: #fffbf4; strong { color: #956a30; } } }
+        span,small { display: block; color: #657e8a; font-size: 12px; }
+        strong { display: block; margin: 12px 0; color: #2c7767; font-size: 28px; }
+    }
+    .bank-balances { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; margin-top: 14px; padding: 24px; border-radius: 14px; background: #24475a;
+        span { display: block; color: #c5dfe9; font-size: 12px; } strong { display: block; margin-top: 12px; color: #fff; font-size: 30px; }
+    }
+    .bank-example > p { margin: 16px 0 0; color: #647e91; font-size: 12px; }
+    .bank-risk { padding: 26px; border: 1px solid #eaddc4; border-radius: 16px; background: #fffbf3; h2 { color: #8c652d; } }
+    .bank-concepts { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; margin-top: 24px;
+        > div { padding: 22px; border: 1px solid var(--aula-border); border-radius: 14px; background: var(--aula-soft); }
+        dt { color: #346d84; font-size: 19px; font-weight: 700; } dd { margin-top: 12px; font-size: 14px; }
+    }
+    @media (max-width:760px) { .lesson-objectives ul, .bank-gain, .bank-concepts { grid-template-columns: minmax(0,1fr); } }
+    @media (max-width:600px) {
+        .bank-instruments, .bank-questions, .bank-roles, .bank-reference, .bank-balances { grid-template-columns: minmax(0,1fr); }
+        .bank-reference > b { justify-self: center; } .bank-risk { padding: 20px; }
+    }
+
+    @media (max-width:760px) { .result-header { grid-template-columns: minmax(0,1fr); gap: 24px; padding: 28px; } .bank-hero-panel { max-width: 440px; } .lesson-content { padding-inline: 24px; } .lesson-objectives ul { grid-template-columns: minmax(0,1fr); li { padding: 14px 18px; &::before { display: inline-block; margin: 0 12px 0 0; font-size: 15px; } } } .diagnostic-actions, .result-actions, [data-lesson-progress], [data-lesson-message]:not(:empty) { margin-inline: 24px; } }
+    @media (max-width:520px) { .result-header { padding: 24px 20px; } .lesson-content { padding-inline: 20px; } .lesson-section h2 { font-size: 22px; } .lesson-example, .lesson-summary, .lesson-activity { padding: 20px; } .lesson-concepts ul, .bank-route { grid-template-columns: minmax(0,1fr); } .lesson-references h2 { font-size: 17px; } .diagnostic-actions, .result-actions, [data-lesson-progress], [data-lesson-message]:not(:empty) { margin-inline: 20px; } }
+}

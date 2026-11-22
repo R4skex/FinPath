@@ -1,0 +1,60 @@
+// Aula 02 · Horizonte de investimento e necessidade de liquidez. Estilos exclusivos desta página.
+.lesson-page.lesson-design.lesson-horizonte-suitability {
+    --aula-accent: #548a83;
+    --aula-soft: #f2f8f5;
+    --aula-border: #d3e5dc;
+    .result-card { max-width: 1040px; padding: 0; overflow: hidden; border-radius: 24px; }
+    .study-breadcrumb { max-width: 1040px; }
+    .result-header { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); align-items: center; gap: 36px; padding: 40px; border: 0; background: radial-gradient(ellipse at top right, #80a99d, transparent 75%), #2b514c; h1 { color: #fff; font-size: clamp(28px, 3.3vw, 39px); line-height: 1.18; } .auth-eyebrow { border-color: rgba(255,255,255,.25); background: rgba(255,255,255,.08); color: #edf3ff; } .lesson-hero-subtitle { margin: 18px 0 0; color: #d5dfea; font-size: 15px; line-height: 1.7; } }
+    .timing-hero-panel { padding: 22px; border: 1px solid rgba(255,255,255,.3); border-radius: 18px; background: rgba(255,255,255,.06); color: #edf3ff; > span { display: block; margin-bottom: 18px; font-size: 10px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; } > div:not(.goal-example-track) { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; font-size: 12px; } strong { color: #fff; font-size: 19px; white-space: nowrap; } .timing-hero-total { margin-top: 10px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.25); strong { font-size: 25px; color: #d1ece0; } } > small { display: block; margin-top: 12px; color: #d5dfea; font-size: 11px; line-height: 1.6; } }
+    .lesson-content { margin: 0; padding: 24px 40px 0; }
+    .lesson-meta { padding-bottom: 18px; border-bottom: 1px solid #e2eaf2; }
+    .lesson-intro { margin: 24px 0; }
+    .timing-index { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 22px 0; padding-bottom: 24px; border-bottom: 1px solid #e2eaf2; font-size: 12px; strong { margin-right: 6px; } a { padding: 7px 11px; border: 1px solid var(--aula-border); border-radius: 20px; background: var(--aula-soft); color: var(--aula-accent); text-decoration: none; &:hover { border-color: var(--aula-accent); } } }
+    .lesson-section { margin-top: 36px; scroll-margin-top: 24px; h2 { font-size: 25px; } }
+    .lesson-objectives { padding: 0; border: 0; background: none; h2 { color: #0f172a; font-size: 20px; } ul { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; padding: 0; list-style: none; counter-reset: goal; } li { margin: 0; padding: 18px; border: 1px solid var(--aula-border); border-radius: 14px; background: var(--aula-soft); font-size: 14px; counter-increment: goal; &::before { content: "0" counter(goal); display: block; margin-bottom: 10px; color: var(--aula-accent); font-size: 20px; font-weight: 700; } } }
+    .lesson-example { padding: 28px; border-color: #dce6f2; background: #fff; box-shadow: 0 6px 22px rgba(30,64,100,.04); h2 { color: #0f172a; font-size: 25px; } }
+    .lesson-concepts ul { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; padding: 0; list-style: none; li { margin: 0; padding: 18px; border: 1px solid var(--aula-border); border-radius: 12px; font-size: 14px; } strong { display: block; margin-bottom: 6px; color: var(--aula-accent); } }
+    .lesson-summary { padding: 26px; border-color: #2b514c; background: #2b514c; h2 { color: #fff; } p { color: #d5dfea; } }
+    .lesson-activity { padding: 26px; border-color: var(--aula-border); background: var(--aula-soft); h2 { color: var(--aula-accent); } }
+    .timing-route { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; margin: 22px 0 0; padding: 0; list-style: none; counter-reset: route; li { margin: 0; padding: 20px; border: 1px solid var(--aula-border); border-top: 3px solid var(--aula-accent); border-radius: 12px; background: var(--aula-soft); counter-increment: route; &::before { content: "0" counter(route); display: block; margin-bottom: 10px; color: var(--aula-accent); font-size: 11px; font-weight: 700; } } strong { display: block; margin-bottom: 8px; font-size: 17px; } span { display: block; font-size: 13px; line-height: 1.7; } }
+    .timing-small-note { margin-top: 14px; color: #64748b; font-size: 12px; line-height: 1.7; }
+    .lesson-references h2 { font-size: 17px; }
+    .diagnostic-actions { margin: 30px 40px 0; }
+    .result-actions { margin: 20px 40px 32px; }
+    [data-lesson-message]:not(:empty), [data-lesson-progress] { margin-inline: 40px; }
+    [data-lesson-message]:not(:empty) { margin-top: 20px; }
+    a:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--aula-accent); outline-offset: 3px; }
+
+    .lesson-answer { margin-top: 16px; }
+    .timing-answer {
+        overflow: hidden; border: 1px solid var(--aula-border); border-radius: 14px; background: #fff;
+        summary { padding: 16px 20px; background: var(--aula-soft); color: var(--aula-accent); font-size: 14px; font-weight: 700; cursor: pointer; &:hover { text-decoration: underline; text-underline-offset: 4px; } &:focus-visible { outline: 2px solid var(--aula-accent); outline-offset: -3px; } }
+        h2 { margin: 20px 20px 12px; font-size: 18px; }
+        > p { margin: 0 20px 20px; font-size: 14px; }
+    }
+
+    .lesson-hero-copy { min-width: 0; }
+    .timing-hero-panel > div { align-items: flex-start; }
+    .timing-hero-panel strong { max-width: 72%; white-space: normal; text-align: right; font-size: 16px; line-height: 1.4; }
+    .timing-hero-panel .timing-hero-total strong { font-size: 23px; }
+    .timing-note { margin-top: 22px; padding: 18px 22px; border-left: 3px solid var(--aula-accent); border-radius: 0 12px 12px 0; background: var(--aula-soft); font-size: 14px; }
+    .timing-caution { margin-top: 22px; padding: 22px; border: 1px solid #edddc3; border-radius: 14px; background: #fffaf1; strong { color: #8a612b; font-size: 17px; } p { margin: 10px 0 0; font-size: 14px; } }
+    .timing-document { padding: 28px; border: 1px solid var(--aula-border); border-top: 3px solid var(--aula-accent); border-radius: 18px; }
+    .lesson-section h3 { line-height: 1.4; }
+    @media (max-width:600px) { .timing-document { padding: 20px; } }
+
+    .timing-horizons, .timing-market, .timing-concepts, .timing-activity-dates { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; margin: 24px 0 0; > div { min-width: 0; padding: 24px; border: 1px solid var(--aula-border); border-radius: 15px; background: var(--aula-soft); } span { color: #6b8a81; font-size: 12px; line-height: 1.7; } h3,dt { margin: 14px 0; color: #46796b; font-size: 21px; font-weight: 700; line-height: 1.45; } strong { display: block; margin-top: 16px; color: #46796b; font-size: 25px; line-height: 1.5; } p,dd { margin: 12px 0 0; font-size: 14px; } }
+    .timing-horizons > div:first-child { border-color: #e5d9c5; background: #fcf7ef; strong { color: #947549; } span { color: #9a8262; } }
+    .timing-exits { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; margin-top: 24px; > div { min-width: 0; padding: 22px; border: 1px solid var(--aula-border); border-radius: 14px; background: var(--aula-soft); } span { color: #6b8a81; font-size: 12px; } h3 { margin: 14px 0; color: #46796b; font-size: 21px; line-height: 1.45; } p { margin: 12px 0 0; font-size: 14px; } }
+    .timing-calendar { margin: 26px 0 0; padding: 24px; border: 1px solid var(--aula-border); border-radius: 16px; background: #fbfdfc; figcaption { color: #46796b; font-size: 17px; font-weight: 700; line-height: 1.6; } ol { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 12px; margin: 24px 0 0; padding: 0; list-style: none; } li { position: relative; min-width: 0; margin: 0; padding: 22px 16px; border: 1px solid #d2dfeb; border-top: 3px solid #91a9be; border-radius: 13px; background: #f3f7fc; } li > span { display: block; color: #72899e; font-size: 12px; line-height: 1.7; } strong { display: block; margin-top: 18px; color: #557995; font-size: 19px; line-height: 1.5; } small { display: block; margin-top: 14px; padding-top: 14px; border-top: 1px solid #d9e3ed; color: #6c8195; font-size: 12px; line-height: 1.8; } .timing-deadline { border-color: #e7d6bb; border-top-color: #ba9870; background: #fcf6eb; strong { color: #967040; } span,small { color: #987c58; } small { border-color: #e7d6bb; } } .timing-payment { border-color: var(--aula-border); border-top-color: #7da38d; background: var(--aula-soft); strong { color: #46796b; } span,small { color: #6b8a81; } small { border-color: var(--aula-border); } } }
+    .timing-mismatch { margin-top: 24px; padding: 26px; border-radius: 15px; background: #2b514c; strong { color: #fff; font-size: 21px; line-height: 1.5; } p { margin: 14px 0 0; color: #d3e7df; font-size: 14px; } }
+    .timing-market > div:first-child { background: #f3f7fc; border-color: #d4e0eb; h3 { color: #557995; } span { color: #72899e; } }
+    .timing-activity-dates { margin-bottom: 24px; > div { background: #fff; } > div:first-child { border-color: #e7d6bb; background: #fcf6eb; strong { color: #967040; } } strong { font-size: 22px; } }
+    @media (max-width:900px) { .timing-calendar ol { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+    @media (max-width:760px) { .timing-exits, .timing-route { grid-template-columns: minmax(0,1fr); } }
+    @media (max-width:600px) { .timing-horizons, .timing-market, .timing-concepts, .timing-activity-dates, .timing-calendar ol { grid-template-columns: minmax(0,1fr); } .timing-calendar, .timing-mismatch { padding: 20px; } }
+
+    @media (max-width:760px) { .result-header { grid-template-columns: minmax(0,1fr); gap: 24px; padding: 28px; } .timing-hero-panel { max-width: 440px; } .lesson-content { padding-inline: 24px; } .lesson-objectives ul { grid-template-columns: minmax(0,1fr); li { padding: 14px 18px; &::before { display: inline-block; margin: 0 12px 0 0; font-size: 15px; } } } .diagnostic-actions, .result-actions, [data-lesson-progress], [data-lesson-message]:not(:empty) { margin-inline: 24px; } }
+    @media (max-width:520px) { .result-header { padding: 24px 20px; } .lesson-content { padding-inline: 20px; } .lesson-section h2 { font-size: 22px; } .lesson-example, .lesson-summary, .lesson-activity { padding: 20px; } .lesson-concepts ul, .timing-route { grid-template-columns: minmax(0,1fr); } .lesson-references h2 { font-size: 17px; } .diagnostic-actions, .result-actions, [data-lesson-progress], [data-lesson-message]:not(:empty) { margin-inline: 20px; } }
+}

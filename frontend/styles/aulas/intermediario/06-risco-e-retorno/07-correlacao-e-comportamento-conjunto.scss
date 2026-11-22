@@ -1,0 +1,61 @@
+// Aula 07 · Correlação e comportamento conjunto dos ativos. Estilos exclusivos desta página.
+.lesson-page.lesson-design.lesson-correlacao-ativos {
+    --aula-accent: #7e6d9b;
+    --aula-soft: #f8f4fc;
+    --aula-border: #e0d5ed;
+    .result-card { max-width: 1040px; padding: 0; overflow: hidden; border-radius: 24px; }
+    .study-breadcrumb { max-width: 1040px; }
+    .result-header { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); align-items: center; gap: 36px; padding: 40px; border: 0; background: radial-gradient(ellipse at top right, #9686af, transparent 75%), #493b60; h1 { color: #fff; font-size: clamp(28px, 3.3vw, 39px); line-height: 1.18; } .auth-eyebrow { border-color: rgba(255,255,255,.25); background: rgba(255,255,255,.08); color: #edf3ff; } .lesson-hero-subtitle { margin: 18px 0 0; color: #d5dfea; font-size: 15px; line-height: 1.7; } }
+    .correlation-hero-panel { padding: 22px; border: 1px solid rgba(255,255,255,.3); border-radius: 18px; background: rgba(255,255,255,.06); color: #edf3ff; > span { display: block; margin-bottom: 18px; font-size: 10px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; } > div:not(.goal-example-track) { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; font-size: 12px; } strong { color: #fff; font-size: 19px; white-space: nowrap; } .correlation-hero-total { margin-top: 10px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.25); strong { font-size: 25px; color: #e8d9ff; } } > small { display: block; margin-top: 12px; color: #d5dfea; font-size: 11px; line-height: 1.6; } }
+    .lesson-content { margin: 0; padding: 24px 40px 0; }
+    .lesson-meta { padding-bottom: 18px; border-bottom: 1px solid #e2eaf2; }
+    .lesson-intro { margin: 24px 0; }
+    .correlation-index { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 22px 0; padding-bottom: 24px; border-bottom: 1px solid #e2eaf2; font-size: 12px; strong { margin-right: 6px; } a { padding: 7px 11px; border: 1px solid var(--aula-border); border-radius: 20px; background: var(--aula-soft); color: var(--aula-accent); text-decoration: none; &:hover { border-color: var(--aula-accent); } } }
+    .lesson-section { margin-top: 36px; scroll-margin-top: 24px; h2 { font-size: 25px; } }
+    .lesson-objectives { padding: 0; border: 0; background: none; h2 { color: #0f172a; font-size: 20px; } ul { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; padding: 0; list-style: none; counter-reset: goal; } li { margin: 0; padding: 18px; border: 1px solid var(--aula-border); border-radius: 14px; background: var(--aula-soft); font-size: 14px; counter-increment: goal; &::before { content: "0" counter(goal); display: block; margin-bottom: 10px; color: var(--aula-accent); font-size: 20px; font-weight: 700; } } }
+    .lesson-example { padding: 28px; border-color: #dce6f2; background: #fff; box-shadow: 0 6px 22px rgba(30,64,100,.04); h2 { color: #0f172a; font-size: 25px; } }
+    .lesson-concepts ul { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; padding: 0; list-style: none; li { margin: 0; padding: 18px; border: 1px solid var(--aula-border); border-radius: 12px; font-size: 14px; } strong { display: block; margin-bottom: 6px; color: var(--aula-accent); } }
+    .lesson-summary { padding: 26px; border-color: #493b60; background: #493b60; h2 { color: #fff; } p { color: #d5dfea; } }
+    .lesson-activity { padding: 26px; border-color: var(--aula-border); background: var(--aula-soft); h2 { color: var(--aula-accent); } }
+    .correlation-route { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; margin: 22px 0 0; padding: 0; list-style: none; counter-reset: route; li { margin: 0; padding: 20px; border: 1px solid var(--aula-border); border-top: 3px solid var(--aula-accent); border-radius: 12px; background: var(--aula-soft); counter-increment: route; &::before { content: "0" counter(route); display: block; margin-bottom: 10px; color: var(--aula-accent); font-size: 11px; font-weight: 700; } } strong { display: block; margin-bottom: 8px; font-size: 17px; } span { display: block; font-size: 13px; line-height: 1.7; } }
+    .correlation-small-note { margin-top: 14px; color: #64748b; font-size: 12px; line-height: 1.7; }
+    .lesson-references h2 { font-size: 17px; }
+    .diagnostic-actions { margin: 30px 40px 0; }
+    .result-actions { margin: 20px 40px 32px; }
+    [data-lesson-message]:not(:empty), [data-lesson-progress] { margin-inline: 40px; }
+    [data-lesson-message]:not(:empty) { margin-top: 20px; }
+    a:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--aula-accent); outline-offset: 3px; }
+
+    .lesson-answer { margin-top: 16px; }
+    .correlation-answer {
+        overflow: hidden; border: 1px solid var(--aula-border); border-radius: 14px; background: #fff;
+        summary { padding: 16px 20px; background: var(--aula-soft); color: var(--aula-accent); font-size: 14px; font-weight: 700; cursor: pointer; &:hover { text-decoration: underline; text-underline-offset: 4px; } &:focus-visible { outline: 2px solid var(--aula-accent); outline-offset: -3px; } }
+        h2 { margin: 20px 20px 12px; font-size: 18px; }
+        > p { margin: 0 20px 20px; font-size: 14px; }
+    }
+
+    .lesson-hero-copy { min-width: 0; }
+    .correlation-hero-panel > div { align-items: flex-start; }
+    .correlation-hero-panel strong { max-width: 72%; white-space: normal; text-align: right; font-size: 16px; line-height: 1.4; }
+    .correlation-hero-panel .correlation-hero-total strong { font-size: 23px; }
+    .correlation-note { margin-top: 22px; padding: 18px 22px; border-left: 3px solid var(--aula-accent); border-radius: 0 12px 12px 0; background: var(--aula-soft); font-size: 14px; }
+    .correlation-caution { margin-top: 22px; padding: 22px; border: 1px solid #edddc3; border-radius: 14px; background: #fffaf1; strong { color: #8a612b; font-size: 17px; } p { margin: 10px 0 0; font-size: 14px; } }
+    .correlation-document { padding: 28px; border: 1px solid var(--aula-border); border-top: 3px solid var(--aula-accent); border-radius: 18px; }
+    .lesson-section h3 { line-height: 1.4; }
+    @media (max-width:600px) { .correlation-document { padding: 20px; } }
+
+    .correlation-scale, .correlation-concepts { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; margin: 24px 0 0; > div { min-width: 0; padding: 22px; border: 1px solid var(--aula-border); border-radius: 15px; background: var(--aula-soft); } span { display: block; color: #827195; font-size: 12px; line-height: 1.7; } strong { display: block; margin: 14px 0; color: #75608f; font-size: 34px; } dt { margin: 0 0 14px; color: #75608f; font-size: 21px; font-weight: 700; line-height: 1.4; } p,dd { margin: 12px 0 0; font-size: 14px; } }
+    .correlation-scale { > div:first-child { background: #f2f8f6; border-color: #d0e2da; strong { color: #4f806b; } } > div:nth-child(2) { background: #faf8f3; border-color: #e7decd; strong { color: #94764d; } } }
+    .correlation-data { margin: 24px 0; overflow: hidden; border: 1px solid var(--aula-border); border-radius: 15px; table { width: 100%; min-width: 0; table-layout: fixed; border-collapse: collapse; font-size: 15px; } caption { padding: 22px; background: #f3eff9; color: #75608f; text-align: left; font-size: 17px; font-weight: 700; } th,td { padding: 18px 12px; border: 0; border-bottom: 1px solid #e4ddec; text-align: center; white-space: normal; } thead { color: #827195; background: #faf8fd; font-size: 13px; } tbody td:nth-child(2) { color: #527da4; } tbody td:nth-child(3) { color: #86709c; } tbody td:nth-child(4) { color: #527e6c; } tbody tr:nth-child(even) { background: #fbfafd; } tbody tr:last-child td { border-bottom: 0; } }
+    .correlation-chart { margin: 24px 0 0; padding: 24px; border: 1px solid #ddd4e8; border-radius: 15px; background: #fdfcfe; figcaption { color: #75608f; font-size: 17px; font-weight: 700; } svg { display: block; width: 100%; max-width: 660px; height: auto; margin: 24px auto 0; text { fill: #7d7287; font-family: inherit; font-size: 12px; } } .correlation-grid { stroke: #e4ddec; stroke-width: 1; } polyline { fill: none; stroke-width: 3; stroke-linejoin: round; } .correlation-line-a { stroke: #527da4; } .correlation-line-b { stroke: #9275a8; stroke-dasharray: 8 5; } .correlation-line-c { stroke: #598774; stroke-dasharray: 3 4; } .correlation-period { text-anchor: middle; } }
+    .correlation-chart-legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; margin: 14px 0 0; padding: 0; list-style: none; li { display: flex; align-items: center; gap: 10px; margin: 0; color: #75608f; font-size: 13px; font-weight: 700; } i { width: 26px; border-top: 3px solid #527da4; } li:nth-child(2) i { border-top: 3px dashed #9275a8; } li:nth-child(3) i { border-top: 3px dotted #598774; } }
+    .correlation-pairs { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; margin-top: 24px; > div { min-width: 0; padding: 24px; border: 1px solid var(--aula-border); border-radius: 15px; background: var(--aula-soft); &:last-child { background: #f3f8f5; border-color: #d3e4d9; strong { color: #527e6c; } } } span { color: #827195; font-size: 12px; } strong { display: block; margin-top: 14px; color: #75608f; font-size: 25px; } p { margin: 14px 0 0; font-size: 14px; } }
+    .correlation-combination { margin-top: 24px; padding: 24px; border: 1px solid #d3e4d9; border-radius: 15px; background: #f4faf6; > span { color: #62836f; font-size: 13px; font-weight: 700; line-height: 1.7; } ol { display: grid; gap: 10px; margin: 20px 0; padding: 0; list-style: none; } li { margin: 0; padding: 18px; border: 1px solid #d3e4d9; border-radius: 12px; background: #fff; span { display: block; color: #62836f; font-size: 12px; } strong { display: block; margin-top: 10px; color: #527e6c; font-size: clamp(17px,2.2vw,21px); line-height: 1.5; } } p { margin: 0; font-size: 13px; } }
+    .correlation-checks, .correlation-origin { margin-top: 24px; > span { color: #827195; font-size: 13px; font-weight: 700; } ul { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 0; padding: 0; list-style: none; } li { margin: 0; padding: 12px 14px; border: 1px solid var(--aula-border); border-radius: 10px; background: var(--aula-soft); color: #827195; font-size: 13px; } p { margin: 18px 0 0; font-size: 14px; } }
+    .correlation-origin { padding: 24px; border: 1px dashed #c5b5d4; border-radius: 15px; background: #fcfafe; }
+    @media (max-width:760px) { .correlation-scale, .correlation-concepts { grid-template-columns: minmax(0,1fr); } }
+    @media (max-width:600px) { .correlation-pairs { grid-template-columns: minmax(0,1fr); } .correlation-chart, .correlation-combination, .correlation-origin { padding: 20px; } .correlation-data { caption { padding: 16px; font-size: 15px; } th,td { padding: 14px 8px; font-size: 13px; } } }
+
+    @media (max-width:760px) { .result-header { grid-template-columns: minmax(0,1fr); gap: 24px; padding: 28px; } .correlation-hero-panel { max-width: 440px; } .lesson-content { padding-inline: 24px; } .lesson-objectives ul { grid-template-columns: minmax(0,1fr); li { padding: 14px 18px; &::before { display: inline-block; margin: 0 12px 0 0; font-size: 15px; } } } .diagnostic-actions, .result-actions, [data-lesson-progress], [data-lesson-message]:not(:empty) { margin-inline: 24px; } }
+    @media (max-width:520px) { .result-header { padding: 24px 20px; } .lesson-content { padding-inline: 20px; } .lesson-section h2 { font-size: 22px; } .lesson-example, .lesson-summary, .lesson-activity { padding: 20px; } .lesson-concepts ul, .correlation-route { grid-template-columns: minmax(0,1fr); } .lesson-references h2 { font-size: 17px; } .diagnostic-actions, .result-actions, [data-lesson-progress], [data-lesson-message]:not(:empty) { margin-inline: 20px; } }
+}

@@ -1,0 +1,683 @@
+.lesson-page.lesson-design.lesson-captacao-bancaria {
+  --aula-accent: #326f85;
+  --aula-soft: #f3f9fc;
+  --aula-border: #d2e5ee;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #437b91, transparent 75%), #223e52;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-hero-panel .bank-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-hero-panel .bank-hero-total strong {
+  font-size: 25px;
+  color: #bfdfea;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .lesson-summary {
+  padding: 26px;
+  border-color: #223e52;
+  background: #223e52;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-captacao-bancaria [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria a:focus-visible, .lesson-page.lesson-design.lesson-captacao-bancaria [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .lesson-objectives ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .lesson-section h3 {
+  margin: 24px 0 12px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  line-height: 1.45;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-hero-panel > div {
+  flex-wrap: wrap;
+  gap: 5px 12px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-hero-panel strong {
+  font-size: 17px;
+  white-space: normal;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-hero-panel .bank-hero-total strong {
+  font-size: 24px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-answer {
+  margin-top: 22px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-answer > p {
+  margin-top: 18px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-note {
+  margin-top: 20px;
+  padding: 18px 20px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-formula {
+  margin: 22px 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-left: 4px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 21px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-formula strong {
+  color: inherit;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .lesson-content sup, .lesson-page.lesson-design.lesson-captacao-bancaria .lesson-content sub {
+  font-size: 0.7em;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .lesson-content sup {
+  top: -0.55em;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .lesson-content sub {
+  bottom: -0.2em;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .lesson-content blockquote {
+  border-color: var(--aula-border);
+  border-left-color: var(--aula-accent);
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 16px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-table {
+  margin: 24px 0;
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-table table {
+  width: 100%;
+  min-width: 0;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-table caption {
+  padding: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-align: left;
+  font-size: 17px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-table th, .lesson-page.lesson-design.lesson-captacao-bancaria .bank-table td {
+  padding: 16px;
+  border: 0;
+  border-bottom: 1px solid #e1e7f0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: left;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-table thead th {
+  background: #f4f7fc;
+  color: #4c6280;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-table tbody tr:nth-child(even) {
+  background: #f9fbfe;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-captacao-bancaria .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-captacao-bancaria .bank-formula {
+    padding: 18px;
+    font-size: 18px;
+  }
+  .lesson-page.lesson-design.lesson-captacao-bancaria .bank-table table {
+    font-size: 12px;
+  }
+  .lesson-page.lesson-design.lesson-captacao-bancaria .bank-table caption {
+    padding: 16px;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-captacao-bancaria .bank-table th, .lesson-page.lesson-design.lesson-captacao-bancaria .bank-table td {
+    padding: 12px 8px;
+  }
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .lesson-objectives ul {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-hero-panel strong {
+  font-size: 15px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-hero-panel .bank-hero-total strong {
+  font-size: 22px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-instruments, .lesson-page.lesson-design.lesson-captacao-bancaria .bank-questions, .lesson-page.lesson-design.lesson-captacao-bancaria .bank-roles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-instruments > div, .lesson-page.lesson-design.lesson-captacao-bancaria .bank-questions > div, .lesson-page.lesson-design.lesson-captacao-bancaria .bank-roles > div {
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-instruments > div:last-child, .lesson-page.lesson-design.lesson-captacao-bancaria .bank-questions > div:last-child, .lesson-page.lesson-design.lesson-captacao-bancaria .bank-roles > div:last-child {
+  background: #f6f7ff;
+  border-color: #dce1f2;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-instruments span, .lesson-page.lesson-design.lesson-captacao-bancaria .bank-questions span, .lesson-page.lesson-design.lesson-captacao-bancaria .bank-roles span {
+  display: block;
+  color: #647d92;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-instruments strong, .lesson-page.lesson-design.lesson-captacao-bancaria .bank-questions strong, .lesson-page.lesson-design.lesson-captacao-bancaria .bank-roles strong {
+  display: block;
+  margin: 12px 0;
+  color: #346d84;
+  font-size: 27px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-instruments p, .lesson-page.lesson-design.lesson-captacao-bancaria .bank-questions p, .lesson-page.lesson-design.lesson-captacao-bancaria .bank-roles p {
+  margin: 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-questions {
+  margin-top: 14px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-questions > div {
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-questions strong {
+  font-size: 19px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-roles strong {
+  font-size: 21px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-reference {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 12px;
+  align-items: center;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-reference > div {
+  align-self: stretch;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-reference span, .lesson-page.lesson-design.lesson-captacao-bancaria .bank-reference small {
+  display: block;
+  color: #657d91;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-reference strong {
+  display: block;
+  margin: 12px 0;
+  color: #2f6d83;
+  font-size: 29px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-reference > b {
+  color: #84a6b5;
+  font-size: 24px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-example {
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-principal {
+  padding: 24px;
+  border: 1px solid #d6e4ee;
+  border-radius: 14px;
+  background: #f5f9fd;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-principal span, .lesson-page.lesson-design.lesson-captacao-bancaria .bank-principal small {
+  display: block;
+  color: #647e91;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-principal strong {
+  display: block;
+  margin: 12px 0;
+  color: #315e7b;
+  font-size: 30px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-gain {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-gain > div {
+  padding: 22px;
+  border: 1px solid #d2e6e3;
+  border-radius: 14px;
+  background: #f3faf8;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-gain > div:nth-child(2) {
+  border-color: #ecddc7;
+  background: #fffbf4;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-gain > div:nth-child(2) strong {
+  color: #956a30;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-gain span, .lesson-page.lesson-design.lesson-captacao-bancaria .bank-gain small {
+  display: block;
+  color: #657e8a;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-gain strong {
+  display: block;
+  margin: 12px 0;
+  color: #2c7767;
+  font-size: 28px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-balances {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 14px;
+  padding: 24px;
+  border-radius: 14px;
+  background: #24475a;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-balances span {
+  display: block;
+  color: #c5dfe9;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-balances strong {
+  display: block;
+  margin-top: 12px;
+  color: #fff;
+  font-size: 30px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-example > p {
+  margin: 16px 0 0;
+  color: #647e91;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-risk {
+  padding: 26px;
+  border: 1px solid #eaddc4;
+  border-radius: 16px;
+  background: #fffbf3;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-risk h2 {
+  color: #8c652d;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-concepts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-concepts > div {
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-concepts dt {
+  color: #346d84;
+  font-size: 19px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-captacao-bancaria .bank-concepts dd {
+  margin-top: 12px;
+  font-size: 14px;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-captacao-bancaria .lesson-objectives ul, .lesson-page.lesson-design.lesson-captacao-bancaria .bank-gain, .lesson-page.lesson-design.lesson-captacao-bancaria .bank-concepts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-captacao-bancaria .bank-instruments, .lesson-page.lesson-design.lesson-captacao-bancaria .bank-questions, .lesson-page.lesson-design.lesson-captacao-bancaria .bank-roles, .lesson-page.lesson-design.lesson-captacao-bancaria .bank-reference, .lesson-page.lesson-design.lesson-captacao-bancaria .bank-balances {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-captacao-bancaria .bank-reference > b {
+    justify-self: center;
+  }
+  .lesson-page.lesson-design.lesson-captacao-bancaria .bank-risk {
+    padding: 20px;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-captacao-bancaria .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-captacao-bancaria .bank-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-captacao-bancaria .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-captacao-bancaria .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-captacao-bancaria .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-captacao-bancaria .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-captacao-bancaria .diagnostic-actions, .lesson-page.lesson-design.lesson-captacao-bancaria .result-actions, .lesson-page.lesson-design.lesson-captacao-bancaria [data-lesson-progress], .lesson-page.lesson-design.lesson-captacao-bancaria [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-captacao-bancaria .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-captacao-bancaria .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-captacao-bancaria .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-captacao-bancaria .lesson-example, .lesson-page.lesson-design.lesson-captacao-bancaria .lesson-summary, .lesson-page.lesson-design.lesson-captacao-bancaria .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-captacao-bancaria .lesson-concepts ul, .lesson-page.lesson-design.lesson-captacao-bancaria .bank-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-captacao-bancaria .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-captacao-bancaria .diagnostic-actions, .lesson-page.lesson-design.lesson-captacao-bancaria .result-actions, .lesson-page.lesson-design.lesson-captacao-bancaria [data-lesson-progress], .lesson-page.lesson-design.lesson-captacao-bancaria [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=03-cdb-rdb-e-captacao-bancaria.css.map */

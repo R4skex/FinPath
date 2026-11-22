@@ -1,0 +1,578 @@
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica {
+  --aula-accent: #59897e;
+  --aula-soft: #f2f8f5;
+  --aula-border: #d3e4dc;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #85aa9e, transparent 75%), #2f514b;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-hero-panel .diligence-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-hero-panel .diligence-hero-total strong {
+  font-size: 25px;
+  color: #d2ecdf;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-summary {
+  padding: 26px;
+  border-color: #2f514b;
+  background: #2f514b;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-conhecimento-cliente-etica [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica a:focus-visible, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-hero-copy {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-hero-panel > div {
+  align-items: flex-start;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-hero-panel strong {
+  max-width: 72%;
+  white-space: normal;
+  text-align: right;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-hero-panel .diligence-hero-total strong {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-note {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-caution {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #edddc3;
+  border-radius: 14px;
+  background: #fffaf1;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-caution strong {
+  color: #8a612b;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-caution p {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-document {
+  padding: 28px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-section h3 {
+  line-height: 1.4;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-document {
+    padding: 20px;
+  }
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-roles, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-monitoring, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-response, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-concepts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0 0;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-roles > div, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-monitoring > div, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-response > div, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-concepts > div {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-radius: 15px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-roles span, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-monitoring span, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-response span, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-concepts span {
+  color: #718c83;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-roles h3, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-roles dt, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-monitoring h3, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-monitoring dt, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-response h3, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-response dt, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-concepts h3, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-concepts dt {
+  margin: 14px 0;
+  color: #48796b;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-roles p, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-roles dd, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-monitoring p, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-monitoring dd, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-response p, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-response dd, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-concepts p, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-concepts dd {
+  margin: 12px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-roles > div:last-child {
+  background: #f3f7fc;
+  border-color: #d5e0ed;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-roles > div:last-child h3 {
+  color: #577995;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-roles > div:last-child span {
+  color: #758ba1;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-information {
+  margin-top: 26px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-information > span {
+  color: #718c83;
+  font-size: 13px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-information dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 18px 0 0;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-information dl > div {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-information dt {
+  color: #48796b;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-information dd {
+  margin: 14px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-beneficiary, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-case-limit {
+  margin-top: 24px;
+  padding: 26px;
+  border-radius: 15px;
+  background: #2f514b;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-beneficiary > span, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-case-limit > span {
+  color: #cce3db;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-beneficiary strong, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-case-limit strong {
+  display: block;
+  color: #fff;
+  font-size: 21px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-beneficiary p, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-case-limit p {
+  margin: 16px 0 0;
+  color: #d6e8e1;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-beneficiary strong {
+  margin-top: 16px;
+  font-size: clamp(21px, 2.5vw, 26px);
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-risk {
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-risk > span {
+  color: #718c83;
+  font-size: 13px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-risk ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-risk li {
+  margin: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--aula-border);
+  border-radius: 10px;
+  background: var(--aula-soft);
+  color: #48796b;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-case {
+  margin-top: 24px;
+  padding: 24px;
+  border: 1px solid #e7d9c4;
+  border-radius: 15px;
+  background: #fcf8f0;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-case > span {
+  color: #9a8262;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-case h3 {
+  margin: 14px 0;
+  color: #947449;
+  font-size: 22px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-case ul {
+  margin: 16px 0 0;
+  padding-left: 18px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-case li {
+  margin-top: 10px;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-response > div {
+  border-top: 3px solid #8aa99a;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-response > div:last-child {
+  background: #f3f7fc;
+  border-color: #d5e0ed;
+  border-top-color: #91a8be;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-response > div:last-child h3 {
+  color: #577995;
+}
+.lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-response > div:last-child span {
+  color: #758ba1;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-roles, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-monitoring, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-response, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-concepts, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-information dl {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-beneficiary, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-case, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-case-limit {
+    padding: 20px;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diagnostic-actions, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .result-actions, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica [data-lesson-progress], .lesson-page.lesson-design.lesson-conhecimento-cliente-etica [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-example, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-summary, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-concepts ul, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diligence-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .diagnostic-actions, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica .result-actions, .lesson-page.lesson-design.lesson-conhecimento-cliente-etica [data-lesson-progress], .lesson-page.lesson-design.lesson-conhecimento-cliente-etica [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=04-pld-ftp-e-conhecimento-do-cliente.css.map */

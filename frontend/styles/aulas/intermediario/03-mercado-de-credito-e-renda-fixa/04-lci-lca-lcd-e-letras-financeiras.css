@@ -1,0 +1,639 @@
+.lesson-page.lesson-design.lesson-letras-bancarias {
+  --aula-accent: #536d9b;
+  --aula-soft: #f5f7ff;
+  --aula-border: #dce4f3;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #5b779d, transparent 75%), #293e55;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-hero-panel .letters-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-hero-panel .letters-hero-total strong {
+  font-size: 25px;
+  color: #c8dfff;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .lesson-summary {
+  padding: 26px;
+  border-color: #293e55;
+  background: #293e55;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-letras-bancarias [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias a:focus-visible, .lesson-page.lesson-design.lesson-letras-bancarias [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .lesson-objectives ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .lesson-section h3 {
+  margin: 24px 0 12px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  line-height: 1.45;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-hero-panel > div {
+  flex-wrap: wrap;
+  gap: 5px 12px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-hero-panel strong {
+  font-size: 17px;
+  white-space: normal;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-hero-panel .letters-hero-total strong {
+  font-size: 24px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-answer {
+  margin-top: 22px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-answer > p {
+  margin-top: 18px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-note {
+  margin-top: 20px;
+  padding: 18px 20px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-formula {
+  margin: 22px 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-left: 4px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 21px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-formula strong {
+  color: inherit;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .lesson-content sup, .lesson-page.lesson-design.lesson-letras-bancarias .lesson-content sub {
+  font-size: 0.7em;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .lesson-content sup {
+  top: -0.55em;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .lesson-content sub {
+  bottom: -0.2em;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .lesson-content blockquote {
+  border-color: var(--aula-border);
+  border-left-color: var(--aula-accent);
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 16px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-table {
+  margin: 24px 0;
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-table table {
+  width: 100%;
+  min-width: 0;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-table caption {
+  padding: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-align: left;
+  font-size: 17px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-table th, .lesson-page.lesson-design.lesson-letras-bancarias .letters-table td {
+  padding: 16px;
+  border: 0;
+  border-bottom: 1px solid #e1e7f0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: left;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-table thead th {
+  background: #f4f7fc;
+  color: #4c6280;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-table tbody tr:nth-child(even) {
+  background: #f9fbfe;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-letras-bancarias .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-letras-bancarias .letters-formula {
+    padding: 18px;
+    font-size: 18px;
+  }
+  .lesson-page.lesson-design.lesson-letras-bancarias .letters-table table {
+    font-size: 12px;
+  }
+  .lesson-page.lesson-design.lesson-letras-bancarias .letters-table caption {
+    padding: 16px;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-letras-bancarias .letters-table th, .lesson-page.lesson-design.lesson-letras-bancarias .letters-table td {
+    padding: 12px 8px;
+  }
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .lesson-objectives ul {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-hero-panel strong {
+  font-size: 16px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-hero-panel .letters-hero-total strong {
+  font-size: 22px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-instrument {
+  --letter-color: #2d7a76;
+  --letter-bg: #f2faf8;
+  --letter-border: #d0e6e2;
+  padding: 28px;
+  border: 1px solid var(--letter-border);
+  border-top: 3px solid var(--letter-color);
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-instrument > h2 {
+  margin-top: 10px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-instrument .letters-kicker {
+  color: var(--letter-color);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-development {
+  --letter-color: #4a6e9d;
+  --letter-bg: #f4f8fe;
+  --letter-border: #d6e1f1;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-financial {
+  --letter-color: #74609e;
+  --letter-bg: #f8f5ff;
+  --letter-border: #e1d9f0;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-sectors, .lesson-page.lesson-design.lesson-letras-bancarias .letters-lf-conditions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-sectors > div, .lesson-page.lesson-design.lesson-letras-bancarias .letters-lf-conditions > div {
+  padding: 24px;
+  border: 1px solid var(--letter-border);
+  border-radius: 14px;
+  background: var(--letter-bg);
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-sectors span, .lesson-page.lesson-design.lesson-letras-bancarias .letters-lf-conditions span {
+  display: block;
+  color: #667f8c;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-sectors strong, .lesson-page.lesson-design.lesson-letras-bancarias .letters-lf-conditions strong {
+  display: block;
+  margin: 12px 0 0;
+  color: var(--letter-color);
+  font-size: 23px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-sectors p, .lesson-page.lesson-design.lesson-letras-bancarias .letters-lf-conditions p {
+  margin: 12px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-financial .letters-note {
+  border-left-color: #9b7d40;
+  background: #fffbf3;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-lcd-focus, .lesson-page.lesson-design.lesson-letras-bancarias .letters-dimensions {
+  margin-top: 24px;
+  padding: 24px;
+  border: 1px solid #d6e1f1;
+  border-radius: 14px;
+  background: #f4f8fe;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-lcd-focus > span, .lesson-page.lesson-design.lesson-letras-bancarias .letters-dimensions > span {
+  color: #4a6e9d;
+  font-size: 13px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-lcd-focus ul, .lesson-page.lesson-design.lesson-letras-bancarias .letters-dimensions ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-lcd-focus li, .lesson-page.lesson-design.lesson-letras-bancarias .letters-dimensions li {
+  margin: 0;
+  padding: 10px 13px;
+  border: 1px solid #d6e1f1;
+  border-radius: 9px;
+  background: #fff;
+  color: #4a6e9d;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-lcd-focus p, .lesson-page.lesson-design.lesson-letras-bancarias .letters-dimensions p {
+  margin: 16px 0 0;
+  color: #657c94;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-proposals {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-proposals > div {
+  padding: 24px;
+  border: 1px solid #d2e6e0;
+  border-radius: 14px;
+  background: #f3faf7;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-proposals > div:last-child {
+  border-color: #eadcc4;
+  background: #fffbf4;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-proposals span {
+  color: #687e91;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-proposals h3 {
+  margin: 12px 0;
+  color: #3d657e;
+  font-size: 21px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-proposals p {
+  margin: 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-dimensions {
+  background: #264458;
+  border-color: #264458;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-dimensions > span {
+  color: #c3deeb;
+}
+.lesson-page.lesson-design.lesson-letras-bancarias .letters-dimensions li {
+  color: #e6f1f9;
+  border-color: #5c7b90;
+  background: #305168;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-letras-bancarias .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-letras-bancarias .letters-sectors, .lesson-page.lesson-design.lesson-letras-bancarias .letters-lf-conditions, .lesson-page.lesson-design.lesson-letras-bancarias .letters-proposals {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-letras-bancarias .letters-instrument {
+    padding: 20px;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-letras-bancarias .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-letras-bancarias .letters-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-letras-bancarias .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-letras-bancarias .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-letras-bancarias .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-letras-bancarias .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-letras-bancarias .diagnostic-actions, .lesson-page.lesson-design.lesson-letras-bancarias .result-actions, .lesson-page.lesson-design.lesson-letras-bancarias [data-lesson-progress], .lesson-page.lesson-design.lesson-letras-bancarias [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-letras-bancarias .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-letras-bancarias .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-letras-bancarias .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-letras-bancarias .lesson-example, .lesson-page.lesson-design.lesson-letras-bancarias .lesson-summary, .lesson-page.lesson-design.lesson-letras-bancarias .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-letras-bancarias .lesson-concepts ul, .lesson-page.lesson-design.lesson-letras-bancarias .letters-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-letras-bancarias .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-letras-bancarias .diagnostic-actions, .lesson-page.lesson-design.lesson-letras-bancarias .result-actions, .lesson-page.lesson-design.lesson-letras-bancarias [data-lesson-progress], .lesson-page.lesson-design.lesson-letras-bancarias [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=04-lci-lca-lcd-e-letras-financeiras.css.map */

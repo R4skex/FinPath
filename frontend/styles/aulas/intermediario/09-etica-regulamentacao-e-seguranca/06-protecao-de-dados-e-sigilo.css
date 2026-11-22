@@ -1,0 +1,608 @@
+.lesson-page.lesson-design.lesson-protecao-dados-etica {
+  --aula-accent: #5c8980;
+  --aula-soft: #f2f8f5;
+  --aula-border: #d4e5dc;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #88aa9e, transparent 75%), #31534c;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-hero-panel .privacy-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-hero-panel .privacy-hero-total strong {
+  font-size: 25px;
+  color: #d6ecdf;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-summary {
+  padding: 26px;
+  border-color: #31534c;
+  background: #31534c;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-protecao-dados-etica [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica a:focus-visible, .lesson-page.lesson-design.lesson-protecao-dados-etica [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-hero-copy {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-hero-panel > div {
+  align-items: flex-start;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-hero-panel strong {
+  max-width: 72%;
+  white-space: normal;
+  text-align: right;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-hero-panel .privacy-hero-total strong {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-note {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-caution {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #edddc3;
+  border-radius: 14px;
+  background: #fffaf1;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-caution strong {
+  color: #8a612b;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-caution p {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-document {
+  padding: 28px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-section h3 {
+  line-height: 1.4;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-document {
+    padding: 20px;
+  }
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-data-types, .lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-case, .lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-concepts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0 0;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-data-types > div, .lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-case > div, .lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-concepts > div {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-radius: 15px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-data-types span, .lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-case span, .lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-concepts span {
+  color: #718b83;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-data-types h3, .lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-data-types dt, .lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-case h3, .lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-case dt, .lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-concepts h3, .lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-concepts dt {
+  margin: 14px 0;
+  color: #4a7b70;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-data-types p, .lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-data-types dd, .lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-case p, .lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-case dd, .lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-concepts p, .lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-concepts dd {
+  margin: 12px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-data-types > div:last-child {
+  background: #f7f4fb;
+  border-color: #dfd7eb;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-data-types > div:last-child h3 {
+  color: #7b6592;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-data-types > div:last-child span {
+  color: #8b7c9e;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-operations, .lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-bases {
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-operations > span, .lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-bases > span {
+  color: #718b83;
+  font-size: 13px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-operations ul, .lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-bases ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-operations li, .lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-bases li {
+  margin: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--aula-border);
+  border-radius: 10px;
+  background: var(--aula-soft);
+  color: #4a7b70;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-principles {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-principles > div {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid #88aa9e;
+  border-radius: 14px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-principles span {
+  color: #718b83;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-principles h3 {
+  margin: 14px 0;
+  color: #4a7b70;
+  font-size: 21px;
+  line-height: 1.45;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-principles p {
+  margin: 12px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-case > div:last-child {
+  border-color: #e6d8c1;
+  background: #fcf7ed;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-case > div:last-child h3 {
+  color: #947449;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-case > div:last-child span {
+  color: #998162;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-anonymization {
+  margin-top: 24px;
+  padding: 26px;
+  border-radius: 15px;
+  background: #31534c;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-anonymization strong {
+  color: #fff;
+  font-size: 23px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-anonymization p {
+  margin: 16px 0 0;
+  color: #d5e7df;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-requests {
+  margin-top: 24px;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-radius: 15px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-requests > span {
+  color: #718b83;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-requests h3 {
+  margin: 14px 0;
+  color: #4a7b70;
+  font-size: 22px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-requests ul {
+  margin: 16px 0 0;
+  padding-left: 18px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-requests li {
+  margin-top: 10px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-incident {
+  margin-top: 26px;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-incident > span {
+  color: #718b83;
+  font-size: 13px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-incident ol {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: incident;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-incident li {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid #d6e0ed;
+  border-radius: 14px;
+  background: #f3f7fc;
+  counter-increment: incident;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-incident li::before {
+  content: "0" counter(incident);
+  display: block;
+  margin-bottom: 16px;
+  color: #91a7bc;
+  font-size: 14px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-incident strong {
+  display: block;
+  color: #577995;
+  font-size: 19px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-incident li span {
+  display: block;
+  margin-top: 12px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-principles, .lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-route, .lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-incident ol {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-data-types, .lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-case, .lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-concepts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-anonymization, .lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-requests {
+    padding: 20px;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-protecao-dados-etica .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-protecao-dados-etica .diagnostic-actions, .lesson-page.lesson-design.lesson-protecao-dados-etica .result-actions, .lesson-page.lesson-design.lesson-protecao-dados-etica [data-lesson-progress], .lesson-page.lesson-design.lesson-protecao-dados-etica [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-protecao-dados-etica .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-example, .lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-summary, .lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-concepts ul, .lesson-page.lesson-design.lesson-protecao-dados-etica .privacy-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-protecao-dados-etica .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-protecao-dados-etica .diagnostic-actions, .lesson-page.lesson-design.lesson-protecao-dados-etica .result-actions, .lesson-page.lesson-design.lesson-protecao-dados-etica [data-lesson-progress], .lesson-page.lesson-design.lesson-protecao-dados-etica [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=06-protecao-de-dados-e-sigilo.css.map */

@@ -1,0 +1,577 @@
+.lesson-page.lesson-design.lesson-credito-contraparte {
+  --aula-accent: #7a6d92;
+  --aula-soft: #f7f4fb;
+  --aula-border: #dfd6eb;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #8d81a1, transparent 75%), #433c56;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-hero-panel .credit-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-hero-panel .credit-hero-total strong {
+  font-size: 25px;
+  color: #e1d6f4;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .lesson-summary {
+  padding: 26px;
+  border-color: #433c56;
+  background: #433c56;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-credito-contraparte [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte a:focus-visible, .lesson-page.lesson-design.lesson-credito-contraparte [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .lesson-hero-copy {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-hero-panel > div {
+  align-items: flex-start;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-hero-panel strong {
+  max-width: 72%;
+  white-space: normal;
+  text-align: right;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-hero-panel .credit-hero-total strong {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-note {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-caution {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #edddc3;
+  border-radius: 14px;
+  background: #fffaf1;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-caution strong {
+  color: #8a612b;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-caution p {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-document {
+  padding: 28px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .lesson-section h3 {
+  line-height: 1.4;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-credito-contraparte .credit-document {
+    padding: 20px;
+  }
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-analysis {
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-analysis > span {
+  color: #7d6f91;
+  font-size: 13px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-analysis ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-analysis li {
+  margin: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--aula-border);
+  border-radius: 10px;
+  background: var(--aula-soft);
+  color: #7d6f91;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-identity {
+  margin-top: 24px;
+  padding: 24px;
+  border: 1px dashed #bcafce;
+  border-radius: 15px;
+  background: #faf8fc;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-identity > span {
+  color: #7d6f91;
+  font-size: 13px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-identity > div {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 18px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-identity > div > div {
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 13px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-identity h3 {
+  margin: 0 0 14px;
+  color: #716083;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-identity p {
+  margin: 14px 0 0;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-model-inputs, .lesson-page.lesson-design.lesson-credito-contraparte .credit-safeguards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-model-inputs > div, .lesson-page.lesson-design.lesson-credito-contraparte .credit-safeguards > div {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 15px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-model-inputs span, .lesson-page.lesson-design.lesson-credito-contraparte .credit-model-inputs small, .lesson-page.lesson-design.lesson-credito-contraparte .credit-safeguards span, .lesson-page.lesson-design.lesson-credito-contraparte .credit-safeguards small {
+  display: block;
+  color: #7d6f91;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-model-inputs strong, .lesson-page.lesson-design.lesson-credito-contraparte .credit-safeguards strong {
+  display: block;
+  margin: 14px 0;
+  color: #716083;
+  font-size: 29px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-model-inputs h3, .lesson-page.lesson-design.lesson-credito-contraparte .credit-safeguards h3 {
+  margin: 14px 0;
+  color: #716083;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-model-inputs p, .lesson-page.lesson-design.lesson-credito-contraparte .credit-safeguards p {
+  margin: 12px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-safeguards > div {
+  border-top: 3px solid #a394b4;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-model-result {
+  margin-top: 20px;
+  padding: 26px;
+  border-radius: 15px;
+  background: #453d58;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-model-result > span {
+  color: #d6cce8;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-model-result strong {
+  display: block;
+  margin-top: 16px;
+  color: #fff;
+  font-size: clamp(20px, 2.6vw, 28px);
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-model-result p {
+  margin: 16px 0 0;
+  color: #e2dbef;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-loss-comparison, .lesson-page.lesson-design.lesson-credito-contraparte .credit-concepts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0 0;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-loss-comparison > div, .lesson-page.lesson-design.lesson-credito-contraparte .credit-concepts > div {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-radius: 15px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-loss-comparison span, .lesson-page.lesson-design.lesson-credito-contraparte .credit-concepts span {
+  color: #7d6f91;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-loss-comparison h3, .lesson-page.lesson-design.lesson-credito-contraparte .credit-loss-comparison dt, .lesson-page.lesson-design.lesson-credito-contraparte .credit-concepts h3, .lesson-page.lesson-design.lesson-credito-contraparte .credit-concepts dt {
+  margin: 14px 0;
+  color: #716083;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-loss-comparison strong, .lesson-page.lesson-design.lesson-credito-contraparte .credit-concepts strong {
+  display: block;
+  margin: 14px 0;
+  color: #716083;
+  font-size: 30px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-loss-comparison p, .lesson-page.lesson-design.lesson-credito-contraparte .credit-loss-comparison dd, .lesson-page.lesson-design.lesson-credito-contraparte .credit-concepts p, .lesson-page.lesson-design.lesson-credito-contraparte .credit-concepts dd {
+  margin: 12px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-loss-comparison > div:last-child {
+  background: #fcf5ef;
+  border-color: #e7d4c4;
+}
+.lesson-page.lesson-design.lesson-credito-contraparte .credit-loss-comparison > div:last-child h3, .lesson-page.lesson-design.lesson-credito-contraparte .credit-loss-comparison > div:last-child strong {
+  color: #976a46;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-credito-contraparte .credit-model-inputs, .lesson-page.lesson-design.lesson-credito-contraparte .credit-safeguards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-credito-contraparte .credit-identity > div, .lesson-page.lesson-design.lesson-credito-contraparte .credit-loss-comparison, .lesson-page.lesson-design.lesson-credito-contraparte .credit-concepts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-credito-contraparte .credit-identity, .lesson-page.lesson-design.lesson-credito-contraparte .credit-model-result {
+    padding: 20px;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-credito-contraparte .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-credito-contraparte .credit-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-credito-contraparte .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-credito-contraparte .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-credito-contraparte .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-credito-contraparte .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-credito-contraparte .diagnostic-actions, .lesson-page.lesson-design.lesson-credito-contraparte .result-actions, .lesson-page.lesson-design.lesson-credito-contraparte [data-lesson-progress], .lesson-page.lesson-design.lesson-credito-contraparte [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-credito-contraparte .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-credito-contraparte .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-credito-contraparte .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-credito-contraparte .lesson-example, .lesson-page.lesson-design.lesson-credito-contraparte .lesson-summary, .lesson-page.lesson-design.lesson-credito-contraparte .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-credito-contraparte .lesson-concepts ul, .lesson-page.lesson-design.lesson-credito-contraparte .credit-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-credito-contraparte .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-credito-contraparte .diagnostic-actions, .lesson-page.lesson-design.lesson-credito-contraparte .result-actions, .lesson-page.lesson-design.lesson-credito-contraparte [data-lesson-progress], .lesson-page.lesson-design.lesson-credito-contraparte [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=03-risco-de-credito-e-de-contraparte.css.map */

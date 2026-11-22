@@ -1,0 +1,657 @@
+.lesson-page.lesson-design.lesson-analise-acoes {
+  --aula-accent: #73699a;
+  --aula-soft: #f7f5fc;
+  --aula-border: #dfd9ee;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #757ba2, transparent 75%), #363e58;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-hero-panel .analysis-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-hero-panel .analysis-hero-total strong {
+  font-size: 25px;
+  color: #d3d0f4;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-analise-acoes .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-analise-acoes .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-analise-acoes .lesson-summary {
+  padding: 26px;
+  border-color: #363e58;
+  background: #363e58;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-analise-acoes .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-analise-acoes [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes a:focus-visible, .lesson-page.lesson-design.lesson-analise-acoes [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .lesson-hero-copy {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-hero-panel > div {
+  align-items: flex-start;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-hero-panel strong {
+  max-width: 72%;
+  white-space: normal;
+  text-align: right;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-hero-panel .analysis-hero-total strong {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-note {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-caution {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #edddc3;
+  border-radius: 14px;
+  background: #fffaf1;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-caution strong {
+  color: #8a612b;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-caution p {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-document {
+  padding: 28px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .lesson-section h3 {
+  line-height: 1.4;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-analise-acoes .analysis-document {
+    padding: 20px;
+  }
+}
+.lesson-page.lesson-design.lesson-analise-acoes .lesson-objectives ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-research, .lesson-page.lesson-design.lesson-analise-acoes .analysis-comparison, .lesson-page.lesson-design.lesson-analise-acoes .analysis-value, .lesson-page.lesson-design.lesson-analise-acoes .analysis-methods {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-research > div, .lesson-page.lesson-design.lesson-analise-acoes .analysis-comparison > div, .lesson-page.lesson-design.lesson-analise-acoes .analysis-value > div, .lesson-page.lesson-design.lesson-analise-acoes .analysis-methods > div {
+  padding: 24px;
+  border: 1px solid #d6e2ef;
+  border-radius: 15px;
+  background: #f3f8fc;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-research > div:last-child, .lesson-page.lesson-design.lesson-analise-acoes .analysis-comparison > div:last-child, .lesson-page.lesson-design.lesson-analise-acoes .analysis-value > div:last-child, .lesson-page.lesson-design.lesson-analise-acoes .analysis-methods > div:last-child {
+  border-color: #dfd8ed;
+  background: #f8f5fc;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-research span, .lesson-page.lesson-design.lesson-analise-acoes .analysis-comparison span, .lesson-page.lesson-design.lesson-analise-acoes .analysis-value span, .lesson-page.lesson-design.lesson-analise-acoes .analysis-methods span {
+  color: #7b7e9c;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-research h3, .lesson-page.lesson-design.lesson-analise-acoes .analysis-comparison h3, .lesson-page.lesson-design.lesson-analise-acoes .analysis-value h3, .lesson-page.lesson-design.lesson-analise-acoes .analysis-methods h3 {
+  margin: 14px 0;
+  color: #5b628e;
+  font-size: 22px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-research ul, .lesson-page.lesson-design.lesson-analise-acoes .analysis-comparison ul, .lesson-page.lesson-design.lesson-analise-acoes .analysis-value ul, .lesson-page.lesson-design.lesson-analise-acoes .analysis-methods ul {
+  margin: 0;
+  padding-left: 18px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-research li, .lesson-page.lesson-design.lesson-analise-acoes .analysis-research p, .lesson-page.lesson-design.lesson-analise-acoes .analysis-comparison li, .lesson-page.lesson-design.lesson-analise-acoes .analysis-comparison p, .lesson-page.lesson-design.lesson-analise-acoes .analysis-value li, .lesson-page.lesson-design.lesson-analise-acoes .analysis-value p, .lesson-page.lesson-design.lesson-analise-acoes .analysis-methods li, .lesson-page.lesson-design.lesson-analise-acoes .analysis-methods p {
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-research p, .lesson-page.lesson-design.lesson-analise-acoes .analysis-comparison p, .lesson-page.lesson-design.lesson-analise-acoes .analysis-value p, .lesson-page.lesson-design.lesson-analise-acoes .analysis-methods p {
+  margin: 12px 0 0;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-research strong, .lesson-page.lesson-design.lesson-analise-acoes .analysis-comparison strong, .lesson-page.lesson-design.lesson-analise-acoes .analysis-value strong, .lesson-page.lesson-design.lesson-analise-acoes .analysis-methods strong {
+  display: block;
+  margin-top: 14px;
+  color: #5b628e;
+  font-size: 20px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-financials {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-financials > div {
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid #8b85b4;
+  border-radius: 15px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-financials dt {
+  color: #66608d;
+  font-size: 22px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-financials dd {
+  margin: 14px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-timing {
+  margin-top: 20px;
+  padding: 24px;
+  border: 1px solid #d5e5e2;
+  border-radius: 15px;
+  background: #f3faf7;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-timing > span {
+  color: #6c887b;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-timing > div {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 18px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-timing strong {
+  color: #4d7a67;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-timing p {
+  margin: 12px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-data {
+  margin-top: 24px;
+  padding: 26px;
+  border-radius: 15px;
+  background: #383f5b;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-data > span {
+  color: #cdd4ed;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-data dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin: 22px 0 0;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-data dl > div {
+  padding: 16px;
+  border: 1px solid #656b8a;
+  border-radius: 12px;
+  background: #424b69;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-data dt {
+  color: #cdd4ed;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-data dd {
+  margin: 12px 0 0;
+  color: #fff;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-indicators {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-indicators > div {
+  display: flex;
+  flex-direction: column;
+  padding: 22px;
+  border: 1px solid #d4e2ee;
+  border-radius: 15px;
+  background: #f3f8fc;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-indicators > div:nth-child(2) {
+  border-color: #d1e5dc;
+  background: #f2faf6;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-indicators > div:nth-child(2) strong {
+  color: #4b7c66;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-indicators > div:last-child {
+  border-color: #e1d8ee;
+  background: #f8f5fc;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-indicators > div:last-child strong {
+  color: #7a6597;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-indicators span, .lesson-page.lesson-design.lesson-analise-acoes .analysis-indicators small {
+  display: block;
+  color: #7b8198;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-indicators h3 {
+  margin: 14px 0;
+  color: #5b628e;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-indicators p {
+  margin: 0 0 18px;
+  padding-block: 14px;
+  border-block: 1px solid #dbe2ed;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-indicators strong {
+  display: block;
+  margin-top: auto;
+  padding-bottom: 14px;
+  color: #4b7397;
+  font-size: 32px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-criteria {
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-criteria > span {
+  color: #756b96;
+  font-size: 13px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-criteria ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-criteria li {
+  margin: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--aula-border);
+  border-radius: 10px;
+  background: var(--aula-soft);
+  color: #756b96;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-value > div:first-child {
+  background: #f3f8fc;
+  border-top: 3px solid #7e9aba;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-value > div:last-child {
+  border-top: 3px solid #9c85b8;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-methods > div {
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-methods > div:last-child {
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-premises {
+  margin-top: 20px;
+  padding: 26px;
+  border: 1px solid #e5d9ed;
+  border-radius: 15px;
+  background: #f9f5fc;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-premises span {
+  color: #87749c;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-premises strong {
+  display: block;
+  margin-top: 16px;
+  color: #76618e;
+  font-size: 24px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-analise-acoes .analysis-premises p {
+  margin: 16px 0 0;
+  font-size: 14px;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-analise-acoes .analysis-financials, .lesson-page.lesson-design.lesson-analise-acoes .analysis-indicators {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-analise-acoes .lesson-objectives ul, .lesson-page.lesson-design.lesson-analise-acoes .analysis-research, .lesson-page.lesson-design.lesson-analise-acoes .analysis-comparison, .lesson-page.lesson-design.lesson-analise-acoes .analysis-value, .lesson-page.lesson-design.lesson-analise-acoes .analysis-methods, .lesson-page.lesson-design.lesson-analise-acoes .analysis-timing > div, .lesson-page.lesson-design.lesson-analise-acoes .analysis-data dl {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-analise-acoes .analysis-data, .lesson-page.lesson-design.lesson-analise-acoes .analysis-premises {
+    padding: 20px;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-analise-acoes .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-analise-acoes .analysis-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-analise-acoes .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-analise-acoes .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-analise-acoes .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-analise-acoes .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-analise-acoes .diagnostic-actions, .lesson-page.lesson-design.lesson-analise-acoes .result-actions, .lesson-page.lesson-design.lesson-analise-acoes [data-lesson-progress], .lesson-page.lesson-design.lesson-analise-acoes [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-analise-acoes .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-analise-acoes .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-analise-acoes .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-analise-acoes .lesson-example, .lesson-page.lesson-design.lesson-analise-acoes .lesson-summary, .lesson-page.lesson-design.lesson-analise-acoes .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-analise-acoes .lesson-concepts ul, .lesson-page.lesson-design.lesson-analise-acoes .analysis-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-analise-acoes .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-analise-acoes .diagnostic-actions, .lesson-page.lesson-design.lesson-analise-acoes .result-actions, .lesson-page.lesson-design.lesson-analise-acoes [data-lesson-progress], .lesson-page.lesson-design.lesson-analise-acoes [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=09-introducao-a-analise-de-acoes.css.map */

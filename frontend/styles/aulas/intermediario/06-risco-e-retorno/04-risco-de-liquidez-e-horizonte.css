@@ -1,0 +1,670 @@
+.lesson-page.lesson-design.lesson-liquidez-horizonte {
+  --aula-accent: #53878a;
+  --aula-soft: #f2f9f8;
+  --aula-border: #cfe3e0;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #739c9d, transparent 75%), #2f5358;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-hero-panel .liquidity-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-hero-panel .liquidity-hero-total strong {
+  font-size: 25px;
+  color: #c7e8e4;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-summary {
+  padding: 26px;
+  border-color: #2f5358;
+  background: #2f5358;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-liquidez-horizonte [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte a:focus-visible, .lesson-page.lesson-design.lesson-liquidez-horizonte [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-hero-copy {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-hero-panel > div {
+  align-items: flex-start;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-hero-panel strong {
+  max-width: 72%;
+  white-space: normal;
+  text-align: right;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-hero-panel .liquidity-hero-total strong {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-note {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-caution {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #edddc3;
+  border-radius: 14px;
+  background: #fffaf1;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-caution strong {
+  color: #8a612b;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-caution p {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-document {
+  padding: 28px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-section h3 {
+  line-height: 1.4;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-document {
+    padding: 20px;
+  }
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-market-questions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-market-questions > div {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid #7ea7aa;
+  border-radius: 15px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-market-questions span {
+  color: #64868a;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-market-questions h3 {
+  margin: 14px 0 0;
+  color: #48787d;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-distinction, .lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-orders, .lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-concepts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0 0;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-distinction > div, .lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-orders > div, .lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-concepts > div {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-radius: 15px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-distinction span, .lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-orders span, .lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-concepts span {
+  color: #64868a;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-distinction h3, .lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-distinction dt, .lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-orders h3, .lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-orders dt, .lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-concepts h3, .lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-concepts dt {
+  margin: 14px 0;
+  color: #48787d;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-distinction p, .lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-distinction dd, .lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-orders p, .lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-orders dd, .lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-concepts p, .lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-concepts dd {
+  margin: 12px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-distinction strong, .lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-orders strong, .lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-concepts strong {
+  display: block;
+  margin: 14px 0;
+  color: #48787d;
+  font-size: 22px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-distinction > div:last-child {
+  background: #f8f5fb;
+  border-color: #dfd5ea;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-distinction > div:last-child h3 {
+  color: #78628b;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-position {
+  margin-top: 24px;
+  padding: 24px;
+  border: 1px solid #d2e0ed;
+  border-radius: 15px;
+  background: #f4f8fc;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-position span {
+  color: #70869b;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-position strong {
+  display: block;
+  margin-top: 14px;
+  color: #527795;
+  font-size: clamp(20px, 2.5vw, 27px);
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-order-book {
+  margin: 24px 0 0;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-order-book figcaption {
+  color: #48787d;
+  font-size: 17px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-depth-bar {
+  display: flex;
+  height: 44px;
+  margin: 20px 0;
+  overflow: hidden;
+  border-radius: 10px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-depth-bar span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20%;
+  background: #5f9392;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-depth-bar span:last-child {
+  width: 80%;
+  background: #dce9e8;
+  color: #426e72;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-orders {
+  margin-top: 0;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-orders > div:last-child {
+  background: #fcf8f0;
+  border-color: #e7dcc6;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-orders > div:last-child strong, .lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-orders > div:last-child b {
+  color: #947444;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-orders b {
+  color: #48787d;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-sale-result {
+  margin-top: 20px;
+  padding: 26px;
+  border-radius: 15px;
+  background: #2f5358;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-sale-result > span {
+  color: #c4dfe0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-sale-result strong {
+  display: block;
+  margin-top: 16px;
+  color: #fff;
+  font-size: clamp(20px, 2.6vw, 28px);
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-sale-result p {
+  margin: 16px 0 0;
+  color: #d3e7e7;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-discount {
+  margin-top: 20px;
+  padding: 24px;
+  border: 1px solid #e7d7bf;
+  border-radius: 15px;
+  background: #fffaf2;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-discount span {
+  color: #8c7959;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-discount strong {
+  display: block;
+  margin-top: 14px;
+  color: #947444;
+  font-size: 30px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-discount p {
+  margin: 14px 0 0;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-calendar-checks {
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-calendar-checks > span {
+  color: #64868a;
+  font-size: 13px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-calendar-checks ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-calendar-checks li {
+  margin: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--aula-border);
+  border-radius: 10px;
+  background: var(--aula-soft);
+  color: #64868a;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-deadlines {
+  margin: 24px 0 0;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-radius: 15px;
+  background: #f7fbfb;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-deadlines figcaption {
+  margin-bottom: 22px;
+  color: #48787d;
+  font-size: 16px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-deadlines > div {
+  display: grid;
+  grid-template-columns: 140px minmax(0, 1fr) 100px;
+  gap: 14px;
+  align-items: center;
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-deadlines > div > span {
+  color: #647d80;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-deadlines > div strong {
+  color: #48787d;
+  font-size: 14px;
+  text-align: right;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-deadline-track {
+  height: 16px;
+  overflow: hidden;
+  border-radius: 5px;
+  background: #e0eaea;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-deadline-track i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-deadline-track .liquidity-obligation {
+  width: 50%;
+  background: #b78c6b;
+}
+.lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-deadline-track .liquidity-payment {
+  width: 100%;
+  background: #669795;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-market-questions {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-deadlines > div {
+    grid-template-columns: 120px minmax(0, 1fr) 90px;
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-distinction, .lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-orders, .lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-concepts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-sale-result, .lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-deadlines {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-deadlines > div {
+    grid-template-columns: minmax(0, 1fr) 90px;
+  }
+  .lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-deadlines > div > span {
+    grid-column: 1/-1;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-liquidez-horizonte .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-liquidez-horizonte .diagnostic-actions, .lesson-page.lesson-design.lesson-liquidez-horizonte .result-actions, .lesson-page.lesson-design.lesson-liquidez-horizonte [data-lesson-progress], .lesson-page.lesson-design.lesson-liquidez-horizonte [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-liquidez-horizonte .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-example, .lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-summary, .lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-concepts ul, .lesson-page.lesson-design.lesson-liquidez-horizonte .liquidity-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-liquidez-horizonte .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-liquidez-horizonte .diagnostic-actions, .lesson-page.lesson-design.lesson-liquidez-horizonte .result-actions, .lesson-page.lesson-design.lesson-liquidez-horizonte [data-lesson-progress], .lesson-page.lesson-design.lesson-liquidez-horizonte [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=04-risco-de-liquidez-e-horizonte.css.map */

@@ -1,0 +1,604 @@
+.lesson-page.lesson-design.lesson-retornos-liquidos {
+  --aula-accent: #428267;
+  --aula-soft: #f1f9f5;
+  --aula-border: #cfe5d9;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #4d876e, transparent 75%), #294b3f;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-hero-panel .net-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-hero-panel .net-hero-total strong {
+  font-size: 25px;
+  color: #b4e2cb;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .lesson-summary {
+  padding: 26px;
+  border-color: #294b3f;
+  background: #294b3f;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-retornos-liquidos [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos a:focus-visible, .lesson-page.lesson-design.lesson-retornos-liquidos [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .lesson-hero-copy {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-hero-panel > div {
+  align-items: flex-start;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-hero-panel strong {
+  max-width: 72%;
+  white-space: normal;
+  text-align: right;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-hero-panel .net-hero-total strong {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-note {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-caution {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #edddc3;
+  border-radius: 14px;
+  background: #fffaf1;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-caution strong {
+  color: #8a612b;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-caution p {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-document {
+  padding: 28px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .lesson-section h3 {
+  line-height: 1.4;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-retornos-liquidos .net-document {
+    padding: 20px;
+  }
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-tax-table {
+  margin: 24px 0;
+  overflow: hidden;
+  border: 1px solid #cfe4dd;
+  border-radius: 15px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-tax-table table {
+  width: 100%;
+  min-width: 0;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-tax-table caption {
+  padding: 20px;
+  background: #edf7f2;
+  color: #356f5d;
+  text-align: left;
+  font-size: 17px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-tax-table th, .lesson-page.lesson-design.lesson-retornos-liquidos .net-tax-table td {
+  padding: 17px 20px;
+  border: 0;
+  border-bottom: 1px solid #deece5;
+  white-space: normal;
+  text-align: left;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-tax-table thead {
+  background: #f6fbf8;
+  color: #5c7f70;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-tax-table tbody tr:nth-child(even) {
+  background: #f7fbf9;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-tax-table tbody td:last-child {
+  color: #356f5d;
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-tax-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-tax-base, .lesson-page.lesson-design.lesson-retornos-liquidos .net-example-start, .lesson-page.lesson-design.lesson-retornos-liquidos .net-deductions, .lesson-page.lesson-design.lesson-retornos-liquidos .net-comparison {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-tax-base > div, .lesson-page.lesson-design.lesson-retornos-liquidos .net-example-start > div, .lesson-page.lesson-design.lesson-retornos-liquidos .net-deductions > div, .lesson-page.lesson-design.lesson-retornos-liquidos .net-comparison > div {
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-radius: 15px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-tax-base span, .lesson-page.lesson-design.lesson-retornos-liquidos .net-tax-base small, .lesson-page.lesson-design.lesson-retornos-liquidos .net-example-start span, .lesson-page.lesson-design.lesson-retornos-liquidos .net-example-start small, .lesson-page.lesson-design.lesson-retornos-liquidos .net-deductions span, .lesson-page.lesson-design.lesson-retornos-liquidos .net-deductions small, .lesson-page.lesson-design.lesson-retornos-liquidos .net-comparison span, .lesson-page.lesson-design.lesson-retornos-liquidos .net-comparison small {
+  display: block;
+  color: #668578;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-tax-base h3, .lesson-page.lesson-design.lesson-retornos-liquidos .net-example-start h3, .lesson-page.lesson-design.lesson-retornos-liquidos .net-deductions h3, .lesson-page.lesson-design.lesson-retornos-liquidos .net-comparison h3 {
+  margin: 12px 0;
+  color: #397660;
+  font-size: 22px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-tax-base strong, .lesson-page.lesson-design.lesson-retornos-liquidos .net-example-start strong, .lesson-page.lesson-design.lesson-retornos-liquidos .net-deductions strong, .lesson-page.lesson-design.lesson-retornos-liquidos .net-comparison strong {
+  display: block;
+  margin: 12px 0;
+  color: #397660;
+  font-size: 28px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-tax-base p, .lesson-page.lesson-design.lesson-retornos-liquidos .net-example-start p, .lesson-page.lesson-design.lesson-retornos-liquidos .net-deductions p, .lesson-page.lesson-design.lesson-retornos-liquidos .net-comparison p {
+  margin: 12px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-waterfall {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 20px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-waterfall li {
+  margin: 0;
+  padding: 22px;
+  border: 1px solid #d5e6df;
+  border-top: 3px solid #74a894;
+  border-radius: 14px;
+  background: #f3faf6;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-waterfall li:nth-child(2) {
+  border-color: #eaddc6;
+  border-top-color: #bea06f;
+  background: #fffbf3;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-waterfall li:nth-child(2) strong {
+  color: #92703c;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-waterfall span, .lesson-page.lesson-design.lesson-retornos-liquidos .net-waterfall small {
+  display: block;
+  color: #71857c;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-waterfall strong {
+  display: block;
+  margin: 14px 0;
+  color: #38705c;
+  font-size: 28px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-redemption {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  padding: 26px;
+  border-radius: 15px;
+  background: #274c40;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-redemption span, .lesson-page.lesson-design.lesson-retornos-liquidos .net-redemption small {
+  display: block;
+  color: #c0dccd;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-redemption strong {
+  display: block;
+  margin: 14px 0;
+  color: #fff;
+  font-size: 32px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-redemption > div:last-child strong {
+  color: #b4e2cb;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-comparison > div {
+  background: #f4f7fc;
+  border-color: #d6e2ee;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-comparison > div:last-child {
+  background: #eff9f3;
+  border-color: #cce5d7;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-comparison h3 {
+  color: #3c647f;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-comparison strong {
+  padding-top: 18px;
+  border-top: 1px solid #d5e4e2;
+  font-size: 27px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-comparison-math {
+  margin-top: 22px;
+  color: #608078;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-equivalence {
+  margin-top: 20px;
+  padding: 26px;
+  border: 1px solid #cce3d6;
+  border-radius: 15px;
+  background: #f2faf5;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-equivalence span {
+  color: #648474;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-equivalence strong {
+  display: block;
+  margin-top: 14px;
+  color: #326d55;
+  font-size: clamp(20px, 2.5vw, 28px);
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-retornos-liquidos .net-equivalence p {
+  margin: 14px 0 0;
+  font-size: 13px;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-retornos-liquidos .net-waterfall {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-retornos-liquidos .net-tax-base, .lesson-page.lesson-design.lesson-retornos-liquidos .net-example-start, .lesson-page.lesson-design.lesson-retornos-liquidos .net-deductions, .lesson-page.lesson-design.lesson-retornos-liquidos .net-comparison, .lesson-page.lesson-design.lesson-retornos-liquidos .net-redemption {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-retornos-liquidos .net-tax-table caption {
+    padding: 16px;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-retornos-liquidos .net-tax-table th, .lesson-page.lesson-design.lesson-retornos-liquidos .net-tax-table td {
+    padding: 14px 12px;
+  }
+  .lesson-page.lesson-design.lesson-retornos-liquidos .net-equivalence {
+    padding: 20px;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-retornos-liquidos .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-retornos-liquidos .net-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-retornos-liquidos .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-retornos-liquidos .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-retornos-liquidos .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-retornos-liquidos .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-retornos-liquidos .diagnostic-actions, .lesson-page.lesson-design.lesson-retornos-liquidos .result-actions, .lesson-page.lesson-design.lesson-retornos-liquidos [data-lesson-progress], .lesson-page.lesson-design.lesson-retornos-liquidos [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-retornos-liquidos .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-retornos-liquidos .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-retornos-liquidos .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-retornos-liquidos .lesson-example, .lesson-page.lesson-design.lesson-retornos-liquidos .lesson-summary, .lesson-page.lesson-design.lesson-retornos-liquidos .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-retornos-liquidos .lesson-concepts ul, .lesson-page.lesson-design.lesson-retornos-liquidos .net-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-retornos-liquidos .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-retornos-liquidos .diagnostic-actions, .lesson-page.lesson-design.lesson-retornos-liquidos .result-actions, .lesson-page.lesson-design.lesson-retornos-liquidos [data-lesson-progress], .lesson-page.lesson-design.lesson-retornos-liquidos [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=09-tributacao-e-retornos-liquidos.css.map */

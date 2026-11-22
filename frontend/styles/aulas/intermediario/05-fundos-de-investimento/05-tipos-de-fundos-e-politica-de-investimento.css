@@ -1,0 +1,632 @@
+.lesson-page.lesson-design.lesson-tipos-politica-fundos {
+  --aula-accent: #4d8278;
+  --aula-soft: #f3faf7;
+  --aula-border: #d0e4db;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #56877f, transparent 75%), #2c4b46;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-hero-panel .policy-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-hero-panel .policy-hero-total strong {
+  font-size: 25px;
+  color: #bee3d4;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-summary {
+  padding: 26px;
+  border-color: #2c4b46;
+  background: #2c4b46;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-tipos-politica-fundos [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos a:focus-visible, .lesson-page.lesson-design.lesson-tipos-politica-fundos [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-hero-copy {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-hero-panel > div {
+  align-items: flex-start;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-hero-panel strong {
+  max-width: 72%;
+  white-space: normal;
+  text-align: right;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-hero-panel .policy-hero-total strong {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-note {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-caution {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #edddc3;
+  border-radius: 14px;
+  background: #fffaf1;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-caution strong {
+  color: #8a612b;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-caution p {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-document {
+  padding: 28px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-section h3 {
+  line-height: 1.4;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-document {
+    padding: 20px;
+  }
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-types {
+  margin: 24px 0;
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 15px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-types table {
+  width: 100%;
+  min-width: 0;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-types caption {
+  padding: 22px;
+  background: #edf7f5;
+  color: #3d7873;
+  text-align: left;
+  font-size: 17px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-types th, .lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-types td {
+  padding: 20px;
+  border: 0;
+  border-bottom: 1px solid #dfeae8;
+  white-space: normal;
+  text-align: left;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-types th:first-child {
+  width: 30%;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-types thead {
+  color: #617f82;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-types tbody td:first-child {
+  border-left: 4px solid #75a895;
+  color: #487b6b;
+  font-size: 18px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-types tbody tr:nth-child(2) td:first-child {
+  border-left-color: #8f81b1;
+  color: #796b96;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-types tbody tr:nth-child(3) td:first-child {
+  border-left-color: #7d9cbd;
+  color: #547a9e;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-types tbody tr:nth-child(4) td:first-child {
+  border-left-color: #bfa476;
+  color: #937747;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-types tbody tr:nth-child(even) {
+  background: #f7faf9;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-types tbody tr:last-child td {
+  border-bottom: 0;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-checklist, .lesson-page.lesson-design.lesson-tipos-politica-fundos .fee-base-factors {
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-checklist > span, .lesson-page.lesson-design.lesson-tipos-politica-fundos .fee-base-factors > span {
+  color: #54847c;
+  font-size: 13px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-checklist ul, .lesson-page.lesson-design.lesson-tipos-politica-fundos .fee-base-factors ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-checklist li, .lesson-page.lesson-design.lesson-tipos-politica-fundos .fee-base-factors li {
+  margin: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--aula-border);
+  border-radius: 10px;
+  background: var(--aula-soft);
+  color: #54847c;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-derivatives, .lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-comparison, .lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-concepts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-derivatives > div, .lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-comparison > div, .lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-concepts > div {
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-radius: 15px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-derivatives > div:last-child, .lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-comparison > div:last-child, .lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-concepts > div:last-child {
+  border-color: #e6d9ec;
+  background: #faf5fc;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-derivatives span, .lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-comparison span, .lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-concepts span {
+  color: #758a86;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-derivatives h3, .lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-derivatives dt, .lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-comparison h3, .lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-comparison dt, .lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-concepts h3, .lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-concepts dt {
+  margin: 14px 0;
+  color: #477c74;
+  font-size: 22px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-derivatives p, .lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-derivatives dd, .lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-comparison p, .lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-comparison dd, .lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-concepts p, .lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-concepts dd {
+  margin: 12px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-derivatives strong, .lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-comparison strong, .lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-concepts strong {
+  display: block;
+  margin-top: 14px;
+  color: #477c74;
+  font-size: 21px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-same-type {
+  margin-top: 24px;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-radius: 15px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-same-type span {
+  color: #708b85;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-same-type strong {
+  display: block;
+  margin-top: 14px;
+  color: #477c74;
+  font-size: 30px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-same-type p {
+  margin: 14px 0 0;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-comparison > div:first-child {
+  border-color: #d6e3ee;
+  background: #f4f8fc;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-comparison > div:first-child h3 {
+  color: #527693;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-comparison > div:last-child {
+  border-color: #eadcc7;
+  background: #fffbf4;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-comparison > div:last-child h3 {
+  color: #957545;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-decision {
+  margin-top: 20px;
+  padding: 26px;
+  border-radius: 15px;
+  background: #2d4e49;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-decision strong {
+  color: #fff;
+  font-size: 23px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-decision p {
+  margin: 16px 0 0;
+  color: #c6e1d8;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-classifications {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-classifications > div {
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid #7fa69b;
+  border-radius: 15px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-classifications span {
+  color: #6c8a82;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-classifications h3 {
+  margin: 14px 0;
+  color: #477c74;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-classifications p {
+  margin: 0;
+  font-size: 14px;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-classifications {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-derivatives, .lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-comparison, .lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-concepts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-types caption {
+    padding: 16px;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-types th, .lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-types td {
+    padding: 15px 12px;
+    font-size: 13px;
+  }
+  .lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-types th:first-child {
+    width: 35%;
+  }
+  .lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-types tbody td:first-child {
+    font-size: 15px;
+    overflow-wrap: anywhere;
+  }
+  .lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-decision {
+    padding: 20px;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-tipos-politica-fundos .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-tipos-politica-fundos .diagnostic-actions, .lesson-page.lesson-design.lesson-tipos-politica-fundos .result-actions, .lesson-page.lesson-design.lesson-tipos-politica-fundos [data-lesson-progress], .lesson-page.lesson-design.lesson-tipos-politica-fundos [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-tipos-politica-fundos .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-example, .lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-summary, .lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-concepts ul, .lesson-page.lesson-design.lesson-tipos-politica-fundos .policy-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-tipos-politica-fundos .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-tipos-politica-fundos .diagnostic-actions, .lesson-page.lesson-design.lesson-tipos-politica-fundos .result-actions, .lesson-page.lesson-design.lesson-tipos-politica-fundos [data-lesson-progress], .lesson-page.lesson-design.lesson-tipos-politica-fundos [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=05-tipos-de-fundos-e-politica-de-investimento.css.map */

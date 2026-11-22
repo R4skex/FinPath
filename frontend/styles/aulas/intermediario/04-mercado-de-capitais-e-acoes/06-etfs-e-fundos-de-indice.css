@@ -1,0 +1,626 @@
+.lesson-page.lesson-design.lesson-etfs-indice {
+  --aula-accent: #796b9b;
+  --aula-soft: #f7f5fc;
+  --aula-border: #e0d9ef;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #7876a1, transparent 75%), #393b55;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-hero-panel .etf-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-hero-panel .etf-hero-total strong {
+  font-size: 25px;
+  color: #d2ccf5;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-etfs-indice .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-etfs-indice .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-etfs-indice .lesson-summary {
+  padding: 26px;
+  border-color: #393b55;
+  background: #393b55;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-etfs-indice .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-etfs-indice [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice a:focus-visible, .lesson-page.lesson-design.lesson-etfs-indice [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .lesson-hero-copy {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-hero-panel > div {
+  align-items: flex-start;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-hero-panel strong {
+  max-width: 72%;
+  white-space: normal;
+  text-align: right;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-hero-panel .etf-hero-total strong {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-note {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-caution {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #edddc3;
+  border-radius: 14px;
+  background: #fffaf1;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-caution strong {
+  color: #8a612b;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-caution p {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-document {
+  padding: 28px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .lesson-section h3 {
+  line-height: 1.4;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-etfs-indice .etf-document {
+    padding: 20px;
+  }
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-structure {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-structure > div {
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid #8a83b2;
+  border-radius: 14px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-structure span {
+  color: #84779e;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-structure h3 {
+  margin: 14px 0;
+  color: #645b8c;
+  font-size: 21px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-structure p {
+  margin: 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-prices, .lesson-page.lesson-design.lesson-etfs-indice .etf-tracking {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-prices > div, .lesson-page.lesson-design.lesson-etfs-indice .etf-tracking > div {
+  padding: 24px;
+  border: 1px solid #d5e2ef;
+  border-radius: 15px;
+  background: #f3f8fc;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-prices > div:last-child, .lesson-page.lesson-design.lesson-etfs-indice .etf-tracking > div:last-child {
+  border-color: #e1d8ef;
+  background: #f8f5fc;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-prices span, .lesson-page.lesson-design.lesson-etfs-indice .etf-tracking span {
+  color: #7c7f9b;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-prices h3, .lesson-page.lesson-design.lesson-etfs-indice .etf-tracking h3 {
+  margin: 14px 0;
+  color: #605b89;
+  font-size: 22px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-prices p, .lesson-page.lesson-design.lesson-etfs-indice .etf-tracking p {
+  margin: 12px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-price-bridge {
+  margin-top: 20px;
+  padding: 24px;
+  border: 1px solid #dcd7ec;
+  border-radius: 14px;
+  background: #f6f4fc;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-price-bridge strong {
+  color: #6e5d90;
+  font-size: 20px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-price-bridge p {
+  margin: 12px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-trading-factors, .lesson-page.lesson-design.lesson-etfs-indice .etf-causes {
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-trading-factors > span, .lesson-page.lesson-design.lesson-etfs-indice .etf-causes > span {
+  color: #7d6c96;
+  font-size: 13px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-trading-factors ul, .lesson-page.lesson-design.lesson-etfs-indice .etf-causes ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-trading-factors li, .lesson-page.lesson-design.lesson-etfs-indice .etf-causes li {
+  margin: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--aula-border);
+  border-radius: 10px;
+  background: var(--aula-soft);
+  color: #7d6c96;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-investment {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 16px;
+  align-items: center;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-investment > div {
+  padding: 24px;
+  border: 1px solid #d5e2ef;
+  border-radius: 15px;
+  background: #f3f8fc;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-investment > div:last-child {
+  border-color: #cfe5dc;
+  background: #f2faf6;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-investment > div:last-child strong {
+  color: #447d65;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-investment span {
+  color: #71859b;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-investment strong {
+  display: block;
+  margin-top: 14px;
+  color: #4a7195;
+  font-size: 30px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-investment > b {
+  text-align: center;
+  color: #9a90b1;
+  font-size: 28px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-return-calculation {
+  margin-top: 20px;
+  padding: 26px;
+  border-radius: 15px;
+  background: #3a3c59;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-return-calculation span {
+  color: #d2cce7;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-return-calculation strong {
+  display: block;
+  margin-top: 16px;
+  color: #fff;
+  font-size: clamp(18px, 2.5vw, 27px);
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-return-calculation p {
+  margin: 16px 0 0;
+  color: #d2cce7;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-performance {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-performance > div {
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-radius: 15px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-performance > div:last-child {
+  border-color: #d5e2ef;
+  background: #f3f8fc;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-performance > div:last-child strong {
+  color: #4a7195;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-performance span {
+  color: #7c7f9b;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-performance strong {
+  display: block;
+  margin-top: 14px;
+  color: #71618f;
+  font-size: 34px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-difference {
+  margin-top: 20px;
+  padding: 24px;
+  border: 1px solid #ebdcc5;
+  border-radius: 15px;
+  background: #fffaf2;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-difference span {
+  color: #90754f;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-difference strong {
+  display: block;
+  margin-top: 14px;
+  color: #8b6839;
+  font-size: 26px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-etfs-indice .etf-difference p {
+  margin: 14px 0 0;
+  font-size: 13px;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-etfs-indice .etf-structure {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-etfs-indice .etf-prices, .lesson-page.lesson-design.lesson-etfs-indice .etf-tracking, .lesson-page.lesson-design.lesson-etfs-indice .etf-investment, .lesson-page.lesson-design.lesson-etfs-indice .etf-performance {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-etfs-indice .etf-investment > b {
+    transform: rotate(90deg);
+  }
+  .lesson-page.lesson-design.lesson-etfs-indice .etf-return-calculation {
+    padding: 20px;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-etfs-indice .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-etfs-indice .etf-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-etfs-indice .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-etfs-indice .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-etfs-indice .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-etfs-indice .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-etfs-indice .diagnostic-actions, .lesson-page.lesson-design.lesson-etfs-indice .result-actions, .lesson-page.lesson-design.lesson-etfs-indice [data-lesson-progress], .lesson-page.lesson-design.lesson-etfs-indice [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-etfs-indice .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-etfs-indice .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-etfs-indice .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-etfs-indice .lesson-example, .lesson-page.lesson-design.lesson-etfs-indice .lesson-summary, .lesson-page.lesson-design.lesson-etfs-indice .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-etfs-indice .lesson-concepts ul, .lesson-page.lesson-design.lesson-etfs-indice .etf-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-etfs-indice .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-etfs-indice .diagnostic-actions, .lesson-page.lesson-design.lesson-etfs-indice .result-actions, .lesson-page.lesson-design.lesson-etfs-indice [data-lesson-progress], .lesson-page.lesson-design.lesson-etfs-indice [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=06-etfs-e-fundos-de-indice.css.map */

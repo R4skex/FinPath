@@ -1,0 +1,644 @@
+.lesson-page.lesson-design.lesson-selecao-fundos {
+  --aula-accent: #4c7d88;
+  --aula-soft: #f2f8fa;
+  --aula-border: #cfe1e6;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #648b97, transparent 75%), #294952;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-hero-panel .selection-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-hero-panel .selection-hero-total strong {
+  font-size: 25px;
+  color: #c7e7ed;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .lesson-summary {
+  padding: 26px;
+  border-color: #294952;
+  background: #294952;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-selecao-fundos [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos a:focus-visible, .lesson-page.lesson-design.lesson-selecao-fundos [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .lesson-hero-copy {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-hero-panel > div {
+  align-items: flex-start;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-hero-panel strong {
+  max-width: 72%;
+  white-space: normal;
+  text-align: right;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-hero-panel .selection-hero-total strong {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-note {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-caution {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #edddc3;
+  border-radius: 14px;
+  background: #fffaf1;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-caution strong {
+  color: #8a612b;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-caution p {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-document {
+  padding: 28px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .lesson-section h3 {
+  line-height: 1.4;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-selecao-fundos .selection-document {
+    padding: 20px;
+  }
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-documents {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-documents > div {
+  position: relative;
+  min-width: 0;
+  padding: 26px 22px;
+  border: 1px solid var(--aula-border);
+  border-top: 4px solid #6f9da3;
+  border-radius: 4px 4px 15px 15px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-documents span {
+  color: #5e7e86;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-documents h3 {
+  margin: 14px 0;
+  color: #3b6c77;
+  font-size: 21px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-documents p {
+  margin: 12px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-reading {
+  margin-top: 24px;
+  padding: 24px;
+  border: 1px solid #d5e0e9;
+  border-radius: 15px;
+  background: #f8fbfd;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-reading > span {
+  display: block;
+  margin-bottom: 14px;
+  color: #567680;
+  font-size: 13px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-reading dl {
+  margin: 0;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-reading dl > div {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.3fr);
+  gap: 20px;
+  padding: 18px 0;
+  border-top: 1px solid #dfe8ee;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-reading dt {
+  color: #3b6c77;
+  font-size: 15px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-reading dd {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-comparison {
+  margin: 24px 0;
+  overflow: hidden;
+  border: 1px solid #d0e1e6;
+  border-radius: 15px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-comparison table {
+  width: 100%;
+  min-width: 0;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-comparison caption {
+  padding: 22px;
+  background: #edf6f7;
+  color: #3b6c77;
+  text-align: left;
+  font-size: 17px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-comparison th, .lesson-page.lesson-design.lesson-selecao-fundos .selection-comparison td {
+  padding: 20px 16px;
+  border: 0;
+  border-bottom: 1px solid #dfe8ee;
+  white-space: normal;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-comparison th:first-child {
+  width: 27%;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-comparison thead {
+  background: #f6fafb;
+  color: #567680;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-comparison tbody td:first-child {
+  color: #3b6c77;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-comparison tbody td:nth-child(2) {
+  background: #f3f8f5;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-comparison tbody td:nth-child(3) {
+  background: #fcf8f1;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-comparison tbody tr:last-child td {
+  border-bottom: 0;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-decision {
+  margin-top: 24px;
+  padding: 26px;
+  border-radius: 15px;
+  background: #294c58;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-decision span {
+  color: #bedce3;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-decision h3 {
+  margin: 14px 0;
+  color: #fff;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-decision p {
+  margin: 14px 0 0;
+  color: #d1e4e9;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-criteria {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-criteria > div {
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-criteria span {
+  color: #5e7e86;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-criteria strong {
+  display: block;
+  margin-top: 12px;
+  color: #3b6c77;
+  font-size: 18px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-checklist {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: selection-step;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-checklist li {
+  position: relative;
+  min-width: 0;
+  margin: 0;
+  padding: 24px 22px 24px 70px;
+  border: 1px solid var(--aula-border);
+  border-radius: 15px;
+  background: var(--aula-soft);
+  font-size: 15px;
+  line-height: 1.7;
+  counter-increment: selection-step;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-checklist li::before {
+  content: "0" counter(selection-step);
+  position: absolute;
+  top: 22px;
+  left: 22px;
+  color: #568590;
+  font-size: 23px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-concepts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0 0;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-concepts > div {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-radius: 15px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-concepts dt {
+  margin: 0 0 14px;
+  color: #3b6c77;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-selecao-fundos .selection-concepts dd {
+  margin: 0;
+  font-size: 14px;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-selecao-fundos .selection-documents, .lesson-page.lesson-design.lesson-selecao-fundos .selection-criteria {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-selecao-fundos .selection-concepts, .lesson-page.lesson-design.lesson-selecao-fundos .selection-checklist {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-selecao-fundos .selection-reading, .lesson-page.lesson-design.lesson-selecao-fundos .selection-decision {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-selecao-fundos .selection-reading dl > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+  .lesson-page.lesson-design.lesson-selecao-fundos .selection-comparison th, .lesson-page.lesson-design.lesson-selecao-fundos .selection-comparison td {
+    padding: 14px 9px;
+    font-size: 12px;
+    line-height: 1.6;
+  }
+  .lesson-page.lesson-design.lesson-selecao-fundos .selection-comparison caption {
+    padding: 16px;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-selecao-fundos .selection-comparison th:first-child {
+    width: 28%;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-selecao-fundos .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-selecao-fundos .selection-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-selecao-fundos .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-selecao-fundos .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-selecao-fundos .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-selecao-fundos .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-selecao-fundos .diagnostic-actions, .lesson-page.lesson-design.lesson-selecao-fundos .result-actions, .lesson-page.lesson-design.lesson-selecao-fundos [data-lesson-progress], .lesson-page.lesson-design.lesson-selecao-fundos [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-selecao-fundos .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-selecao-fundos .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-selecao-fundos .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-selecao-fundos .lesson-example, .lesson-page.lesson-design.lesson-selecao-fundos .lesson-summary, .lesson-page.lesson-design.lesson-selecao-fundos .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-selecao-fundos .lesson-concepts ul, .lesson-page.lesson-design.lesson-selecao-fundos .selection-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-selecao-fundos .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-selecao-fundos .diagnostic-actions, .lesson-page.lesson-design.lesson-selecao-fundos .result-actions, .lesson-page.lesson-design.lesson-selecao-fundos [data-lesson-progress], .lesson-page.lesson-design.lesson-selecao-fundos [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=10-documentos-governanca-e-selecao-de-fundos.css.map */

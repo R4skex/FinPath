@@ -1,0 +1,626 @@
+.lesson-page.lesson-design.lesson-direitos-acionista {
+  --aula-accent: #776396;
+  --aula-soft: #f7f5fc;
+  --aula-border: #dfd8ee;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #7b6a99, transparent 75%), #3e3551;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-hero-panel .equity-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-hero-panel .equity-hero-total strong {
+  font-size: 25px;
+  color: #d9c6f4;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .lesson-summary {
+  padding: 26px;
+  border-color: #3e3551;
+  background: #3e3551;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-direitos-acionista [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista a:focus-visible, .lesson-page.lesson-design.lesson-direitos-acionista [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .lesson-hero-copy {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-hero-panel > div {
+  align-items: flex-start;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-hero-panel strong {
+  max-width: 72%;
+  white-space: normal;
+  text-align: right;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-hero-panel .equity-hero-total strong {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-note {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-caution {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #edddc3;
+  border-radius: 14px;
+  background: #fffaf1;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-caution strong {
+  color: #8a612b;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-caution p {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-document {
+  padding: 28px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .lesson-section h3 {
+  line-height: 1.4;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-direitos-acionista .equity-document {
+    padding: 20px;
+  }
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-instrument {
+  --equity-color: #486e9b;
+  --equity-soft: #f2f7fd;
+  --equity-border: #d3e1ef;
+  padding: 28px;
+  border: 1px solid var(--equity-border);
+  border-top: 3px solid var(--equity-color);
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-instrument h2 {
+  margin-top: 18px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-pn {
+  --equity-color: #80639d;
+  --equity-soft: #f9f5fc;
+  --equity-border: #e4d9ee;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-instrument-label {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-instrument-label b {
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  flex-shrink: 0;
+  border: 1px solid var(--equity-border);
+  border-radius: 14px;
+  background: var(--equity-soft);
+  color: var(--equity-color);
+  font-size: 22px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-instrument-label span {
+  color: var(--equity-color);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-on .equity-note {
+  background: var(--equity-soft);
+  border-left-color: var(--equity-color);
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-preferences, .lesson-page.lesson-design.lesson-direitos-acionista .equity-analysis {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-preferences > div, .lesson-page.lesson-design.lesson-direitos-acionista .equity-analysis > div {
+  padding: 22px;
+  border: 1px solid #e4d9ee;
+  border-radius: 14px;
+  background: #f9f5fc;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-preferences span, .lesson-page.lesson-design.lesson-direitos-acionista .equity-analysis span {
+  display: block;
+  color: #8b789c;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-preferences strong, .lesson-page.lesson-design.lesson-direitos-acionista .equity-analysis strong {
+  display: block;
+  margin-top: 12px;
+  color: #7a5d96;
+  font-size: 20px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-preferences p, .lesson-page.lesson-design.lesson-direitos-acionista .equity-analysis p {
+  margin: 12px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-rights {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-rights > div {
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-rights span {
+  color: #7e769b;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-rights h3 {
+  margin: 12px 0 0;
+  color: #625584;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-reading {
+  margin-top: 20px;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-radius: 15px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-reading > span {
+  color: #75648e;
+  font-size: 13px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-reading ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-reading li {
+  margin: 0;
+  padding: 10px 14px;
+  border: 1px solid var(--aula-border);
+  border-radius: 9px;
+  background: var(--aula-soft);
+  color: #75648e;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-holding {
+  margin-top: 24px;
+  padding: 24px;
+  border: 1px solid #d4e2ef;
+  border-radius: 15px;
+  background: #f3f8fc;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-holding span {
+  color: #69849c;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-holding strong {
+  display: block;
+  margin-top: 12px;
+  color: #456b94;
+  font-size: 30px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-holding p {
+  margin: 12px 0 0;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-dilution {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-dilution > div {
+  padding: 24px;
+  border: 1px solid #d5e1f0;
+  border-radius: 15px;
+  background: #f4f8fd;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-dilution > div:last-child {
+  border-color: #e2d9ed;
+  background: #f9f5fc;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-dilution span, .lesson-page.lesson-design.lesson-direitos-acionista .equity-dilution small {
+  display: block;
+  color: #7b7a98;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-dilution h3 {
+  margin: 12px 0;
+  color: #60658b;
+  font-size: 21px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-dilution strong {
+  display: block;
+  margin: 18px 0 12px;
+  color: #625584;
+  font-size: 38px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-dilution .equity-formula {
+  margin: 20px 0 0;
+  padding-block: 16px;
+  border-block: 1px solid #dce0ee;
+  color: #6b7595;
+  font-size: 15px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-dilution-result {
+  margin-top: 20px;
+  padding: 26px;
+  border-radius: 15px;
+  background: #3e3855;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-dilution-result span {
+  color: #d2c7e6;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-dilution-result strong {
+  display: block;
+  margin-top: 16px;
+  color: #fff;
+  font-size: 30px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-dilution-result p {
+  margin: 16px 0 0;
+  color: #d2c7e6;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-direitos-acionista .equity-analysis > div {
+  background: #f6f5fc;
+  border-color: #dfd9ed;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-direitos-acionista .equity-rights {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-direitos-acionista .equity-preferences, .lesson-page.lesson-design.lesson-direitos-acionista .equity-analysis, .lesson-page.lesson-design.lesson-direitos-acionista .equity-dilution {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-direitos-acionista .equity-instrument, .lesson-page.lesson-design.lesson-direitos-acionista .equity-dilution-result {
+    padding: 20px;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-direitos-acionista .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-direitos-acionista .equity-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-direitos-acionista .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-direitos-acionista .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-direitos-acionista .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-direitos-acionista .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-direitos-acionista .diagnostic-actions, .lesson-page.lesson-design.lesson-direitos-acionista .result-actions, .lesson-page.lesson-design.lesson-direitos-acionista [data-lesson-progress], .lesson-page.lesson-design.lesson-direitos-acionista [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-direitos-acionista .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-direitos-acionista .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-direitos-acionista .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-direitos-acionista .lesson-example, .lesson-page.lesson-design.lesson-direitos-acionista .lesson-summary, .lesson-page.lesson-design.lesson-direitos-acionista .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-direitos-acionista .lesson-concepts ul, .lesson-page.lesson-design.lesson-direitos-acionista .equity-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-direitos-acionista .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-direitos-acionista .diagnostic-actions, .lesson-page.lesson-design.lesson-direitos-acionista .result-actions, .lesson-page.lesson-design.lesson-direitos-acionista [data-lesson-progress], .lesson-page.lesson-design.lesson-direitos-acionista [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=02-acoes-on-pn-e-direitos-do-acionista.css.map */

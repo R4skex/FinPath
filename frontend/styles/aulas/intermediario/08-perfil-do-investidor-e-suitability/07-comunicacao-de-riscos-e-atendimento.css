@@ -1,0 +1,685 @@
+.lesson-page.lesson-design.lesson-comunicacao-suitability {
+  --aula-accent: #577f96;
+  --aula-soft: #f2f7fb;
+  --aula-border: #d3e1ec;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #85a4b6, transparent 75%), #304b60;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-hero-panel .clarity-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-hero-panel .clarity-hero-total strong {
+  font-size: 25px;
+  color: #d5eafa;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-summary {
+  padding: 26px;
+  border-color: #304b60;
+  background: #304b60;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-comunicacao-suitability [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability a:focus-visible, .lesson-page.lesson-design.lesson-comunicacao-suitability [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-hero-copy {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-hero-panel > div {
+  align-items: flex-start;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-hero-panel strong {
+  max-width: 72%;
+  white-space: normal;
+  text-align: right;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-hero-panel .clarity-hero-total strong {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-note {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-caution {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #edddc3;
+  border-radius: 14px;
+  background: #fffaf1;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-caution strong {
+  color: #8a612b;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-caution p {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-document {
+  padding: 28px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-section h3 {
+  line-height: 1.4;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-document {
+    padding: 20px;
+  }
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-information, .lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-interests {
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-information > span, .lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-interests > span {
+  color: #738a9c;
+  font-size: 13px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-information ul, .lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-interests ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-information li, .lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-interests li {
+  margin: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--aula-border);
+  border-radius: 10px;
+  background: var(--aula-soft);
+  color: #4f738c;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-meanings {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-meanings > div {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid #8ba7ba;
+  border-radius: 14px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-meanings span {
+  color: #738a9c;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-meanings h3 {
+  margin: 14px 0;
+  color: #4f738c;
+  font-size: 20px;
+  line-height: 1.45;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-meanings p {
+  margin: 12px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-calculation {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-calculation > div {
+  min-width: 0;
+  padding: 22px 12px;
+  border: 1px solid var(--aula-border);
+  border-radius: 13px;
+  background: var(--aula-soft);
+  text-align: center;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-calculation div > span {
+  display: block;
+  color: #738a9c;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-calculation strong {
+  display: block;
+  margin-top: 16px;
+  color: #4f738c;
+  font-size: 27px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-calculation > span {
+  color: #91a6b6;
+  font-size: 24px;
+  text-align: center;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-calculation > div:last-child {
+  border-color: #e7d8c2;
+  background: #fcf7ef;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-calculation > div:last-child strong {
+  color: #96764b;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-balance {
+  margin: 24px 0 0;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-radius: 15px;
+  background: #fbfdff;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-balance figcaption {
+  color: #4f738c;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-balance-bar {
+  display: flex;
+  height: 26px;
+  margin-top: 22px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-balance-bar > span {
+  width: 88%;
+  background: #829fb6;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-balance-bar > span:last-child {
+  width: 12%;
+  background: #b39b77;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-balance-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 14px;
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-balance-legend > span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #6b8295;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-balance-legend i {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  background: #829fb6;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-balance-legend > span:last-child {
+  color: #96764b;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-balance-legend > span:last-child i {
+  background: #b39b77;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-result {
+  margin-top: 24px;
+  padding: 26px;
+  border-radius: 15px;
+  background: #304b60;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-result > span {
+  color: #cedfeb;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-result strong {
+  display: block;
+  margin-top: 16px;
+  color: #fff;
+  font-size: clamp(21px, 2.5vw, 28px);
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-result p {
+  margin: 16px 0 0;
+  color: #d8e5ee;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-prompts {
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-prompts > span {
+  color: #738a9c;
+  font-size: 13px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-prompts ol {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: prompt;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-prompts li {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  counter-increment: prompt;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-prompts li::before {
+  content: "0" counter(prompt);
+  display: block;
+  margin-bottom: 16px;
+  color: #8ba7ba;
+  font-size: 14px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-prompts strong {
+  display: block;
+  color: #4f738c;
+  font-size: 19px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-prompts li span {
+  display: block;
+  margin-top: 12px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-misunderstandings, .lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-concepts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0 0;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-misunderstandings > div, .lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-concepts > div {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-radius: 15px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-misunderstandings span, .lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-concepts span {
+  color: #738a9c;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-misunderstandings h3, .lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-misunderstandings dt, .lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-concepts h3, .lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-concepts dt {
+  margin: 14px 0;
+  color: #4f738c;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-misunderstandings p, .lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-misunderstandings dd, .lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-concepts p, .lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-concepts dd {
+  margin: 12px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-misunderstandings > div {
+  border-color: #e8ddca;
+  background: #fffcf7;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-misunderstandings > div h3 {
+  color: #96764b;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-misunderstandings > div span {
+  color: #9a8262;
+}
+.lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-concepts > div:last-child {
+  grid-column: 1/-1;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-meanings, .lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-prompts ol, .lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-misunderstandings, .lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-concepts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-balance, .lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-result {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-calculation {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+  .lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-calculation > div {
+    padding: 18px;
+  }
+  .lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-calculation > span {
+    line-height: 1;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-comunicacao-suitability .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-comunicacao-suitability .diagnostic-actions, .lesson-page.lesson-design.lesson-comunicacao-suitability .result-actions, .lesson-page.lesson-design.lesson-comunicacao-suitability [data-lesson-progress], .lesson-page.lesson-design.lesson-comunicacao-suitability [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-comunicacao-suitability .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-example, .lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-summary, .lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-concepts ul, .lesson-page.lesson-design.lesson-comunicacao-suitability .clarity-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-comunicacao-suitability .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-comunicacao-suitability .diagnostic-actions, .lesson-page.lesson-design.lesson-comunicacao-suitability .result-actions, .lesson-page.lesson-design.lesson-comunicacao-suitability [data-lesson-progress], .lesson-page.lesson-design.lesson-comunicacao-suitability [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=07-comunicacao-de-riscos-e-atendimento.css.map */

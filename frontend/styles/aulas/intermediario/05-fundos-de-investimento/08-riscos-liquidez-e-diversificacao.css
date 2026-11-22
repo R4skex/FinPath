@@ -1,0 +1,650 @@
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos {
+  --aula-accent: #896180;
+  --aula-soft: #faf5fa;
+  --aula-border: #e6d5e4;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #9b7894, transparent 75%), #50394d;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-hero-panel .exposure-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-hero-panel .exposure-hero-total strong {
+  font-size: 25px;
+  color: #f0cee8;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-summary {
+  padding: 26px;
+  border-color: #50394d;
+  background: #50394d;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-riscos-liquidez-fundos [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos a:focus-visible, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-hero-copy {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-hero-panel > div {
+  align-items: flex-start;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-hero-panel strong {
+  max-width: 72%;
+  white-space: normal;
+  text-align: right;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-hero-panel .exposure-hero-total strong {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-note {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-caution {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #edddc3;
+  border-radius: 14px;
+  background: #fffaf1;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-caution strong {
+  color: #8a612b;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-caution p {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-document {
+  padding: 28px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-section h3 {
+  line-height: 1.4;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-document {
+    padding: 20px;
+  }
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-risk-map, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-liquidity, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-instruments, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-concepts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0 0;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-risk-map > div, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-liquidity > div, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-instruments > div, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-concepts > div {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-radius: 15px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-risk-map span, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-liquidity span, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-instruments span, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-concepts span {
+  color: #886c88;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-risk-map h3, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-risk-map dt, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-liquidity h3, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-liquidity dt, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-instruments h3, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-instruments dt, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-concepts h3, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-concepts dt {
+  margin: 14px 0;
+  color: #795473;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-risk-map p, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-risk-map dd, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-liquidity p, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-liquidity dd, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-instruments p, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-instruments dd, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-concepts p, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-concepts dd {
+  margin: 12px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-risk-map > div {
+  border-top: 3px solid #ab8aa6;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-risk-map > div:nth-child(2) {
+  background: #fbf8f1;
+  border-color: #e6dbc5;
+  border-top-color: #b79b69;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-risk-map > div:nth-child(2) h3 {
+  color: #94743e;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-risk-map > div:nth-child(3) {
+  background: #f3f8fb;
+  border-color: #d0e1eb;
+  border-top-color: #799fb8;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-risk-map > div:nth-child(3) h3 {
+  color: #4b7692;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-risk-map > div:nth-child(4) {
+  background: #f3f8f4;
+  border-color: #d1e1d6;
+  border-top-color: #83a48c;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-risk-map > div:nth-child(4) h3 {
+  color: #547c60;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-risk-map .exposure-risk-wide {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-liquidity > div {
+  border-top: 3px solid #ab8aa6;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-liquidity > div:last-child {
+  border-color: #d1e1eb;
+  border-top-color: #799fb8;
+  background: #f3f8fb;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-liquidity > div:last-child h3 {
+  color: #4b7692;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-allocation {
+  margin: 24px 0;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-radius: 15px;
+  background: #fdfbfe;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-allocation figcaption {
+  color: #654761;
+  font-size: 17px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-allocation-bar {
+  display: flex;
+  height: 52px;
+  margin: 22px 0;
+  overflow: hidden;
+  border-radius: 10px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-allocation-bar span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40%;
+  background: #987392;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-allocation-bar span:last-child {
+  width: 60%;
+  background: #dce7ed;
+  color: #4d6c80;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-allocation-legend {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-allocation-legend > div {
+  display: flex;
+  gap: 10px;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-allocation-legend > div:last-child i {
+  background: #dce7ed;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-allocation-legend i {
+  flex: 0 0 10px;
+  height: 10px;
+  margin-top: 6px;
+  border-radius: 3px;
+  background: #987392;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-allocation-legend strong {
+  display: block;
+  color: #654761;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-impact {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 14px;
+  align-items: center;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-impact > div {
+  padding: 22px 16px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  text-align: center;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-impact > div:last-child {
+  background: #5a3e57;
+  border-color: #5a3e57;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-impact > div:last-child span {
+  color: #ead6e8;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-impact > div:last-child strong {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-impact span {
+  color: #80677d;
+  font-size: 11px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-impact > span {
+  font-size: 24px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-impact strong {
+  display: block;
+  margin-top: 12px;
+  color: #795473;
+  font-size: 30px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-overlap {
+  margin-top: 24px;
+  padding: 24px;
+  border-radius: 15px;
+  background: #f5f0f6;
+  border: 1px dashed #c6aeca;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-overlap > span {
+  color: #795473;
+  font-size: 14px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-overlap > div {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-overlap > div > div {
+  padding: 20px;
+  border: 1px solid #ddcfdf;
+  border-radius: 12px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-overlap strong {
+  color: #795473;
+  font-size: 19px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-overlap p {
+  margin: 12px 0 0;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-checklist {
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-checklist > span {
+  color: #80677d;
+  font-size: 13px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-checklist ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-checklist li {
+  margin: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--aula-border);
+  border-radius: 10px;
+  background: var(--aula-soft);
+  color: #80677d;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-caution h2 {
+  color: #8a612b;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-impact {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+  .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-impact > span {
+    text-align: center;
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-risk-map, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-liquidity, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-instruments, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-concepts, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-allocation-legend, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-overlap > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-allocation, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-overlap {
+    padding: 20px;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .diagnostic-actions, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .result-actions, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos [data-lesson-progress], .lesson-page.lesson-design.lesson-riscos-liquidez-fundos [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-example, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-summary, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-concepts ul, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .exposure-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .diagnostic-actions, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos .result-actions, .lesson-page.lesson-design.lesson-riscos-liquidez-fundos [data-lesson-progress], .lesson-page.lesson-design.lesson-riscos-liquidez-fundos [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=08-riscos-liquidez-e-diversificacao.css.map */

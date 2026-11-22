@@ -1,0 +1,624 @@
+.lesson-page.lesson-design.lesson-proventos-eventos {
+  --aula-accent: #778b57;
+  --aula-soft: #f6f9f0;
+  --aula-border: #dfe7cf;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #7e8e61, transparent 75%), #3b4938;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-hero-panel .event-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-hero-panel .event-hero-total strong {
+  font-size: 25px;
+  color: #d5e5ba;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .lesson-summary {
+  padding: 26px;
+  border-color: #3b4938;
+  background: #3b4938;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-proventos-eventos [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos a:focus-visible, .lesson-page.lesson-design.lesson-proventos-eventos [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .lesson-hero-copy {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-hero-panel > div {
+  align-items: flex-start;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-hero-panel strong {
+  max-width: 72%;
+  white-space: normal;
+  text-align: right;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-hero-panel .event-hero-total strong {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-note {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-caution {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #edddc3;
+  border-radius: 14px;
+  background: #fffaf1;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-caution strong {
+  color: #8a612b;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-caution p {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-document {
+  padding: 28px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .lesson-section h3 {
+  line-height: 1.4;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-proventos-eventos .event-document {
+    padding: 20px;
+  }
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .lesson-objectives ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-distributions, .lesson-page.lesson-design.lesson-proventos-eventos .event-other-events, .lesson-page.lesson-design.lesson-proventos-eventos .event-glossary {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-distributions > div, .lesson-page.lesson-design.lesson-proventos-eventos .event-other-events > div, .lesson-page.lesson-design.lesson-proventos-eventos .event-glossary > div {
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-radius: 15px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-distributions > div:last-child, .lesson-page.lesson-design.lesson-proventos-eventos .event-other-events > div:last-child, .lesson-page.lesson-design.lesson-proventos-eventos .event-glossary > div:last-child {
+  background: #f5f8fc;
+  border-color: #d9e3ef;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-distributions span, .lesson-page.lesson-design.lesson-proventos-eventos .event-other-events span, .lesson-page.lesson-design.lesson-proventos-eventos .event-glossary span {
+  color: #7b836c;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-distributions h3, .lesson-page.lesson-design.lesson-proventos-eventos .event-distributions dt, .lesson-page.lesson-design.lesson-proventos-eventos .event-other-events h3, .lesson-page.lesson-design.lesson-proventos-eventos .event-other-events dt, .lesson-page.lesson-design.lesson-proventos-eventos .event-glossary h3, .lesson-page.lesson-design.lesson-proventos-eventos .event-glossary dt {
+  margin: 12px 0;
+  color: #65784b;
+  font-size: 22px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-distributions p, .lesson-page.lesson-design.lesson-proventos-eventos .event-distributions dd, .lesson-page.lesson-design.lesson-proventos-eventos .event-other-events p, .lesson-page.lesson-design.lesson-proventos-eventos .event-other-events dd, .lesson-page.lesson-design.lesson-proventos-eventos .event-glossary p, .lesson-page.lesson-design.lesson-proventos-eventos .event-glossary dd {
+  margin: 12px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-distributions strong, .lesson-page.lesson-design.lesson-proventos-eventos .event-other-events strong, .lesson-page.lesson-design.lesson-proventos-eventos .event-glossary strong {
+  display: block;
+  margin-top: 12px;
+  color: #65784b;
+  font-size: 20px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-calendar, .lesson-page.lesson-design.lesson-proventos-eventos .event-values {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-calendar > div, .lesson-page.lesson-design.lesson-proventos-eventos .event-values > div {
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-calendar span, .lesson-page.lesson-design.lesson-proventos-eventos .event-values span {
+  display: block;
+  color: #7f856e;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-calendar h3, .lesson-page.lesson-design.lesson-proventos-eventos .event-values h3 {
+  margin: 12px 0;
+  color: #65784b;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-calendar p, .lesson-page.lesson-design.lesson-proventos-eventos .event-values p {
+  margin: 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-calendar strong, .lesson-page.lesson-design.lesson-proventos-eventos .event-values strong {
+  display: block;
+  margin-top: 12px;
+  color: #65784b;
+  font-size: 29px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-components {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 12px;
+  align-items: center;
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-components > div {
+  align-self: stretch;
+  padding: 22px;
+  border: 1px solid #dce6dc;
+  border-radius: 14px;
+  background: #f4f9f4;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-components > div:first-child {
+  border-color: #ecdac4;
+  background: #fff9f1;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-components > div:first-child strong {
+  color: #977043;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-components > div:last-child {
+  border-color: #dce3ed;
+  background: #f5f8fc;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-components > div:last-child strong {
+  color: #617894;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-components span, .lesson-page.lesson-design.lesson-proventos-eventos .event-components small {
+  display: block;
+  color: #7c857a;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-components strong {
+  display: block;
+  margin: 14px 0;
+  color: #4e7c60;
+  font-size: 27px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-components > b {
+  color: #9ca88c;
+  font-size: 24px;
+  text-align: center;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-return {
+  margin-top: 20px;
+  padding: 26px;
+  border-radius: 15px;
+  background: #3b4938;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-return span {
+  color: #d3dfc8;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-return strong {
+  display: block;
+  margin-top: 14px;
+  color: #fff;
+  font-size: clamp(20px, 2.5vw, 28px);
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-return p {
+  margin: 16px 0 0;
+  color: #d3dfc8;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-alternative {
+  margin-top: 16px;
+  padding: 24px;
+  border: 1px solid #cce4d6;
+  border-radius: 14px;
+  background: #f2faf5;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-alternative span {
+  color: #678573;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-alternative strong {
+  display: block;
+  margin-top: 12px;
+  color: #4b775c;
+  font-size: 22px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-alternative p {
+  margin: 12px 0 0;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 16px;
+  align-items: center;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-split > div:not(.event-split-direction) {
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-radius: 15px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-split span {
+  display: block;
+  color: #7f856e;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-split h3 {
+  margin: 14px 0;
+  color: #65784b;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-split strong {
+  color: #65784b;
+  font-size: 28px;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-split-direction {
+  max-width: 90px;
+  text-align: center;
+}
+.lesson-page.lesson-design.lesson-proventos-eventos .event-split-direction b {
+  display: block;
+  margin-top: 12px;
+  color: #8e9d7c;
+  font-size: 28px;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-proventos-eventos .event-calendar, .lesson-page.lesson-design.lesson-proventos-eventos .event-values {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-proventos-eventos .lesson-objectives ul, .lesson-page.lesson-design.lesson-proventos-eventos .event-distributions, .lesson-page.lesson-design.lesson-proventos-eventos .event-other-events, .lesson-page.lesson-design.lesson-proventos-eventos .event-glossary, .lesson-page.lesson-design.lesson-proventos-eventos .event-components, .lesson-page.lesson-design.lesson-proventos-eventos .event-split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-proventos-eventos .event-split-direction {
+    max-width: none;
+  }
+  .lesson-page.lesson-design.lesson-proventos-eventos .event-split-direction b {
+    transform: rotate(90deg);
+  }
+  .lesson-page.lesson-design.lesson-proventos-eventos .event-return {
+    padding: 20px;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-proventos-eventos .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-proventos-eventos .event-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-proventos-eventos .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-proventos-eventos .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-proventos-eventos .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-proventos-eventos .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-proventos-eventos .diagnostic-actions, .lesson-page.lesson-design.lesson-proventos-eventos .result-actions, .lesson-page.lesson-design.lesson-proventos-eventos [data-lesson-progress], .lesson-page.lesson-design.lesson-proventos-eventos [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-proventos-eventos .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-proventos-eventos .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-proventos-eventos .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-proventos-eventos .lesson-example, .lesson-page.lesson-design.lesson-proventos-eventos .lesson-summary, .lesson-page.lesson-design.lesson-proventos-eventos .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-proventos-eventos .lesson-concepts ul, .lesson-page.lesson-design.lesson-proventos-eventos .event-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-proventos-eventos .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-proventos-eventos .diagnostic-actions, .lesson-page.lesson-design.lesson-proventos-eventos .result-actions, .lesson-page.lesson-design.lesson-proventos-eventos [data-lesson-progress], .lesson-page.lesson-design.lesson-proventos-eventos [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=03-dividendos-jcp-e-eventos-societarios.css.map */

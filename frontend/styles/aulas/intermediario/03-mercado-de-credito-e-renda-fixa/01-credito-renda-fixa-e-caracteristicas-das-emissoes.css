@@ -1,0 +1,648 @@
+.lesson-page.lesson-design.lesson-credito-emissoes {
+  --aula-accent: #306e82;
+  --aula-soft: #f3f9fc;
+  --aula-border: #d2e5ee;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #3d7890, transparent 75%), #233e51;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-hero-panel .issuance-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-hero-panel .issuance-hero-total strong {
+  font-size: 25px;
+  color: #bcdfef;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .lesson-summary {
+  padding: 26px;
+  border-color: #233e51;
+  background: #233e51;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-credito-emissoes [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes a:focus-visible, .lesson-page.lesson-design.lesson-credito-emissoes [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .lesson-objectives ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .lesson-section h3 {
+  margin: 24px 0 12px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  line-height: 1.45;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-hero-panel > div {
+  flex-wrap: wrap;
+  gap: 5px 12px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-hero-panel strong {
+  font-size: 17px;
+  white-space: normal;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-hero-panel .issuance-hero-total strong {
+  font-size: 24px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-answer {
+  margin-top: 22px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-answer > p {
+  margin-top: 18px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-note {
+  margin-top: 20px;
+  padding: 18px 20px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-formula {
+  margin: 22px 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-left: 4px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 21px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-formula strong {
+  color: inherit;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .lesson-content sup, .lesson-page.lesson-design.lesson-credito-emissoes .lesson-content sub {
+  font-size: 0.7em;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .lesson-content sup {
+  top: -0.55em;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .lesson-content sub {
+  bottom: -0.2em;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .lesson-content blockquote {
+  border-color: var(--aula-border);
+  border-left-color: var(--aula-accent);
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 16px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-table {
+  margin: 24px 0;
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-table table {
+  width: 100%;
+  min-width: 0;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-table caption {
+  padding: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-align: left;
+  font-size: 17px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-table th, .lesson-page.lesson-design.lesson-credito-emissoes .issuance-table td {
+  padding: 16px;
+  border: 0;
+  border-bottom: 1px solid #e1e7f0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: left;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-table thead th {
+  background: #f4f7fc;
+  color: #4c6280;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-table tbody tr:nth-child(even) {
+  background: #f9fbfe;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-credito-emissoes .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-credito-emissoes .issuance-formula {
+    padding: 18px;
+    font-size: 18px;
+  }
+  .lesson-page.lesson-design.lesson-credito-emissoes .issuance-table table {
+    font-size: 12px;
+  }
+  .lesson-page.lesson-design.lesson-credito-emissoes .issuance-table caption {
+    padding: 16px;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-credito-emissoes .issuance-table th, .lesson-page.lesson-design.lesson-credito-emissoes .issuance-table td {
+    padding: 12px 8px;
+  }
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .lesson-objectives ul {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-roles, .lesson-page.lesson-design.lesson-credito-emissoes .issuance-dates {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-roles > div, .lesson-page.lesson-design.lesson-credito-emissoes .issuance-dates > div {
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-roles span, .lesson-page.lesson-design.lesson-credito-emissoes .issuance-dates span {
+  display: block;
+  color: #607b8b;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-roles strong, .lesson-page.lesson-design.lesson-credito-emissoes .issuance-roles dt, .lesson-page.lesson-design.lesson-credito-emissoes .issuance-dates strong, .lesson-page.lesson-design.lesson-credito-emissoes .issuance-dates dt {
+  display: block;
+  margin: 12px 0;
+  color: #2e6e81;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-roles p, .lesson-page.lesson-design.lesson-credito-emissoes .issuance-roles dd, .lesson-page.lesson-design.lesson-credito-emissoes .issuance-dates p, .lesson-page.lesson-design.lesson-credito-emissoes .issuance-dates dd {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.75;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-rule {
+  padding: 26px;
+  border: 1px solid #d0e4e9;
+  border-radius: 16px;
+  background: #f5fafc;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-remuneration {
+  margin-top: 22px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-remuneration > span {
+  color: #426d83;
+  font-size: 12px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-remuneration ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-remuneration li {
+  margin: 0;
+  padding: 10px 14px;
+  border: 1px solid #d0e4e9;
+  border-radius: 9px;
+  background: #fff;
+  color: #426d83;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-reading {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: term;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-reading li {
+  position: relative;
+  margin: 0;
+  padding: 22px 22px 22px 58px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  counter-increment: term;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-reading li::before {
+  content: "0" counter(term);
+  position: absolute;
+  top: 22px;
+  left: 20px;
+  color: #79a0af;
+  font-size: 12px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-reading li:last-child {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-reading strong {
+  display: block;
+  margin-bottom: 8px;
+  color: #306b7d;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-flows {
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-flows > div {
+  padding: 24px;
+  border: 1px solid #d3e4e8;
+  border-radius: 16px;
+  background: #f3fafb;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-flows > div:last-child {
+  margin-top: 16px;
+  border-color: #dce1f1;
+  background: #f6f8fe;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-flows h3 {
+  margin: 0 0 20px;
+  color: #335d78;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-flows ol {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-flows li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid #d8e4ee;
+  border-top: 3px solid #6f9eae;
+  border-radius: 12px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-flows span, .lesson-page.lesson-design.lesson-credito-emissoes .issuance-flows small {
+  display: block;
+  color: #687e93;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-flows strong {
+  display: block;
+  margin: 12px 0;
+  color: #356a84;
+  font-size: 23px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-flows small {
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-dates > div {
+  background: #fffbf4;
+  border-color: #ecdec5;
+}
+.lesson-page.lesson-design.lesson-credito-emissoes .issuance-dates dt {
+  margin-top: 0;
+  color: #8b672d;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-credito-emissoes .lesson-objectives ul, .lesson-page.lesson-design.lesson-credito-emissoes .issuance-roles, .lesson-page.lesson-design.lesson-credito-emissoes .issuance-dates, .lesson-page.lesson-design.lesson-credito-emissoes .issuance-flows ol {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-credito-emissoes .issuance-reading {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-credito-emissoes .issuance-rule, .lesson-page.lesson-design.lesson-credito-emissoes .issuance-flows > div {
+    padding: 20px;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-credito-emissoes .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-credito-emissoes .issuance-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-credito-emissoes .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-credito-emissoes .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-credito-emissoes .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-credito-emissoes .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-credito-emissoes .diagnostic-actions, .lesson-page.lesson-design.lesson-credito-emissoes .result-actions, .lesson-page.lesson-design.lesson-credito-emissoes [data-lesson-progress], .lesson-page.lesson-design.lesson-credito-emissoes [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-credito-emissoes .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-credito-emissoes .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-credito-emissoes .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-credito-emissoes .lesson-example, .lesson-page.lesson-design.lesson-credito-emissoes .lesson-summary, .lesson-page.lesson-design.lesson-credito-emissoes .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-credito-emissoes .lesson-concepts ul, .lesson-page.lesson-design.lesson-credito-emissoes .issuance-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-credito-emissoes .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-credito-emissoes .diagnostic-actions, .lesson-page.lesson-design.lesson-credito-emissoes .result-actions, .lesson-page.lesson-design.lesson-credito-emissoes [data-lesson-progress], .lesson-page.lesson-design.lesson-credito-emissoes [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=01-credito-renda-fixa-e-caracteristicas-das-emissoes.css.map */

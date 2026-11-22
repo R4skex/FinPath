@@ -6,10 +6,11 @@
 
     <title>Correlação e comportamento conjunto dos ativos | FINPATH</title>
 
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=mercado-intermediario-1">
+    <link rel="stylesheet" href="/styles/aulas/intermediario/06-risco-e-retorno/07-correlacao-e-comportamento-conjunto.css?v=1">
 </head>
 
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-correlacao-ativos">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -57,14 +58,18 @@
             data-lesson-id="83"
             aria-labelledby="lesson-title"
         >
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>
                     Risco e retorno
                 </span>
 
                 <h1 id="lesson-title" data-lesson-title>
                     Correlação e comportamento conjunto dos ativos
-                </h1>
+                </h1><p class="lesson-hero-subtitle">Observe como os retornos variam em conjunto e interprete a correlação junto aos dados e aos fatores de risco.</p></div><div class="correlation-hero-panel"><span>Três referências para a leitura</span>
+    <div><span>Positiva</span><strong>Desvios na mesma direção</strong></div>
+    <div><span>Negativa</span><strong>Desvios em direções opostas</strong></div>
+    <div class="correlation-hero-total"><span>Zero</span><strong>Sem associação linear na medida</strong></div>
+    <small>Correlação não significa causalidade nem identidade dos retornos.</small></div>
             </div>
 
             <p data-lesson-message role="status" aria-live="polite">
@@ -72,19 +77,75 @@
             </p>
 
 <div class="lesson-content" data-lesson-content hidden>
-<p><strong>Nível:</strong> Intermediário · <strong>Trilha:</strong> Mercado financeiro e base CPA · <strong>Módulo:</strong> Risco e retorno · <strong>Aula:</strong> 7 de 8.</p>
+<p class="lesson-meta"><strong>Nível:</strong> Intermediário · <strong>Trilha:</strong> Mercado financeiro e base CPA · <strong>Módulo:</strong> Risco e retorno · <strong>Aula:</strong> 7 de 8.</p>
 
-<p>Para entender uma carteira, não basta olhar o risco de cada ativo isoladamente. É preciso observar como seus retornos variam em conjunto.</p>
-<h2>Objetivos da aula</h2><ul><li>Interpretar o coeficiente de correlação.</li><li>Distinguir correlação, causalidade e identidade de retornos.</li><li>Relacionar movimento conjunto e diversificação.</li></ul>
-<h2>Correlação linear</h2><p>A correlação mede associação linear entre retornos. Quando definida, varia de −1 a +1. Valores positivos indicam tendência a desvios na mesma direção; negativos, em direções opostas. Zero indica ausência de associação linear nessa medida, não ausência de toda dependência.</p><p>Uma relação perfeita de +1 não exige retornos numericamente iguais: uma série pode ter amplitude maior. O coeficiente não informa, sozinho, qual ativo rende mais.</p>
-<h2>Exemplo prático</h2><div class="lesson-table"><table><caption>Três observações hipotéticas de retornos</caption><thead><tr><th scope="col">Período</th><th scope="col">A</th><th scope="col">B</th><th scope="col">C</th></tr></thead><tbody><tr><td>1</td><td>−2%</td><td>−4%</td><td>+2%</td></tr><tr><td>2</td><td>0%</td><td>0%</td><td>0%</td></tr><tr><td>3</td><td>+2%</td><td>+4%</td><td>−2%</td></tr></tbody></table></div>
+<p class="lesson-intro">Para entender uma carteira, não basta olhar o risco de cada ativo isoladamente. É preciso observar como seus retornos variam em conjunto.</p>
+<nav class="correlation-index" aria-label="Nesta aula"><strong>Nesta aula</strong>
+<a href="#correlacao-ativos-section-2">Como interpretar</a><a href="#correlacao-ativos-section-3">Séries e combinações</a>
+<a href="#correlacao-ativos-section-4">Limites da estimativa</a><a href="#correlacao-ativos-section-5">Causalidade</a>
+<a href="#correlacao-ativos-section-8">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="correlacao-ativos-section-1">
+<h2 id="correlacao-ativos-section-1">Objetivos da aula</h2><ul><li>Interpretar o coeficiente de correlação.</li><li>Distinguir correlação, causalidade e identidade de retornos.</li><li>Relacionar movimento conjunto e diversificação.</li></ul>
+</section>
+<section class="lesson-section " aria-labelledby="correlacao-ativos-section-2">
+<h2 id="correlacao-ativos-section-2">Correlação linear</h2><p>A correlação mede associação linear entre retornos. Quando definida, varia de −1 a +1. Valores positivos indicam tendência a desvios na mesma direção; negativos, em direções opostas. Zero indica ausência de associação linear nessa medida, não ausência de toda dependência.</p><p>Uma relação perfeita de +1 não exige retornos numericamente iguais: uma série pode ter amplitude maior. O coeficiente não informa, sozinho, qual ativo rende mais.</p>
+
+<div class="correlation-scale"><div><span>Associação linear perfeita negativa</span><strong>−1</strong><p>Desvios em sentidos opostos.</p></div>
+<div><span>Ausência de associação linear</span><strong>0</strong><p>Outras formas de dependência podem existir.</p></div>
+<div><span>Associação linear perfeita positiva</span><strong>+1</strong><p>As amplitudes podem ser diferentes.</p></div></div>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="correlacao-ativos-section-3">
+<h2 id="correlacao-ativos-section-3">Exemplo prático</h2><div class="lesson-table correlation-data"><table><caption>Três observações hipotéticas de retornos</caption><thead><tr><th scope="col">Período</th><th scope="col">A</th><th scope="col">B</th><th scope="col">C</th></tr></thead><tbody><tr><td>1</td><td>−2%</td><td>−4%</td><td>+2%</td></tr><tr><td>2</td><td>0%</td><td>0%</td><td>0%</td></tr><tr><td>3</td><td>+2%</td><td>+4%</td><td>−2%</td></tr></tbody></table></div>
 <p>Nesses dados, A e B possuem correlação +1, enquanto A e C possuem −1. Na combinação 50% A e 50% C, calculando os pesos no início de cada período, os retornos de cada período são zero. É uma construção matemática ideal, não uma promessa de proteção real.</p>
-<h2>Limites da estimativa</h2><p>Correlação depende da janela, frequência, moeda e método. Três observações não bastam para concluir que o padrão continuará. Em cenários de estresse, relações históricas podem mudar.</p><p>Se uma série é constante, seu desvio-padrão é zero e a correlação usual com ela não é definida. Não atribua automaticamente correlação zero nesse caso.</p>
-<h2>Não implica causalidade</h2><p>Dois ativos podem se mover juntos porque respondem aos mesmos juros, setor ou economia, sem que um provoque o outro. Entender a origem econômica é mais importante do que usar mecanicamente um número.</p><p>Baixa correlação não torna um ativo ruim em bom investimento. Ainda é necessário avaliar retorno esperado, crédito, custos, liquidez e adequação.</p>
-<h2>Conceitos importantes</h2><p>Covariância descreve movimento conjunto em unidades combinadas; correlação o padroniza; dependência não linear pode existir com correlação linear próxima de zero.</p>
-<h2>Resumo</h2><p>Correlação ajuda a avaliar combinações, mas é uma estimativa condicionada aos dados. Use-a junto à análise dos fatores de risco e não como garantia.</p>
-<h2>Atividade de reflexão</h2><p>Dois ativos tiveram correlação +1, mas um variou o dobro do outro. A medida está necessariamente errada?</p><details><summary>Conferir a explicação</summary><p>Não. Associação linear perfeita positiva pode ocorrer com amplitudes diferentes, como A e B no exemplo. Correlação não significa identidade dos retornos.</p></details>
-<h2>Referências e leitura complementar</h2><ul><li><a href="https://web.bndes.gov.br/bib/jspui/bitstream/1408/1309/2/BS%2029_final%20A.pdf">BNDES — Estudos sobre diversificação e carteiras.</a></li><li>Leitura complementar: ASSAF NETO, Alexandre. <cite>Mercado Financeiro</cite>. Atlas.</li></ul>
+
+<figure class="correlation-chart"><figcaption>Os retornos da tabela, nos mesmos três períodos</figcaption>
+<svg viewBox="0 0 440 240" role="img" aria-labelledby="correlation-chart-title correlation-chart-desc" focusable="false">
+<title id="correlation-chart-title">Comparação das séries A, B e C</title>
+<desc id="correlation-chart-desc">A varia de menos 2% a zero e mais 2%. B varia de menos 4% a zero e mais 4%, com o dobro da amplitude de A. C varia de mais 2% a zero e menos 2%, em direção oposta a A.</desc>
+<line class="correlation-grid" x1="65" y1="30" x2="400" y2="30"></line><line class="correlation-grid" x1="65" y1="65" x2="400" y2="65"></line>
+<line class="correlation-grid" x1="65" y1="100" x2="400" y2="100"></line><line class="correlation-grid" x1="65" y1="135" x2="400" y2="135"></line>
+<line class="correlation-grid" x1="65" y1="170" x2="400" y2="170"></line>
+<text x="14" y="35">+4%</text><text x="14" y="70">+2%</text><text x="24" y="105">0%</text><text x="14" y="140">−2%</text><text x="14" y="175">−4%</text>
+<polyline class="correlation-line-a" points="90,135 230,100 370,65"></polyline>
+<polyline class="correlation-line-b" points="90,170 230,100 370,30"></polyline>
+<polyline class="correlation-line-c" points="90,65 230,100 370,135"></polyline>
+<text class="correlation-period" x="90" y="215">Período 1</text><text class="correlation-period" x="230" y="215">Período 2</text><text class="correlation-period" x="370" y="215">Período 3</text></svg>
+<ul class="correlation-chart-legend"><li><i aria-hidden="true"></i>A</li><li><i aria-hidden="true"></i>B</li><li><i aria-hidden="true"></i>C</li></ul></figure>
+<div class="correlation-pairs"><div><span>A e B</span><strong>Correlação +1</strong><p>Movimento linear na mesma direção, com B variando o dobro de A.</p></div>
+<div><span>A e C</span><strong>Correlação −1</strong><p>Movimento linear em sentidos opostos neste conjunto.</p></div></div>
+<div class="correlation-combination"><span>Combinação ideal · 50% A e 50% C no início de cada período</span>
+<ol><li><span>Período 1</span><strong>0,50 × (−2%) + 0,50 × 2% = 0%</strong></li>
+<li><span>Período 2</span><strong>0,50 × 0% + 0,50 × 0% = 0%</strong></li>
+<li><span>Período 3</span><strong>0,50 × 2% + 0,50 × (−2%) = 0%</strong></li></ol>
+<p>Construção matemática com os dados do exemplo. Não é promessa de proteção real.</p></div>
+</section>
+<section class="lesson-section correlation-document " aria-labelledby="correlacao-ativos-section-4">
+<h2 id="correlacao-ativos-section-4">Limites da estimativa</h2><p>Correlação depende da janela, frequência, moeda e método. Três observações não bastam para concluir que o padrão continuará. Em cenários de estresse, relações históricas podem mudar.</p><p>Se uma série é constante, seu desvio-padrão é zero e a correlação usual com ela não é definida. Não atribua automaticamente correlação zero nesse caso.</p>
+
+<div class="correlation-checks"><span>A estimativa depende de</span><ul><li>Janela de dados</li><li>Frequência</li><li>Moeda</li><li>Método</li></ul></div>
+<div class="correlation-caution"><strong>Série constante não implica correlação zero</strong><p>Com desvio-padrão zero, a correlação usual com a série não é definida.</p></div>
+</section>
+<section class="lesson-section " aria-labelledby="correlacao-ativos-section-5">
+<h2 id="correlacao-ativos-section-5">Não implica causalidade</h2><p>Dois ativos podem se mover juntos porque respondem aos mesmos juros, setor ou economia, sem que um provoque o outro. Entender a origem econômica é mais importante do que usar mecanicamente um número.</p><p>Baixa correlação não torna um ativo ruim em bom investimento. Ainda é necessário avaliar retorno esperado, crédito, custos, liquidez e adequação.</p>
+
+<div class="correlation-origin"><span>Procure a origem econômica do movimento</span><ul><li>Mesmos juros</li><li>Mesmo setor</li><li>Mesma economia</li></ul>
+<p>Responder aos mesmos fatores não significa que um ativo provoque a variação do outro.</p></div>
+</section>
+<section class="lesson-section lesson-concepts" aria-labelledby="correlacao-ativos-section-6">
+<h2 id="correlacao-ativos-section-6">Conceitos importantes</h2><p>Covariância descreve movimento conjunto em unidades combinadas; correlação o padroniza; dependência não linear pode existir com correlação linear próxima de zero.</p>
+
+<dl class="correlation-concepts"><div><dt>Covariância</dt><dd>Descreve movimento conjunto em unidades combinadas.</dd></div>
+<div><dt>Correlação</dt><dd>Padroniza a associação linear.</dd></div>
+<div><dt>Dependência não linear</dt><dd>Pode existir com correlação linear próxima de zero.</dd></div></dl>
+</section>
+<section class="lesson-section lesson-summary" aria-labelledby="correlacao-ativos-section-7">
+<h2 id="correlacao-ativos-section-7">Resumo</h2><p>Correlação ajuda a avaliar combinações, mas é uma estimativa condicionada aos dados. Use-a junto à análise dos fatores de risco e não como garantia.</p>
+</section>
+<section class="lesson-section lesson-activity" aria-labelledby="correlacao-ativos-section-8">
+<h2 id="correlacao-ativos-section-8">Atividade de reflexão</h2><p>Dois ativos tiveram correlação +1, mas um variou o dobro do outro. A medida está necessariamente errada?</p><details class="correlation-answer"><summary>Conferir a explicação</summary><p>Não. Associação linear perfeita positiva pode ocorrer com amplitudes diferentes, como A e B no exemplo. Correlação não significa identidade dos retornos.</p></details>
+</section>
+<section class="lesson-section lesson-references" aria-labelledby="correlacao-ativos-section-9">
+<h2 id="correlacao-ativos-section-9">Referências e leitura complementar</h2><ul><li><a href="https://web.bndes.gov.br/bib/jspui/bitstream/1408/1309/2/BS%2029_final%20A.pdf">BNDES — Estudos sobre diversificação e carteiras.</a></li><li>Leitura complementar: ASSAF NETO, Alexandre. <cite>Mercado Financeiro</cite>. Atlas.</li></ul>
+</section>
 </div>
 
             <div class="diagnostic-actions">

@@ -1,0 +1,644 @@
+.lesson-page.lesson-design.lesson-fatores-risco-mercado {
+  --aula-accent: #9b7060;
+  --aula-soft: #fbf6f2;
+  --aula-border: #e8d8ce;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #ac8c78, transparent 75%), #604438;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-hero-panel .market-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-hero-panel .market-hero-total strong {
+  font-size: 25px;
+  color: #f2d9c5;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-summary {
+  padding: 26px;
+  border-color: #604438;
+  background: #604438;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-fatores-risco-mercado [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado a:focus-visible, .lesson-page.lesson-design.lesson-fatores-risco-mercado [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-hero-copy {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-hero-panel > div {
+  align-items: flex-start;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-hero-panel strong {
+  max-width: 72%;
+  white-space: normal;
+  text-align: right;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-hero-panel .market-hero-total strong {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-note {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-caution {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #edddc3;
+  border-radius: 14px;
+  background: #fffaf1;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-caution strong {
+  color: #8a612b;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-caution p {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-document {
+  padding: 28px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-section h3 {
+  line-height: 1.4;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-fatores-risco-mercado .market-document {
+    padding: 20px;
+  }
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-objectives ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-factors {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-factors > div {
+  min-width: 0;
+  padding: 24px 22px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid #b08779;
+  border-radius: 15px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-factors span {
+  color: #92766b;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-factors h3 {
+  margin: 14px 0;
+  color: #8a5d50;
+  font-size: 21px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-factors p {
+  margin: 12px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-fixed-flow {
+  margin-top: 24px;
+  padding: 24px;
+  border: 1px solid #d1e0ea;
+  border-radius: 15px;
+  background: #f3f8fc;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-fixed-flow span {
+  color: #667f96;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-fixed-flow strong {
+  display: block;
+  margin-top: 14px;
+  color: #496e8c;
+  font-size: 29px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-fixed-flow p {
+  margin: 14px 0 0;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-price-comparison, .lesson-page.lesson-design.lesson-fatores-risco-mercado .market-horizon {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-price-comparison > div, .lesson-page.lesson-design.lesson-fatores-risco-mercado .market-horizon > div {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-radius: 15px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-price-comparison > div:last-child, .lesson-page.lesson-design.lesson-fatores-risco-mercado .market-horizon > div:last-child {
+  border-color: #e5d1c9;
+  background: #fcf3ef;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-price-comparison span, .lesson-page.lesson-design.lesson-fatores-risco-mercado .market-price-comparison small, .lesson-page.lesson-design.lesson-fatores-risco-mercado .market-horizon span, .lesson-page.lesson-design.lesson-fatores-risco-mercado .market-horizon small {
+  display: block;
+  color: #92766b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-price-comparison strong, .lesson-page.lesson-design.lesson-fatores-risco-mercado .market-horizon strong {
+  display: block;
+  margin: 14px 0;
+  color: #8a5d50;
+  font-size: 30px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-price-comparison h3, .lesson-page.lesson-design.lesson-fatores-risco-mercado .market-horizon h3 {
+  margin: 14px 0;
+  color: #8a5d50;
+  font-size: 22px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-price-comparison p, .lesson-page.lesson-design.lesson-fatores-risco-mercado .market-horizon p {
+  margin: 12px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-rate-effect {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+  padding: 24px;
+  border: 1px dashed #c8a99d;
+  border-radius: 15px;
+  background: #fffdf9;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-rate-effect span {
+  display: block;
+  color: #92766b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-rate-effect strong {
+  display: block;
+  margin-top: 12px;
+  color: #8a5d50;
+  font-size: 26px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-currency {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 16px;
+  align-items: center;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-currency > div {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid #cfe2d6;
+  border-radius: 15px;
+  background: #f2f8f4;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-currency > div:last-child {
+  border-color: #e6d2cb;
+  background: #fcf4f1;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-currency > div:last-child strong {
+  color: #9a6254;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-currency div span, .lesson-page.lesson-design.lesson-fatores-risco-mercado .market-currency small {
+  display: block;
+  color: #777b78;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-currency strong {
+  display: block;
+  margin: 14px 0;
+  color: #4a7b61;
+  font-size: 32px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-currency > span {
+  color: #ac9083;
+  font-size: 27px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-combined {
+  margin-top: 20px;
+  padding: 26px;
+  border-radius: 15px;
+  background: #63463b;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-combined > span {
+  color: #e8cdbd;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-combined > strong {
+  display: block;
+  margin: 16px 0 22px;
+  color: #fff;
+  font-size: clamp(21px, 2.6vw, 28px);
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-combined > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding-top: 18px;
+  border-top: 1px solid #9b7968;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-combined > div span {
+  color: #e8cdbd;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-combined > div b {
+  color: #fff;
+  font-size: 32px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-combined p {
+  margin: 16px 0 0;
+  color: #e8cdbd;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-horizon > div:last-child {
+  border-color: #d1e0ea;
+  background: #f3f8fc;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-horizon > div:last-child h3 {
+  color: #496e8c;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-concepts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 24px 0 0;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-concepts > div {
+  min-width: 0;
+  padding: 24px 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 15px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-concepts dt {
+  margin: 0 0 14px;
+  color: #8a5d50;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-fatores-risco-mercado .market-concepts dd {
+  margin: 0;
+  font-size: 14px;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-fatores-risco-mercado .market-factors, .lesson-page.lesson-design.lesson-fatores-risco-mercado .market-concepts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-fatores-risco-mercado .market-price-comparison, .lesson-page.lesson-design.lesson-fatores-risco-mercado .market-rate-effect, .lesson-page.lesson-design.lesson-fatores-risco-mercado .market-currency, .lesson-page.lesson-design.lesson-fatores-risco-mercado .market-horizon {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-fatores-risco-mercado .market-currency > span {
+    text-align: center;
+  }
+  .lesson-page.lesson-design.lesson-fatores-risco-mercado .market-rate-effect, .lesson-page.lesson-design.lesson-fatores-risco-mercado .market-combined {
+    padding: 20px;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-fatores-risco-mercado .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-fatores-risco-mercado .market-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-fatores-risco-mercado .diagnostic-actions, .lesson-page.lesson-design.lesson-fatores-risco-mercado .result-actions, .lesson-page.lesson-design.lesson-fatores-risco-mercado [data-lesson-progress], .lesson-page.lesson-design.lesson-fatores-risco-mercado [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-fatores-risco-mercado .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-example, .lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-summary, .lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-concepts ul, .lesson-page.lesson-design.lesson-fatores-risco-mercado .market-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-fatores-risco-mercado .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-fatores-risco-mercado .diagnostic-actions, .lesson-page.lesson-design.lesson-fatores-risco-mercado .result-actions, .lesson-page.lesson-design.lesson-fatores-risco-mercado [data-lesson-progress], .lesson-page.lesson-design.lesson-fatores-risco-mercado [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=02-risco-de-mercado-e-fatores-de-preco.css.map */
