@@ -1,0 +1,989 @@
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes {
+  --aula-accent: #5f887e;
+  --aula-soft: #f2f8f5;
+  --aula-border: #d1e3da;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #8fafa3, transparent 75%), #304e4c;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-hero-panel .dividend-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-hero-panel .dividend-hero-total strong {
+  font-size: 25px;
+  color: #dcefe6;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-summary {
+  padding: 26px;
+  border-color: #304e4c;
+  background: #304e4c;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes a:focus-visible, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-hero-copy {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-hero-panel > div {
+  align-items: flex-start;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-hero-panel strong {
+  max-width: 72%;
+  white-space: normal;
+  text-align: right;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-hero-panel .dividend-hero-total strong {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-note {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-caution {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #edddc3;
+  border-radius: 14px;
+  background: #fffaf1;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-caution strong {
+  color: #8a612b;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-caution p {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-document {
+  padding: 28px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-section h3 {
+  line-height: 1.4;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-document {
+    padding: 20px;
+  }
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-objectives ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-objectives ul li:last-child {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-formula {
+  margin-block: 24px;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-left: 4px solid var(--aula-accent);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: clamp(17px, 2.1vw, 23px);
+  font-weight: 700;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-calculation {
+  margin-block: 24px;
+  padding: 24px;
+  border: 1px dashed var(--aula-border);
+  border-radius: 14px;
+  background: #f8fafc;
+  color: #45617b;
+  font-size: clamp(15px, 1.6vw, 18px);
+  line-height: 2;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-calculation strong {
+  display: inline-block;
+  margin-top: 14px;
+  color: var(--aula-accent);
+  font-size: 21px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes sup, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes sub {
+  font-size: 0.68em;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes sup {
+  top: -0.55em;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes sub {
+  bottom: -0.2em;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-variables {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-variables li {
+  min-width: 0;
+  margin: 0;
+  padding: 16px 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-variables li strong {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-timeline {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-timeline li {
+  position: relative;
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 14px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-timeline li:first-child {
+  border-color: #e7d8c3;
+  background: #fff8ed;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-timeline li:first-child strong {
+  color: #9a7645;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-timeline span {
+  display: block;
+  color: #71869b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-timeline strong {
+  display: block;
+  margin: 16px 0;
+  color: var(--aula-accent);
+  font-size: clamp(18px, 2vw, 24px);
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-timeline small {
+  display: block;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-checklist {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-checklist li {
+  min-width: 0;
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-checklist li strong {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-checklist li:last-child:nth-child(odd) {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-table {
+  margin: 26px 0;
+  border-color: var(--aula-border);
+  border-radius: 14px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-table table {
+  min-width: 570px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-table th, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-table td {
+  padding: 18px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-table caption {
+  padding: 18px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-table thead th {
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-table tfoot th, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-table tfoot td {
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-summary strong {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-content blockquote {
+  padding: 22px;
+  border-color: var(--aula-border);
+  border-left-color: var(--aula-accent);
+  border-radius: 0 14px 14px 0;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 17px;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-timeline {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-objectives ul, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-variables, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-checklist {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-formula, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-calculation {
+    padding: 18px;
+  }
+  .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-calculation strong {
+    font-size: 18px;
+  }
+  .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-table::after {
+    content: "Deslize para consultar todas as colunas";
+    display: block;
+    position: sticky;
+    left: 0;
+    width: fit-content;
+    max-width: 100%;
+    padding: 10px 12px;
+    box-sizing: border-box;
+    color: #64748b;
+    font-size: 11px;
+  }
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-allocation, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-ex-date, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-growth {
+  margin: 26px 0 0;
+  padding: 26px;
+  border: 1px solid var(--aula-border);
+  border-radius: 16px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-allocation figcaption, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-ex-date figcaption, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-growth figcaption {
+  color: #355e55;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-allocation > p, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-ex-date > p, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-growth > p {
+  margin: 20px 0 0;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-split {
+  display: flex;
+  height: 42px;
+  margin: 24px 0;
+  overflow: hidden;
+  border-radius: 10px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-split span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-split span:first-child {
+  width: 40%;
+  background: #526e93;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-split span:last-child {
+  width: 60%;
+  background: #3c6a5b;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-allocation-cards, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-equivalence, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-projected-result {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-allocation-cards > div, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-equivalence > div, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-projected-result > div {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-allocation-cards span, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-equivalence span, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-projected-result span {
+  display: block;
+  color: #557167;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-allocation-cards strong, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-equivalence strong, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-projected-result strong {
+  display: block;
+  margin: 16px 0;
+  color: #355e55;
+  font-size: clamp(21px, 2.4vw, 28px);
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-allocation-cards small, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-equivalence small, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-projected-result small {
+  display: block;
+  color: #526879;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-allocation-cards > div:first-child {
+  border-color: #d2dfed;
+  background: #f4f7fc;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-allocation-cards > div:first-child span, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-allocation-cards > div:first-child strong {
+  color: #456384;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-per-share {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 26px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-per-share li {
+  min-width: 0;
+  margin: 0;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-radius: 15px;
+  background: var(--aula-soft);
+  counter-increment: step;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-per-share li::before {
+  content: "Passo 0" counter(step);
+  display: block;
+  margin-bottom: 16px;
+  color: #3e6b60;
+  font-size: 12px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-per-share span {
+  color: #557167;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-per-share strong {
+  display: block;
+  margin: 18px 0;
+  color: #355e55;
+  font-size: 26px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-per-share small {
+  display: block;
+  color: #526879;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-comparison table {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-comparison th, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-comparison td {
+  white-space: normal;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-comparison tbody th {
+  width: 24%;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-comparison td:last-child {
+  color: #355e55;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-ex-date {
+  margin-bottom: 30px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-ex-date .dividend-equivalence {
+  margin-top: 22px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-total-return {
+  margin-top: 26px;
+  padding: 26px;
+  border-radius: 16px;
+  background: #304e4c;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-total-return > span {
+  color: #c9e1da;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-total-return > div {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 22px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-total-return > div > div {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid #6a8b82;
+  border-radius: 12px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-total-return > div span {
+  color: #c9e1da;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-total-return > div strong {
+  display: block;
+  margin-top: 16px;
+  color: #fff;
+  font-size: 23px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-total-return p {
+  margin: 22px 0 0;
+  color: #e0ede7;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-total-return > strong {
+  display: block;
+  margin: 18px 0;
+  color: #fff;
+  font-size: clamp(26px, 3vw, 35px);
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-total-return > small {
+  display: block;
+  color: #c9e1da;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-reinvestment {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-reinvestment > div {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid #83a698;
+  border-radius: 15px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-reinvestment > div:last-child {
+  border-color: #d2dfed;
+  border-top-color: #819ab7;
+  background: #f4f7fc;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-reinvestment > div:last-child h3 {
+  color: #456384;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-reinvestment h3 {
+  margin: 0 0 18px;
+  color: #355e55;
+  font-size: 21px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-reinvestment p {
+  margin: 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-variables li:last-child {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-variables strong {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-projection table {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-projection th, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-projection td {
+  white-space: normal;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-projection tbody th {
+  width: 43%;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-projection tbody tr:nth-child(3) th, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-projection tbody tr:nth-child(3) td, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-projection tbody tr:last-child th, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-projection tbody tr:last-child td {
+  background: #f1f7f4;
+  color: #355e55;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-model {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-model > div {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-model > div:last-child {
+  background: #304e4c;
+  border-color: #304e4c;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-model > div:last-child span {
+  color: #c9e1da;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-model > div:last-child strong {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-model span {
+  color: #557167;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-model > span {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-model strong {
+  display: block;
+  margin-top: 16px;
+  color: #355e55;
+  font-size: 29px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-equity {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-equity li {
+  min-width: 0;
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid #83a698;
+  border-radius: 12px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-equity span {
+  color: #557167;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-equity strong {
+  display: block;
+  margin: 16px 0;
+  color: #355e55;
+  font-size: 20px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-equity small {
+  display: block;
+  color: #526879;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-projected-result > div {
+  background: #e8f2ed;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-projected-result strong {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-warning {
+  padding: 22px;
+  border: 1px solid #e7d7bc;
+  border-left: 4px solid #b38e59;
+  border-radius: 12px;
+  background: #fff9ef;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-caution-section {
+  padding: 28px;
+  border: 1px solid #e7d7bc;
+  border-top: 3px solid #b38e59;
+  border-radius: 16px;
+  background: #fffcf6;
+}
+.lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-caution-section h2 {
+  color: #896835;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-equity {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-model {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-model > span {
+    text-align: center;
+  }
+  .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-model > div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-model > div strong {
+    margin: 0;
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-allocation-cards, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-per-share, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-equivalence, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-reinvestment, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-projected-result, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-total-return > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-allocation, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-ex-date, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-growth, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-total-return, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-caution-section {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-comparison th, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-comparison td, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-projection th, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-projection td {
+    padding: 14px 9px;
+    font-size: 12px;
+  }
+  .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-comparison::after, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-projection::after {
+    content: none;
+  }
+  .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-projection td {
+    overflow-wrap: normal;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .diagnostic-actions, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .result-actions, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes [data-lesson-progress], .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-example, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-summary, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-concepts ul, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .dividend-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .diagnostic-actions, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes .result-actions, .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes [data-lesson-progress], .lesson-page.lesson-design.lesson-dividendos-crescimento-acoes [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=04-dividendos-reinvestimento-e-crescimento.css.map */

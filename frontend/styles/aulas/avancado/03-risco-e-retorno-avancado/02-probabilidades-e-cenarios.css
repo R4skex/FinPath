@@ -1,0 +1,1052 @@
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado {
+  --aula-accent: #477d7a;
+  --aula-soft: #f1f8f5;
+  --aula-border: #cee3dc;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #8cafaa, transparent 75%), #2d5354;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-hero-panel .chance-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-hero-panel .chance-hero-total strong {
+  font-size: 25px;
+  color: #dcefe8;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-summary {
+  padding: 26px;
+  border-color: #2d5354;
+  background: #2d5354;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado a:focus-visible, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-hero-copy {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-hero-panel > div {
+  align-items: flex-start;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-hero-panel strong {
+  max-width: 72%;
+  white-space: normal;
+  text-align: right;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-hero-panel .chance-hero-total strong {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-note {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-caution {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #edddc3;
+  border-radius: 14px;
+  background: #fffaf1;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-caution strong {
+  color: #8a612b;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-caution p {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-document {
+  padding: 28px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-section h3 {
+  line-height: 1.4;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-document {
+    padding: 20px;
+  }
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-objectives ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-objectives ul li:last-child {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-formula {
+  margin-block: 24px;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-left: 4px solid var(--aula-accent);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: clamp(17px, 2.1vw, 23px);
+  font-weight: 700;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-calculation {
+  margin-block: 24px;
+  padding: 24px;
+  border: 1px dashed var(--aula-border);
+  border-radius: 14px;
+  background: #f8fafc;
+  color: #45617b;
+  font-size: clamp(15px, 1.6vw, 18px);
+  line-height: 2;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-calculation strong {
+  display: inline-block;
+  margin-top: 14px;
+  color: var(--aula-accent);
+  font-size: 21px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado sup, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado sub {
+  font-size: 0.68em;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado sup {
+  top: -0.55em;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado sub {
+  bottom: -0.2em;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-variables {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-variables li {
+  min-width: 0;
+  margin: 0;
+  padding: 16px 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-variables li strong {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-timeline {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-timeline li {
+  position: relative;
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 14px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-timeline li:first-child {
+  border-color: #e7d8c3;
+  background: #fff8ed;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-timeline li:first-child strong {
+  color: #9a7645;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-timeline span {
+  display: block;
+  color: #71869b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-timeline strong {
+  display: block;
+  margin: 16px 0;
+  color: var(--aula-accent);
+  font-size: clamp(18px, 2vw, 24px);
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-timeline small {
+  display: block;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-checklist {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-checklist li {
+  min-width: 0;
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-checklist li strong {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-checklist li:last-child:nth-child(odd) {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-table {
+  margin: 26px 0;
+  border-color: var(--aula-border);
+  border-radius: 14px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-table table {
+  min-width: 570px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-table th, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-table td {
+  padding: 18px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-table caption {
+  padding: 18px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-table thead th {
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-table tfoot th, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-table tfoot td {
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-summary strong {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-content blockquote {
+  padding: 22px;
+  border-color: var(--aula-border);
+  border-left-color: var(--aula-accent);
+  border-radius: 0 14px 14px 0;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 17px;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-timeline {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-objectives ul, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-variables, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-checklist {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-formula, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-calculation {
+    padding: 18px;
+  }
+  .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-calculation strong {
+    font-size: 18px;
+  }
+  .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-table::after {
+    content: "Deslize para consultar todas as colunas";
+    display: block;
+    position: sticky;
+    left: 0;
+    width: fit-content;
+    max-width: 100%;
+    padding: 10px 12px;
+    box-sizing: border-box;
+    color: #64748b;
+    font-size: 11px;
+  }
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-rules {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-rules li {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-rules strong {
+  display: block;
+  margin-bottom: 16px;
+  color: #376963;
+  font-size: 22px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-exclusive, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-events {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 26px 0;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-exclusive > div, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-events > div {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid #e7dac6;
+  border-top: 3px solid #b49a72;
+  border-radius: 14px;
+  background: #fff9f0;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-exclusive > div:last-child, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-events > div:last-child {
+  background: #f2f6fc;
+  border-color: #d2dfed;
+  border-top-color: #819ab7;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-exclusive > div:last-child h3, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-events > div:last-child h3 {
+  color: #456384;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-exclusive span, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-events span {
+  color: #5c726c;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-exclusive h3, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-events h3 {
+  margin: 18px 0;
+  color: #896b41;
+  font-size: 30px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-exclusive p, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-events p {
+  margin: 16px 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-exclusive small, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-events small {
+  display: block;
+  color: #526879;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-exclusive > div {
+  background: var(--aula-soft);
+  border-color: var(--aula-border);
+  border-top-color: #8aafa3;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-exclusive > div h3 {
+  color: #376963;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-distribution-table table {
+  min-width: 600px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-distribution-table tbody tr:nth-child(1) th, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-distribution-table tbody tr:nth-child(1) td, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-distribution-table tbody tr:nth-child(2) th, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-distribution-table tbody tr:nth-child(2) td {
+  background: #fffbf5;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-outcomes, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-weighted, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-paths {
+  margin: 26px 0;
+  padding: 26px;
+  border: 1px solid var(--aula-border);
+  border-radius: 16px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-outcomes figcaption, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-weighted figcaption, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-paths figcaption {
+  color: #315d59;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-outcomes > p, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-weighted > p, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-paths > p {
+  margin: 20px 0 0;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-outcomes .chance-strip-key, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-weighted .chance-strip-key, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-paths .chance-strip-key {
+  color: #526879;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-probability-strip {
+  display: flex;
+  height: 40px;
+  margin-top: 24px;
+  overflow: hidden;
+  border-radius: 9px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-probability-strip span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-probability-strip span:nth-child(1) {
+  width: 10%;
+  background: #785d3d;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-probability-strip span:nth-child(2) {
+  width: 20%;
+  background: #8c7253;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-probability-strip span:nth-child(3) {
+  width: 50%;
+  background: #49658d;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-probability-strip span:nth-child(4) {
+  width: 20%;
+  background: #426b5d;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-outcome-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-outcome-cards > div {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid #e7dac6;
+  border-top: 3px solid #b49a72;
+  border-radius: 13px;
+  background: #fff9f0;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-outcome-cards > div:nth-child(3) {
+  background: #f2f6fc;
+  border-color: #d2dfed;
+  border-top-color: #819ab7;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-outcome-cards > div:nth-child(3) strong, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-outcome-cards > div:nth-child(3) h3 {
+  color: #456384;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-outcome-cards > div:nth-child(4) {
+  background: #f1f7f4;
+  border-color: #cfe1d9;
+  border-top-color: #83a191;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-outcome-cards > div:nth-child(4) strong, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-outcome-cards > div:nth-child(4) h3 {
+  color: #426b5d;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-outcome-cards span {
+  color: #5c726c;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-outcome-cards h3 {
+  margin: 18px 0;
+  color: #896b41;
+  font-size: 21px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-outcome-cards strong {
+  display: block;
+  margin: 18px 0;
+  color: #896b41;
+  font-size: 29px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-outcome-cards small {
+  display: block;
+  color: #526879;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-weighted ol {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-weighted ol li {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid #e7dac6;
+  border-radius: 13px;
+  background: #fff9f0;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-weighted ol li:nth-child(3), .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-weighted ol li:nth-child(4) {
+  border-color: var(--aula-border);
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-weighted ol li:nth-child(3) strong, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-weighted ol li:nth-child(4) strong {
+  color: #376963;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-weighted ol span {
+  color: #5c726c;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-weighted ol strong {
+  display: block;
+  margin: 18px 0;
+  color: #896b41;
+  font-size: 30px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-weighted ol small {
+  display: block;
+  color: #526879;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-expected-result, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-total-result {
+  padding: 24px;
+  border-radius: 14px;
+  background: #2d5354;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-expected-result > span, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-total-result > span {
+  color: #d2e7e1;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-expected-result > div, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-total-result > div {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 22px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-expected-result > div > div, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-total-result > div > div {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid #749a92;
+  border-radius: 12px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-expected-result > div span, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-total-result > div span {
+  color: #d2e7e1;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-expected-result > div strong, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-total-result > div strong {
+  display: block;
+  margin-top: 16px;
+  color: #fff;
+  font-size: 29px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-expected-result p, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-total-result p {
+  margin: 20px 0 0;
+  color: #e1eee9;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-expected-result > strong, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-total-result > strong {
+  display: block;
+  margin: 18px 0;
+  color: #fff;
+  font-size: 30px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-conditions, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-practice {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-conditions li, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-practice li {
+  min-width: 0;
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-total-table table {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-total-table th, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-total-table td {
+  white-space: normal;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-total-table tbody th {
+  width: 39%;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-total-table td:last-child {
+  color: #376963;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-paths .chance-model-note {
+  padding: 18px;
+  border: 1px solid #d2dfed;
+  border-radius: 12px;
+  background: #f2f6fc;
+  color: #456384;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-paths ol {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-paths ol:nth-of-type(2) {
+  padding-top: 24px;
+  border-top: 1px solid var(--aula-border);
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-paths li {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid #8aafa3;
+  border-radius: 13px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-paths li:nth-child(2) {
+  background: #f2f6fc;
+  border-color: #d2dfed;
+  border-top-color: #819ab7;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-paths li:nth-child(2) strong {
+  color: #456384;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-paths li:last-child {
+  background: #f1f7f4;
+  border-color: #cfe1d9;
+  border-top-color: #83a191;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-paths li:last-child strong {
+  color: #426b5d;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-paths li span {
+  color: #5c726c;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-paths li strong {
+  display: block;
+  margin: 18px 0;
+  color: #376963;
+  font-size: 30px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-paths small {
+  display: block;
+  color: #526879;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-warning {
+  padding: 22px;
+  border: 1px solid #e7dac6;
+  border-left: 4px solid #b59462;
+  border-radius: 12px;
+  background: #fff9f0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-caution-section {
+  padding: 28px;
+  border: 1px solid #e7dac6;
+  border-top: 3px solid #b59462;
+  border-radius: 16px;
+  background: #fffcf7;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-caution-section h2 {
+  color: #896835;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-workflow, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-tasks {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 26px 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-workflow li, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-tasks li {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: step;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-workflow li::before, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-tasks li::before {
+  content: "0" counter(step);
+  display: block;
+  margin-bottom: 16px;
+  color: #477d7a;
+  font-size: 23px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-workflow strong, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-tasks strong {
+  display: block;
+  margin-bottom: 14px;
+  color: #376963;
+  font-size: 17px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-practice, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-tasks {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-practice li, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-tasks li {
+  background: #fff;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-rules, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-paths ol, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-practice, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-tasks {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-exclusive, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-events, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-outcome-cards, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-weighted ol, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-expected-result > div, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-conditions, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-workflow {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-outcomes, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-weighted, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-paths, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-expected-result, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-total-result, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-caution-section {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-total-table th, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-total-table td {
+    padding: 14px 9px;
+    font-size: 12px;
+  }
+  .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-total-table::after {
+    content: none;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .diagnostic-actions, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .result-actions, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado [data-lesson-progress], .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-example, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-summary, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-concepts ul, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .chance-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .diagnostic-actions, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado .result-actions, .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado [data-lesson-progress], .lesson-page.lesson-design.lesson-probabilidades-cenarios-avancado [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=02-probabilidades-e-cenarios.css.map */

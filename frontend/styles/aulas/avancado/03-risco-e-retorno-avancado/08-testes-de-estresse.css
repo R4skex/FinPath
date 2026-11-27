@@ -1,0 +1,1141 @@
+.lesson-page.lesson-design.lesson-testes-estresse-avancado {
+  --aula-accent: #5d7b99;
+  --aula-soft: #f3f6fc;
+  --aula-border: #d4dfee;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #8299b4, transparent 75%), #344866;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-hero-panel .stress-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-hero-panel .stress-hero-total strong {
+  font-size: 25px;
+  color: #dceaff;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-summary {
+  padding: 26px;
+  border-color: #344866;
+  background: #344866;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-testes-estresse-avancado [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado a:focus-visible, .lesson-page.lesson-design.lesson-testes-estresse-avancado [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-hero-copy {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-hero-panel > div {
+  align-items: flex-start;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-hero-panel strong {
+  max-width: 72%;
+  white-space: normal;
+  text-align: right;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-hero-panel .stress-hero-total strong {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-note {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-caution {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #edddc3;
+  border-radius: 14px;
+  background: #fffaf1;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-caution strong {
+  color: #8a612b;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-caution p {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-document {
+  padding: 28px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-section h3 {
+  line-height: 1.4;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-document {
+    padding: 20px;
+  }
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-objectives ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-objectives ul li:last-child {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-formula {
+  margin-block: 24px;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-left: 4px solid var(--aula-accent);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: clamp(17px, 2.1vw, 23px);
+  font-weight: 700;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-calculation {
+  margin-block: 24px;
+  padding: 24px;
+  border: 1px dashed var(--aula-border);
+  border-radius: 14px;
+  background: #f8fafc;
+  color: #45617b;
+  font-size: clamp(15px, 1.6vw, 18px);
+  line-height: 2;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-calculation strong {
+  display: inline-block;
+  margin-top: 14px;
+  color: var(--aula-accent);
+  font-size: 21px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado sup, .lesson-page.lesson-design.lesson-testes-estresse-avancado sub {
+  font-size: 0.68em;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado sup {
+  top: -0.55em;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado sub {
+  bottom: -0.2em;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-variables {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-variables li {
+  min-width: 0;
+  margin: 0;
+  padding: 16px 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-variables li strong {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-timeline {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-timeline li {
+  position: relative;
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 14px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-timeline li:first-child {
+  border-color: #e7d8c3;
+  background: #fff8ed;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-timeline li:first-child strong {
+  color: #9a7645;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-timeline span {
+  display: block;
+  color: #71869b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-timeline strong {
+  display: block;
+  margin: 16px 0;
+  color: var(--aula-accent);
+  font-size: clamp(18px, 2vw, 24px);
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-timeline small {
+  display: block;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-checklist {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-checklist li {
+  min-width: 0;
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-checklist li strong {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-checklist li:last-child:nth-child(odd) {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-table {
+  margin: 26px 0;
+  border-color: var(--aula-border);
+  border-radius: 14px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-table table {
+  min-width: 570px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-table th, .lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-table td {
+  padding: 18px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-table caption {
+  padding: 18px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-table thead th {
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-table tfoot th, .lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-table tfoot td {
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-summary strong {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-content blockquote {
+  padding: 22px;
+  border-color: var(--aula-border);
+  border-left-color: var(--aula-accent);
+  border-radius: 0 14px 14px 0;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 17px;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-timeline {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-objectives ul, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-variables, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-checklist {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-formula, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-calculation {
+    padding: 18px;
+  }
+  .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-calculation strong {
+    font-size: 18px;
+  }
+  .lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-table::after {
+    content: "Deslize para consultar todas as colunas";
+    display: block;
+    position: sticky;
+    left: 0;
+    width: fit-content;
+    max-width: 100%;
+    padding: 10px 12px;
+    box-sizing: border-box;
+    color: #64748b;
+    font-size: 11px;
+  }
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-process, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-reverse-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 26px 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-process li, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-reverse-route li {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: step;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-process li::before, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-reverse-route li::before {
+  content: "0" counter(step);
+  display: block;
+  margin-bottom: 16px;
+  color: #7f93ad;
+  font-size: 12px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-process strong, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-reverse-route strong {
+  display: block;
+  margin: 14px 0;
+  color: #4a6387;
+  font-size: 21px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-process span, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-process small, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-reverse-route span, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-reverse-route small {
+  display: block;
+  color: #5b7184;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-analysis-types, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-scenario-types, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-var-compare {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 26px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-analysis-types > div, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-analysis-types > li, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-scenario-types > div, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-scenario-types > li, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-var-compare > div, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-var-compare > li {
+  min-width: 0;
+  margin: 0;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid #8d9fbb;
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-analysis-types > div:last-child, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-analysis-types > li:last-child, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-scenario-types > div:last-child, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-scenario-types > li:last-child, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-var-compare > div:last-child, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-var-compare > li:last-child {
+  border-color: #d0e3de;
+  border-top-color: #89aa9f;
+  background: #f4faf7;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-analysis-types > div:last-child h3, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-analysis-types > div:last-child strong, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-analysis-types > li:last-child h3, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-analysis-types > li:last-child strong, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-scenario-types > div:last-child h3, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-scenario-types > div:last-child strong, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-scenario-types > li:last-child h3, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-scenario-types > li:last-child strong, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-var-compare > div:last-child h3, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-var-compare > div:last-child strong, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-var-compare > li:last-child h3, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-var-compare > li:last-child strong {
+  color: #3e7565;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-analysis-types h3, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-scenario-types h3, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-var-compare h3 {
+  margin: 0 0 18px;
+  color: #4a6387;
+  font-size: 22px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-analysis-types p, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-scenario-types p, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-var-compare p {
+  margin: 16px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-analysis-types strong, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-scenario-types strong, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-var-compare strong {
+  display: block;
+  margin-bottom: 16px;
+  color: #4a6387;
+  font-size: 21px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-analysis-types span, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-scenario-types span, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-var-compare span {
+  display: block;
+  margin-bottom: 14px;
+  color: #5b7184;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-allocation-table table {
+  min-width: 0;
+  table-layout: fixed;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-allocation-table th, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-allocation-table td {
+  white-space: normal;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-allocation-table thead th:first-child {
+  width: 40%;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-allocation-table tbody th {
+  font-weight: 400;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-impact-table table {
+  min-width: 700px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-impact-table th, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-impact-table td {
+  white-space: normal;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-impact-table tbody td:nth-child(3) {
+  background: #fff9f0;
+  color: #87663d;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-impact-table tbody td:last-child {
+  background: var(--aula-soft);
+  color: #4a6387;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-shocks, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-task-data {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 26px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-shocks li, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-task-data li {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid #ddd7eb;
+  border-top: 3px solid #a496ba;
+  border-radius: 13px;
+  background: #f9f6fd;
+  color: #6b5f86;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-shocks li:nth-child(2), .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-task-data li:nth-child(2) {
+  border-color: #e6d9c5;
+  border-top-color: #b49a71;
+  background: #fff9f0;
+  color: #87663d;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-shocks li:last-child, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-task-data li:last-child {
+  border-color: #d0e3de;
+  border-top-color: #89aa9f;
+  background: #f4faf7;
+  color: #3e7565;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-allocation, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-impact, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-cash-dashboard {
+  margin: 26px 0 0;
+  padding: 26px;
+  border: 1px solid var(--aula-border);
+  border-radius: 16px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-allocation figcaption, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-impact figcaption, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-cash-dashboard figcaption {
+  color: #4a6387;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-allocation > p, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-impact > p, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-cash-dashboard > p {
+  margin: 20px 0 0;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-allocation-track {
+  display: flex;
+  gap: 4px;
+  margin-top: 24px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-allocation-track span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  min-height: 42px;
+  padding: 10px 0;
+  background: #6b5f86;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-allocation-track span:nth-child(2) {
+  background: #87663d;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-allocation-track span:last-child {
+  background: #3e7565;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-allocation dl {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-allocation dl > div {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid #ddd7eb;
+  border-top: 3px solid #a496ba;
+  border-radius: 12px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-allocation dl > div:nth-child(2) {
+  border-color: #e6d9c5;
+  border-top-color: #b49a71;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-allocation dl > div:nth-child(2) dd {
+  color: #87663d;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-allocation dl > div:last-child {
+  border-color: #d0e3de;
+  border-top-color: #89aa9f;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-allocation dl > div:last-child dd {
+  color: #3e7565;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-allocation dl dt {
+  color: #5b7184;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-allocation dl dd {
+  margin: 16px 0 0;
+  color: #6b5f86;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-impact-row {
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-impact-row > div:first-child {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 14px;
+  margin-bottom: 12px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-impact-row span {
+  color: #5b7184;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-impact-row strong {
+  color: #6b5f86;
+  font-size: 23px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-impact-track {
+  height: 12px;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #e2e8f1;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-impact-track i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: #a496ba;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-impact-bonds strong {
+  color: #87663d;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-impact-bonds i {
+  background: #b49a71;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-impact-cash strong {
+  color: #3e7565;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-impact-axis {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 16px;
+  color: #60758b;
+  font-size: 11px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-results {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 26px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-results > div {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid #e6d9c5;
+  border-top: 3px solid #b49a71;
+  border-radius: 14px;
+  background: #fff9f0;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-results > div:last-child {
+  background: #344866;
+  border-color: #344866;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-results > div:last-child span, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-results > div:last-child small {
+  color: #dbe5f5;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-results > div:last-child strong {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-results span {
+  color: #5b7184;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-results strong {
+  display: block;
+  margin: 18px 0;
+  color: #87663d;
+  font-size: 29px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-results small {
+  display: block;
+  color: #5b7184;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-reverse {
+  padding: 28px;
+  border: 1px solid #ddd7eb;
+  border-top: 3px solid #a496ba;
+  border-radius: 16px;
+  background: #fcfaff;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-reverse-route li {
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-reverse-route li:last-child {
+  background: #4f506f;
+  border-color: #4f506f;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-reverse-route li:last-child span, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-reverse-route li:last-child small, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-reverse-route li:last-child::before {
+  color: #e0e4f4;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-reverse-route li:last-child strong {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-reverse-route strong {
+  font-size: 27px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-reverse-route span, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-reverse-route small {
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-figure-note {
+  color: #5b7184;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-liquidity {
+  padding: 28px;
+  border: 1px solid #d0e3de;
+  border-top: 3px solid #89aa9f;
+  border-radius: 16px;
+  background: #fcfefd;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-liquidity h2 {
+  color: #3e7565;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-cash-dashboard {
+  border-color: #d0e3de;
+  background: #f4faf7;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-cash-dashboard figcaption {
+  color: #3e7565;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-cash-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-cash-grid > div {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid #d0e3de;
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-cash-grid > div:last-child {
+  border-color: #e6d9c5;
+  background: #fff9f0;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-cash-grid > div:last-child strong {
+  color: #87663d;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-cash-grid span {
+  color: #5b7184;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-cash-grid strong {
+  display: block;
+  margin: 18px 0;
+  color: #3e7565;
+  font-size: 28px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-cash-grid small {
+  display: block;
+  color: #5b7184;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-documentation, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-task-steps {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 26px 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: document;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-documentation li, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-task-steps li {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 13px;
+  background: #fff;
+  font-size: 14px;
+  counter-increment: document;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-documentation li::before, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-task-steps li::before {
+  content: "0" counter(document);
+  display: block;
+  margin-bottom: 16px;
+  color: var(--aula-accent);
+  font-size: 23px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-warning {
+  padding: 22px;
+  border: 1px solid #e6d9c5;
+  border-left: 4px solid #b49a71;
+  border-radius: 12px;
+  background: #fff9f0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-caution-section {
+  padding: 28px;
+  border: 1px solid #e6d9c5;
+  border-top: 3px solid #b49a71;
+  border-radius: 16px;
+  background: #fffcf7;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-caution-section h2 {
+  color: #87663d;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-limits {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 26px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-limits li {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid #e6d9c5;
+  border-radius: 13px;
+  background: #fff;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-limits li:last-child:nth-child(odd) {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-task-scenario {
+  margin-top: 24px;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-left: 4px solid #8d9fbb;
+  border-radius: 12px;
+  background: #fff;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-summary ul li {
+  color: #e0e7f4;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-module-topics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-module-topics li {
+  min-width: 0;
+  margin: 0;
+  padding: 18px;
+  border: 1px solid #7184a0;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.04);
+  font-size: 14px;
+}
+@media (max-width: 820px) {
+  .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-process, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-reverse-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 640px) {
+  .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-analysis-types, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-scenario-types, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-shocks, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-allocation dl, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-results, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-cash-grid, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-var-compare, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-documentation, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-limits, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-task-data, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-task-steps, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-module-topics {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-allocation, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-impact, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-cash-dashboard, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-reverse, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-liquidity, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-caution-section {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-impact-row > div:first-child {
+    align-items: flex-start;
+  }
+  .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-impact-row > div:first-child strong {
+    flex-shrink: 0;
+  }
+  .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-allocation-table th, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-allocation-table td {
+    padding: 14px 9px;
+    font-size: 12px;
+  }
+  .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-allocation-table::after {
+    content: none;
+  }
+  .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-impact-table th, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-impact-table td {
+    padding: 14px 12px;
+    font-size: 12px;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-testes-estresse-avancado .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-testes-estresse-avancado .diagnostic-actions, .lesson-page.lesson-design.lesson-testes-estresse-avancado .result-actions, .lesson-page.lesson-design.lesson-testes-estresse-avancado [data-lesson-progress], .lesson-page.lesson-design.lesson-testes-estresse-avancado [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-testes-estresse-avancado .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-example, .lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-summary, .lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-concepts ul, .lesson-page.lesson-design.lesson-testes-estresse-avancado .stress-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-testes-estresse-avancado .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-testes-estresse-avancado .diagnostic-actions, .lesson-page.lesson-design.lesson-testes-estresse-avancado .result-actions, .lesson-page.lesson-design.lesson-testes-estresse-avancado [data-lesson-progress], .lesson-page.lesson-design.lesson-testes-estresse-avancado [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=08-testes-de-estresse.css.map */

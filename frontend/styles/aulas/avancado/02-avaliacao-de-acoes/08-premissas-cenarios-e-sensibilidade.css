@@ -1,0 +1,976 @@
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes {
+  --aula-accent: #5f658e;
+  --aula-soft: #f4f5fc;
+  --aula-border: #d9def0;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #929bbd, transparent 75%), #3e3f61;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-hero-panel .sense-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-hero-panel .sense-hero-total strong {
+  font-size: 25px;
+  color: #e2e7fc;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-summary {
+  padding: 26px;
+  border-color: #3e3f61;
+  background: #3e3f61;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-premissas-cenarios-acoes [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes a:focus-visible, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-hero-copy {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-hero-panel > div {
+  align-items: flex-start;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-hero-panel strong {
+  max-width: 72%;
+  white-space: normal;
+  text-align: right;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-hero-panel .sense-hero-total strong {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-note {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-caution {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #edddc3;
+  border-radius: 14px;
+  background: #fffaf1;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-caution strong {
+  color: #8a612b;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-caution p {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-document {
+  padding: 28px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-section h3 {
+  line-height: 1.4;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-document {
+    padding: 20px;
+  }
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-objectives ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-objectives ul li:last-child {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-formula {
+  margin-block: 24px;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-left: 4px solid var(--aula-accent);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: clamp(17px, 2.1vw, 23px);
+  font-weight: 700;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-calculation {
+  margin-block: 24px;
+  padding: 24px;
+  border: 1px dashed var(--aula-border);
+  border-radius: 14px;
+  background: #f8fafc;
+  color: #45617b;
+  font-size: clamp(15px, 1.6vw, 18px);
+  line-height: 2;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-calculation strong {
+  display: inline-block;
+  margin-top: 14px;
+  color: var(--aula-accent);
+  font-size: 21px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes sup, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes sub {
+  font-size: 0.68em;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes sup {
+  top: -0.55em;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes sub {
+  bottom: -0.2em;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-variables {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-variables li {
+  min-width: 0;
+  margin: 0;
+  padding: 16px 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-variables li strong {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-timeline {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-timeline li {
+  position: relative;
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 14px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-timeline li:first-child {
+  border-color: #e7d8c3;
+  background: #fff8ed;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-timeline li:first-child strong {
+  color: #9a7645;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-timeline span {
+  display: block;
+  color: #71869b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-timeline strong {
+  display: block;
+  margin: 16px 0;
+  color: var(--aula-accent);
+  font-size: clamp(18px, 2vw, 24px);
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-timeline small {
+  display: block;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-checklist {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-checklist li {
+  min-width: 0;
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-checklist li strong {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-checklist li:last-child:nth-child(odd) {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-table {
+  margin: 26px 0;
+  border-color: var(--aula-border);
+  border-radius: 14px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-table table {
+  min-width: 570px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-table th, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-table td {
+  padding: 18px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-table caption {
+  padding: 18px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-table thead th {
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-table tfoot th, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-table tfoot td {
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-summary strong {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-content blockquote {
+  padding: 22px;
+  border-color: var(--aula-border);
+  border-left-color: var(--aula-accent);
+  border-radius: 0 14px 14px 0;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 17px;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-timeline {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-objectives ul, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-variables, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-checklist {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-formula, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-calculation {
+    padding: 18px;
+  }
+  .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-calculation strong {
+    font-size: 18px;
+  }
+  .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-table::after {
+    content: "Deslize para consultar todas as colunas";
+    display: block;
+    position: sticky;
+    left: 0;
+    width: fit-content;
+    max-width: 100%;
+    padding: 10px 12px;
+    box-sizing: border-box;
+    color: #64748b;
+    font-size: 11px;
+  }
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-information, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-tools {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 26px 0;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-information > div, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-tools > div {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid #dce1e7;
+  border-top: 3px solid #99a5b3;
+  border-radius: 14px;
+  background: #f5f7f9;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-information > div:last-child, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-tools > div:last-child {
+  border-color: var(--aula-border);
+  border-top-color: #929bbf;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-information > div:last-child h3, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-tools > div:last-child h3 {
+  color: #515d87;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-information span, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-tools span {
+  color: #5c6b81;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-information h3, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-tools h3 {
+  margin: 18px 0;
+  color: #4d6075;
+  font-size: 23px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-information p, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-tools p {
+  margin: 14px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-base-data {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-base-data li {
+  min-width: 0;
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-matrix table {
+  min-width: 0;
+  table-layout: fixed;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-matrix th, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-matrix td {
+  white-space: normal;
+  text-align: center;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-matrix thead th:first-child, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-matrix tbody th {
+  text-align: left;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-matrix tbody td {
+  color: #384866;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-matrix .sense-tone-1 {
+  background: #f6f7fc;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-matrix .sense-tone-2 {
+  background: #eaf0fa;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-matrix .sense-tone-3 {
+  background: #dce5f5;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-matrix .sense-tone-4 {
+  background: #cad8ef;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-matrix .sense-tone-5 {
+  background: #b8cbea;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-matrix .sense-matrix-base {
+  position: relative;
+  background: #dce5f5;
+  box-shadow: inset 0 0 0 2px #414a70;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-matrix .sense-matrix-base strong {
+  color: #384866;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-matrix .sense-matrix-base span {
+  display: block;
+  width: fit-content;
+  margin: 8px auto 0;
+  padding: 2px 9px;
+  border: 1px solid #414a70;
+  border-radius: 20px;
+  background: #414a70;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 500;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-matrix-key {
+  margin-top: 14px;
+  color: #5d6d85;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-reading {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: reading;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-reading li {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: reading;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-reading li::before {
+  content: "Leitura 0" counter(reading);
+  display: block;
+  margin-bottom: 16px;
+  color: #515d87;
+  font-size: 12px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-wacc {
+  margin: 26px 0 0;
+  padding: 26px;
+  border-radius: 16px;
+  background: #3e3f61;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-wacc figcaption {
+  color: #dce0f2;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-wacc > div {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-wacc > div > div {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid #8c92b0;
+  border-radius: 13px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-wacc > div span {
+  color: #dce0f2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-wacc > div strong {
+  display: block;
+  margin-top: 18px;
+  color: #fff;
+  font-size: 29px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-wacc p {
+  margin: 22px 0 0;
+  color: #e6e9f5;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-wacc p strong {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-scenarios-table table {
+  min-width: 660px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-scenarios-table tbody tr:nth-child(2) th, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-scenarios-table tbody tr:nth-child(2) td {
+  background: #f0f3fc;
+  color: #515d87;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-scenarios {
+  margin: 26px 0 0;
+  padding: 26px;
+  border: 1px solid var(--aula-border);
+  border-radius: 16px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-scenarios figcaption {
+  color: #444c75;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-scenarios > div {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-scenarios > div > div {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid #929bbf;
+  border-radius: 13px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-scenarios > div span {
+  color: #5c6b81;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-scenarios > div h3 {
+  margin: 20px 0;
+  color: #515d87;
+  font-size: 27px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-scenarios > div dl {
+  margin: 0;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-scenarios > div dl > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px 0;
+  border-top: 1px solid #e0e5e8;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-scenarios > div dl dt {
+  color: #526879;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-scenarios > div dl dd {
+  margin: 0;
+  color: #3e5268;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-scenarios > div p {
+  margin: 18px 0 0;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-scenarios > div .sense-adverse {
+  background: #fff9f0;
+  border-color: #e7dac6;
+  border-top-color: #b49a72;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-scenarios > div .sense-adverse h3 {
+  color: #896b41;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-scenarios > div .sense-base {
+  border-color: #929bbf;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-scenarios > div .sense-favorable {
+  background: #f1f7f4;
+  border-color: #cfe1d9;
+  border-top-color: #83a191;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-scenarios > div .sense-favorable h3 {
+  color: #426b5d;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-scenarios > p {
+  margin: 20px 0 0;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-tools-table table {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-tools-table th, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-tools-table td {
+  white-space: normal;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-tools-table tbody th {
+  width: 30%;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-warning {
+  padding: 22px;
+  border: 1px solid #e7dac6;
+  border-left: 4px solid #b59462;
+  border-radius: 12px;
+  background: #fff9f0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-caution-section {
+  padding: 28px;
+  border: 1px solid #e7dac6;
+  border-top: 3px solid #b59462;
+  border-radius: 16px;
+  background: #fffcf7;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-caution-section h2 {
+  color: #896835;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-workflow {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 26px 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-workflow li {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: step;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-workflow li::before {
+  content: "0" counter(step);
+  display: block;
+  margin-bottom: 16px;
+  color: #65739c;
+  font-size: 23px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-workflow strong {
+  display: block;
+  margin-bottom: 14px;
+  color: #515d87;
+  font-size: 17px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-communication {
+  margin-top: 24px;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-left: 4px solid #929bbf;
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 17px;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-reading, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-scenarios > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-information, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-tools, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-base-data, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-wacc > div, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-workflow {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-wacc, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-scenarios, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-caution-section {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-matrix th, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-matrix td, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-tools-table th, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-tools-table td {
+    padding: 14px 8px;
+    font-size: 12px;
+  }
+  .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-matrix::after, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-tools-table::after {
+    content: none;
+  }
+  .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-matrix .sense-matrix-base span {
+    padding-inline: 6px;
+    font-size: 10px;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .diagnostic-actions, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .result-actions, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes [data-lesson-progress], .lesson-page.lesson-design.lesson-premissas-cenarios-acoes [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-example, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-summary, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-concepts ul, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .sense-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .diagnostic-actions, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes .result-actions, .lesson-page.lesson-design.lesson-premissas-cenarios-acoes [data-lesson-progress], .lesson-page.lesson-design.lesson-premissas-cenarios-acoes [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=08-premissas-cenarios-e-sensibilidade.css.map */

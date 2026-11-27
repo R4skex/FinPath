@@ -1,0 +1,971 @@
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes {
+  --aula-accent: #806c50;
+  --aula-soft: #faf7f0;
+  --aula-border: #e6dbc7;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #b5a48b, transparent 75%), #544738;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-hero-panel .ddm-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-hero-panel .ddm-hero-total strong {
+  font-size: 25px;
+  color: #f0e3ca;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-summary {
+  padding: 26px;
+  border-color: #544738;
+  background: #544738;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-desconto-dividendos-acoes [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes a:focus-visible, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-hero-copy {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-hero-panel > div {
+  align-items: flex-start;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-hero-panel strong {
+  max-width: 72%;
+  white-space: normal;
+  text-align: right;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-hero-panel .ddm-hero-total strong {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-note {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-caution {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #edddc3;
+  border-radius: 14px;
+  background: #fffaf1;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-caution strong {
+  color: #8a612b;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-caution p {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-document {
+  padding: 28px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-section h3 {
+  line-height: 1.4;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-document {
+    padding: 20px;
+  }
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-objectives ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-objectives ul li:last-child {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-formula {
+  margin-block: 24px;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-left: 4px solid var(--aula-accent);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: clamp(17px, 2.1vw, 23px);
+  font-weight: 700;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-calculation {
+  margin-block: 24px;
+  padding: 24px;
+  border: 1px dashed var(--aula-border);
+  border-radius: 14px;
+  background: #f8fafc;
+  color: #45617b;
+  font-size: clamp(15px, 1.6vw, 18px);
+  line-height: 2;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-calculation strong {
+  display: inline-block;
+  margin-top: 14px;
+  color: var(--aula-accent);
+  font-size: 21px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes sup, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes sub {
+  font-size: 0.68em;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes sup {
+  top: -0.55em;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes sub {
+  bottom: -0.2em;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-variables {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-variables li {
+  min-width: 0;
+  margin: 0;
+  padding: 16px 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-variables li strong {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-timeline {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-timeline li {
+  position: relative;
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 14px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-timeline li:first-child {
+  border-color: #e7d8c3;
+  background: #fff8ed;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-timeline li:first-child strong {
+  color: #9a7645;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-timeline span {
+  display: block;
+  color: #71869b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-timeline strong {
+  display: block;
+  margin: 16px 0;
+  color: var(--aula-accent);
+  font-size: clamp(18px, 2vw, 24px);
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-timeline small {
+  display: block;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-checklist {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-checklist li {
+  min-width: 0;
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-checklist li strong {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-checklist li:last-child:nth-child(odd) {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-table {
+  margin: 26px 0;
+  border-color: var(--aula-border);
+  border-radius: 14px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-table table {
+  min-width: 570px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-table th, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-table td {
+  padding: 18px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-table caption {
+  padding: 18px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-table thead th {
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-table tfoot th, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-table tfoot td {
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-summary strong {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-content blockquote {
+  padding: 22px;
+  border-color: var(--aula-border);
+  border-left-color: var(--aula-accent);
+  border-radius: 0 14px 14px 0;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 17px;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-timeline {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-objectives ul, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-variables, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-checklist {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-formula, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-calculation {
+    padding: 18px;
+  }
+  .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-calculation strong {
+    font-size: 18px;
+  }
+  .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-table::after {
+    content: "Deslize para consultar todas as colunas";
+    display: block;
+    position: sticky;
+    left: 0;
+    width: fit-content;
+    max-width: 100%;
+    padding: 10px 12px;
+    box-sizing: border-box;
+    color: #64748b;
+    font-size: 11px;
+  }
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-dividend-dates, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-horizon {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-dividend-dates li, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-horizon li {
+  min-width: 0;
+  margin: 0;
+  padding: 24px;
+  border: 1px solid #dfdedb;
+  border-top: 3px solid #a7a197;
+  border-radius: 14px;
+  background: #f7f7f5;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-dividend-dates li:last-child, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-horizon li:last-child {
+  border-color: #cfe1d9;
+  border-top-color: #83a191;
+  background: #f1f7f4;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-dividend-dates li:last-child strong, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-horizon li:last-child strong {
+  color: #426b5d;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-dividend-dates strong, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-horizon strong {
+  display: block;
+  margin-bottom: 16px;
+  color: #6b6256;
+  font-size: 27px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-constant, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-two-stage-result {
+  margin-top: 26px;
+  padding: 26px;
+  border-radius: 16px;
+  background: #544738;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-constant > span, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-two-stage-result > span {
+  color: #e6dac7;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-constant > div, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-two-stage-result > div {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 22px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-constant > div > div, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-two-stage-result > div > div {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid #9c8b75;
+  border-radius: 12px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-constant > div span, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-two-stage-result > div span {
+  color: #e6dac7;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-constant > div strong, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-two-stage-result > div strong {
+  display: block;
+  margin-top: 16px;
+  color: #fff;
+  font-size: 23px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-constant p, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-two-stage-result p {
+  margin: 22px 0 0;
+  color: #f0e7da;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-constant > strong, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-two-stage-result > strong {
+  display: block;
+  margin: 18px 0;
+  color: #fff;
+  font-size: clamp(24px, 2.8vw, 31px);
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-constant > small, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-two-stage-result > small {
+  display: block;
+  color: #e6dac7;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-example-data {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-example-data li {
+  min-width: 0;
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-gordon, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-terminal, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-sensitivity {
+  margin: 26px 0;
+  padding: 26px;
+  border: 1px solid var(--aula-border);
+  border-radius: 16px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-gordon figcaption, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-terminal figcaption, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-sensitivity figcaption {
+  color: #6c5942;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-gordon > p, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-terminal > p, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-sensitivity > p {
+  margin: 20px 0 0;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-gordon ol {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-gordon ol li {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 13px;
+  background: #fff;
+  counter-increment: step;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-gordon ol li::before {
+  content: "Passo 0" counter(step);
+  display: block;
+  margin-bottom: 16px;
+  color: #7b684f;
+  font-size: 12px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-gordon ol li:last-child {
+  background: #544738;
+  border-color: #544738;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-gordon ol li:last-child span, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-gordon ol li:last-child small, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-gordon ol li:last-child::before {
+  color: #e6dac7;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-gordon ol li:last-child strong {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-gordon ol span {
+  color: #746852;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-gordon ol strong {
+  display: block;
+  margin: 18px 0;
+  color: #7b684f;
+  font-size: 27px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-gordon ol small {
+  display: block;
+  color: #526879;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-stages {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-stages li {
+  min-width: 0;
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid #ad987a;
+  border-radius: 12px;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-stages li:last-child {
+  grid-column: 1/-1;
+  border-color: #cfe1d9;
+  border-top-color: #83a191;
+  background: #f1f7f4;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-terminal-dates {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-terminal-dates > div {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid #ad987a;
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-terminal-dates > div:last-child {
+  background: #37594f;
+  border-color: #37594f;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-terminal-dates > div:last-child span, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-terminal-dates > div:last-child small {
+  color: #d4e6df;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-terminal-dates > div:last-child strong {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-terminal-dates span {
+  color: #746852;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-terminal-dates strong {
+  display: block;
+  margin: 18px 0;
+  color: #7b684f;
+  font-size: 23px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-terminal-dates small {
+  display: block;
+  color: #526879;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-present-values table {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-present-values th, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-present-values td {
+  white-space: normal;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-present-values tbody th {
+  width: 36%;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-present-values tbody tr:last-child th, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-present-values tbody tr:last-child td {
+  background: #f1f7f4;
+  color: #426b5d;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-horizon li strong {
+  display: inline;
+  margin: 0;
+  font-size: inherit;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-sensitivity > div {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-sensitivity > div > div {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid #ad987a;
+  border-radius: 13px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-sensitivity > div > div:nth-child(2) {
+  background: #f3f6fb;
+  border-color: #d2dfed;
+  border-top-color: #829bbb;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-sensitivity > div > div:nth-child(2) h3 {
+  color: #496786;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-sensitivity > div > div:nth-child(3) {
+  background: #f1f7f4;
+  border-color: #cfe1d9;
+  border-top-color: #83a191;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-sensitivity > div > div:nth-child(3) h3 {
+  color: #426b5d;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-sensitivity > div span {
+  color: #746852;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-sensitivity > div h3 {
+  margin: 20px 0;
+  color: #7b684f;
+  font-size: 27px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-sensitivity > div dl {
+  margin: 0;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-sensitivity > div dl > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px 0;
+  border-top: 1px solid #e0e5e8;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-sensitivity > div dl dt {
+  color: #526879;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-sensitivity > div dl dd {
+  margin: 0;
+  color: #3e5268;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-warning {
+  padding: 22px;
+  border: 1px solid #e5d4b7;
+  border-left: 4px solid #af8b52;
+  border-radius: 12px;
+  background: #fff9ee;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-caution-section {
+  padding: 28px;
+  border: 1px solid #e5d4b7;
+  border-top: 3px solid #af8b52;
+  border-radius: 16px;
+  background: #fffcf6;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-caution-section h2 {
+  color: #896835;
+}
+.lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-caution-section .ddm-checklist li {
+  border-color: #e5d4b7;
+  background: #fff;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-gordon ol, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-stages, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-sensitivity > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-dividend-dates, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-horizon, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-example-data, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-terminal-dates, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-constant > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-constant, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-gordon, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-terminal, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-sensitivity, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-two-stage-result, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-caution-section {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-present-values th, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-present-values td {
+    padding: 14px 9px;
+    font-size: 12px;
+  }
+  .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-present-values::after {
+    content: none;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .diagnostic-actions, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .result-actions, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes [data-lesson-progress], .lesson-page.lesson-design.lesson-desconto-dividendos-acoes [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-example, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-summary, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-concepts ul, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .ddm-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .diagnostic-actions, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes .result-actions, .lesson-page.lesson-design.lesson-desconto-dividendos-acoes [data-lesson-progress], .lesson-page.lesson-design.lesson-desconto-dividendos-acoes [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=07-modelo-de-desconto-de-dividendos.css.map */

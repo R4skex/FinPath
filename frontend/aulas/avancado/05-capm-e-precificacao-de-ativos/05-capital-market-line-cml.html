@@ -11,10 +11,11 @@
 
     <title>Capital Market Line — CML | FINPATH</title>
 
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=mercado-intermediario-1">
+    <link rel="stylesheet" href="/styles/aulas/avancado/05-capm-e-precificacao-de-ativos/05-capital-market-line-cml.css?v=1">
 </head>
 
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-capital-market-line-capm-avancado">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -62,14 +63,19 @@
             data-lesson-id="148"
             aria-labelledby="lesson-title"
         >
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>
                     CAPM e precificação de ativos
                 </span>
 
                 <h1 id="lesson-title" data-lesson-title>
                     Capital Market Line — CML
-                </h1>
+                </h1><p class="lesson-hero-subtitle">Combine mercado e ativo livre de risco, acompanhe o efeito dos pesos e entenda como o financiamento altera a exposição.</p></div><div class="cml-hero-panel"><span>Combinação sem empréstimo · exemplo anual</span>
+    <div><span>Participação no mercado</span><strong>50%</strong></div>
+    <div><span>Participação livre de risco</span><strong>50%</strong></div>
+    <div><span>Retorno esperado</span><strong>8%</strong></div>
+    <div class="cml-hero-total"><span>Volatilidade da carteira</span><strong>7,5%</strong></div>
+    <small>Hipóteses: R𝒇 = 5%, E(Rₘ) = 11% e σₘ = 15%. Retornos nominais na mesma moeda, sem custos ou tributos.</small></div>
             </div>
 
             <p data-lesson-message role="status" aria-live="polite">
@@ -77,21 +83,28 @@
             </p>
 
             <div class="lesson-content" data-lesson-content hidden>
-                <p>
+                <p class="lesson-meta">
                     <strong>Nível:</strong> Avançado ·
                     <strong>Trilha:</strong> Análise de investimentos ·
                     <strong>Módulo:</strong> CAPM e precificação de ativos ·
                     <strong>Aula:</strong> 5 de 7.
                 </p>
 
-                <p>
+                <p class="lesson-intro">
                     A SML relaciona beta e retorno exigido.
                     Nesta aula, estudaremos outra representação:
                     as combinações entre a carteira de mercado
                     e o ativo livre de risco.
                 </p>
 
-                <h2>Objetivos da aula</h2>
+                <nav class="cml-index" aria-label="Nesta aula"><strong>Nesta aula</strong>
+<a href="#capital-market-line-capm-avancado-section-2">CAL e CML</a>
+<a href="#capital-market-line-capm-avancado-section-6">Pesos</a>
+<a href="#capital-market-line-capm-avancado-section-7">Gráfico</a>
+<a href="#capital-market-line-capm-avancado-section-8">Financiamento</a>
+<a href="#capital-market-line-capm-avancado-section-11">CML e SML</a>
+<a href="#capital-market-line-capm-avancado-section-13">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="capital-market-line-capm-avancado-section-1">
+<h2 id="capital-market-line-capm-avancado-section-1">Objetivos da aula</h2>
 
                 <ul>
                     <li>Distinguir CAL e CML.</li>
@@ -107,31 +120,31 @@
                     Desconsideramos custos, tributos e negociações
                     intermediárias.
                 </p>
+</section>
+<section class="lesson-section " aria-labelledby="capital-market-line-capm-avancado-section-2">
+<h2 id="capital-market-line-capm-avancado-section-2">1. Da CAL à CML</h2>
 
-                <h2>1. Da CAL à CML</h2>
-
-                <p>
+                <div class="cml-cal-comparison"><div><h3>CAL · carteira arriscada escolhida</h3><p>
                     Uma Capital Allocation Line, ou CAL,
                     descreve combinações de um ativo livre de risco
                     com uma carteira arriscada escolhida.
-                </p>
-
-                <p>
+                </p></div><div><h3>CML · carteira de mercado</h3><p>
                     Sob as hipóteses do CAPM, a carteira arriscada
                     de tangência é a carteira de mercado.
                     A CAL correspondente recebe o nome
                     de Capital Market Line, ou CML.
-                </p>
+                </p></div></div>
 
-                <p>
+                <p class="cml-warning">
                     Portanto, combinar um ativo livre de risco
                     com qualquer fundo não torna essa combinação
                     automaticamente uma CML.
                 </p>
+</section>
+<section class="lesson-section cml-document " aria-labelledby="capital-market-line-capm-avancado-section-3">
+<h2 id="capital-market-line-capm-avancado-section-3">2. Os eixos do gráfico</h2>
 
-                <h2>2. Os eixos do gráfico</h2>
-
-                <ul>
+                <ul class="cml-axes">
                     <li>
                         <strong>Eixo horizontal:</strong>
                         desvio-padrão do retorno da carteira.
@@ -143,7 +156,7 @@
                     </li>
                 </ul>
 
-                <p>
+                <p class="cml-note">
                     O ponto de partida é o ativo livre de risco:
                     volatilidade zero no horizonte do modelo
                     e retorno igual a R𝒇.
@@ -154,21 +167,22 @@
                     cujo retorno esperado é E(Rₘ)
                     e cuja volatilidade é σₘ.
                 </p>
-
-                <h2>3. Fórmula da CML</h2>
+</section>
+<section class="lesson-section " aria-labelledby="capital-market-line-capm-avancado-section-4">
+<h2 id="capital-market-line-capm-avancado-section-4">3. Fórmula da CML</h2>
 
                 <p>
                     Para as combinações eficientes consideradas:
                 </p>
 
-                <p>
+                <p class="cml-formula">
                     <strong>
                         E(Rₚ) = R𝒇
                         + [(E(Rₘ) − R𝒇) ÷ σₘ] × σₚ.
                     </strong>
                 </p>
 
-                <ul>
+                <ul class="cml-variables">
                     <li><strong>E(Rₚ):</strong> retorno esperado da carteira.</li>
                     <li><strong>R𝒇:</strong> taxa livre de risco.</li>
                     <li><strong>E(Rₘ):</strong> retorno esperado do mercado.</li>
@@ -176,31 +190,32 @@
                     <li><strong>σₚ:</strong> volatilidade da combinação.</li>
                 </ul>
 
-                <p>
+                <p class="cml-note">
                     A inclinação é o prêmio esperado de mercado
                     dividido pela volatilidade do mercado.
                     Ela representa a compensação esperada
                     por unidade de volatilidade nessa reta.
                 </p>
-
-                <h2>4. Construindo um exemplo</h2>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="capital-market-line-capm-avancado-section-5">
+<h2 id="capital-market-line-capm-avancado-section-5">4. Construindo um exemplo</h2>
 
                 <p>
                     Considere:
                 </p>
 
-                <ul>
+                <ul class="cml-inputs">
                     <li>Taxa livre de risco: 5% ao ano.</li>
                     <li>Retorno esperado do mercado: 11% ao ano.</li>
                     <li>Volatilidade do mercado: 15% ao ano.</li>
                 </ul>
 
-                <p>
+                <p class="cml-calculation">
                     <strong>Inclinação:</strong><br>
                     (0,11 − 0,05) ÷ 0,15 = 0,40.
                 </p>
 
-                <p>
+                <p class="cml-calculation">
                     <strong>Equação:</strong><br>
                     E(Rₚ) = 0,05 + 0,40σₚ.
                 </p>
@@ -210,19 +225,20 @@
                     apresenta, nessa reta:
                 </p>
 
-                <p>
+                <p class="cml-calculation">
                     E(Rₚ) = 0,05 + 0,40 × 0,075<br>
                     E(Rₚ) = 0,08 = 8%.
                 </p>
-
-                <h2>5. Calculando pelos pesos</h2>
+</section>
+<section class="lesson-section cml-document " aria-labelledby="capital-market-line-capm-avancado-section-6">
+<h2 id="capital-market-line-capm-avancado-section-6">5. Calculando pelos pesos</h2>
 
                 <p>
                     Se y for a participação na carteira de mercado,
                     a participação no ativo livre de risco será 1 − y.
                 </p>
 
-                <p>
+                <p class="cml-calculation">
                     <strong>Retorno esperado:</strong><br>
                     E(Rₚ) = yE(Rₘ) + (1 − y)R𝒇.
                 </p>
@@ -232,7 +248,7 @@
                     no período do modelo, para y não negativo:
                 </p>
 
-                <p>
+                <p class="cml-calculation">
                     <strong>Volatilidade:</strong><br>
                     σₚ = yσₘ.
                 </p>
@@ -241,26 +257,33 @@
                     Com 50% em cada componente:
                 </p>
 
-                <p>
+                <p class="cml-calculation">
                     E(Rₚ) = 0,50 × 11% + 0,50 × 5% = 8%.<br>
                     σₚ = 0,50 × 15% = 7,5%.
                 </p>
 
-                <p>
+                <p class="cml-note">
                     A carteira mantém exposição ao mercado,
                     mas com menor intensidade
                     que uma aplicação integral nele.
                 </p>
-
-                <h2>6. Comparando combinações</h2>
+<figure class="cml-half-composition"><figcaption>50% em cada componente · sem financiamento</figcaption>
+<div class="cml-half-bar" aria-hidden="true"><span class="cml-market-share"></span><span class="cml-riskfree-share"></span></div>
+<dl class="cml-half-values"><div><dt>Carteira de mercado · y</dt><dd>50%</dd><small>Retorno esperado: 11% · volatilidade: 15%.</small></div>
+<div><dt>Ativo livre de risco · 1 − y</dt><dd>50%</dd><small>Retorno: 5% · volatilidade zero no modelo.</small></div></dl>
+<dl class="cml-half-results"><div><dt>Retorno esperado da combinação</dt><dd>8%</dd></div><div><dt>Volatilidade da combinação</dt><dd>7,5%</dd></div></dl>
+<p>A distribuição usa pesos iniciais. A carteira continua exposta ao mercado; o retorno esperado não é uma garantia.</p></figure>
+</section>
+<section class="lesson-section " aria-labelledby="capital-market-line-capm-avancado-section-7">
+<h2 id="capital-market-line-capm-avancado-section-7">6. Comparando combinações</h2>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table cml-combinations-table"
                     role="region"
                     aria-label="Combinações na CML do exemplo"
                     tabindex="0"
                 >
-                    <table>
+                    <table><caption>Pesos iniciais · combinações do mesmo modelo anual</caption>
                         <thead>
                             <tr>
                                 <th scope="col">Peso no mercado</th>
@@ -302,14 +325,29 @@
                     </table>
                 </div>
 
-                <p>
+                <p class="cml-warning">
                     O peso negativo no ativo livre de risco
                     representa um empréstimo no modelo.
                     A linha de 150% pressupõe que seja possível
                     tomar recursos à mesma taxa de 5%.
                 </p>
-
-                <h2>7. O que significa investir 150% no mercado?</h2>
+<figure class="cml-chart"><figcaption>Da aplicação livre de risco à exposição com financiamento</figcaption>
+<svg viewBox="0 0 620 400" role="img" aria-labelledby="cml-chart-title cml-chart-description" focusable="false">
+<title id="cml-chart-title">Combinações na CML: retorno esperado e volatilidade anuais</title>
+<desc id="cml-chart-description">O eixo horizontal mostra desvio-padrão, não beta. Os pontos são: Rf, volatilidade zero e retorno de 5%; C, 50% no mercado, volatilidade de 7,5% e retorno esperado de 8%; M, 100% no mercado, volatilidade de 15% e retorno esperado de 11%; F, 150% no mercado e menos 50% no ativo livre de risco, volatilidade de 22,5% e retorno esperado de 14%. O trecho sólido vai de Rf a M. O trecho tracejado até F pressupõe empréstimo a 5%, a mesma taxa da aplicação livre de risco.</desc>
+<rect x="80" y="60" width="450" height="250" rx="10" class="cml-plot-background"/>
+<path d="M80 235H530M80 160H530M80 85H530" class="cml-plot-grid"/>
+<path d="M80 310L380 160" class="cml-unfinanced-line"/><path d="M380 160L530 85" class="cml-financed-line"/>
+<g class="cml-axis-labels"><text x="80" y="26">Retorno esperado anual (%)</text>
+<text x="64" y="315" text-anchor="end">5%</text><text x="64" y="240" text-anchor="end">8%</text><text x="64" y="165" text-anchor="end">11%</text><text x="64" y="90" text-anchor="end">14%</text>
+<text x="80" y="350" text-anchor="middle">0</text><text x="230" y="350" text-anchor="middle">7,5%</text><text x="380" y="350" text-anchor="middle">15%</text><text x="530" y="350" text-anchor="middle">22,5%</text>
+<text x="305" y="390" text-anchor="middle">Desvio-padrão anual (%)</text></g><circle cx="80.00" cy="310.00" r="6" class="cml-plot-point cml-point-riskfree"/><text x="94.00" y="296.00" text-anchor="start" class="cml-point-label">R𝒇</text><circle cx="230.00" cy="235.00" r="6" class="cml-plot-point"/><text x="242.00" y="223.00" text-anchor="start" class="cml-point-label">C</text><circle cx="380.00" cy="160.00" r="6" class="cml-plot-point"/><text x="392.00" y="148.00" text-anchor="start" class="cml-point-label">M</text><circle cx="530.00" cy="85.00" r="6" class="cml-plot-point cml-point-financed"/><text x="518.00" y="113.00" text-anchor="end" class="cml-point-label">F</text></svg>
+<div class="cml-chart-legend"><span><i class="cml-key-unfinanced" aria-hidden="true"></i>Sem empréstimo · 0% a 100% no mercado</span><span><i class="cml-key-financed" aria-hidden="true"></i>Financiamento a 5% · acima de 100% até 150% no exemplo</span></div>
+<dl class="cml-chart-results"><div><dt>C · 50% no mercado</dt><dd>8% / 7,5%</dd></div><div><dt>M · 100% no mercado</dt><dd>11% / 15%</dd></div><div><dt>F · 150% no mercado</dt><dd>14% / 22,5%</dd></div></dl>
+<p>Em cada card: retorno esperado / volatilidade. O trecho com financiamento depende da hipótese de tomar recursos à taxa de 5%; os valores não são retornos garantidos.</p></figure>
+</section>
+<section class="lesson-section cml-financing-section " aria-labelledby="capital-market-line-capm-avancado-section-8">
+<h2 id="capital-market-line-capm-avancado-section-8">7. O que significa investir 150% no mercado?</h2>
 
                 <p>
                     Considere patrimônio próprio de R$ 10.000.
@@ -322,29 +360,33 @@
                     sobre o patrimônio próprio:
                 </p>
 
-                <ul>
+                <ul class="cml-financing-weights">
                     <li>Mercado: R$ 15.000 ÷ R$ 10.000 = 150%.</li>
                     <li>Financiamento: −R$ 5.000 ÷ R$ 10.000 = −50%.</li>
                 </ul>
 
-                <p>
+                <p class="cml-calculation">
                     <strong>Retorno esperado:</strong><br>
                     E(Rₚ) = 1,50 × 11% − 0,50 × 5%<br>
                     E(Rₚ) = 14%.
                 </p>
 
-                <p>
+                <p class="cml-calculation">
                     <strong>Volatilidade:</strong><br>
                     σₚ = 1,50 × 15% = 22,5%.
                 </p>
 
-                <p>
+                <p class="cml-warning">
                     O maior retorno esperado acompanha
                     uma exposição maior. A dívida precisa
                     ser paga mesmo quando o mercado cai.
                 </p>
-
-                <h2>8. Exemplo de perda com financiamento</h2>
+<ol class="cml-financing-route"><li><span>Patrimônio próprio inicial</span><strong>R$ 10.000</strong><small>Base para calcular os pesos.</small></li>
+<li><span>Recursos tomados emprestados</span><strong>+ R$ 5.000</strong><small>Obrigação equivalente a 50% do patrimônio próprio.</small></li>
+<li><span>Total aplicado no mercado</span><strong>R$ 15.000</strong><small>Exposição de 150%, com peso de financiamento de −50%.</small></li></ol>
+</section>
+<section class="lesson-section cml-loss-section " aria-labelledby="capital-market-line-capm-avancado-section-9">
+<h2 id="capital-market-line-capm-avancado-section-9">8. Exemplo de perda com financiamento</h2>
 
                 <p>
                     Suponha que o mercado caia 20%
@@ -352,34 +394,38 @@
                     os mesmos 5% do exemplo.
                 </p>
 
-                <p>
+                <p class="cml-calculation">
                     <strong>Valor final da aplicação:</strong><br>
                     R$ 15.000 × 0,80 = R$ 12.000.
                 </p>
 
-                <p>
+                <p class="cml-calculation">
                     <strong>Dívida ao final:</strong><br>
                     R$ 5.000 × 1,05 = R$ 5.250.
                 </p>
 
-                <p>
+                <p class="cml-calculation">
                     <strong>Patrimônio líquido final:</strong><br>
                     R$ 12.000 − R$ 5.250 = R$ 6.750.
                 </p>
 
-                <p>
+                <p class="cml-calculation">
                     <strong>Retorno sobre o capital próprio:</strong><br>
                     (R$ 6.750 − R$ 10.000) ÷ R$ 10.000 = −32,5%.
                 </p>
 
-                <p>
+                <p class="cml-warning">
                     A perda supera a queda de 20% do mercado.
                     O exemplo não inclui chamadas de margem,
                     liquidações antecipadas ou outros custos.
                     Essas condições podem afetar uma operação real.
                 </p>
-
-                <h2>9. E se o empréstimo custar mais?</h2>
+<div class="cml-loss-comparison"><div><span>Retorno realizado do mercado</span><strong>−20%</strong></div>
+<div><span>Retorno realizado sobre o capital próprio</span><strong>−32,5%</strong></div></div>
+<p class="cml-figure-note">Após pagar a dívida de R$ 5.250, restam R$ 6.750 dos R$ 10.000 próprios iniciais. A queda do capital próprio é de R$ 3.250.</p>
+</section>
+<section class="lesson-section cml-document " aria-labelledby="capital-market-line-capm-avancado-section-10">
+<h2 id="capital-market-line-capm-avancado-section-10">9. E se o empréstimo custar mais?</h2>
 
                 <p>
                     Mantenha 150% no mercado,
@@ -387,7 +433,7 @@
                     em vez de 5%.
                 </p>
 
-                <p>
+                <p class="cml-calculation">
                     E(Rₚ) = 1,50 × 11% − 0,50 × 8%<br>
                     E(Rₚ) = 16,5% − 4% = 12,5%.
                 </p>
@@ -398,21 +444,25 @@
                     a mesma reta calculada com financiamento a 5%.
                 </p>
 
-                <p>
+                <p class="cml-note">
                     Taxas diferentes para aplicação e empréstimo,
                     limites de crédito e custos de negociação
                     modificam as oportunidades do modelo.
                 </p>
-
-                <h2>10. Comparando CML e SML</h2>
+<div class="cml-borrowing-comparison"><div><span>Empréstimo a 5% no exemplo original</span><h3>Retorno esperado</h3><strong>14%</strong></div>
+<div><span>Empréstimo a 8%, com os mesmos pesos</span><h3>Retorno esperado</h3><strong>12,5%</strong></div></div>
+<p class="cml-figure-note">O custo maior reduz o retorno esperado em 1,5 ponto percentual. A exposição ao mercado permanece em 150%; a combinação deixa de seguir a reta com financiamento a 5%.</p>
+</section>
+<section class="lesson-section " aria-labelledby="capital-market-line-capm-avancado-section-11">
+<h2 id="capital-market-line-capm-avancado-section-11">10. Comparando CML e SML</h2>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table cml-versus-sml-table"
                     role="region"
                     aria-label="Diferenças entre CML e SML"
                     tabindex="0"
                 >
-                    <table>
+                    <table><caption>Volatilidade na CML · beta na SML</caption>
                         <thead>
                             <tr>
                                 <th scope="col">Aspecto</th>
@@ -455,17 +505,18 @@
                     </table>
                 </div>
 
-                <p>
+                <p class="cml-warning">
                     Não utilize a volatilidade de uma ação qualquer
                     na fórmula da CML para calcular
                     seu retorno exigido.
                     Essa ação pode carregar risco específico
                     e não representar uma combinação eficiente.
                 </p>
+</section>
+<section class="lesson-section " aria-labelledby="capital-market-line-capm-avancado-section-12">
+<h2 id="capital-market-line-capm-avancado-section-12">11. Limitações práticas</h2>
 
-                <h2>11. Limitações práticas</h2>
-
-                <ul>
+                <ul class="cml-checklist">
                     <li>
                         A carteira de mercado teórica não é
                         automaticamente reproduzida por um índice.
@@ -492,31 +543,32 @@
                     </li>
                 </ul>
 
-                <p>
+                <p class="cml-note">
                     A reta é uma ferramenta para entender
                     o modelo. Ela não garante os retornos
                     calculados nem determina, sozinha,
                     uma escolha adequada ao investidor.
                 </p>
-
-                <h2>12. Atividade de reflexão</h2>
+</section>
+<section class="lesson-section lesson-activity " aria-labelledby="capital-market-line-capm-avancado-section-13">
+<h2 id="capital-market-line-capm-avancado-section-13">12. Atividade de reflexão</h2>
 
                 <p>
                     Considere os mesmos dados do exemplo:
                 </p>
 
-                <ul>
+                <ul class="cml-task-data">
                     <li>Taxa livre de risco: 5%.</li>
                     <li>Retorno esperado do mercado: 11%.</li>
                     <li>Volatilidade do mercado: 15%.</li>
                 </ul>
 
-                <p>
+                <p class="cml-task-brief">
                     Uma carteira aplica 60% no mercado
                     e 40% no ativo livre de risco.
                 </p>
 
-                <ol>
+                <ol class="cml-task-steps">
                     <li>Qual é seu retorno esperado?</li>
                     <li>Qual é sua volatilidade?</li>
                     <li>A carteira utiliza empréstimo?</li>
@@ -526,16 +578,16 @@
                     </li>
                 </ol>
 
-                <details>
+                <details class="cml-answer">
                     <summary>Conferir o raciocínio</summary>
 
-                    <p>
+                    <p class="cml-calculation">
                         <strong>Retorno esperado:</strong><br>
                         E(Rₚ) = 0,60 × 11% + 0,40 × 5%<br>
                         E(Rₚ) = 6,6% + 2% = 8,6%.
                     </p>
 
-                    <p>
+                    <p class="cml-calculation">
                         <strong>Volatilidade:</strong><br>
                         σₚ = 0,60 × 15% = 9%.
                     </p>
@@ -554,8 +606,9 @@
                         especificadas pelo modelo.
                     </p>
                 </details>
-
-                <h2>Resumo da aula</h2>
+</section>
+<section class="lesson-section lesson-summary " aria-labelledby="capital-market-line-capm-avancado-section-14">
+<h2 id="capital-market-line-capm-avancado-section-14">Resumo da aula</h2>
 
                 <ul>
                     <li>A CML é uma CAL com a carteira de mercado.</li>
@@ -569,8 +622,9 @@
                     Na próxima aula, estudaremos
                     <strong>alfa de Jensen</strong>.
                 </p>
-
-                <h2>Referências para aprofundamento</h2>
+</section>
+<section class="lesson-section lesson-references " aria-labelledby="capital-market-line-capm-avancado-section-15">
+<h2 id="capital-market-line-capm-avancado-section-15">Referências para aprofundamento</h2>
 
                 <ul>
                     <li>
@@ -589,29 +643,30 @@
                         </a>.
                     </li>
                 </ul>
-            </div>
+</section>
+</div>
 
-            <button
+            <div class="diagnostic-actions"><button
                 class="auth-submit"
                 type="button"
                 data-complete-lesson
                 disabled
             >
                 Verificando progresso...
-            </button>
+            </button></div>
 
             <p data-lesson-progress role="status" aria-live="polite"></p>
 
             <div class="result-actions">
                 <a
-                    class="secondary-button"
+                    class="secondary-action"
                     href="/aulas/avancado/05-capm-e-precificacao-de-ativos/04-security-market-line-sml.html"
                 >
                     Aula anterior
                 </a>
 
                 <a
-                    class="primary-button"
+                    class="secondary-action"
                     href="/aulas.html?moduloId=1012"
                     data-lesson-back
                 >

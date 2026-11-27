@@ -6,10 +6,11 @@
 
     <title>Precificação de títulos e fluxos de caixa | FINPATH</title>
 
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=mercado-intermediario-1">
+    <link rel="stylesheet" href="/styles/aulas/avancado/01-avaliacao-de-renda-fixa/01-precificacao-de-titulos-e-fluxos-de-caixa.css?v=1">
 </head>
 
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-precificacao-renda-fixa">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -57,14 +58,17 @@
             data-lesson-id="112"
             aria-labelledby="lesson-title"
         >
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>
                     Avaliação de renda fixa
                 </span>
 
                 <h1 id="lesson-title" data-lesson-title>
                     Precificação de títulos e fluxos de caixa
-                </h1>
+                </h1><p class="lesson-hero-subtitle">Organize as datas, desconte cada pagamento e encontre o valor equivalente hoje nas condições do modelo.</p></div><div class="price-hero-panel"><span>Um recebimento · exemplo da aula</span>
+    <div><span>Em dois anos</span><strong>R$ 1.210</strong></div><div><span>Taxa de desconto</span><strong>10% ao ano</strong></div>
+    <div class="price-hero-total"><span>Valor hoje</span><strong>R$ 1.000</strong></div>
+    <small>Pagamentos anuais e taxa constante. Exemplo hipotético, sem custos, impostos ou inadimplência.</small></div>
             </div>
 
             <p data-lesson-message role="status" aria-live="polite">
@@ -72,21 +76,25 @@
             </p>
 
             <div class="lesson-content" data-lesson-content hidden>
-                <p>
+                <p class="lesson-meta">
                     <strong>Nível:</strong> Avançado ·
                     <strong>Trilha:</strong> Análise de investimentos ·
                     <strong>Módulo:</strong> Avaliação de renda fixa ·
                     <strong>Aula:</strong> 1 de 8.
                 </p>
 
-                <p>
+                <p class="lesson-intro">
                     Um título representa o direito de receber determinados
                     pagamentos. Para avaliar quanto esses recebimentos valem
                     hoje, precisamos conhecer seus valores, suas datas e
                     as taxas utilizadas para descontá-los.
                 </p>
 
-                <h2>Objetivos da aula</h2>
+                <nav class="price-index" aria-label="Nesta aula"><strong>Nesta aula</strong>
+<a href="#precificacao-renda-fixa-section-3">Componentes</a><a href="#precificacao-renda-fixa-section-4">Linha do tempo</a>
+<a href="#precificacao-renda-fixa-section-5">Sem cupom</a><a href="#precificacao-renda-fixa-section-6">Com cupons</a>
+<a href="#precificacao-renda-fixa-section-10">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="precificacao-renda-fixa-section-1">
+<h2 id="precificacao-renda-fixa-section-1">Objetivos da aula</h2>
 
                 <ul>
                     <li>Identificar os pagamentos que compõem um título.</li>
@@ -95,8 +103,9 @@
                     <li>Distinguir valor nominal, cupom e preço.</li>
                     <li>Reconhecer as hipóteses e limitações dos cálculos.</li>
                 </ul>
-
-                <h2>1. O que significa precificar um título?</h2>
+</section>
+<section class="lesson-section price-document " aria-labelledby="precificacao-renda-fixa-section-2">
+<h2 id="precificacao-renda-fixa-section-2">1. O que significa precificar um título?</h2>
 
                 <p>
                     Precificar é estimar o valor atual dos pagamentos futuros.
@@ -115,10 +124,11 @@
                     Ele não garante que o título possa ser negociado
                     exatamente por esse valor.
                 </blockquote>
+</section>
+<section class="lesson-section " aria-labelledby="precificacao-renda-fixa-section-3">
+<h2 id="precificacao-renda-fixa-section-3">2. Identificando os componentes do título</h2>
 
-                <h2>2. Identificando os componentes do título</h2>
-
-                <ul>
+                <ul class="price-components">
                     <li>
                         <strong>Valor nominal:</strong> valor de referência
                         definido no contrato. Nos exemplos, será também
@@ -150,8 +160,9 @@
                     Também não devemos confundir a taxa do cupom com
                     a taxa de retorno de quem compra o título.
                 </p>
-
-                <h2>3. Linha do tempo e perspectiva do investidor</h2>
+</section>
+<section class="lesson-section " aria-labelledby="precificacao-renda-fixa-section-4">
+<h2 id="precificacao-renda-fixa-section-4">3. Linha do tempo e perspectiva do investidor</h2>
 
                 <p>
                     Na perspectiva do comprador, o pagamento pela aquisição
@@ -205,20 +216,26 @@
                     </table>
                 </div>
 
-                <h2>4. Precificação de um título sem cupom</h2>
+<ol class="price-timeline" aria-label="Fluxos do título sem cupom, na perspectiva do comprador">
+<li><span>Hoje · t = 0</span><strong>− P</strong><small>Saída para adquirir o título.</small></li>
+<li><span>Final do ano 1</span><strong>R$ 0</strong><small>Sem recebimento intermediário.</small></li>
+<li><span>Final do ano 2</span><strong>+ R$ 1.210</strong><small>Entrada no vencimento.</small></li></ol>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="precificacao-renda-fixa-section-5">
+<h2 id="precificacao-renda-fixa-section-5">4. Precificação de um título sem cupom</h2>
 
                 <p>
                     Quando existe apenas um recebimento futuro,
                     utilizamos:
                 </p>
 
-                <p>
+                <p class="price-formula">
                     <strong>
                         P = VF ÷ (1 + i)<sup>n</sup>
                     </strong>
                 </p>
 
-                <ul>
+                <ul class="price-variables">
                     <li><strong>P:</strong> preço equivalente hoje.</li>
                     <li><strong>VF:</strong> pagamento futuro.</li>
                     <li><strong>i:</strong> taxa de desconto por período.</li>
@@ -230,7 +247,7 @@
                     taxa de desconto hipotética de 10% ao ano:
                 </p>
 
-                <p>
+                <p class="price-calculation">
                     P = 1.210 ÷ 1,10<sup>2</sup><br>
                     P = 1.210 ÷ 1,21<br>
                     <strong>P = R$ 1.000,00.</strong>
@@ -247,8 +264,9 @@
                     ela decorre da diferença entre o preço pago
                     e o recebimento final.
                 </p>
-
-                <h2>5. Precificação de um título com cupons</h2>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="precificacao-renda-fixa-section-6">
+<h2 id="precificacao-renda-fixa-section-6">5. Precificação de um título com cupons</h2>
 
                 <p>
                     Quando há vários pagamentos, cada um precisa ser
@@ -256,7 +274,7 @@
                     Depois somamos os valores presentes:
                 </p>
 
-                <p>
+                <p class="price-formula">
                     <strong>
                         P = Σ [FC<sub>t</sub> ÷ (1 + i)<sup>t</sup>]
                     </strong>
@@ -341,7 +359,7 @@
                     </table>
                 </div>
 
-                <p>
+                <p class="price-note">
                     A soma dos pagamentos futuros é R$ 1.300,
                     mas seu valor presente é R$ 1.000 na taxa adotada.
                     Somar valores de datas diferentes sem descontá-los
@@ -354,7 +372,12 @@
                     arredonde o resultado final.
                 </p>
 
-                <h2>6. Cupom e taxa de desconto cumprem funções diferentes</h2>
+<div class="price-total"><span>Somar os valores presentes · valores exibidos arredondados</span>
+<strong>R$ 90,91 + R$ 82,64 + R$ 826,45</strong><div><span>Preço nas condições adotadas</span><b>R$ 1.000</b></div>
+<p>Cada recebimento foi descontado pelo seu próprio prazo antes da soma.</p></div>
+</section>
+<section class="lesson-section " aria-labelledby="precificacao-renda-fixa-section-7">
+<h2 id="precificacao-renda-fixa-section-7">6. Cupom e taxa de desconto cumprem funções diferentes</h2>
 
                 <p>
                     O cupom define os pagamentos contratuais de juros.
@@ -375,9 +398,13 @@
                     Essa relação será aprofundada nas próximas aulas.
                 </p>
 
-                <h2>7. Cuidados para aplicar o modelo</h2>
+<div class="price-roles"><div><span>Contrato</span><h3>Cupom</h3><p>Define os pagamentos periódicos de juros.</p></div>
+<div><span>Avaliação</span><h3>Taxa de desconto</h3><p>Converte os pagamentos futuros para a data de referência.</p></div></div>
+</section>
+<section class="lesson-section price-document " aria-labelledby="precificacao-renda-fixa-section-8">
+<h2 id="precificacao-renda-fixa-section-8">7. Cuidados para aplicar o modelo</h2>
 
-                <ul>
+                <ul class="price-checklist">
                     <li>
                         <strong>Compatibilidade:</strong> uma taxa anual
                         precisa ser aplicada a prazos expressos
@@ -417,8 +444,9 @@
                     desta aula é uma simplificação didática,
                     não uma regra para todos os títulos.
                 </p>
-
-                <h2>Conceitos importantes</h2>
+</section>
+<section class="lesson-section lesson-concepts" aria-labelledby="precificacao-renda-fixa-section-9">
+<h2 id="precificacao-renda-fixa-section-9">Conceitos importantes</h2>
 
                 <ul>
                     <li>
@@ -442,8 +470,9 @@
                         atribuído a uma unidade do título.
                     </li>
                 </ul>
-
-                <h2>Atividade de reflexão</h2>
+</section>
+<section class="lesson-section lesson-activity" aria-labelledby="precificacao-renda-fixa-section-10">
+<h2 id="precificacao-renda-fixa-section-10">Atividade de reflexão</h2>
 
                 <p>
                     Um título hipotético tem principal de R$ 1.000,
@@ -458,7 +487,7 @@
                     e qual é o preço calculado hoje?
                 </p>
 
-                <details>
+                <details class="price-answer">
                     <summary>Conferir a resolução</summary>
 
                     <p>
@@ -467,7 +496,7 @@
                         R$ 80 de cupom e R$ 1.000 de principal.
                     </p>
 
-                    <p>
+                    <p class="price-calculation">
                         P = 80 ÷ 1,10 + 1.080 ÷ 1,10²<br>
                         P ≈ 72,727273 + 892,561983<br>
                         <strong>P ≈ R$ 965,29.</strong>
@@ -486,8 +515,9 @@
                         ausência de custos, impostos e inadimplência.
                     </p>
                 </details>
-
-                <h2>Resumo</h2>
+</section>
+<section class="lesson-section lesson-summary" aria-labelledby="precificacao-renda-fixa-section-11">
+<h2 id="precificacao-renda-fixa-section-11">Resumo</h2>
 
                 <p>
                     Para avaliar um título, identifique os valores
@@ -503,8 +533,9 @@
                     <strong>yield e retorno até o vencimento</strong>,
                     relacionando o preço pago aos fluxos recebidos.
                 </p>
-
-                <h2>Referências e leitura complementar</h2>
+</section>
+<section class="lesson-section lesson-references" aria-labelledby="precificacao-renda-fixa-section-12">
+<h2 id="precificacao-renda-fixa-section-12">Referências e leitura complementar</h2>
 
                 <ul>
                     <li>
@@ -526,7 +557,8 @@
                         </a>
                     </li>
                 </ul>
-            </div>
+</section>
+</div>
 
             <div class="diagnostic-actions">
                 <button

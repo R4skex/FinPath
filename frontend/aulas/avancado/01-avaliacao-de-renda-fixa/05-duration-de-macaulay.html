@@ -7,10 +7,11 @@
 
     <title>Duration de Macaulay | FINPATH</title>
 
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=mercado-intermediario-1">
+    <link rel="stylesheet" href="/styles/aulas/avancado/01-avaliacao-de-renda-fixa/05-duration-de-macaulay.css?v=1">
 </head>
 
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-duration-macaulay-renda-fixa">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -58,9 +59,12 @@
             data-lesson-id="116"
             aria-labelledby="lesson-title"
         >
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>Avaliação de renda fixa</span>
-                <h1 id="lesson-title" data-lesson-title>Duration de Macaulay</h1>
+                <h1 id="lesson-title" data-lesson-title>Duration de Macaulay</h1><p class="lesson-hero-subtitle">Traga os pagamentos a valor presente, encontre seus pesos e transforme a distribuição dos fluxos em um prazo médio.</p></div><div class="macaulay-hero-panel"><span>Título com cupons · exemplo da aula</span>
+    <div><span>Vencimento</span><strong>3 anos</strong></div><div><span>YTM efetiva anual</span><strong>10% ao ano</strong></div>
+    <div class="macaulay-hero-total"><span>Duration de Macaulay</span><strong>≈ 2,7355 anos</strong></div>
+    <small>Nominal de R$ 1.000 e cupom anual de R$ 100. Exemplo hipotético, sem custos, impostos ou inadimplência.</small></div>
             </div>
 
             <p data-lesson-message role="status" aria-live="polite">
@@ -68,21 +72,25 @@
             </p>
 
             <div class="lesson-content" data-lesson-content hidden>
-                <p>
+                <p class="lesson-meta">
                     <strong>Nível:</strong> Avançado ·
                     <strong>Trilha:</strong> Análise de investimentos ·
                     <strong>Módulo:</strong> Avaliação de renda fixa ·
                     <strong>Aula:</strong> 5 de 8.
                 </p>
 
-                <p>
+                <p class="lesson-intro">
                     Dois títulos com vencimento em três anos podem distribuir seus
                     pagamentos de formas diferentes. Um pode pagar tudo no final;
                     outro pode devolver parte do valor econômico antes, por meio de cupons.
                     A Duration de Macaulay resume essa distribuição em um prazo médio.
                 </p>
 
-                <h2>Objetivos da aula</h2>
+                <nav class="macaulay-index" aria-label="Nesta aula"><strong>Nesta aula</strong>
+<a href="#duration-macaulay-renda-fixa-section-2">Prazo ponderado</a><a href="#duration-macaulay-renda-fixa-section-3">Fórmulas e unidades</a>
+<a href="#duration-macaulay-renda-fixa-section-4">Exemplo completo</a><a href="#duration-macaulay-renda-fixa-section-5">Sem cupom</a>
+<a href="#duration-macaulay-renda-fixa-section-6">Duration e payback</a><a href="#duration-macaulay-renda-fixa-section-10">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="duration-macaulay-renda-fixa-section-1">
+<h2 id="duration-macaulay-renda-fixa-section-1">Objetivos da aula</h2>
                 <ul>
                     <li>Calcular os pesos dos recebimentos a partir de seus valores presentes.</li>
                     <li>Obter a Duration de Macaulay e identificar sua unidade.</li>
@@ -97,8 +105,9 @@
                     Não há juros corridos na data inicial. Desconsideramos custos,
                     impostos e inadimplência nos cálculos.
                 </p>
-
-                <h2>1. Um prazo médio ponderado por valor presente</h2>
+</section>
+<section class="lesson-section macaulay-document " aria-labelledby="duration-macaulay-renda-fixa-section-2">
+<h2 id="duration-macaulay-renda-fixa-section-2">1. Um prazo médio ponderado por valor presente</h2>
                 <p>
                     A <strong>Duration de Macaulay</strong> é a média dos prazos até
                     os pagamentos, ponderada pela participação do valor presente de
@@ -115,26 +124,29 @@
                     usamos essas participações para ponderar os prazos.
                 </blockquote>
 
-                <h2>2. Fórmula e unidades</h2>
+<ol class="macaulay-route"><li><strong>Desconte os fluxos</strong><span>Calcule o valor presente de cada pagamento.</span></li>
+<li><strong>Encontre os pesos</strong><span>Divida cada valor presente pelo preço total.</span></li>
+<li><strong>Pondere os prazos</strong><span>Multiplique cada prazo pelo seu peso e some.</span></li></ol>
+</section>
+<section class="lesson-section " aria-labelledby="duration-macaulay-renda-fixa-section-3">
+<h2 id="duration-macaulay-renda-fixa-section-3">2. Fórmula e unidades</h2>
                 <p>Para uma YTM anual efetiva y e prazos t em anos:</p>
-                <p><strong>VP<sub>t</sub> = FC<sub>t</sub> ÷ (1 + y)<sup>t</sup></strong></p>
-                <p><strong>P = Σ VP<sub>t</sub></strong></p>
-                <p><strong>w<sub>t</sub> = VP<sub>t</sub> ÷ P</strong></p>
-                <p><strong>D<sub>Mac</sub> = Σ (t × w<sub>t</sub>) = Σ (t × VP<sub>t</sub>) ÷ P</strong></p>
-                <ul>
+                <div class="macaulay-equations"><div><span>01 · Valor presente</span><p><strong>VP<sub>t</sub> = FC<sub>t</sub> ÷ (1 + y)<sup>t</sup></strong></p></div><div><span>02 · Preço do título</span><p><strong>P = Σ VP<sub>t</sub></strong></p></div><div><span>03 · Peso de cada fluxo</span><p><strong>w<sub>t</sub> = VP<sub>t</sub> ÷ P</strong></p></div><div><span>04 · Prazo médio ponderado</span><p><strong>D<sub>Mac</sub> = Σ (t × w<sub>t</sub>) = Σ (t × VP<sub>t</sub>) ÷ P</strong></p></div></div>
+                <ul class="macaulay-variables">
                     <li><strong>FC<sub>t</sub>:</strong> pagamento na data t, incluindo principal quando aplicável.</li>
                     <li><strong>VP<sub>t</sub>:</strong> valor presente desse pagamento.</li>
                     <li><strong>P:</strong> preço obtido com os mesmos fluxos e a mesma taxa.</li>
                     <li><strong>w<sub>t</sub>:</strong> peso do pagamento, expresso como fração.</li>
                     <li><strong>D<sub>Mac</sub>:</strong> Duration de Macaulay, em anos neste exemplo.</li>
                 </ul>
-                <p>
+                <p class="macaulay-note">
                     Os pesos somam 1, ou 100%. Se os prazos forem expressos em semestres,
                     a média resultará em semestres; divida por dois para obter anos.
                     A taxa e os expoentes do desconto também precisam usar períodos compatíveis.
                 </p>
-
-                <h2>3. Exemplo completo: título com cupons</h2>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="duration-macaulay-renda-fixa-section-4">
+<h2 id="duration-macaulay-renda-fixa-section-4">3. Exemplo completo: título com cupons</h2>
                 <p>
                     Considere valor nominal de R$ 1.000, cupom anual de R$ 100,
                     vencimento em três anos e YTM de 10% ao ano.
@@ -191,7 +203,7 @@
                         </tfoot>
                     </table>
                 </div>
-                <p>
+                <p class="macaulay-calculation">
                     Usando os valores sem arredondar:
                     <strong>D<sub>Mac</sub> ≈ 2,7355 anos</strong>.
                     Os números das tabelas foram arredondados para exibição.
@@ -203,7 +215,17 @@
                     ele exerce a maior influência sobre a média.
                 </p>
 
-                <h2>4. Título sem cupom</h2>
+<figure class="macaulay-weights"><figcaption>Quanto cada pagamento representa no preço de R$ 1.000?</figcaption>
+<div class="macaulay-weight-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+<dl><div><dt>1 ano</dt><dd><strong>9,0909%</strong><span>VP ≈ R$ 90,91</span></dd></div>
+<div><dt>2 anos</dt><dd><strong>8,2645%</strong><span>VP ≈ R$ 82,64</span></dd></div>
+<div><dt>3 anos</dt><dd><strong>82,6446%</strong><span>VP ≈ R$ 826,45</span></dd></div></dl>
+<p>Pesos calculados pelo valor presente, não pelo valor nominal dos pagamentos. A maior parte do preço está associada ao fluxo final.</p></figure>
+<div class="macaulay-total"><span>Média ponderada dos prazos do exemplo</span><strong>≈ 2,7355 anos</strong>
+<p>A duration fica abaixo do vencimento de três anos porque parte do valor presente corresponde a recebimentos anteriores.</p></div>
+</section>
+<section class="lesson-section " aria-labelledby="duration-macaulay-renda-fixa-section-5">
+<h2 id="duration-macaulay-renda-fixa-section-5">4. Título sem cupom</h2>
                 <p>
                     Em um título com apenas um pagamento positivo no vencimento,
                     esse fluxo concentra 100% do valor presente. Portanto, a Duration
@@ -220,8 +242,13 @@
                     tem duration de 2,7355 anos; o sem cupom, de três anos.
                 </p>
 
-                <h2>5. Duration não é vencimento nem payback</h2>
-                <ul>
+<div class="macaulay-comparison"><div><span>Pagamentos intermediários</span><h3>Com cupons</h3><strong>2,7355 anos</strong><p>Pesos distribuídos entre os anos 1, 2 e 3.</p></div>
+<div><span>Um único pagamento</span><h3>Sem cupom</h3><strong>3 anos</strong><p>100% do valor presente no vencimento.</p></div></div>
+<p class="macaulay-small-note">Os dois exemplos têm preço de R$ 1.000 e vencimento em três anos. O calendário dos fluxos é diferente.</p>
+</section>
+<section class="lesson-section macaulay-document " aria-labelledby="duration-macaulay-renda-fixa-section-6">
+<h2 id="duration-macaulay-renda-fixa-section-6">5. Duration não é vencimento nem payback</h2>
+                <ul class="macaulay-definitions">
                     <li><strong>Vencimento:</strong> data do último pagamento contratual.</li>
                     <li><strong>Duration de Macaulay:</strong> média dos prazos ponderada por valores presentes.</li>
                     <li><strong>Payback:</strong> prazo em que os recebimentos acumulados recuperam o desembolso, conforme a metodologia escolhida.</li>
@@ -239,7 +266,22 @@
                     pois os pagamentos não possuem o mesmo peso econômico.
                 </p>
 
-                <h2>6. O que muda a duration?</h2>
+<figure class="macaulay-time"><figcaption>Os pagamentos continuam nas datas contratuais</figcaption>
+<svg viewBox="0 0 660 220" role="img" aria-labelledby="macaulay-time-title macaulay-time-desc" focusable="false">
+<title id="macaulay-time-title">Duration e datas de pagamento do título com cupons</title>
+<desc id="macaulay-time-desc">Há pagamentos nos anos 1, 2 e 3. A média ponderada é de aproximadamente 2,7355 anos; essa posição não representa um pagamento adicional.</desc>
+<path class="macaulay-axis" d="M50 130H610"/>
+<g class="macaulay-ticks"><path d="M50 124V136M230 124V136M410 124V136M590 124V136"/></g>
+<g class="macaulay-labels"><text x="50" y="162" text-anchor="middle">Hoje</text><text x="230" y="162" text-anchor="middle">1 ano</text>
+<text x="410" y="162" text-anchor="middle">2 anos</text><text x="590" y="162" text-anchor="middle">3 anos</text></g>
+<g class="macaulay-payments"><circle cx="230" cy="130" r="6"/><circle cx="410" cy="130" r="6"/><circle cx="590" cy="130" r="6"/></g>
+<g class="macaulay-values"><text x="230" y="107" text-anchor="middle">R$ 100</text><text x="410" y="107" text-anchor="middle">R$ 100</text><text x="590" y="107" text-anchor="middle">R$ 1.100</text></g>
+<path class="macaulay-average" d="M542.39 52V183"/>
+<text class="macaulay-average-label" x="542.39" y="30" text-anchor="end">Duration ≈ 2,7355 anos</text></svg>
+<p>A linha tracejada marca uma média dos prazos. Não indica recebimento nessa data nem prazo de recuperação do investimento.</p></figure>
+</section>
+<section class="lesson-section " aria-labelledby="duration-macaulay-renda-fixa-section-7">
+<h2 id="duration-macaulay-renda-fixa-section-7">6. O que muda a duration?</h2>
                 <p>
                     A medida depende do calendário dos fluxos e dos pesos resultantes
                     da taxa utilizada. Mantidos o vencimento, a YTM e as demais condições
@@ -258,7 +300,11 @@
                     exigem cuidados adicionais antes de aplicar essa interpretação.
                 </p>
 
-                <h2>7. Relação com risco de juros e limites</h2>
+<div class="macaulay-factors"><div><span>Calendário e valor presente</span><h3>Cupons e pesos</h3><p>Recebimentos anteriores influenciam a média conforme sua participação no preço.</p></div>
+<div><span>Passagem do tempo</span><h3>Fluxos restantes</h3><p>Pagamentos já recebidos saem do cálculo da posição remanescente.</p></div></div>
+</section>
+<section class="lesson-section macaulay-warning " aria-labelledby="duration-macaulay-renda-fixa-section-8">
+<h2 id="duration-macaulay-renda-fixa-section-8">7. Relação com risco de juros e limites</h2>
                 <p>
                     A distribuição dos pagamentos ajuda a compreender a exposição
                     às taxas. Entretanto, a Duration de Macaulay expressa um prazo;
@@ -277,7 +323,11 @@
                     pela Duration de Macaulay.
                 </p>
 
-                <h2>Conceitos importantes</h2>
+<div class="macaulay-limit"><strong>Uma medida de prazo, não uma perda percentual prevista</strong>
+<p>A duration modificada será estudada na próxima aula. Riscos de crédito e liquidez não são medidos integralmente pela Duration de Macaulay.</p></div>
+</section>
+<section class="lesson-section lesson-concepts" aria-labelledby="duration-macaulay-renda-fixa-section-9">
+<h2 id="duration-macaulay-renda-fixa-section-9">Conceitos importantes</h2>
                 <ul>
                     <li><strong>Valor presente:</strong> valor de um pagamento descontado para a data de referência.</li>
                     <li><strong>Peso:</strong> participação do valor presente de um fluxo no preço total.</li>
@@ -285,21 +335,22 @@
                     <li><strong>Unidade:</strong> anos, semestres ou outra unidade coerente com os prazos usados.</li>
                     <li><strong>Zero-cupom:</strong> título com um único pagamento no vencimento, nos exemplos desta aula.</li>
                 </ul>
-
-                <h2>Atividade de reflexão</h2>
+</section>
+<section class="lesson-section lesson-activity" aria-labelledby="duration-macaulay-renda-fixa-section-10">
+<h2 id="duration-macaulay-renda-fixa-section-10">Atividade de reflexão</h2>
                 <p>
                     Um título paga R$ 100 daqui a um ano e R$ 1.100 daqui a dois anos.
                     Sua YTM é 10% ao ano. Calcule o preço, os pesos e a Duration de Macaulay.
                     Compare o resultado com um título sem cupom que vence em dois anos.
                 </p>
-                <details>
+                <details class="macaulay-answer">
                     <summary>Conferir a resolução</summary>
-                    <p>
+                    <p class="macaulay-calculation">
                         VP<sub>1</sub> = 100 ÷ 1,10 ≈ R$ 90,909091.<br>
                         VP<sub>2</sub> = 1.100 ÷ 1,10² ≈ R$ 909,090909.<br>
                         <strong>P = R$ 1.000,00.</strong>
                     </p>
-                    <p>
+                    <p class="macaulay-calculation">
                         w<sub>1</sub> ≈ 0,090909 e w<sub>2</sub> ≈ 0,909091.<br>
                         D<sub>Mac</sub> = 1 × 0,090909 + 2 × 0,909091.<br>
                         <strong>D<sub>Mac</sub> ≈ 1,9091 anos.</strong>
@@ -310,23 +361,26 @@
                         porque parte do valor presente é recebida antes do vencimento.
                     </p>
                 </details>
-
-                <h2>Resumo</h2>
+</section>
+<section class="lesson-section lesson-summary" aria-labelledby="duration-macaulay-renda-fixa-section-11">
+<h2 id="duration-macaulay-renda-fixa-section-11">Resumo</h2>
                 <p>
                     Desconte cada pagamento, some os valores presentes para obter o preço,
                     calcule as participações e pondere os prazos por elas.
                     A Duration de Macaulay descreve o prazo médio econômico dos fluxos,
                     sem alterar as datas contratuais nem garantir sua realização.
                 </p>
-
-                <h2>Referências e leitura complementar</h2>
+</section>
+<section class="lesson-section lesson-references" aria-labelledby="duration-macaulay-renda-fixa-section-12">
+<h2 id="duration-macaulay-renda-fixa-section-12">Referências e leitura complementar</h2>
                 <ul>
                     <li>ASSAF NETO, Alexandre. <cite>Mercado Financeiro</cite>. Atlas.</li>
                     <li>CFA INSTITUTE. <a href="https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/interest-rate-risk-and-return">Interest Rate Risk and Return</a> (em inglês).</li>
                     <li>B3. <a href="https://edu.b3.com.br/documents/d/guest/guia_por_dentro_da_b3_2024_final-min-1">Guia Por Dentro da B3</a>, conteúdo sobre duration em renda fixa.</li>
                     <li>ANBIMA. <a href="https://www.anbima.com.br/data/files/2C/72/06/03/442085106351AF7569A80AC2/NovaClassificacaoDeFundos-Perguntas-e-Respostas_1_.pdf">Nova Classificação de Fundos — Perguntas e Respostas</a>, seção conceitual sobre duration, documento de 2016.</li>
                 </ul>
-            </div>
+</section>
+</div>
 
             <div class="diagnostic-actions">
                 <button class="auth-submit" type="button" data-complete-lesson disabled>

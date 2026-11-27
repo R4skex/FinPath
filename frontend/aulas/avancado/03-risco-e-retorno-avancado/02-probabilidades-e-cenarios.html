@@ -10,10 +10,11 @@
 
     <title>Probabilidades e cenários | FINPATH</title>
 
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=mercado-intermediario-1">
+    <link rel="stylesheet" href="/styles/aulas/avancado/03-risco-e-retorno-avancado/02-probabilidades-e-cenarios.css?v=1">
 </head>
 
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-probabilidades-cenarios-avancado">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -61,14 +62,18 @@
             data-lesson-id="130"
             aria-labelledby="lesson-title"
         >
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>
                     Risco e retorno avançado
                 </span>
 
                 <h1 id="lesson-title" data-lesson-title>
                     Probabilidades e cenários
-                </h1>
+                </h1><p class="lesson-hero-subtitle">Organize os resultados possíveis e faça a pergunta certa: média esperada, chance de perder e chance sob uma condição são medidas diferentes.</p></div><div class="chance-hero-panel"><span>Primeiro modelo · hipóteses para um ano</span>
+    <div><span>Investimento inicial</span><strong>R$ 10.000</strong></div>
+    <div><span>Retorno esperado</span><strong>3%</strong></div>
+    <div class="chance-hero-total"><span>Probabilidade de perda nominal</span><strong>30%</strong></div>
+    <small>Resultados nominais, sem custos, tributos ou movimentações intermediárias. Todas as probabilidades são didáticas.</small></div>
             </div>
 
             <p data-lesson-message role="status" aria-live="polite">
@@ -76,14 +81,14 @@
             </p>
 
             <div class="lesson-content" data-lesson-content hidden>
-                <p>
+                <p class="lesson-meta">
                     <strong>Nível:</strong> Avançado ·
                     <strong>Trilha:</strong> Análise de investimentos ·
                     <strong>Módulo:</strong> Risco e retorno avançado ·
                     <strong>Aula:</strong> 2 de 8.
                 </p>
 
-                <p>
+                <p class="lesson-intro">
                     Na aula anterior, calculamos retorno esperado
                     utilizando probabilidades.
                     Agora vamos examinar como organizar
@@ -91,7 +96,14 @@
                     e interpretar as chances associadas a eles.
                 </p>
 
-                <h2>Objetivos da aula</h2>
+                <nav class="chance-index" aria-label="Nesta aula"><strong>Nesta aula</strong>
+<a href="#probabilidades-cenarios-avancado-section-2">Regras básicas</a>
+<a href="#probabilidades-cenarios-avancado-section-4">Quatro cenários</a>
+<a href="#probabilidades-cenarios-avancado-section-5">Retorno esperado</a>
+<a href="#probabilidades-cenarios-avancado-section-6">Chance de perda</a>
+<a href="#probabilidades-cenarios-avancado-section-7">Condições e caminhos</a>
+<a href="#probabilidades-cenarios-avancado-section-12">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="probabilidades-cenarios-avancado-section-1">
+<h2 id="probabilidades-cenarios-avancado-section-1">Objetivos da aula</h2>
 
                 <ul>
                     <li>Construir uma distribuição simples de cenários.</li>
@@ -108,8 +120,9 @@
                     aportes e retiradas intermediárias.
                     Todas as probabilidades são hipóteses didáticas.
                 </p>
-
-                <h2>1. Regras básicas de probabilidade</h2>
+</section>
+<section class="lesson-section chance-document " aria-labelledby="probabilidades-cenarios-avancado-section-2">
+<h2 id="probabilidades-cenarios-avancado-section-2">1. Regras básicas de probabilidade</h2>
 
                 <p>
                     Uma probabilidade varia entre zero e um,
@@ -118,7 +131,7 @@
                     a um evento dentro do modelo.
                 </p>
 
-                <ul>
+                <ul class="chance-rules">
                     <li>
                         <strong>0:</strong>
                         evento considerado impossível no modelo.
@@ -140,7 +153,7 @@
                     suas probabilidades devem somar 100%.
                 </p>
 
-                <p>
+                <p class="chance-note">
                     Uma probabilidade de 30%
                     não significa que o evento ocorrerá
                     exatamente três vezes
@@ -148,8 +161,9 @@
                     Resultados de uma sequência curta
                     podem diferir bastante das proporções esperadas.
                 </p>
-
-                <h2>2. Cenários sem sobreposição</h2>
+</section>
+<section class="lesson-section " aria-labelledby="probabilidades-cenarios-avancado-section-3">
+<h2 id="probabilidades-cenarios-avancado-section-3">2. Cenários sem sobreposição</h2>
 
                 <p>
                     Para somar probabilidades diretamente,
@@ -167,7 +181,7 @@
                     menor que zero e maior ou igual a zero.
                 </p>
 
-                <p>
+                <p class="chance-note">
                     Já eventos como inflação elevada
                     e crescimento econômico fraco
                     podem ocorrer juntos.
@@ -181,8 +195,12 @@
                     defina o evento, o horizonte
                     e quais situações estão incluídas.
                 </blockquote>
-
-                <h2>3. Uma distribuição de retornos</h2>
+<div class="chance-exclusive"><div><span>Uma alternativa para o período</span><h3>R &lt; 0</h3><p>Retorno nominal negativo.</p></div>
+<div><span>A outra alternativa</span><h3>R ≥ 0</h3><p>Retorno nominal nulo ou positivo.</p></div></div>
+<p class="chance-small-note">Esses dois eventos não podem ocorrer simultaneamente para o mesmo retorno no mesmo período.</p>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="probabilidades-cenarios-avancado-section-4">
+<h2 id="probabilidades-cenarios-avancado-section-4">3. Uma distribuição de retornos</h2>
 
                 <p>
                     Considere R$ 10.000 aplicados
@@ -191,7 +209,7 @@
                 </p>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table chance-distribution-table"
                     role="region"
                     aria-label="Cenários hipotéticos de retorno"
                     tabindex="0"
@@ -250,20 +268,29 @@
                     e o conjunto cobre todas
                     as alternativas modeladas.
                 </p>
-
-                <h2>4. Retorno e patrimônio esperados</h2>
+<figure class="chance-outcomes"><figcaption>Quatro alternativas · investimento inicial de R$ 10.000 por um ano</figcaption>
+<div class="chance-probability-strip" aria-hidden="true"><span>10%</span><span>20%</span><span>50%</span><span>20%</span></div>
+<p class="chance-strip-key">A largura de cada segmento representa a probabilidade atribuída ao cenário.</p>
+<div class="chance-outcome-cards"><div><span>Crise intensa · probabilidade de 10%</span><h3>−30% de retorno</h3><strong>R$ 7.000</strong><small>Valor final naquele cenário.</small></div>
+<div><span>Desempenho fraco · probabilidade de 20%</span><h3>−10% de retorno</h3><strong>R$ 9.000</strong><small>Valor final naquele cenário.</small></div>
+<div><span>Intermediário · probabilidade de 50%</span><h3>8% de retorno</h3><strong>R$ 10.800</strong><small>Valor final naquele cenário.</small></div>
+<div><span>Favorável · probabilidade de 20%</span><h3>20% de retorno</h3><strong>R$ 12.000</strong><small>Valor final naquele cenário.</small></div></div>
+<p>As alternativas se referem ao mesmo ano. Não são etapas sucessivas do investimento.</p></figure>
+</section>
+<section class="lesson-section chance-document " aria-labelledby="probabilidades-cenarios-avancado-section-5">
+<h2 id="probabilidades-cenarios-avancado-section-5">4. Retorno e patrimônio esperados</h2>
 
                 <p>
                     O retorno esperado é:
                 </p>
 
-                <p>
+                <p class="chance-formula">
                     <strong>
                         E[R] = Σ (p<sub>i</sub> × R<sub>i</sub>)
                     </strong>
                 </p>
 
-                <p>
+                <p class="chance-calculation">
                     E[R] =
                     0,10 × (−0,30)
                     + 0,20 × (−0,10)
@@ -271,7 +298,7 @@
                     + 0,20 × 0,20.
                 </p>
 
-                <p>
+                <p class="chance-calculation">
                     E[R] = −0,03 − 0,02 + 0,04 + 0,04.<br>
                     <strong>Retorno esperado = 3%.</strong>
                 </p>
@@ -280,7 +307,7 @@
                     O valor final esperado é:
                 </p>
 
-                <p>
+                <p class="chance-calculation">
                     E[V<sub>final</sub>] =
                     10.000 × (1 + 0,03).<br>
                     <strong>
@@ -288,7 +315,7 @@
                     </strong>
                 </p>
 
-                <p>
+                <p class="chance-note">
                     O ganho esperado é R$ 300,
                     mas nenhum cenário da tabela
                     apresenta exatamente esse ganho.
@@ -302,15 +329,24 @@
                     As perdas dos cenários adversos
                     reduzem o retorno esperado.
                 </p>
-
-                <h2>5. Probabilidade de perda</h2>
+<figure class="chance-weighted"><figcaption>Como cada cenário contribui para a média · pontos percentuais</figcaption>
+<ol><li><span>Crise intensa</span><strong>−3 p.p.</strong><small>10% × (−30%).</small></li>
+<li><span>Desempenho fraco</span><strong>−2 p.p.</strong><small>20% × (−10%).</small></li>
+<li><span>Intermediário</span><strong>+4 p.p.</strong><small>50% × 8%.</small></li>
+<li><span>Favorável</span><strong>+4 p.p.</strong><small>20% × 20%.</small></li></ol>
+<div class="chance-expected-result"><span>−3 − 2 + 4 + 4 = 3 pontos percentuais</span><div><div><span>Retorno esperado</span><strong>3%</strong></div>
+<div><span>Valor final esperado</span><strong>R$ 10.300</strong></div></div>
+<p>R$ 10.000 × 1,03. Nenhum cenário individual da tabela termina exatamente nesse valor: ele é uma média ponderada.</p></div></figure>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="probabilidades-cenarios-avancado-section-6">
+<h2 id="probabilidades-cenarios-avancado-section-6">5. Probabilidade de perda</h2>
 
                 <p>
                     Definiremos perda como retorno nominal
                     menor que zero no ano:
                 </p>
 
-                <p>
+                <p class="chance-formula">
                     <strong>
                         P(R &lt; 0) =
                         soma das probabilidades
@@ -323,14 +359,14 @@
                     −30% e −10%.
                 </p>
 
-                <p>
+                <p class="chance-calculation">
                     P(R &lt; 0) = 10% + 20%.<br>
                     <strong>
                         Probabilidade de perda = 30%.
                     </strong>
                 </p>
 
-                <p>
+                <p class="chance-warning">
                     Essa probabilidade não informa,
                     sozinha, quanto pode ser perdido.
                     No cenário de crise,
@@ -353,7 +389,7 @@
                     Para retorno de pelo menos 10%:
                 </p>
 
-                <p>
+                <p class="chance-formula">
                     <strong>P(R ≥ 10%) = 20%.</strong>
                 </p>
 
@@ -364,8 +400,11 @@
                     O cenário intermediário de 8%
                     não deve ser incluído.
                 </p>
-
-                <h2>6. Probabilidade condicional</h2>
+<div class="chance-events"><div><span>Evento: retorno nominal menor que zero</span><h3>30%</h3><p>10% de crise intensa + 20% de desempenho fraco.</p><small>Perdas de R$ 3.000 ou R$ 1.000, conforme o cenário.</small></div>
+<div><span>Evento: retorno de pelo menos 10%</span><h3>20%</h3><p>Somente o cenário favorável, cujo retorno é 20%.</p><small>O resultado intermediário de 8% não atinge esse limite.</small></div></div>
+</section>
+<section class="lesson-section chance-document " aria-labelledby="probabilidades-cenarios-avancado-section-7">
+<h2 id="probabilidades-cenarios-avancado-section-7">6. Probabilidade condicional</h2>
 
                 <p>
                     Uma probabilidade condicional
@@ -383,7 +422,7 @@
                     Quando P(A) é maior que zero:
                 </p>
 
-                <p>
+                <p class="chance-formula">
                     <strong>
                         P(L | A) =
                         P(L e A) ÷ P(A)
@@ -397,7 +436,7 @@
                     de hipóteses:
                 </p>
 
-                <ul>
+                <ul class="chance-conditions">
                     <li>Probabilidade de economia fraca: 30%.</li>
                     <li>Probabilidade de economia normal: 70%.</li>
                     <li>Probabilidade de perda se a economia estiver fraca: 60%.</li>
@@ -409,21 +448,22 @@
                     de economia fraca e perda é:
                 </p>
 
-                <p>
+                <p class="chance-calculation">
                     P(fraca e perda) =
                     P(fraca) × P(perda | fraca).<br>
                     P(fraca e perda) = 0,30 × 0,60.<br>
                     <strong>Resultado = 18%.</strong>
                 </p>
 
-                <p>
+                <p class="chance-note">
                     Os 60% representam a chance
                     dentro da condição de economia fraca.
                     Os 18% representam a chance
                     de ocorrerem os dois eventos juntos.
                 </p>
-
-                <h2>7. Probabilidade total</h2>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="probabilidades-cenarios-avancado-section-8">
+<h2 id="probabilidades-cenarios-avancado-section-8">7. Probabilidade total</h2>
 
                 <p>
                     Para encontrar a probabilidade de perda
@@ -432,7 +472,7 @@
                 </p>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table chance-total-table"
                     role="region"
                     aria-label="Probabilidade de perda por condição econômica"
                     tabindex="0"
@@ -482,13 +522,21 @@
                     A perda pode ocorrer em qualquer uma.
                 </p>
 
-                <p>
+                <p class="chance-note">
                     Não seria correto considerar apenas
                     os 18% do primeiro caminho
                     como a probabilidade total de perda.
                 </p>
 
-                <h3>Atenção à independência</h3>
+                <figure class="chance-paths"><figcaption>Segundo modelo · dois caminhos que levam à perda</figcaption>
+<p class="chance-model-note">Este exemplo usa novas hipóteses econômicas. As probabilidades abaixo não pertencem à distribuição do investimento de R$ 10.000.</p>
+<ol aria-label="Caminho da economia fraca"><li><span>Condição econômica</span><strong>30%</strong><small>P(economia fraca).</small></li>
+<li><span>Chance de perda dentro dessa condição</span><strong>60%</strong><small>P(perda | economia fraca).</small></li>
+<li><span>Chance conjunta</span><strong>18%</strong><small>30% × 60%: economia fraca e perda.</small></li></ol>
+<ol aria-label="Caminho da economia normal"><li><span>Condição econômica</span><strong>70%</strong><small>P(economia normal).</small></li>
+<li><span>Chance de perda dentro dessa condição</span><strong>10%</strong><small>P(perda | economia normal).</small></li>
+<li><span>Chance conjunta</span><strong>7%</strong><small>70% × 10%: economia normal e perda.</small></li></ol>
+<div class="chance-total-result"><span>Somar os dois caminhos sem sobreposição</span><strong>18% + 7% = 25%</strong><p>Probabilidade total de perda no segundo modelo. São mostrados apenas os caminhos que levam à perda.</p></div></figure><h3>Atenção à independência</h3>
 
                 <p>
                     Eventos independentes não alteram
@@ -497,17 +545,18 @@
                     P(L | A) é igual a P(L).
                 </p>
 
-                <p>
+                <p class="chance-warning">
                     No exemplo, a probabilidade de perda
                     depende da condição econômica.
                     Por isso, utilizamos as probabilidades
                     condicionais fornecidas,
                     sem presumir independência.
                 </p>
+</section>
+<section class="lesson-section " aria-labelledby="probabilidades-cenarios-avancado-section-9">
+<h2 id="probabilidades-cenarios-avancado-section-9">8. Construindo cenários úteis</h2>
 
-                <h2>8. Construindo cenários úteis</h2>
-
-                <ol>
+                <ol class="chance-workflow">
                     <li>
                         <strong>Defina o horizonte.</strong>
                         Todos os resultados precisam
@@ -548,15 +597,16 @@
                     a representatividade dos dados.
                 </p>
 
-                <p>
+                <p class="chance-note">
                     Um cenário com pequena probabilidade
                     pode ter efeito importante
                     se a perda associada for grande.
                     Não o descarte apenas
                     por ser menos provável.
                 </p>
-
-                <h2>9. Limites da análise</h2>
+</section>
+<section class="lesson-section chance-caution-section " aria-labelledby="probabilidades-cenarios-avancado-section-10">
+<h2 id="probabilidades-cenarios-avancado-section-10">9. Limites da análise</h2>
 
                 <p>
                     Um conjunto de cenários
@@ -590,8 +640,9 @@
                     Na próxima aula,
                     estudaremos medidas de dispersão.
                 </p>
-
-                <h2>Conceitos importantes</h2>
+</section>
+<section class="lesson-section lesson-concepts" aria-labelledby="probabilidades-cenarios-avancado-section-11">
+<h2 id="probabilidades-cenarios-avancado-section-11">Conceitos importantes</h2>
 
                 <ul>
                     <li>
@@ -620,15 +671,16 @@
                         com probabilidades associadas.
                     </li>
                 </ul>
-
-                <h2>Atividade de reflexão</h2>
+</section>
+<section class="lesson-section lesson-activity" aria-labelledby="probabilidades-cenarios-avancado-section-12">
+<h2 id="probabilidades-cenarios-avancado-section-12">Atividade de reflexão</h2>
 
                 <p>
                     Um modelo para o retorno de um ano
                     apresenta três resultados alternativos:
                 </p>
 
-                <ul>
+                <ul class="chance-practice">
                     <li>20% de probabilidade de retorno de −15%.</li>
                     <li>50% de probabilidade de retorno de 5%.</li>
                     <li>30% de probabilidade de retorno de 20%.</li>
@@ -638,16 +690,16 @@
                     Calcule:
                 </p>
 
-                <ol>
+                <ol class="chance-tasks">
                     <li>O retorno esperado.</li>
                     <li>A probabilidade de perda nominal.</li>
                     <li>A probabilidade de retorno de pelo menos 10%.</li>
                 </ol>
 
-                <details>
+                <details class="chance-answer">
                     <summary>Conferir a resolução</summary>
 
-                    <p>
+                    <p class="chance-calculation">
                         E[R] =
                         0,20 × (−0,15)
                         + 0,50 × 0,05
@@ -658,7 +710,7 @@
                         </strong>
                     </p>
 
-                    <p>
+                    <p class="chance-calculation">
                         Apenas o primeiro resultado
                         é negativo.<br>
                         <strong>
@@ -666,7 +718,7 @@
                         </strong>
                     </p>
 
-                    <p>
+                    <p class="chance-calculation">
                         Apenas o resultado de 20%
                         atende ao limite de pelo menos 10%.<br>
                         <strong>
@@ -683,8 +735,9 @@
                         prevista naquele cenário.
                     </p>
                 </details>
-
-                <h2>Resumo</h2>
+</section>
+<section class="lesson-section lesson-summary" aria-labelledby="probabilidades-cenarios-avancado-section-13">
+<h2 id="probabilidades-cenarios-avancado-section-13">Resumo</h2>
 
                 <p>
                     Organize os resultados possíveis,
@@ -708,8 +761,9 @@
                         variância, desvio-padrão e volatilidade
                     </strong>.
                 </p>
-
-                <h2>Referências e leitura complementar</h2>
+</section>
+<section class="lesson-section lesson-references" aria-labelledby="probabilidades-cenarios-avancado-section-14">
+<h2 id="probabilidades-cenarios-avancado-section-14">Referências e leitura complementar</h2>
 
                 <ul>
                     <li>
@@ -735,7 +789,8 @@
                         Em inglês.
                     </li>
                 </ul>
-            </div>
+</section>
+</div>
 
             <div class="diagnostic-actions">
                 <button

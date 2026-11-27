@@ -1,0 +1,891 @@
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes {
+  --aula-accent: #667da3;
+  --aula-soft: #f3f6fc;
+  --aula-border: #d4dfef;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #94a8c5, transparent 75%), #354967;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-hero-panel .multiple-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-hero-panel .multiple-hero-total strong {
+  font-size: 25px;
+  color: #dee9fa;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-summary {
+  padding: 26px;
+  border-color: #354967;
+  background: #354967;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes a:focus-visible, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-hero-copy {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-hero-panel > div {
+  align-items: flex-start;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-hero-panel strong {
+  max-width: 72%;
+  white-space: normal;
+  text-align: right;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-hero-panel .multiple-hero-total strong {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-note {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-caution {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #edddc3;
+  border-radius: 14px;
+  background: #fffaf1;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-caution strong {
+  color: #8a612b;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-caution p {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-document {
+  padding: 28px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-section h3 {
+  line-height: 1.4;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-document {
+    padding: 20px;
+  }
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-objectives ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-objectives ul li:last-child {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-formula {
+  margin-block: 24px;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-left: 4px solid var(--aula-accent);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: clamp(17px, 2.1vw, 23px);
+  font-weight: 700;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-calculation {
+  margin-block: 24px;
+  padding: 24px;
+  border: 1px dashed var(--aula-border);
+  border-radius: 14px;
+  background: #f8fafc;
+  color: #45617b;
+  font-size: clamp(15px, 1.6vw, 18px);
+  line-height: 2;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-calculation strong {
+  display: inline-block;
+  margin-top: 14px;
+  color: var(--aula-accent);
+  font-size: 21px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes sup, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes sub {
+  font-size: 0.68em;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes sup {
+  top: -0.55em;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes sub {
+  bottom: -0.2em;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-variables {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-variables li {
+  min-width: 0;
+  margin: 0;
+  padding: 16px 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-variables li strong {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-timeline {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-timeline li {
+  position: relative;
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 14px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-timeline li:first-child {
+  border-color: #e7d8c3;
+  background: #fff8ed;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-timeline li:first-child strong {
+  color: #9a7645;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-timeline span {
+  display: block;
+  color: #71869b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-timeline strong {
+  display: block;
+  margin: 16px 0;
+  color: var(--aula-accent);
+  font-size: clamp(18px, 2vw, 24px);
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-timeline small {
+  display: block;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-checklist {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-checklist li {
+  min-width: 0;
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-checklist li strong {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-checklist li:last-child:nth-child(odd) {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-table {
+  margin: 26px 0;
+  border-color: var(--aula-border);
+  border-radius: 14px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-table table {
+  min-width: 570px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-table th, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-table td {
+  padding: 18px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-table caption {
+  padding: 18px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-table thead th {
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-table tfoot th, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-table tfoot td {
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-summary strong {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-content blockquote {
+  padding: 22px;
+  border-color: var(--aula-border);
+  border-left-color: var(--aula-accent);
+  border-radius: 0 14px 14px 0;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 17px;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-timeline {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-objectives ul, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-variables, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-checklist {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-formula, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-calculation {
+    padding: 18px;
+  }
+  .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-calculation strong {
+    font-size: 18px;
+  }
+  .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-table::after {
+    content: "Deslize para consultar todas as colunas";
+    display: block;
+    position: sticky;
+    left: 0;
+    width: fit-content;
+    max-width: 100%;
+    padding: 10px 12px;
+    box-sizing: border-box;
+    color: #64748b;
+    font-size: 11px;
+  }
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-bases {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 26px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-bases > div {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid #899fbe;
+  border-radius: 14px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-bases > div:last-child {
+  background: #f2f8f5;
+  border-color: #d1e3db;
+  border-top-color: #82a393;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-bases > div:last-child h3 {
+  color: #426b5d;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-bases span {
+  color: #586d88;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-bases h3 {
+  margin: 18px 0;
+  color: #455e84;
+  font-size: 25px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-bases p {
+  margin: 14px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-data table {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-data tbody th {
+  width: 63%;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-data th, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-data td {
+  white-space: normal;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-ev, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-equity-bridge {
+  margin: 26px 0 0;
+  padding: 26px;
+  border: 1px solid var(--aula-border);
+  border-radius: 16px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-ev figcaption, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-equity-bridge figcaption {
+  color: #3b5171;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-ev ol, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-equity-bridge ol {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-ev li, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-equity-bridge li {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 13px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-ev li > span, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-equity-bridge li > span {
+  display: block;
+  color: #586d88;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-ev li strong, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-equity-bridge li strong {
+  display: block;
+  margin: 18px 0;
+  color: #455e84;
+  font-size: 22px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-ev li small, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-equity-bridge li small {
+  display: block;
+  color: #526879;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-ev > p, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-equity-bridge > p {
+  margin: 18px 0 0;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-ev li:nth-child(2) {
+  border-color: #e7dac6;
+  background: #fff9f0;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-ev li:nth-child(2) strong {
+  color: #8e6d3f;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-ev li:nth-child(3) {
+  border-color: #d1e3db;
+  background: #f2f8f5;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-ev li:nth-child(3) strong {
+  color: #426b5d;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-ev-result {
+  padding: 24px;
+  border-radius: 14px;
+  background: #354967;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-ev-result > span {
+  color: #cfdbef;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-ev-result > strong {
+  display: block;
+  margin: 18px 0;
+  color: #fff;
+  font-size: clamp(24px, 2.8vw, 31px);
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-ev-result p {
+  margin: 14px 0 0;
+  color: #e0e8f5;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-equity-bridge {
+  background: #f2f8f5;
+  border-color: #d1e3db;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-equity-bridge figcaption {
+  color: #426b5d;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-equity-bridge ol {
+  counter-reset: bridge;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-equity-bridge li {
+  border-color: #d1e3db;
+  counter-increment: bridge;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-equity-bridge li::before {
+  content: "Passo 0" counter(bridge);
+  display: block;
+  margin-bottom: 16px;
+  color: #426b5d;
+  font-size: 12px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-equity-bridge li:last-child {
+  border-color: #36594f;
+  background: #36594f;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-equity-bridge li:last-child span, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-equity-bridge li:last-child small {
+  color: #d7e8e1;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-equity-bridge li:last-child strong {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-equity-bridge li:last-child::before {
+  color: #d7e8e1;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-peers table {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-peers th, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-peers td {
+  white-space: normal;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-peers tfoot {
+  border-top: 2px solid #a5b5ce;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-estimates {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 26px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-estimates > div {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid #899fbe;
+  border-radius: 14px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-estimates > div:last-child {
+  background: #f2f8f5;
+  border-color: #d1e3db;
+  border-top-color: #82a393;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-estimates > div:last-child strong {
+  color: #426b5d;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-estimates span {
+  color: #586d88;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-estimates strong {
+  display: block;
+  margin: 18px 0;
+  color: #455e84;
+  font-size: 34px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-estimates small {
+  display: block;
+  color: #526879;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-warning {
+  padding: 22px;
+  border: 1px solid #e7dac6;
+  border-left: 4px solid #b59462;
+  border-radius: 12px;
+  background: #fff9f0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-caution-section {
+  padding: 28px;
+  border: 1px solid #e7dac6;
+  border-top: 3px solid #b59462;
+  border-radius: 16px;
+  background: #fffcf7;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-caution-section h2 {
+  color: #896835;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-errors {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-errors li {
+  min-width: 0;
+  margin: 0;
+  padding: 20px;
+  border: 1px solid #e7dac6;
+  border-radius: 12px;
+  background: #fff;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-errors li:last-child {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-errors strong {
+  display: block;
+  margin-bottom: 12px;
+  color: #896835;
+  font-size: 16px;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-bases, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-ev ol, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-equity-bridge ol {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-estimates, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-errors {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-ev, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-equity-bridge, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-ev-result, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-caution-section {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-data th, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-data td, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-peers th, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-peers td {
+    padding: 14px 9px;
+    font-size: 12px;
+  }
+  .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-data::after, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-peers::after {
+    content: none;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .diagnostic-actions, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .result-actions, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes [data-lesson-progress], .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-example, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-summary, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-concepts ul, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .multiple-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .diagnostic-actions, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes .result-actions, .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes [data-lesson-progress], .lesson-page.lesson-design.lesson-avaliacao-relativa-multiplos-acoes [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=05-avaliacao-relativa-e-multiplos.css.map */

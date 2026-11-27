@@ -11,10 +11,11 @@
 
     <title>Variância, desvio-padrão e volatilidade | FINPATH</title>
 
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=mercado-intermediario-1">
+    <link rel="stylesheet" href="/styles/aulas/avancado/03-risco-e-retorno-avancado/03-variancia-desvio-padrao-e-volatilidade.css?v=1">
 </head>
 
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-variancia-volatilidade-avancado">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -62,14 +63,18 @@
             data-lesson-id="131"
             aria-labelledby="lesson-title"
         >
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>
                     Risco e retorno avançado
                 </span>
 
                 <h1 id="lesson-title" data-lesson-title>
                     Variância, desvio-padrão e volatilidade
-                </h1>
+                </h1><p class="lesson-hero-subtitle">Da distância em relação à média até a volatilidade: acompanhe os cálculos e identifique o que cada medida consegue descrever.</p></div><div class="vol-hero-panel"><span>Distribuição retomada da aula anterior</span>
+    <div><span>Retorno esperado anual · μ</span><strong>3%</strong></div>
+    <div><span>Variância · retornos decimais</span><strong>0,02130</strong></div>
+    <div class="vol-hero-total"><span>Desvio-padrão do retorno anual · σ</span><strong>≈ 14,59%</strong></div>
+    <small>Exemplo hipotético. O desvio-padrão mede dispersão: não é probabilidade nem limite de perda.</small></div>
             </div>
 
             <p data-lesson-message role="status" aria-live="polite">
@@ -77,21 +82,28 @@
             </p>
 
             <div class="lesson-content" data-lesson-content hidden>
-                <p>
+                <p class="lesson-meta">
                     <strong>Nível:</strong> Avançado ·
                     <strong>Trilha:</strong> Análise de investimentos ·
                     <strong>Módulo:</strong> Risco e retorno avançado ·
                     <strong>Aula:</strong> 3 de 8.
                 </p>
 
-                <p>
+                <p class="lesson-intro">
                     Dois investimentos podem apresentar o mesmo retorno
                     esperado e resultados possíveis muito diferentes.
                     Nesta aula, vamos medir essa dispersão e entender
                     o que ela informa sobre o risco.
                 </p>
 
-                <h2>Objetivos da aula</h2>
+                <nav class="vol-index" aria-label="Nesta aula"><strong>Nesta aula</strong>
+<a href="#variancia-volatilidade-avancado-section-2">Mesma média, dispersões diferentes</a>
+<a href="#variancia-volatilidade-avancado-section-4">Variância e raiz</a>
+<a href="#variancia-volatilidade-avancado-section-6">Cenários ponderados</a>
+<a href="#variancia-volatilidade-avancado-section-8">Amostra histórica</a>
+<a href="#variancia-volatilidade-avancado-section-10">Limites</a>
+<a href="#variancia-volatilidade-avancado-section-11">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="variancia-volatilidade-avancado-section-1">
+<h2 id="variancia-volatilidade-avancado-section-1">Objetivos da aula</h2>
 
                 <ul>
                     <li>Entender os desvios dos retornos em relação à média.</li>
@@ -105,8 +117,9 @@
                     nominais de períodos comparáveis, sem custos,
                     tributos, aportes ou retiradas intermediárias.
                 </p>
-
-                <h2>1. Retorno esperado não descreve toda a distribuição</h2>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="variancia-volatilidade-avancado-section-2">
+<h2 id="variancia-volatilidade-avancado-section-2">1. Retorno esperado não descreve toda a distribuição</h2>
 
                 <p>
                     Considere dois investimentos com dois cenários
@@ -114,12 +127,12 @@
                 </p>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table vol-comparison-table"
                     role="region"
                     aria-label="Comparação entre investimentos com a mesma média"
                     tabindex="0"
                 >
-                    <table>
+                    <table><caption>Dois cenários de 50% em cada investimento</caption>
                         <thead>
                             <tr>
                                 <th scope="col">Investimento</th>
@@ -153,15 +166,24 @@
                     A variância e o desvio-padrão permitem quantificar
                     essa diferença.
                 </p>
-
-                <h2>2. O que é um desvio?</h2>
+<figure class="vol-dispersion"><figcaption>Mesma média de 5%, distâncias diferentes</figcaption>
+<p class="vol-chart-key">Escala comum de −20% a 30%. Os pontos marcam os dois resultados possíveis e a linha tracejada marca a média.</p>
+<div class="vol-plot-row"><div><strong>Investimento A</strong><span>4% ou 6% · 50% para cada resultado</span></div>
+<div class="vol-plot" aria-hidden="true"><i class="vol-mean"></i><i class="vol-point" style="left:48%"></i><i class="vol-point" style="left:52%"></i></div></div>
+<div class="vol-plot-row"><div><strong>Investimento B</strong><span>−15% ou 25% · 50% para cada resultado</span></div>
+<div class="vol-plot vol-plot-b" aria-hidden="true"><i class="vol-mean"></i><i class="vol-point" style="left:10%"></i><i class="vol-point" style="left:90%"></i></div></div>
+<div class="vol-axis" aria-hidden="true"><span>−20%</span><span>μ = 5%</span><span>30%</span></div>
+<p>O modelo tem apenas dois resultados para cada investimento. O espaço entre os pontos não representa resultados adicionais.</p></figure>
+</section>
+<section class="lesson-section " aria-labelledby="variancia-volatilidade-avancado-section-3">
+<h2 id="variancia-volatilidade-avancado-section-3">2. O que é um desvio?</h2>
 
                 <p>
                     O desvio é a diferença entre um retorno e sua média.
                     Para um cenário:
                 </p>
 
-                <p>
+                <p class="vol-formula">
                     <strong>Desvio = retorno do cenário − retorno esperado.</strong>
                 </p>
 
@@ -170,27 +192,30 @@
                     No investimento B, são −20 e +20 pontos percentuais.
                 </p>
 
-                <p>
+                <p class="vol-note">
                     Se simplesmente somarmos os desvios ponderados,
                     os valores positivos e negativos se anulam.
                     Para medir a dispersão, podemos elevar os desvios
                     ao quadrado antes de calcular sua média.
                 </p>
-
-                <h2>3. Variância de uma distribuição de cenários</h2>
+<div class="vol-deviations"><div><span>Investimento A · média de 5%</span><h3>−1 e +1 p.p.</h3><p>4% − 5% e 6% − 5%.</p></div>
+<div><span>Investimento B · média de 5%</span><h3>−20 e +20 p.p.</h3><p>−15% − 5% e 25% − 5%.</p></div></div>
+</section>
+<section class="lesson-section vol-document " aria-labelledby="variancia-volatilidade-avancado-section-4">
+<h2 id="variancia-volatilidade-avancado-section-4">3. Variância de uma distribuição de cenários</h2>
 
                 <p>
                     Quando temos cenários com probabilidades definidas,
                     calculamos:
                 </p>
 
-                <p>
+                <p class="vol-formula">
                     <strong>
                         σ² = Σ pᵢ × (Rᵢ − μ)²
                     </strong>
                 </p>
 
-                <ul>
+                <ul class="vol-variables">
                     <li><strong>σ²:</strong> variância do retorno.</li>
                     <li><strong>pᵢ:</strong> probabilidade de cada cenário.</li>
                     <li><strong>Rᵢ:</strong> retorno em cada cenário.</li>
@@ -204,33 +229,34 @@
                     5% corresponde a 0,05.
                 </p>
 
-                <p>
+                <p class="vol-calculation">
                     <strong>Investimento A:</strong><br>
                     σ² = 0,50 × (0,04 − 0,05)²
                     + 0,50 × (0,06 − 0,05)²<br>
                     σ² = 0,0001.
                 </p>
 
-                <p>
+                <p class="vol-calculation">
                     <strong>Investimento B:</strong><br>
                     σ² = 0,50 × (−0,15 − 0,05)²
                     + 0,50 × (0,25 − 0,05)²<br>
                     σ² = 0,04.
                 </p>
 
-                <p>
+                <p class="vol-note">
                     A variância é expressa em unidades de retorno
                     ao quadrado. Por isso, costuma ser menos intuitiva
                     para comunicar resultados.
                 </p>
-
-                <h2>4. Desvio-padrão: a raiz da variância</h2>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="variancia-volatilidade-avancado-section-5">
+<h2 id="variancia-volatilidade-avancado-section-5">4. Desvio-padrão: a raiz da variância</h2>
 
                 <p>
                     O desvio-padrão é a raiz quadrada da variância:
                 </p>
 
-                <p>
+                <p class="vol-formula">
                     <strong>σ = √σ².</strong>
                 </p>
 
@@ -238,7 +264,7 @@
                     Ele volta à mesma escala dos retornos:
                 </p>
 
-                <ul>
+                <ul class="vol-roots">
                     <li>
                         <strong>Investimento A:</strong>
                         √0,0001 = 0,01 = 1%.
@@ -250,14 +276,15 @@
                     </li>
                 </ul>
 
-                <p>
+                <p class="vol-note">
                     O investimento B possui maior dispersão em torno
                     do mesmo retorno esperado de 5%.
                     Isso não significa que ele necessariamente terá
                     o maior retorno realizado.
                 </p>
-
-                <h2>5. Exemplo com os cenários da aula anterior</h2>
+</section>
+<section class="lesson-section vol-document " aria-labelledby="variancia-volatilidade-avancado-section-6">
+<h2 id="variancia-volatilidade-avancado-section-6">5. Exemplo com os cenários da aula anterior</h2>
 
                 <p>
                     Vamos retomar a distribuição utilizada na aula
@@ -266,12 +293,12 @@
                 </p>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table vol-weighted-table"
                     role="region"
                     aria-label="Cálculo da variância ponderada por probabilidades"
                     tabindex="0"
                 >
-                    <table>
+                    <table><caption>Desvios em relação a μ = 0,03 e contribuições para a variância</caption>
                         <thead>
                             <tr>
                                 <th scope="col">Cenário</th>
@@ -318,26 +345,34 @@
                     </table>
                 </div>
 
-                <p>
+                <p class="vol-calculation">
                     <strong>Variância:</strong><br>
                     σ² = 0,01089 + 0,00338 + 0,00125 + 0,00578<br>
                     σ² = 0,02130.
                 </p>
 
-                <p>
+                <p class="vol-calculation">
                     <strong>Desvio-padrão:</strong><br>
                     σ = √0,02130 ≈ 0,14595.<br>
                     Portanto, o desvio-padrão do retorno anual
                     desse modelo é aproximadamente <strong>14,59%</strong>.
                 </p>
 
-                <p>
+                <p class="vol-warning">
                     Não interprete a variância 0,02130 como uma
                     volatilidade de 2,13%. É necessário extrair a raiz
                     quadrada para obter o desvio-padrão.
                 </p>
-
-                <h2>6. O que esse resultado significa?</h2>
+<figure class="vol-weighted"><figcaption>Elevar o desvio ao quadrado e ponderar pela probabilidade</figcaption>
+<ol><li><span>Crise · p = 10%</span><strong>0,01089</strong><small>0,10 × (−0,33)<sup>2</sup>.</small></li>
+<li><span>Fraco · p = 20%</span><strong>0,00338</strong><small>0,20 × (−0,13)<sup>2</sup>.</small></li>
+<li><span>Intermediário · p = 50%</span><strong>0,00125</strong><small>0,50 × 0,05<sup>2</sup>.</small></li>
+<li><span>Favorável · p = 20%</span><strong>0,00578</strong><small>0,20 × 0,17<sup>2</sup>.</small></li></ol>
+<div class="vol-measures"><div><span>Somar as contribuições · variância</span><strong>σ<sup>2</sup> = 0,02130</strong><small>Unidades de retorno decimal ao quadrado.</small></div>
+<div><span>Extrair a raiz · desvio-padrão</span><strong>σ ≈ 14,59%</strong><small>√0,02130 ≈ 0,14595, apresentado como percentual.</small></div></div></figure>
+</section>
+<section class="lesson-section " aria-labelledby="variancia-volatilidade-avancado-section-7">
+<h2 id="variancia-volatilidade-avancado-section-7">6. O que esse resultado significa?</h2>
 
                 <p>
                     O retorno esperado de 3% representa a média
@@ -352,19 +387,23 @@
                     de 30%, obtida somando os dois cenários de perda.
                 </p>
 
-                <p>
+                <p class="vol-warning">
                     Também não é uma perda máxima de 14,59%.
                     O próprio modelo inclui um retorno de −30%.
                 </p>
 
-                <p>
+                <p class="vol-note">
                     Sem uma hipótese adequada sobre a distribuição,
                     não podemos afirmar que determinado percentual
                     dos resultados ficará entre a média menos um
                     desvio-padrão e a média mais um desvio-padrão.
                 </p>
-
-                <h2>7. Desvio-padrão de uma amostra histórica</h2>
+<div class="vol-interpretation"><div><span>Média dos retornos do modelo</span><strong>3%</strong><small>Retorno esperado.</small></div>
+<div><span>Dispersão em torno da média</span><strong>≈ 14,59%</strong><small>Desvio-padrão do retorno anual.</small></div>
+<div><span>Chance de retorno negativo</span><strong>30%</strong><small>Soma das probabilidades dos cenários de perda.</small></div></div>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="variancia-volatilidade-avancado-section-8">
+<h2 id="variancia-volatilidade-avancado-section-8">7. Desvio-padrão de uma amostra histórica</h2>
 
                 <p>
                     Outra situação é observar retornos passados
@@ -376,13 +415,13 @@
                     Nesse caso, a fórmula usual da variância amostral é:
                 </p>
 
-                <p>
+                <p class="vol-formula">
                     <strong>
                         s² = Σ(Rₜ − R̄)² ÷ (n − 1).
                     </strong>
                 </p>
 
-                <ul>
+                <ul class="vol-variables">
                     <li><strong>Rₜ:</strong> retorno de cada período.</li>
                     <li><strong>R̄:</strong> média aritmética da amostra.</li>
                     <li><strong>n:</strong> quantidade de observações.</li>
@@ -395,7 +434,7 @@
                     A média aritmética é 0%.
                 </p>
 
-                <p>
+                <p class="vol-calculation">
                     s² = [(−0,10)² + 0² + 0,10²] ÷ (3 − 1)<br>
                     s² = 0,02 ÷ 2 = 0,01.<br>
                     s = √0,01 = 0,10 = <strong>10%</strong>.
@@ -408,7 +447,7 @@
                     sob as hipóteses usuais de amostragem.
                 </p>
 
-                <p>
+                <p class="vol-note">
                     Se o objetivo fosse apenas descrever aqueles
                     três valores como o conjunto completo de interesse,
                     poderíamos calcular a variância descritiva
@@ -416,13 +455,20 @@
                     foi utilizada.
                 </p>
 
-                <p>
+                <p class="vol-warning">
                     Três observações servem para aprender o cálculo,
                     mas oferecem pouca informação para avaliar
                     o comportamento futuro de um investimento.
                 </p>
-
-                <h2>8. Volatilidade e período de medição</h2>
+<figure class="vol-sample"><figcaption>Amostra de três retornos anuais · média aritmética de 0%</figcaption>
+<div class="vol-observations"><span>−10%</span><span>0%</span><span>+10%</span></div>
+<ol><li><span>Somar os desvios ao quadrado</span><strong>0,02</strong><small>(−0,10)<sup>2</sup> + 0<sup>2</sup> + 0,10<sup>2</sup>.</small></li>
+<li><span>Usar o divisor amostral</span><strong>n − 1 = 2</strong><small>s<sup>2</sup> = 0,02 ÷ 2 = 0,01.</small></li>
+<li><span>Extrair a raiz da variância amostral</span><strong>s = 10%</strong><small>√0,01 = 0,10.</small></li></ol>
+<p>Esta é uma amostra histórica, com divisor n − 1. Nos cenários anteriores, a variância foi calculada com as probabilidades definidas no modelo.</p></figure>
+</section>
+<section class="lesson-section " aria-labelledby="variancia-volatilidade-avancado-section-9">
+<h2 id="variancia-volatilidade-avancado-section-9">8. Volatilidade e período de medição</h2>
 
                 <p>
                     Em finanças, o desvio-padrão dos retornos
@@ -434,7 +480,7 @@
                     Ao apresentar uma volatilidade, informe:
                 </p>
 
-                <ul>
+                <ul class="vol-checklist">
                     <li>A frequência dos retornos: diária, mensal ou anual.</li>
                     <li>O intervalo de dados utilizado.</li>
                     <li>Se a medida é histórica ou estimada para o futuro.</li>
@@ -456,15 +502,16 @@
                     pressupõe estabilidade da variância por período.
                 </p>
 
-                <p>
+                <p class="vol-warning">
                     Não multiplique automaticamente uma volatilidade
                     mensal por 12. Para retornos simples acumulados,
                     a composição também exige cuidado.
                 </p>
+</section>
+<section class="lesson-section vol-caution-section " aria-labelledby="variancia-volatilidade-avancado-section-10">
+<h2 id="variancia-volatilidade-avancado-section-10">9. Limites da volatilidade</h2>
 
-                <h2>9. Limites da volatilidade</h2>
-
-                <ul>
+                <ul class="vol-limits">
                     <li>
                         <strong>Considera movimentos nas duas direções:</strong>
                         desvios positivos e negativos entram ao quadrado.
@@ -499,19 +546,20 @@
                     Sua interpretação precisa considerar o objetivo,
                     o horizonte e as características do investimento.
                 </p>
-
-                <h2>10. Atividade de reflexão</h2>
+</section>
+<section class="lesson-section lesson-activity " aria-labelledby="variancia-volatilidade-avancado-section-11">
+<h2 id="variancia-volatilidade-avancado-section-11">10. Atividade de reflexão</h2>
 
                 <p>
                     Um investimento possui dois cenários anuais:
                 </p>
 
-                <ul>
+                <ul class="vol-task-data">
                     <li>50% de probabilidade de retorno de −5%.</li>
                     <li>50% de probabilidade de retorno de +15%.</li>
                 </ul>
 
-                <ol>
+                <ol class="vol-task-steps">
                     <li>Calcule o retorno esperado.</li>
                     <li>Calcule os desvios em relação à média.</li>
                     <li>Calcule a variância utilizando retornos decimais.</li>
@@ -520,28 +568,28 @@
                     <li>O desvio-padrão é igual à probabilidade de perda?</li>
                 </ol>
 
-                <details>
+                <details class="vol-answer">
                     <summary>Conferir o raciocínio</summary>
 
-                    <p>
+                    <p class="vol-calculation">
                         <strong>Retorno esperado:</strong><br>
                         μ = 0,50 × (−0,05) + 0,50 × 0,15<br>
                         μ = 0,05 = 5%.
                     </p>
 
-                    <p>
+                    <p class="vol-calculation">
                         <strong>Desvios:</strong><br>
                         −0,05 − 0,05 = −0,10.<br>
                         0,15 − 0,05 = 0,10.
                     </p>
 
-                    <p>
+                    <p class="vol-calculation">
                         <strong>Variância:</strong><br>
                         σ² = 0,50 × (−0,10)² + 0,50 × 0,10²<br>
                         σ² = 0,01.
                     </p>
 
-                    <p>
+                    <p class="vol-calculation">
                         <strong>Desvio-padrão:</strong><br>
                         σ = √0,01 = 0,10 = 10%.
                     </p>
@@ -553,8 +601,9 @@
                         do desvio-padrão de 10%.
                     </p>
                 </details>
-
-                <h2>Resumo da aula</h2>
+</section>
+<section class="lesson-section lesson-summary " aria-labelledby="variancia-volatilidade-avancado-section-12">
+<h2 id="variancia-volatilidade-avancado-section-12">Resumo da aula</h2>
 
                 <ul>
                     <li>A variância utiliza desvios elevados ao quadrado.</li>
@@ -568,8 +617,9 @@
                     Na próxima aula, estudaremos
                     <strong>risco sistemático e não sistemático</strong>.
                 </p>
-
-                <h2>Referências para aprofundamento</h2>
+</section>
+<section class="lesson-section lesson-references " aria-labelledby="variancia-volatilidade-avancado-section-13">
+<h2 id="variancia-volatilidade-avancado-section-13">Referências para aprofundamento</h2>
 
                 <ul>
                     <li>
@@ -597,29 +647,30 @@
                         </a>.
                     </li>
                 </ul>
-            </div>
+</section>
+</div>
 
-            <button
+            <div class="diagnostic-actions"><button
                 class="auth-submit"
                 type="button"
                 data-complete-lesson
                 disabled
             >
                 Verificando progresso...
-            </button>
+            </button></div>
 
             <p data-lesson-progress role="status" aria-live="polite"></p>
 
             <div class="result-actions">
                 <a
-                    class="secondary-button"
+                    class="secondary-action"
                     href="/aulas/avancado/03-risco-e-retorno-avancado/02-probabilidades-e-cenarios.html"
                 >
                     Aula anterior
                 </a>
 
                 <a
-                    class="primary-button"
+                    class="secondary-action"
                     href="/aulas.html?moduloId=9"
                     data-lesson-back
                 >

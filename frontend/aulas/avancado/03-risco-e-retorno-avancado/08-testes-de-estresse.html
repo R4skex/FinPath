@@ -11,10 +11,11 @@
 
     <title>Testes de estresse | FINPATH</title>
 
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=mercado-intermediario-1">
+    <link rel="stylesheet" href="/styles/aulas/avancado/03-risco-e-retorno-avancado/08-testes-de-estresse.css?v=1">
 </head>
 
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-testes-estresse-avancado">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -62,14 +63,18 @@
             data-lesson-id="136"
             aria-labelledby="lesson-title"
         >
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>
                     Risco e retorno avançado
                 </span>
 
                 <h1 id="lesson-title" data-lesson-title>
                     Testes de estresse
-                </h1>
+                </h1><p class="lesson-hero-subtitle">Defina os choques, reavalie a carteira e identifique vulnerabilidades de mercado e de liquidez em um cenário adverso.</p></div><div class="stress-hero-panel"><span>Cenário inicial desta aula</span>
+    <div><span>Patrimônio antes do choque</span><strong>R$ 100.000</strong></div>
+    <div><span>Retorno no cenário</span><strong>−15,2%</strong></div>
+    <div class="stress-hero-total"><span>Patrimônio após o choque</span><strong>R$ 84.800</strong></div>
+    <small>Exemplo hipotético: ações −30%, títulos prefixados −8% e caixa estável. O impacto é condicionado a essas hipóteses.</small></div>
             </div>
 
             <p data-lesson-message role="status" aria-live="polite">
@@ -77,21 +82,28 @@
             </p>
 
             <div class="lesson-content" data-lesson-content hidden>
-                <p>
+                <p class="lesson-meta">
                     <strong>Nível:</strong> Avançado ·
                     <strong>Trilha:</strong> Análise de investimentos ·
                     <strong>Módulo:</strong> Risco e retorno avançado ·
                     <strong>Aula:</strong> 8 de 8.
                 </p>
 
-                <p>
+                <p class="lesson-intro">
                     O VaR resume um ponto da distribuição de perdas.
                     Nesta aula, vamos examinar o que aconteceria
                     com uma carteira sob condições adversas
                     especificamente definidas.
                 </p>
 
-                <h2>Objetivos da aula</h2>
+                <nav class="stress-index" aria-label="Nesta aula"><strong>Nesta aula</strong>
+<a href="#testes-estresse-avancado-section-3">Tipos de análise</a>
+<a href="#testes-estresse-avancado-section-5">Carteira e choques</a>
+<a href="#testes-estresse-avancado-section-6">Impacto</a>
+<a href="#testes-estresse-avancado-section-7">Teste reverso</a>
+<a href="#testes-estresse-avancado-section-8">Liquidez</a>
+<a href="#testes-estresse-avancado-section-12">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="testes-estresse-avancado-section-1">
+<h2 id="testes-estresse-avancado-section-1">Objetivos da aula</h2>
 
                 <ul>
                     <li>Distinguir sensibilidade e análise de cenários.</li>
@@ -107,8 +119,9 @@
                     sem previsão de ocorrência ou recomendação
                     de investimento.
                 </p>
-
-                <h2>1. O que é um teste de estresse?</h2>
+</section>
+<section class="lesson-section " aria-labelledby="testes-estresse-avancado-section-2">
+<h2 id="testes-estresse-avancado-section-2">1. O que é um teste de estresse?</h2>
 
                 <p>
                     É uma avaliação dos efeitos de condições
@@ -125,15 +138,19 @@
                     para a carteira analisada.
                 </p>
 
-                <p>
+                <p class="stress-note">
                     O resultado é condicional:
                     se os choques definidos ocorrerem,
                     qual seria o impacto segundo o modelo?
                 </p>
+<ol class="stress-process"><li><strong>Definir hipóteses</strong><span>Choques relevantes para as exposições da carteira.</span></li>
+<li><strong>Reavaliar as posições</strong><span>Preços e valores sob as condições escolhidas.</span></li>
+<li><strong>Examinar o impacto</strong><span>Vulnerabilidades e possíveis respostas.</span></li></ol>
+</section>
+<section class="lesson-section " aria-labelledby="testes-estresse-avancado-section-3">
+<h2 id="testes-estresse-avancado-section-3">2. Sensibilidade e cenário</h2>
 
-                <h2>2. Sensibilidade e cenário</h2>
-
-                <h3>Análise de sensibilidade</h3>
+                <div class="stress-analysis-types"><div><h3>Análise de sensibilidade</h3>
 
                 <p>
                     Isola a mudança de um fator ou de um pequeno
@@ -144,9 +161,7 @@
                     Exemplo: avaliar um título com taxas de juros
                     um ponto percentual acima das atuais,
                     mantendo as demais hipóteses constantes.
-                </p>
-
-                <h3>Análise de cenário</h3>
+                </p></div><div><h3>Análise de cenário</h3>
 
                 <p>
                     Combina movimentos de vários fatores
@@ -159,15 +174,16 @@
                     dos preços de determinados ativos.
                 </p>
 
-                <p>
+                <p class="stress-warning">
                     A combinação exige uma justificativa:
                     não basta reunir os maiores choques
                     de situações incompatíveis.
-                </p>
+                </p></div></div>
+</section>
+<section class="lesson-section " aria-labelledby="testes-estresse-avancado-section-4">
+<h2 id="testes-estresse-avancado-section-4">3. Cenários históricos e hipotéticos</h2>
 
-                <h2>3. Cenários históricos e hipotéticos</h2>
-
-                <ul>
+                <ul class="stress-scenario-types">
                     <li>
                         <strong>Históricos:</strong>
                         utilizam movimentos observados
@@ -182,26 +198,27 @@
                     </li>
                 </ul>
 
-                <p>
+                <p class="stress-note">
                     Reaplicar um episódio histórico não significa
                     copiar a perda de uma carteira antiga.
                     É necessário considerar as posições,
                     os preços e as exposições de hoje.
                 </p>
-
-                <h2>4. Exemplo de carteira</h2>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="testes-estresse-avancado-section-5">
+<h2 id="testes-estresse-avancado-section-5">4. Exemplo de carteira</h2>
 
                 <p>
                     Considere uma carteira inicial de R$ 100.000:
                 </p>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table stress-allocation-table"
                     role="region"
                     aria-label="Composição inicial da carteira de exemplo"
                     tabindex="0"
                 >
-                    <table>
+                    <table><caption>Composição antes da reprecificação imediata</caption>
                         <thead>
                             <tr>
                                 <th scope="col">Componente</th>
@@ -236,36 +253,41 @@
                     Definimos um cenário de reprecificação imediata:
                 </p>
 
-                <ul>
+                <ul class="stress-shocks">
                     <li>Queda de 30% no valor das ações.</li>
                     <li>Queda de 8% no valor dos títulos prefixados.</li>
                     <li>Valor do caixa inalterado.</li>
                 </ul>
 
-                <p>
+                <p class="stress-warning">
                     A queda de 8% dos títulos é uma hipótese
                     de variação de preço neste exercício.
                     Ela não significa aumento de oito pontos
                     percentuais na taxa de juros.
                 </p>
 
-                <p>
+                <p class="stress-note">
                     Em uma aplicação real, os preços dos títulos
                     seriam recalculados a partir dos fluxos
                     e das taxas do cenário.
                     Desconsideramos aqui custos, tributos,
                     rendimentos durante o choque e negociação.
                 </p>
-
-                <h2>5. Cálculo do impacto</h2>
+<figure class="stress-allocation"><figcaption>Antes do choque: R$ 100.000 distribuídos em três componentes</figcaption>
+<div class="stress-allocation-track" aria-hidden="true"><span style="flex:4">40%</span><span style="flex:4">40%</span><span style="flex:2">20%</span></div>
+<dl><div><dt>Ações · 40%</dt><dd>R$ 40.000</dd></div><div><dt>Títulos prefixados · 40%</dt><dd>R$ 40.000</dd></div><div><dt>Caixa · 20%</dt><dd>R$ 20.000</dd></div></dl>
+<p>Estes são os pesos iniciais da carteira. As hipóteses do exercício são quedas de preço de 30% nas ações e de 8% nos títulos, com caixa estável.</p></figure>
+</section>
+<section class="lesson-section stress-document " aria-labelledby="testes-estresse-avancado-section-6">
+<h2 id="testes-estresse-avancado-section-6">5. Cálculo do impacto</h2>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table stress-impact-table"
                     role="region"
                     aria-label="Resultado da carteira no cenário de estresse"
                     tabindex="0"
                 >
-                    <table>
+                    <table><caption>Reavaliação dos componentes no cenário definido</caption>
                         <thead>
                             <tr>
                                 <th scope="col">Componente</th>
@@ -300,17 +322,17 @@
                     </table>
                 </div>
 
-                <p>
+                <p class="stress-calculation">
                     <strong>Resultado total:</strong><br>
                     −R$ 12.000 − R$ 3.200 = −R$ 15.200.
                 </p>
 
-                <p>
+                <p class="stress-calculation">
                     <strong>Patrimônio após o choque:</strong><br>
                     R$ 100.000 − R$ 15.200 = R$ 84.800.
                 </p>
 
-                <p>
+                <p class="stress-calculation">
                     <strong>Retorno da carteira:</strong><br>
                     −R$ 15.200 ÷ R$ 100.000 = −15,2%.
                 </p>
@@ -320,8 +342,17 @@
                     Essa decomposição ajuda a identificar
                     onde o impacto se concentra.
                 </p>
-
-                <h2>6. Teste de estresse reverso</h2>
+<figure class="stress-impact"><figcaption>De onde vêm os R$ 15.200 de perda?</figcaption>
+<div class="stress-impact-row"><div><span>Ações</span><strong>R$ 12.000</strong></div><div class="stress-impact-track" aria-hidden="true"><i style="width:100%"></i></div></div>
+<div class="stress-impact-row stress-impact-bonds"><div><span>Títulos prefixados</span><strong>R$ 3.200</strong></div><div class="stress-impact-track" aria-hidden="true"><i style="width:26.666667%"></i></div></div>
+<div class="stress-impact-row stress-impact-cash"><div><span>Caixa · valor estável</span><strong>R$ 0</strong></div><div class="stress-impact-track" aria-hidden="true"><i style="width:0%"></i></div></div>
+<div class="stress-impact-axis" aria-hidden="true"><span>R$ 0</span><span>Escala comum de perdas</span><span>R$ 12.000</span></div>
+<div class="stress-results"><div><span>Perda total no cenário</span><strong>R$ 15.200</strong><small>R$ 12.000 + R$ 3.200.</small></div>
+<div><span>Patrimônio após o choque</span><strong>R$ 84.800</strong><small>R$ 100.000 − R$ 15.200.</small></div></div>
+<p>As barras mostram o valor de cada perda, em uma escala comum. O retorno da carteira nesse cenário é de −15,2%.</p></figure>
+</section>
+<section class="lesson-section stress-reverse " aria-labelledby="testes-estresse-avancado-section-7">
+<h2 id="testes-estresse-avancado-section-7">6. Teste de estresse reverso</h2>
 
                 <p>
                     No teste reverso, começamos por um resultado
@@ -341,12 +372,12 @@
                     levaria a essa perda total?
                 </p>
 
-                <p>
+                <p class="stress-calculation">
                     <strong>Perda necessária nas ações:</strong><br>
                     R$ 20.000 − R$ 3.200 = R$ 16.800.
                 </p>
 
-                <p>
+                <p class="stress-calculation">
                     <strong>Queda correspondente:</strong><br>
                     R$ 16.800 ÷ R$ 40.000 = 42%.
                 </p>
@@ -358,15 +389,20 @@
                     sob essas hipóteses.
                 </p>
 
-                <p>
+                <p class="stress-note">
                     Essa é uma combinação possível dentro
                     do exercício. Outras combinações também
                     poderiam produzir o mesmo resultado.
                     O cálculo não informa a probabilidade
                     de nenhuma delas.
                 </p>
-
-                <h2>7. Perda de mercado e necessidade de caixa</h2>
+<ol class="stress-reverse-route"><li><span>Começar pelo resultado crítico</span><strong>R$ 20.000</strong><small>20% do patrimônio inicial de R$ 100.000.</small></li>
+<li><span>Descontar a perda mantida nos títulos</span><strong>R$ 16.800</strong><small>R$ 20.000 − R$ 3.200: perda necessária nas ações.</small></li>
+<li><span>Relacionar à posição inicial em ações</span><strong>42%</strong><small>R$ 16.800 ÷ R$ 40.000.</small></li></ol>
+<p class="stress-figure-note">Esta combinação mantém a queda de 8% dos títulos e o caixa estável. Outras combinações de choques também podem levar à perda de 20%.</p>
+</section>
+<section class="lesson-section stress-liquidity " aria-labelledby="testes-estresse-avancado-section-8">
+<h2 id="testes-estresse-avancado-section-8">7. Perda de mercado e necessidade de caixa</h2>
 
                 <p>
                     Depois do choque inicial, a carteira possui
@@ -380,7 +416,7 @@
                     Se não houver outras entradas:
                 </p>
 
-                <p>
+                <p class="stress-calculation">
                     <strong>Necessidade adicional de caixa:</strong><br>
                     R$ 25.000 − R$ 20.000 = R$ 5.000.
                 </p>
@@ -392,15 +428,22 @@
                     de negociação passam a importar.
                 </p>
 
-                <p>
+                <p class="stress-warning">
                     Essa necessidade de R$ 5.000 não é,
                     por si só, uma nova perda de mercado.
                     Eventuais descontos de venda, custos
                     e efeitos da obrigação sobre o patrimônio
                     precisam ser registrados separadamente.
                 </p>
-
-                <h2>8. Comparação com o VaR</h2>
+<figure class="stress-cash-dashboard"><figcaption>Depois do choque inicial, sem outras entradas até o vencimento</figcaption>
+<div class="stress-cash-grid"><div><span>Patrimônio total reavaliado</span><strong>R$ 84.800</strong><small>Valor total da carteira após o choque.</small></div>
+<div><span>Caixa imediatamente disponível</span><strong>R$ 20.000</strong><small>Parcela que já está em caixa.</small></div>
+<div><span>Obrigação no dia seguinte</span><strong>R$ 25.000</strong><small>Necessidade de pagamento do exemplo.</small></div>
+<div><span>Caixa adicional necessário</span><strong>R$ 5.000</strong><small>R$ 25.000 − R$ 20.000.</small></div></div>
+<p>O valor total da carteira e o caixa disponível são medidas diferentes. Os R$ 5.000 indicam a necessidade adicional de caixa; custos ou descontos de venda exigem registro separado.</p></figure>
+</section>
+<section class="lesson-section " aria-labelledby="testes-estresse-avancado-section-9">
+<h2 id="testes-estresse-avancado-section-9">8. Comparação com o VaR</h2>
 
                 <p>
                     O VaR utiliza um nível de confiança
@@ -409,23 +452,26 @@
                     de choques especificados.
                 </p>
 
-                <p>
+                <p class="stress-note">
                     Uma perda de estresse não recebe
                     automaticamente uma probabilidade.
                     Ela também não representa
                     a maior perda possível.
                 </p>
 
-                <p>
+                <p class="stress-note">
                     Se um VaR e um teste de estresse apresentarem
                     resultados diferentes, examine suas bases
                     antes de compará-los: horizonte, posições,
                     fatores, preços e hipóteses podem diferir.
                 </p>
+<div class="stress-var-compare"><div><span>VaR</span><h3>Quantil de perdas</h3><p>Usa um nível de confiança e um horizonte definidos, conforme a distribuição adotada.</p></div>
+<div><span>Teste de estresse</span><h3>Impacto dos choques</h3><p>Reavalia a carteira nas condições especificadas, sem atribuir automaticamente uma probabilidade ao cenário.</p></div></div>
+</section>
+<section class="lesson-section " aria-labelledby="testes-estresse-avancado-section-10">
+<h2 id="testes-estresse-avancado-section-10">9. Como documentar o exercício</h2>
 
-                <h2>9. Como documentar o exercício</h2>
-
-                <ol>
+                <ol class="stress-documentation">
                     <li>
                         Defina a data, as posições
                         e os valores iniciais.
@@ -457,16 +503,17 @@
                     </li>
                 </ol>
 
-                <p>
+                <p class="stress-warning">
                     As respostas também precisam ser examinadas.
                     Vender posições durante o choque, por exemplo,
                     pode envolver descontos ou não ser possível
                     no prazo necessário.
                 </p>
+</section>
+<section class="lesson-section stress-caution-section " aria-labelledby="testes-estresse-avancado-section-11">
+<h2 id="testes-estresse-avancado-section-11">10. Limitações dos testes</h2>
 
-                <h2>10. Limitações dos testes</h2>
-
-                <ul>
+                <ul class="stress-limits">
                     <li>
                         Um cenário pode deixar de fora
                         uma exposição relevante.
@@ -494,26 +541,27 @@
                         resistência a qualquer situação.
                     </li>
                 </ul>
-
-                <h2>11. Atividade de reflexão</h2>
+</section>
+<section class="lesson-section lesson-activity " aria-labelledby="testes-estresse-avancado-section-12">
+<h2 id="testes-estresse-avancado-section-12">11. Atividade de reflexão</h2>
 
                 <p>
                     Uma carteira de R$ 60.000 possui:
                 </p>
 
-                <ul>
+                <ul class="stress-task-data">
                     <li>R$ 30.000 em ações.</li>
                     <li>R$ 20.000 em títulos.</li>
                     <li>R$ 10.000 em caixa.</li>
                 </ul>
 
-                <p>
+                <p class="stress-task-scenario">
                     No cenário, as ações caem 20%,
                     os títulos caem 5% e o caixa permanece estável.
                     Desconsidere outros efeitos.
                 </p>
 
-                <ol>
+                <ol class="stress-task-steps">
                     <li>Calcule a perda de cada componente.</li>
                     <li>Calcule a perda total e o patrimônio final.</li>
                     <li>Qual é o retorno percentual da carteira?</li>
@@ -523,30 +571,30 @@
                     </li>
                 </ol>
 
-                <details>
+                <details class="stress-answer">
                     <summary>Conferir o raciocínio</summary>
 
-                    <p>
+                    <p class="stress-calculation">
                         <strong>Ações:</strong><br>
                         R$ 30.000 × 20% = R$ 6.000 de perda.
                     </p>
 
-                    <p>
+                    <p class="stress-calculation">
                         <strong>Títulos:</strong><br>
                         R$ 20.000 × 5% = R$ 1.000 de perda.
                     </p>
 
-                    <p>
+                    <p class="stress-calculation">
                         <strong>Perda total:</strong><br>
                         R$ 6.000 + R$ 1.000 = R$ 7.000.
                     </p>
 
-                    <p>
+                    <p class="stress-calculation">
                         <strong>Patrimônio final:</strong><br>
                         R$ 60.000 − R$ 7.000 = R$ 53.000.
                     </p>
 
-                    <p>
+                    <p class="stress-calculation">
                         <strong>Retorno:</strong><br>
                         −R$ 7.000 ÷ R$ 60.000 ≈ −11,67%.
                     </p>
@@ -558,14 +606,15 @@
                         foi atribuída ao cenário.
                     </p>
                 </details>
-
-                <h2>Encerramento do módulo</h2>
+</section>
+<section class="lesson-section lesson-summary " aria-labelledby="testes-estresse-avancado-section-13">
+<h2 id="testes-estresse-avancado-section-13">Encerramento do módulo</h2>
 
                 <p>
                     Neste módulo, você estudou:
                 </p>
 
-                <ul>
+                <ul class="stress-module-topics">
                     <li>Retorno observado e retorno esperado.</li>
                     <li>Probabilidades e cenários.</li>
                     <li>Variância, desvio-padrão e volatilidade.</li>
@@ -580,8 +629,9 @@
                     combinaremos esses conceitos para analisar
                     pesos, diversificação e escolhas de alocação.
                 </p>
-
-                <h2>Referências para aprofundamento</h2>
+</section>
+<section class="lesson-section lesson-references " aria-labelledby="testes-estresse-avancado-section-14">
+<h2 id="testes-estresse-avancado-section-14">Referências para aprofundamento</h2>
 
                 <ul>
                     <li>
@@ -611,29 +661,30 @@
                         </a>.
                     </li>
                 </ul>
-            </div>
+</section>
+</div>
 
-            <button
+            <div class="diagnostic-actions"><button
                 class="auth-submit"
                 type="button"
                 data-complete-lesson
                 disabled
             >
                 Verificando progresso...
-            </button>
+            </button></div>
 
             <p data-lesson-progress role="status" aria-live="polite"></p>
 
             <div class="result-actions">
                 <a
-                    class="secondary-button"
+                    class="secondary-action"
                     href="/aulas/avancado/03-risco-e-retorno-avancado/07-value-at-risk-var.html"
                 >
                     Aula anterior
                 </a>
 
                 <a
-                    class="primary-button"
+                    class="secondary-action"
                     href="/aulas.html?moduloId=9"
                     data-lesson-back
                 >

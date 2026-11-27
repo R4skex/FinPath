@@ -1,0 +1,1054 @@
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado {
+  --aula-accent: #4f73a5;
+  --aula-soft: #f2f6fc;
+  --aula-border: #d0deef;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #82a3cd, transparent 75%), #233e60;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-hero-panel .beta-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-hero-panel .beta-hero-total strong {
+  font-size: 25px;
+  color: #dceaff;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-summary {
+  padding: 26px;
+  border-color: #233e60;
+  background: #233e60;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado a:focus-visible, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-hero-copy {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-hero-panel > div {
+  align-items: flex-start;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-hero-panel strong {
+  max-width: 72%;
+  white-space: normal;
+  text-align: right;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-hero-panel .beta-hero-total strong {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-note {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-caution {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #edddc3;
+  border-radius: 14px;
+  background: #fffaf1;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-caution strong {
+  color: #8a612b;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-caution p {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-document {
+  padding: 28px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-section h3 {
+  line-height: 1.4;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-document {
+    padding: 20px;
+  }
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-objectives ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-objectives ul li:last-child {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-formula {
+  margin-block: 24px;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-left: 4px solid var(--aula-accent);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: clamp(17px, 2.1vw, 23px);
+  font-weight: 700;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-calculation {
+  margin-block: 24px;
+  padding: 24px;
+  border: 1px dashed var(--aula-border);
+  border-radius: 14px;
+  background: #f8fafc;
+  color: #45617b;
+  font-size: clamp(15px, 1.6vw, 18px);
+  line-height: 2;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-calculation strong {
+  display: inline-block;
+  margin-top: 14px;
+  color: var(--aula-accent);
+  font-size: 21px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado sup, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado sub {
+  font-size: 0.68em;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado sup {
+  top: -0.55em;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado sub {
+  bottom: -0.2em;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-variables {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-variables li {
+  min-width: 0;
+  margin: 0;
+  padding: 16px 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-variables li strong {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-timeline {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-timeline li {
+  position: relative;
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 14px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-timeline li:first-child {
+  border-color: #e7d8c3;
+  background: #fff8ed;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-timeline li:first-child strong {
+  color: #9a7645;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-timeline span {
+  display: block;
+  color: #71869b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-timeline strong {
+  display: block;
+  margin: 16px 0;
+  color: var(--aula-accent);
+  font-size: clamp(18px, 2vw, 24px);
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-timeline small {
+  display: block;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-checklist {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-checklist li {
+  min-width: 0;
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-checklist li strong {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-checklist li:last-child:nth-child(odd) {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-table {
+  margin: 26px 0;
+  border-color: var(--aula-border);
+  border-radius: 14px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-table table {
+  min-width: 570px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-table th, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-table td {
+  padding: 18px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-table caption {
+  padding: 18px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-table thead th {
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-table tfoot th, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-table tfoot td {
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-summary strong {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-content blockquote {
+  padding: 22px;
+  border-color: var(--aula-border);
+  border-left-color: var(--aula-accent);
+  border-radius: 0 14px 14px 0;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 17px;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-timeline {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-objectives ul, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-variables, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-checklist {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-formula, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-calculation {
+    padding: 18px;
+  }
+  .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-calculation strong {
+    font-size: 18px;
+  }
+  .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-table::after {
+    content: "Deslize para consultar todas as colunas";
+    display: block;
+    position: sticky;
+    left: 0;
+    width: fit-content;
+    max-width: 100%;
+    padding: 10px 12px;
+    box-sizing: border-box;
+    color: #64748b;
+    font-size: 11px;
+  }
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-variables li:last-child {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-context {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin: 26px 0;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-context > div {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 13px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-context span {
+  color: #7d9fc8;
+  font-size: 12px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-context h3 {
+  margin: 18px 0 12px;
+  color: #466a96;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-context p {
+  margin: 0;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-inputs, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-regression-parts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 26px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-inputs li, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-regression-parts li {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid #7d9fc8;
+  border-radius: 13px;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-regression-parts strong {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--aula-accent);
+  font-size: 19px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-calculation-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 28px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: stage;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-calculation-route li {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 13px;
+  background: var(--aula-soft);
+  counter-increment: stage;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-calculation-route li::before {
+  content: "0" counter(stage);
+  display: block;
+  margin-bottom: 18px;
+  color: #7d9fc8;
+  font-size: 12px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-calculation-route li:last-child {
+  border-color: #304f77;
+  background: #304f77;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-calculation-route li:last-child span, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-calculation-route li:last-child small, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-calculation-route li:last-child::before {
+  color: #d4e3f7;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-calculation-route li:last-child strong {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-calculation-route span, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-calculation-route small {
+  display: block;
+  color: #62778f;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-calculation-route strong {
+  display: block;
+  margin: 18px 0;
+  color: #466a96;
+  font-size: 29px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-warning {
+  padding: 22px;
+  border: 1px solid #e6d9c4;
+  border-left: 4px solid #b5986d;
+  border-radius: 12px;
+  background: #fff9ef;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-interpretation-table table {
+  min-width: 0;
+  table-layout: fixed;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-interpretation-table th, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-interpretation-table td {
+  white-space: normal;
+  text-align: left;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-interpretation-table thead th:first-child {
+  width: 30%;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-interpretation-table tbody th {
+  background: #f6f9fd;
+  color: #466a96;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-interpretation-table tbody tr:last-child th {
+  background: #fff9ef;
+  color: #8b6c40;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-regression-section {
+  padding: 28px;
+  border: 1px solid #ddd5ea;
+  border-top: 3px solid #a092b7;
+  border-radius: 16px;
+  background: #fcfaff;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-sensitivity {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 28px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-sensitivity > div {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid #7d9fc8;
+  border-radius: 14px;
+  background: #f3f7fd;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-sensitivity > div:last-child {
+  border-color: #ddd5ea;
+  border-top-color: #a092b7;
+  background: #f7f4fb;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-sensitivity > div:last-child strong {
+  color: #77668e;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-sensitivity span {
+  display: block;
+  color: #62778f;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-sensitivity strong {
+  display: block;
+  margin-top: 20px;
+  color: #466a96;
+  font-size: 29px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-figure-note {
+  color: #62778f;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-deviations, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-portfolio-data, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-task-data {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 26px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-deviations li, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-portfolio-data li, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-task-data li {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid #7d9fc8;
+  border-radius: 13px;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-sample-table table {
+  min-width: 0;
+  table-layout: fixed;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-sample-table th, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-sample-table td {
+  white-space: normal;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-sample-table thead th:first-child {
+  width: 23%;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-calculation strong {
+  display: inline-block;
+  margin-top: 0;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-calculation strong:first-child {
+  display: block;
+  margin: 0 0 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-calculation strong:first-child + br {
+  display: none;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-chart {
+  margin: 28px 0 0;
+  padding: 26px;
+  border: 1px solid var(--aula-border);
+  border-radius: 16px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-chart figcaption {
+  color: var(--aula-accent);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-chart svg {
+  display: block;
+  width: 100%;
+  max-width: 680px;
+  height: auto;
+  margin: 26px auto 0;
+  overflow: visible;
+  font-family: inherit;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-chart > p {
+  margin: 22px 0 0;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-plot-background {
+  fill: #fff;
+  stroke: #d0deef;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-plot-grid {
+  fill: none;
+  stroke: #aebfd2;
+  stroke-width: 1.5;
+  stroke-dasharray: 5 5;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-regression-line {
+  fill: none;
+  stroke: #557fb1;
+  stroke-width: 4;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-plot-point {
+  fill: #3f648f;
+  stroke: #fff;
+  stroke-width: 2;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-axis-labels {
+  fill: #62778f;
+  font-size: 15px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-point-label {
+  fill: #466a96;
+  font-size: 14px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-chart-results {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0 0;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-chart-results > div {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-chart-results dt {
+  color: #62778f;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-chart-results dd {
+  margin: 14px 0 0;
+  color: #466a96;
+  font-size: 26px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-portfolio-section {
+  padding: 28px;
+  border: 1px solid #cde1d9;
+  border-top: 3px solid #80a996;
+  border-radius: 16px;
+  background: #fbfefc;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-portfolio {
+  margin: 28px 0 0;
+  padding: 26px;
+  border: 1px solid #cde1d9;
+  border-radius: 16px;
+  background: #f2f8f5;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-portfolio figcaption {
+  color: #497d68;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-portfolio > p {
+  margin: 20px 0 0;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-contributions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 26px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-contributions > div {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid #7d9fc8;
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-contributions > div:last-child {
+  border-color: #ddd5ea;
+  border-top-color: #a092b7;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-contributions > div:last-child h3, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-contributions > div:last-child strong {
+  color: #77668e;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-contributions span {
+  color: #62778f;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-contributions h3 {
+  margin: 16px 0;
+  color: #466a96;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-contributions strong {
+  display: block;
+  color: #466a96;
+  font-size: 29px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-portfolio-total {
+  margin-top: 20px;
+  padding: 24px;
+  border: 1px solid #cde1d9;
+  border-radius: 13px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-portfolio-total span {
+  display: block;
+  color: #62778f;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-portfolio-total strong {
+  display: block;
+  margin-top: 14px;
+  color: #497d68;
+  font-size: 32px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-checklist, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-task-steps {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 26px 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: check;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-checklist li, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-task-steps li {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 13px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: check;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-checklist li::before, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-task-steps li::before {
+  content: "0" counter(check);
+  display: block;
+  margin-bottom: 16px;
+  color: #7d9fc8;
+  font-size: 22px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-checklist strong, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-task-steps strong {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--aula-accent);
+  font-size: 16px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-task-data li, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-task-steps li {
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-answer > .beta-calculation {
+  margin: 20px;
+}
+.lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-summary ul li {
+  color: #e0e7f4;
+}
+@media (max-width: 900px) {
+  .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-context {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 820px) {
+  .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-calculation-route, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-inputs, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-regression-parts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 640px) {
+  .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-context, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-sensitivity, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-deviations, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-portfolio-data, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-task-data, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-chart-results, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-contributions, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-checklist, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-task-steps {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-regression-section, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-chart, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-portfolio-section, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-portfolio {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-interpretation-table th, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-interpretation-table td, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-sample-table th, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-sample-table td {
+    padding: 14px 9px;
+    font-size: 12px;
+  }
+  .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-interpretation-table::after, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-sample-table::after {
+    content: none;
+  }
+  .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-axis-labels, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-point-label {
+    font-size: 22px;
+  }
+}
+@media (max-width: 480px) {
+  .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-axis-labels, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-point-label {
+    font-size: 26px;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .diagnostic-actions, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .result-actions, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado [data-lesson-progress], .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-example, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-summary, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-concepts ul, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .beta-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .diagnostic-actions, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado .result-actions, .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado [data-lesson-progress], .lesson-page.lesson-design.lesson-beta-sensibilidade-capm-avancado [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=01-beta-e-sensibilidade-ao-mercado.css.map */

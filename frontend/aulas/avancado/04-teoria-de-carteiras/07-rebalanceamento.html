@@ -11,10 +11,11 @@
 
     <title>Rebalanceamento | FINPATH</title>
 
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=mercado-intermediario-1">
+    <link rel="stylesheet" href="/styles/aulas/avancado/04-teoria-de-carteiras/07-rebalanceamento.css?v=1">
 </head>
 
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-rebalanceamento-carteiras-avancado">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -62,14 +63,18 @@
             data-lesson-id="143"
             aria-labelledby="lesson-title"
         >
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>
                     Teoria de carteiras
                 </span>
 
                 <h1 id="lesson-title" data-lesson-title>
                     Rebalanceamento
-                </h1>
+                </h1><p class="lesson-hero-subtitle">Acompanhe a mudança dos pesos, calcule os ajustes e compare as regras que orientam o retorno à referência da carteira.</p></div><div class="rebalance-hero-panel"><span>Ações / renda fixa · exemplo sem novos recursos</span>
+    <div><span>Pesos de referência</span><strong>60% / 40%</strong></div>
+    <div><span>Após a valorização</span><strong>62,26% / 37,74%</strong></div>
+    <div class="rebalance-hero-total"><span>Valor a realocar</span><strong>R$ 2.400</strong></div>
+    <small>Venda de ações e compra de renda fixa para restaurar os pesos, sem custos ou mudanças de preços durante o ajuste.</small></div>
             </div>
 
             <p data-lesson-message role="status" aria-live="polite">
@@ -77,14 +82,14 @@
             </p>
 
             <div class="lesson-content" data-lesson-content hidden>
-                <p>
+                <p class="lesson-meta">
                     <strong>Nível:</strong> Avançado ·
                     <strong>Trilha:</strong> Análise de investimentos ·
                     <strong>Módulo:</strong> Teoria de carteiras ·
                     <strong>Aula:</strong> 7 de 7.
                 </p>
 
-                <p>
+                <p class="lesson-intro">
                     Os pesos de uma carteira mudam com os retornos
                     e com as movimentações de recursos.
                     Rebalancear significa ajustar sua composição
@@ -92,7 +97,14 @@
                     pela política de investimento.
                 </p>
 
-                <h2>Objetivos da aula</h2>
+                <nav class="rebalance-index" aria-label="Nesta aula"><strong>Nesta aula</strong>
+<a href="#rebalanceamento-carteiras-avancado-section-2">Mudança dos pesos</a>
+<a href="#rebalanceamento-carteiras-avancado-section-3">Vendas e compras</a>
+<a href="#rebalanceamento-carteiras-avancado-section-4">Novo aporte</a>
+<a href="#rebalanceamento-carteiras-avancado-section-6">Regra por faixas</a>
+<a href="#rebalanceamento-carteiras-avancado-section-11">Acompanhamento</a>
+<a href="#rebalanceamento-carteiras-avancado-section-12">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="rebalanceamento-carteiras-avancado-section-1">
+<h2 id="rebalanceamento-carteiras-avancado-section-1">Objetivos da aula</h2>
 
                 <ul>
                     <li>Identificar desvios em relação aos pesos-alvo.</li>
@@ -108,14 +120,15 @@
                     diferenças entre preços de compra e venda
                     e mudanças de preço durante os ajustes.
                 </p>
-
-                <h2>1. Por que os pesos se afastam da referência?</h2>
+</section>
+<section class="lesson-section " aria-labelledby="rebalanceamento-carteiras-avancado-section-2">
+<h2 id="rebalanceamento-carteiras-avancado-section-2">1. Por que os pesos se afastam da referência?</h2>
 
                 <p>
                     Considere uma carteira inicial de R$ 100.000:
                 </p>
 
-                <ul>
+                <ul class="rebalance-initial-data">
                     <li>R$ 60.000 em ações: peso de 60%.</li>
                     <li>R$ 40.000 em renda fixa: peso de 40%.</li>
                 </ul>
@@ -126,27 +139,35 @@
                     sem distribuições ou movimentações.
                 </p>
 
-                <p>
+                <p class="rebalance-calculation">
                     <strong>Novos valores:</strong><br>
                     Ações: R$ 60.000 × 1,10 = R$ 66.000.<br>
                     Renda fixa: R$ 40.000.<br>
                     Total: R$ 106.000.
                 </p>
 
-                <p>
+                <p class="rebalance-calculation">
                     <strong>Novos pesos:</strong><br>
                     Ações: R$ 66.000 ÷ R$ 106.000 ≈ 62,26%.<br>
                     Renda fixa: R$ 40.000 ÷ R$ 106.000 ≈ 37,74%.
                 </p>
 
-                <p>
+                <p class="rebalance-note">
                     A carteira ficou mais exposta às ações
                     mesmo sem novas compras.
                     O peso precisa ser calculado sobre
                     o patrimônio atualizado.
                 </p>
-
-                <h2>2. Rebalanceamento por vendas e compras</h2>
+<figure class="rebalance-drift"><figcaption>Os pesos mudam mesmo sem novas compras</figcaption>
+<div class="rebalance-weight-row"><h3>Antes da valorização · R$ 100.000</h3><p>Ações: 60% · Renda fixa: 40%</p>
+<div class="rebalance-stack rebalance-stack-initial" aria-hidden="true"><span class="rebalance-equity"></span><span class="rebalance-fixed"></span></div></div>
+<div class="rebalance-weight-row"><h3>Depois da valorização · R$ 106.000</h3><p>Ações: aproximadamente 62,26% · Renda fixa: aproximadamente 37,74%</p>
+<div class="rebalance-stack rebalance-stack-drift" aria-hidden="true"><span class="rebalance-equity"></span><span class="rebalance-fixed"></span></div></div>
+<div class="rebalance-legend"><span><i class="rebalance-equity" aria-hidden="true"></i>Ações</span><span><i class="rebalance-fixed" aria-hidden="true"></i>Renda fixa</span></div>
+<p>As barras usam a mesma base de 100% para comparar as proporções. O patrimônio cresceu com a valorização das ações; não houve aporte.</p></figure>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="rebalanceamento-carteiras-avancado-section-3">
+<h2 id="rebalanceamento-carteiras-avancado-section-3">2. Rebalanceamento por vendas e compras</h2>
 
                 <p>
                     Suponha que a regra determine retornar
@@ -154,19 +175,19 @@
                     Não haverá aporte nem retirada.
                 </p>
 
-                <p>
+                <p class="rebalance-calculation">
                     <strong>Valores-alvo sobre R$ 106.000:</strong><br>
                     Ações: 60% × R$ 106.000 = R$ 63.600.<br>
                     Renda fixa: 40% × R$ 106.000 = R$ 42.400.
                 </p>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table rebalance-adjustments-table"
                     role="region"
                     aria-label="Ajustes necessários para retornar aos pesos-alvo"
                     tabindex="0"
                 >
-                    <table>
+                    <table><caption>Retorno a 60% / 40% · patrimônio atualizado de R$ 106 mil</caption>
                         <thead>
                             <tr>
                                 <th scope="col">Classe</th>
@@ -200,12 +221,16 @@
                     e restaura os pesos.
                 </p>
 
-                <p>
+                <p class="rebalance-note">
                     O ajuste não gera lucro por si só.
                     Ele modifica a distribuição das exposições.
                 </p>
-
-                <h2>3. Rebalanceamento com novo aporte</h2>
+<div class="rebalance-trades"><div><span>Reduzir a posição em ações</span><h3>Vender R$ 2.400</h3><p>De R$ 66.000 para R$ 63.600.</p><strong>Peso final: 60%</strong></div>
+<div><span>Aumentar a posição em renda fixa</span><h3>Comprar R$ 2.400</h3><p>De R$ 40.000 para R$ 42.400.</p><strong>Peso final: 40%</strong></div></div>
+<p class="rebalance-total"><span>Patrimônio após o ajuste</span><strong>R$ 106.000</strong><small>Redistribuição de recursos, sem aporte nem retirada, nas condições do exemplo.</small></p>
+</section>
+<section class="lesson-section rebalance-contribution-section " aria-labelledby="rebalanceamento-carteiras-avancado-section-4">
+<h2 id="rebalanceamento-carteiras-avancado-section-4">3. Rebalanceamento com novo aporte</h2>
 
                 <p>
                     Em uma alternativa ao exemplo anterior,
@@ -218,13 +243,13 @@
                     Para que os R$ 66.000 em ações representem 60%:
                 </p>
 
-                <p>
+                <p class="rebalance-calculation">
                     R$ 66.000 ÷ novo patrimônio = 0,60<br>
                     Novo patrimônio = R$ 66.000 ÷ 0,60<br>
                     Novo patrimônio = R$ 110.000.
                 </p>
 
-                <p>
+                <p class="rebalance-calculation">
                     <strong>Aporte necessário:</strong><br>
                     R$ 110.000 − R$ 106.000 = R$ 4.000.
                 </p>
@@ -233,13 +258,13 @@
                     Depois do aporte na renda fixa:
                 </p>
 
-                <ul>
+                <ul class="rebalance-contribution-values">
                     <li>Ações: R$ 66.000, equivalentes a 60%.</li>
                     <li>Renda fixa: R$ 44.000, equivalentes a 40%.</li>
                     <li>Total: R$ 110.000.</li>
                 </ul>
 
-                <p>
+                <p class="rebalance-warning">
                     O aporte é recurso novo do investidor,
                     não rendimento da carteira.
                     Essa alternativa depende de haver
@@ -252,8 +277,12 @@
                     Fluxos de rendimentos e retiradas planejadas
                     também podem ser considerados nos ajustes.
                 </p>
-
-                <h2>4. Regra por calendário</h2>
+<ol class="rebalance-contribution-route"><li><span>Patrimônio antes do aporte</span><strong>R$ 106.000</strong><small>R$ 66 mil em ações e R$ 40 mil em renda fixa.</small></li>
+<li><span>Recurso novo em renda fixa</span><strong>+ R$ 4.000</strong><small>Alternativa sem vender ações.</small></li>
+<li><span>Patrimônio após o aporte</span><strong>R$ 110.000</strong><small>R$ 66 mil em ações (60%) e R$ 44 mil em renda fixa (40%).</small></li></ol>
+</section>
+<section class="lesson-section rebalance-calendar-section " aria-labelledby="rebalanceamento-carteiras-avancado-section-5">
+<h2 id="rebalanceamento-carteiras-avancado-section-5">4. Regra por calendário</h2>
 
                 <p>
                     A política pode estabelecer avaliações
@@ -268,13 +297,14 @@
                     entre as datas.
                 </p>
 
-                <p>
+                <p class="rebalance-note">
                     É importante dizer se a data implica
                     apenas uma revisão ou a execução
                     de um ajuste aos pesos-alvo.
                 </p>
-
-                <h2>5. Regra por faixas</h2>
+</section>
+<section class="lesson-section rebalance-document " aria-labelledby="rebalanceamento-carteiras-avancado-section-6">
+<h2 id="rebalanceamento-carteiras-avancado-section-6">5. Regra por faixas</h2>
 
                 <p>
                     Outra política pode definir uma referência
@@ -284,7 +314,7 @@
                     quando o peso fica fora da faixa.
                 </p>
 
-                <ul>
+                <ul class="rebalance-band-cases">
                     <li>62,26%: dentro da faixa.</li>
                     <li>66%: acima do limite superior.</li>
                     <li>54%: abaixo do limite inferior.</li>
@@ -297,37 +327,45 @@
                     determinar um ajuste.
                 </p>
 
-                <p>
+                <p class="rebalance-note">
                     A política também deve indicar a frequência
                     de monitoramento e o destino do ajuste:
                     retorno ao alvo, ao limite da faixa
                     ou a outro ponto previamente definido.
                 </p>
-
-                <h2>6. Pontos percentuais e variação relativa</h2>
+<figure class="rebalance-band"><figcaption>Faixa permitida: 55% a 65% em ações</figcaption>
+<p>Referência: 60%. O peso de aproximadamente 62,26% do primeiro exemplo permanece dentro da faixa e não aciona esta regra.</p>
+<div class="rebalance-band-plot" aria-hidden="true"><div class="rebalance-band-track"><span class="rebalance-allowed"></span><span class="rebalance-target-line"></span><span class="rebalance-current-marker"><b>62,26%</b></span></div>
+<div class="rebalance-band-axis"><span>50%</span><span>55%</span><span>65%</span><span>70%</span></div><div class="rebalance-target-label">Alvo: 60%</div></div>
+<div class="rebalance-band-legend"><span><i class="rebalance-key-allowed" aria-hidden="true"></i>Dentro da faixa</span><span><i class="rebalance-key-target" aria-hidden="true"></i>Referência</span><span><i class="rebalance-key-current" aria-hidden="true"></i>Peso atual</span></div>
+<p>A escala visual vai de 50% a 70% em ações para ampliar a faixa analisada. Fora dos limites de 55% e 65%, o ajuste é acionado conforme a política do exemplo.</p></figure>
+</section>
+<section class="lesson-section " aria-labelledby="rebalanceamento-carteiras-avancado-section-7">
+<h2 id="rebalanceamento-carteiras-avancado-section-7">6. Pontos percentuais e variação relativa</h2>
 
                 <p>
                     De 60% para 66%, o peso aumenta:
                 </p>
 
-                <ul>
+                <ul class="rebalance-percentage-comparison">
                     <li>6 pontos percentuais.</li>
                     <li>10% em relação ao peso inicial de 60%.</li>
                 </ul>
 
-                <p>
+                <p class="rebalance-calculation">
                     <strong>Variação relativa:</strong><br>
                     (66% − 60%) ÷ 60% = 10%.
                 </p>
 
-                <p>
+                <p class="rebalance-warning">
                     Uma regra de “cinco pontos percentuais”
                     é diferente de uma regra de
                     “cinco por cento do peso-alvo”.
                     A redação precisa evitar essa ambiguidade.
                 </p>
-
-                <h2>7. Regra combinada</h2>
+</section>
+<section class="lesson-section rebalance-document " aria-labelledby="rebalanceamento-carteiras-avancado-section-8">
+<h2 id="rebalanceamento-carteiras-avancado-section-8">7. Regra combinada</h2>
 
                 <p>
                     Uma política pode conferir os pesos mensalmente
@@ -341,14 +379,17 @@
                     Não existe uma frequência universal
                     adequada a todas as carteiras.
                 </p>
-
-                <h2>8. Custos e viabilidade</h2>
+<div class="rebalance-combined"><div><span>Frequência de observação do exemplo</span><h3>Conferir mensalmente</h3><p>Comparar os pesos com os limites da política.</p></div>
+<div><span>Critério de execução do exemplo</span><h3>Negociar ao ultrapassar a faixa</h3><p>A observação mensal não exige uma operação todo mês.</p></div></div>
+</section>
+<section class="lesson-section " aria-labelledby="rebalanceamento-carteiras-avancado-section-9">
+<h2 id="rebalanceamento-carteiras-avancado-section-9">8. Custos e viabilidade</h2>
 
                 <p>
                     Antes de executar, examine:
                 </p>
 
-                <ul>
+                <ul class="rebalance-checklist">
                     <li>Custos de negociação e eventuais tributos.</li>
                     <li>Prazos de resgate e liquidação.</li>
                     <li>Valores mínimos e tamanhos de lote.</li>
@@ -356,21 +397,22 @@
                     <li>Necessidades próximas de caixa.</li>
                 </ul>
 
-                <p>
+                <p class="rebalance-warning">
                     Se custos forem pagos pela própria carteira,
                     o patrimônio disponível para distribuir
                     será menor. Os valores-alvo precisarão
                     considerar essa diferença.
                 </p>
 
-                <p>
+                <p class="rebalance-note">
                     Ajustes muito frequentes podem elevar despesas.
                     Ajustes pouco frequentes podem permitir
                     desvios maiores de exposição.
                     A política precisa tratar essa troca.
                 </p>
-
-                <h2>9. Rebalancear não garante maior retorno</h2>
+</section>
+<section class="lesson-section rebalance-caution-section " aria-labelledby="rebalanceamento-carteiras-avancado-section-10">
+<h2 id="rebalanceamento-carteiras-avancado-section-10">9. Rebalancear não garante maior retorno</h2>
 
                 <p>
                     Vender parte de uma posição que subiu
@@ -379,7 +421,7 @@
                     em uma alta que continue.
                 </p>
 
-                <p>
+                <p class="rebalance-note">
                     O objetivo principal é manter a carteira
                     alinhada à política.
                     Não é garantir que ela terá rendimento
@@ -392,10 +434,11 @@
                     Primeiro verifique se ele continua
                     permitido e compatível com o planejamento.
                 </p>
+</section>
+<section class="lesson-section rebalance-document " aria-labelledby="rebalanceamento-carteiras-avancado-section-11">
+<h2 id="rebalanceamento-carteiras-avancado-section-11">10. Um processo de acompanhamento</h2>
 
-                <h2>10. Um processo de acompanhamento</h2>
-
-                <ol>
+                <ol class="rebalance-process">
                     <li>
                         Atualize os valores de mercado
                         e os recursos em caixa.
@@ -427,25 +470,26 @@
                     </li>
                 </ol>
 
-                <p>
+                <p class="rebalance-note">
                     Se os objetivos ou as restrições mudaram,
                     pode ser necessário revisar a política,
                     em vez de simplesmente retornar
                     a uma referência antiga.
                 </p>
-
-                <h2>11. Atividade de reflexão</h2>
+</section>
+<section class="lesson-section lesson-activity " aria-labelledby="rebalanceamento-carteiras-avancado-section-12">
+<h2 id="rebalanceamento-carteiras-avancado-section-12">11. Atividade de reflexão</h2>
 
                 <p>
                     Uma carteira possui atualmente:
                 </p>
 
-                <ul>
+                <ul class="rebalance-task-data">
                     <li>R$ 70.000 em ações.</li>
                     <li>R$ 40.000 em renda fixa.</li>
                 </ul>
 
-                <p>
+                <p class="rebalance-task-brief">
                     A referência é 60% em ações e 40% em renda fixa.
                     Na data de revisão, a regra por calendário
                     determina retornar exatamente a esses pesos.
@@ -453,7 +497,7 @@
                     Desconsidere custos e mudanças de preços.
                 </p>
 
-                <ol>
+                <ol class="rebalance-task-steps">
                     <li>Qual é o patrimônio atual?</li>
                     <li>Quais são os valores-alvo?</li>
                     <li>Quanto deve ser vendido e comprado?</li>
@@ -462,21 +506,21 @@
                     </li>
                 </ol>
 
-                <details>
+                <details class="rebalance-answer">
                     <summary>Conferir o raciocínio</summary>
 
-                    <p>
+                    <p class="rebalance-calculation">
                         <strong>Patrimônio:</strong><br>
                         R$ 70.000 + R$ 40.000 = R$ 110.000.
                     </p>
 
-                    <p>
+                    <p class="rebalance-calculation">
                         <strong>Valores-alvo:</strong><br>
                         Ações: 60% × R$ 110.000 = R$ 66.000.<br>
                         Renda fixa: 40% × R$ 110.000 = R$ 44.000.
                     </p>
 
-                    <p>
+                    <p class="rebalance-calculation">
                         <strong>Ajustes:</strong><br>
                         Vender R$ 4.000 em ações
                         e comprar R$ 4.000 em renda fixa.
@@ -489,21 +533,22 @@
                         não cria rendimento.
                     </p>
 
-                    <p>
+                    <p class="rebalance-note">
                         Com uma política diferente, baseada apenas
                         na faixa de 55% a 65% em ações,
                         o peso atual de aproximadamente 63,64%
                         não acionaria o ajuste.
                     </p>
                 </details>
-
-                <h2>Encerramento do módulo</h2>
+</section>
+<section class="lesson-section lesson-summary " aria-labelledby="rebalanceamento-carteiras-avancado-section-13">
+<h2 id="rebalanceamento-carteiras-avancado-section-13">Encerramento do módulo</h2>
 
                 <p>
                     Em Teoria de carteiras, você estudou:
                 </p>
 
-                <ul>
+                <ul class="rebalance-module-topics">
                     <li>Pesos dos ativos e retorno da carteira.</li>
                     <li>Risco conjunto e diversificação.</li>
                     <li>Modelo de Markowitz.</li>
@@ -519,8 +564,9 @@
                     estudaremos beta, prêmio pelo risco
                     e retorno exigido.
                 </p>
-
-                <h2>Referências para aprofundamento</h2>
+</section>
+<section class="lesson-section lesson-references " aria-labelledby="rebalanceamento-carteiras-avancado-section-14">
+<h2 id="rebalanceamento-carteiras-avancado-section-14">Referências para aprofundamento</h2>
 
                 <ul>
                     <li>
@@ -549,29 +595,30 @@
                         </a>.
                     </li>
                 </ul>
-            </div>
+</section>
+</div>
 
-            <button
+            <div class="diagnostic-actions"><button
                 class="auth-submit"
                 type="button"
                 data-complete-lesson
                 disabled
             >
                 Verificando progresso...
-            </button>
+            </button></div>
 
             <p data-lesson-progress role="status" aria-live="polite"></p>
 
             <div class="result-actions">
                 <a
-                    class="secondary-button"
+                    class="secondary-action"
                     href="/aulas/avancado/04-teoria-de-carteiras/06-alocacao-estrategica-e-tatica.html"
                 >
                     Aula anterior
                 </a>
 
                 <a
-                    class="primary-button"
+                    class="secondary-action"
                     href="/aulas.html?moduloId=1011"
                     data-lesson-back
                 >

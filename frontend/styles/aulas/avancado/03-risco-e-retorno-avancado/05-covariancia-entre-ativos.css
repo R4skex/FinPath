@@ -1,0 +1,1130 @@
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado {
+  --aula-accent: #397d80;
+  --aula-soft: #f1f8f8;
+  --aula-border: #cee2e3;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #73a7aa, transparent 75%), #254e58;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-hero-panel .cov-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-hero-panel .cov-hero-total strong {
+  font-size: 25px;
+  color: #d5f1eb;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-summary {
+  padding: 26px;
+  border-color: #254e58;
+  background: #254e58;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-covariancia-ativos-avancado [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado a:focus-visible, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-hero-copy {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-hero-panel > div {
+  align-items: flex-start;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-hero-panel strong {
+  max-width: 72%;
+  white-space: normal;
+  text-align: right;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-hero-panel .cov-hero-total strong {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-note {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-caution {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #edddc3;
+  border-radius: 14px;
+  background: #fffaf1;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-caution strong {
+  color: #8a612b;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-caution p {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-document {
+  padding: 28px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-section h3 {
+  line-height: 1.4;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-document {
+    padding: 20px;
+  }
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-objectives ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-objectives ul li:last-child {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-formula {
+  margin-block: 24px;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-left: 4px solid var(--aula-accent);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: clamp(17px, 2.1vw, 23px);
+  font-weight: 700;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-calculation {
+  margin-block: 24px;
+  padding: 24px;
+  border: 1px dashed var(--aula-border);
+  border-radius: 14px;
+  background: #f8fafc;
+  color: #45617b;
+  font-size: clamp(15px, 1.6vw, 18px);
+  line-height: 2;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-calculation strong {
+  display: inline-block;
+  margin-top: 14px;
+  color: var(--aula-accent);
+  font-size: 21px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado sup, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado sub {
+  font-size: 0.68em;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado sup {
+  top: -0.55em;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado sub {
+  bottom: -0.2em;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-variables {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-variables li {
+  min-width: 0;
+  margin: 0;
+  padding: 16px 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-variables li strong {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-timeline {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-timeline li {
+  position: relative;
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 14px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-timeline li:first-child {
+  border-color: #e7d8c3;
+  background: #fff8ed;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-timeline li:first-child strong {
+  color: #9a7645;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-timeline span {
+  display: block;
+  color: #71869b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-timeline strong {
+  display: block;
+  margin: 16px 0;
+  color: var(--aula-accent);
+  font-size: clamp(18px, 2vw, 24px);
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-timeline small {
+  display: block;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-checklist {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-checklist li {
+  min-width: 0;
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-checklist li strong {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-checklist li:last-child:nth-child(odd) {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-table {
+  margin: 26px 0;
+  border-color: var(--aula-border);
+  border-radius: 14px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-table table {
+  min-width: 570px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-table th, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-table td {
+  padding: 18px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-table caption {
+  padding: 18px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-table thead th {
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-table tfoot th, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-table tfoot td {
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-summary strong {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-content blockquote {
+  padding: 22px;
+  border-color: var(--aula-border);
+  border-left-color: var(--aula-accent);
+  border-radius: 0 14px 14px 0;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 17px;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-timeline {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-objectives ul, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-variables, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-checklist {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-formula, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-calculation {
+    padding: 18px;
+  }
+  .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-calculation strong {
+    font-size: 18px;
+  }
+  .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-table::after {
+    content: "Deslize para consultar todas as colunas";
+    display: block;
+    position: sticky;
+    left: 0;
+    width: fit-content;
+    max-width: 100%;
+    padding: 10px 12px;
+    box-sizing: border-box;
+    color: #64748b;
+    font-size: 11px;
+  }
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-signs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-signs li {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid #82a7a6;
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-signs span {
+  display: block;
+  margin-bottom: 16px;
+  color: #57777a;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-signs strong {
+  display: block;
+  margin-bottom: 12px;
+  color: #2c686e;
+  font-size: 21px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-signs .cov-sign-negative {
+  border-color: #dfd8ed;
+  border-top-color: #9f91b7;
+  background: #f8f5fc;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-signs .cov-sign-negative span, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-signs .cov-sign-negative strong {
+  color: #6b5f89;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-signs .cov-sign-zero {
+  border-color: #dbe2e9;
+  border-top-color: #9faebc;
+  background: #f7f9fb;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-signs .cov-sign-zero span, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-signs .cov-sign-zero strong {
+  color: #5f6e80;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-method {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 26px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: method;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-method li {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 13px;
+  background: var(--aula-soft);
+  counter-increment: method;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-method li::before {
+  content: "0" counter(method);
+  display: block;
+  margin-bottom: 14px;
+  color: #6a9497;
+  font-size: 12px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-method strong {
+  display: block;
+  margin-bottom: 14px;
+  color: #2c686e;
+  font-size: 20px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-method span {
+  color: #526d7c;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-scenarios-table table {
+  min-width: 0;
+  table-layout: fixed;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-scenarios-table th, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-scenarios-table td {
+  white-space: normal;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-scenarios-table thead th:first-child {
+  width: 16%;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-scenarios-table tbody td:nth-child(3) {
+  background: #eff8f8;
+  color: #2c686e;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-scenarios-table tbody td:nth-child(4) {
+  background: #f8f5fc;
+  color: #6b5f89;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-products-table table {
+  min-width: 700px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-products-table th, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-products-table td {
+  white-space: normal;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-products-table tbody td:last-child {
+  background: #f8f5fc;
+  color: #6b5f89;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-portfolio-table table {
+  min-width: 600px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-portfolio-table th, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-portfolio-table td {
+  white-space: normal;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-portfolio-table tbody td:last-child {
+  background: var(--aula-soft);
+  color: #2c686e;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-means, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-models {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 26px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-means > div, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-models > div {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid #82a7a6;
+  border-radius: 14px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-means > div:last-child, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-models > div:last-child {
+  border-color: #dfd8ed;
+  border-top-color: #9f91b7;
+  background: #f8f5fc;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-means > div:last-child strong, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-means > div:last-child h3, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-models > div:last-child strong, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-models > div:last-child h3 {
+  color: #6b5f89;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-means span, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-models span {
+  color: #5a7480;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-means strong, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-means h3, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-models strong, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-models h3 {
+  display: block;
+  margin: 16px 0 0;
+  color: #2c686e;
+  font-size: 28px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-means p, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-models p {
+  margin: 16px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-scatter, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-contributions, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-decomposition, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-historical {
+  margin: 26px 0 0;
+  padding: 26px;
+  border: 1px solid var(--aula-border);
+  border-radius: 16px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-scatter figcaption, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-contributions figcaption, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-decomposition figcaption, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-historical figcaption {
+  color: #315f6b;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-scatter > p, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-contributions > p, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-decomposition > p, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-historical > p {
+  margin: 20px 0 0;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-scatter svg {
+  display: block;
+  width: 100%;
+  max-width: 620px;
+  height: auto;
+  margin: 24px auto 0;
+  overflow: visible;
+  font-family: inherit;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-plot-background {
+  fill: #fff;
+  stroke: #ccdfdf;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-plot-axes {
+  fill: none;
+  stroke: #98b4b8;
+  stroke-width: 1.5;
+  stroke-dasharray: 5 5;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-plot-labels {
+  fill: #526d7c;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-plot-point {
+  fill: #74658d;
+  stroke: #fff;
+  stroke-width: 2;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-plot-neutral {
+  fill: #638d8d;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-point-labels {
+  fill: #5b526f;
+  font-size: 14px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-contributions ol, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-decomposition ol {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-contributions ol li, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-decomposition ol li {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 13px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-contributions ol span, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-decomposition ol span {
+  color: #5a7480;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-contributions ol strong, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-decomposition ol strong {
+  display: block;
+  margin: 18px 0;
+  color: #2c686e;
+  font-size: 27px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-contributions ol small, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-decomposition ol small {
+  display: block;
+  color: #526d7c;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-contributions ol li:not(:nth-child(2)), .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-decomposition ol li:last-child {
+  border-color: #dfd8ed;
+  background: #fcfaff;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-contributions ol li:not(:nth-child(2)) strong, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-decomposition ol li:last-child strong {
+  color: #6b5f89;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-total, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-divisor {
+  padding: 24px;
+  border-radius: 14px;
+  background: #254e58;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-total span, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-divisor span {
+  color: #d0e5e8;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-total strong, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-divisor strong {
+  display: block;
+  margin: 16px 0;
+  color: #fff;
+  font-size: clamp(22px, 2.5vw, 29px);
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-total small, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-divisor small {
+  display: block;
+  color: #d0e5e8;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-allocation {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 26px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-allocation span {
+  padding: 18px 12px;
+  background: #edf7f7;
+  color: #2c686e;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 700;
+  border-bottom: 5px solid #82a7a6;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-allocation span:last-child {
+  background: #f7f2fc;
+  color: #6b5f89;
+  border-color: #9f91b7;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-asset-variances {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-asset-variances li {
+  min-width: 0;
+  margin: 0;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-radius: 13px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-asset-variances li:last-child {
+  border-color: #dfd8ed;
+  background: #f8f5fc;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-asset-variances li:last-child strong {
+  color: #6b5f89;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-asset-variances strong {
+  display: block;
+  margin-bottom: 14px;
+  color: #2c686e;
+  font-size: 21px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-decomposition ol strong {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-risk-results {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-risk-results > div {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-risk-results > div:last-child {
+  background: #254e58;
+  border-color: #254e58;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-risk-results > div:last-child span, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-risk-results > div:last-child small {
+  color: #d0e5e8;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-risk-results > div:last-child strong {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-risk-results span {
+  color: #5a7480;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-risk-results strong {
+  display: block;
+  margin: 18px 0;
+  color: #2c686e;
+  font-size: clamp(21px, 2.3vw, 26px);
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-risk-results small {
+  display: block;
+  color: #526d7c;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-historical ol {
+  display: grid;
+  gap: 12px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-historical ol li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-historical ol span {
+  color: #5a7480;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-historical ol strong {
+  color: #2c686e;
+  font-size: 20px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-historical ol strong:last-child {
+  color: #6b5f89;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-models h3 {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-warning {
+  padding: 22px;
+  border: 1px solid #e7dac6;
+  border-left: 4px solid #b59462;
+  border-radius: 12px;
+  background: #fff9f0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-caution-section {
+  padding: 28px;
+  border: 1px solid #e7dac6;
+  border-top: 3px solid #b59462;
+  border-radius: 16px;
+  background: #fffcf7;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-caution-section h2 {
+  color: #896835;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-limits, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-task-data, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-task-steps {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 26px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-limits li, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-task-data li, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-task-steps li {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 13px;
+  background: #fff;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-limits li:last-child:nth-child(odd), .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-task-data li:last-child:nth-child(odd), .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-task-steps li:last-child:nth-child(odd) {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-limits li {
+  border-color: #e7dac6;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-limits strong {
+  display: block;
+  margin-bottom: 14px;
+  color: #896b41;
+  font-size: 17px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-task-data li::before {
+  content: "Probabilidade: 50%";
+  display: block;
+  margin-bottom: 14px;
+  color: #397d80;
+  font-size: 12px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-task-steps {
+  counter-reset: task;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-task-steps li {
+  counter-increment: task;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-task-steps li::before {
+  content: "0" counter(task);
+  display: block;
+  margin-bottom: 16px;
+  color: #397d80;
+  font-size: 23px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-summary ul li {
+  color: #e0e7f4;
+}
+@media (max-width: 820px) {
+  .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-decomposition ol {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-signs, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-method, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-contributions ol {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-means, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-risk-results, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-models, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-asset-variances, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-limits, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-task-data, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-task-steps {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-scatter, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-contributions, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-decomposition, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-historical, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-caution-section {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-scenarios-table th, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-scenarios-table td {
+    padding: 14px 7px;
+    font-size: 12px;
+  }
+  .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-scenarios-table::after {
+    content: none;
+  }
+  .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-historical ol li {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-historical ol li span {
+    grid-column: 1/-1;
+  }
+  .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-historical ol li strong {
+    font-size: 19px;
+  }
+  .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-divisor {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-divisor strong {
+    font-size: 22px;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .diagnostic-actions, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .result-actions, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado [data-lesson-progress], .lesson-page.lesson-design.lesson-covariancia-ativos-avancado [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-example, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-summary, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-concepts ul, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .cov-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .diagnostic-actions, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado .result-actions, .lesson-page.lesson-design.lesson-covariancia-ativos-avancado [data-lesson-progress], .lesson-page.lesson-design.lesson-covariancia-ativos-avancado [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=05-covariancia-entre-ativos.css.map */

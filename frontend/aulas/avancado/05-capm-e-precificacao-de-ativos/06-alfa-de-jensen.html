@@ -11,10 +11,11 @@
 
     <title>Alfa de Jensen | FINPATH</title>
 
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=mercado-intermediario-1">
+    <link rel="stylesheet" href="/styles/aulas/avancado/05-capm-e-precificacao-de-ativos/06-alfa-de-jensen.css?v=1">
 </head>
 
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-alfa-jensen-capm-avancado">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -62,14 +63,18 @@
             data-lesson-id="149"
             aria-labelledby="lesson-title"
         >
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>
                     CAPM e precificação de ativos
                 </span>
 
                 <h1 id="lesson-title" data-lesson-title>
                     Alfa de Jensen
-                </h1>
+                </h1><p class="lesson-hero-subtitle">Compare o desempenho com uma referência ajustada pelo beta e diferencie o resultado de um período do alfa estimado por regressão.</p></div><div class="jensen-hero-panel"><span>Exemplo de um período · dados anuais realizados</span>
+    <div><span>Retorno da carteira</span><strong>14%</strong></div>
+    <div><span>Referência ajustada pelo beta</span><strong>12,2%</strong></div>
+    <div class="jensen-hero-total"><span>Diferença do período · D</span><strong>+1,8 p.p.</strong></div>
+    <small>Mercado: 11%, retorno livre de risco: 5% e beta: 1,20. Uma diferença isolada não estima, sozinha, alfa persistente.</small></div>
             </div>
 
             <p data-lesson-message role="status" aria-live="polite">
@@ -77,21 +82,28 @@
             </p>
 
             <div class="lesson-content" data-lesson-content hidden>
-                <p>
+                <p class="lesson-meta">
                     <strong>Nível:</strong> Avançado ·
                     <strong>Trilha:</strong> Análise de investimentos ·
                     <strong>Módulo:</strong> CAPM e precificação de ativos ·
                     <strong>Aula:</strong> 6 de 7.
                 </p>
 
-                <p>
+                <p class="lesson-intro">
                     Uma carteira pode superar o mercado simplesmente
                     por assumir maior exposição a ele.
                     O alfa de Jensen procura avaliar o desempenho
                     que não é explicado pela relação do CAPM.
                 </p>
 
-                <h2>Objetivos da aula</h2>
+                <nav class="jensen-index" aria-label="Nesta aula"><strong>Nesta aula</strong>
+<a href="#alfa-jensen-capm-avancado-section-3">Ajuste pelo beta</a>
+<a href="#alfa-jensen-capm-avancado-section-4">Diferença positiva</a>
+<a href="#alfa-jensen-capm-avancado-section-6">Cenários</a>
+<a href="#alfa-jensen-capm-avancado-section-7">Alfa por regressão</a>
+<a href="#alfa-jensen-capm-avancado-section-9">Custos</a>
+<a href="#alfa-jensen-capm-avancado-section-12">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="alfa-jensen-capm-avancado-section-1">
+<h2 id="alfa-jensen-capm-avancado-section-1">Objetivos da aula</h2>
 
                 <ul>
                     <li>Calcular uma diferença de desempenho ajustada pelo beta.</li>
@@ -107,8 +119,9 @@
                     Custos serão considerados apenas
                     quando explicitamente indicados.
                 </p>
-
-                <h2>1. Por que comparar somente com o índice é insuficiente?</h2>
+</section>
+<section class="lesson-section " aria-labelledby="alfa-jensen-capm-avancado-section-2">
+<h2 id="alfa-jensen-capm-avancado-section-2">1. Por que comparar somente com o índice é insuficiente?</h2>
 
                 <p>
                     Suponha que uma carteira tenha rendido 14%
@@ -122,24 +135,25 @@
                     à maior exposição ao mercado.
                 </p>
 
-                <p>
+                <p class="jensen-note">
                     Precisamos comparar o resultado com uma referência
                     que considere esse beta.
                 </p>
-
-                <h2>2. Comparação simplificada de um período</h2>
+</section>
+<section class="lesson-section jensen-document " aria-labelledby="alfa-jensen-capm-avancado-section-3">
+<h2 id="alfa-jensen-capm-avancado-section-3">2. Comparação simplificada de um período</h2>
 
                 <p>
                     Para um período, podemos calcular:
                 </p>
 
-                <p>
+                <p class="jensen-formula">
                     <strong>
                         Dₜ = Rₚ,ₜ − [R𝒇,ₜ + βₚ(Rₘ,ₜ − R𝒇,ₜ)].
                     </strong>
                 </p>
 
-                <ul>
+                <ul class="jensen-variables">
                     <li>
                         <strong>Rₚ,ₜ:</strong>
                         retorno realizado da carteira.
@@ -167,34 +181,35 @@
                     de desempenho ajustado pelo CAPM.
                 </p>
 
-                <p>
+                <p class="jensen-warning">
                     Entretanto, um único resultado não estima,
                     sozinho, o alfa persistente da carteira.
                     No modelo de regressão, ele pode conter
                     tanto alfa quanto um componente específico
                     daquele período.
                 </p>
-
-                <h2>3. Exemplo de diferença positiva</h2>
+</section>
+<section class="lesson-section jensen-positive-section " aria-labelledby="alfa-jensen-capm-avancado-section-4">
+<h2 id="alfa-jensen-capm-avancado-section-4">3. Exemplo de diferença positiva</h2>
 
                 <p>
                     Considere os seguintes dados anuais:
                 </p>
 
-                <ul>
+                <ul class="jensen-example-data">
                     <li>Retorno realizado da carteira: 14%.</li>
                     <li>Retorno realizado do mercado: 11%.</li>
                     <li>Retorno livre de risco: 5%.</li>
                     <li>Beta da carteira: 1,20.</li>
                 </ul>
 
-                <p>
+                <p class="jensen-calculation">
                     <strong>Referência ajustada pelo beta:</strong><br>
                     5% + 1,20 × (11% − 5%)<br>
                     = 5% + 7,2% = 12,2%.
                 </p>
 
-                <p>
+                <p class="jensen-calculation">
                     <strong>Diferença de desempenho:</strong><br>
                     D = 14% − 12,2%<br>
                     D = <strong>1,8 ponto percentual</strong>.
@@ -207,14 +222,19 @@
                     obtidos na comparação direta com o mercado.
                 </p>
 
-                <p>
+                <p class="jensen-note">
                     Os números de 11% e 5% são resultados
                     daquele período neste exercício.
                     Não estamos utilizando uma previsão
                     futura de mercado.
                 </p>
-
-                <h2>4. Exemplo de diferença negativa</h2>
+<figure class="jensen-direct-comparison"><figcaption>Mesmo período · duas referências de comparação</figcaption>
+<dl><div><dt>Diferença simples para o mercado</dt><dd>+3 p.p.</dd><small>14% − 11%.</small></div>
+<div><dt>Diferença ajustada pelo beta · D</dt><dd>+1,8 p.p.</dd><small>14% − 12,2%.</small></div></dl>
+<p>O ajuste considera beta de 1,20 e retorno livre de risco de 5%. As diferenças não são a mesma medida.</p></figure>
+</section>
+<section class="lesson-section jensen-negative-section " aria-labelledby="alfa-jensen-capm-avancado-section-5">
+<h2 id="alfa-jensen-capm-avancado-section-5">4. Exemplo de diferença negativa</h2>
 
                 <p>
                     Mantenha mercado, taxa livre de risco
@@ -222,51 +242,59 @@
                     que a carteira tenha rendido 10%.
                 </p>
 
-                <p>
+                <p class="jensen-calculation">
                     D = 10% − 12,2%<br>
                     D = <strong>−2,2 pontos percentuais</strong>.
                 </p>
 
-                <p>
+                <p class="jensen-warning">
                     A carteira apresentou ganho nominal de 10%,
                     mas ficou abaixo da referência ajustada.
                     Um resultado positivo em dinheiro
                     não implica desempenho ajustado positivo.
                 </p>
-
-                <h2>5. Diferença positiva com perda de dinheiro</h2>
+</section>
+<section class="lesson-section jensen-loss-section " aria-labelledby="alfa-jensen-capm-avancado-section-6">
+<h2 id="alfa-jensen-capm-avancado-section-6">5. Diferença positiva com perda de dinheiro</h2>
 
                 <p>
                     Agora considere outro ano hipotético:
                 </p>
 
-                <ul>
+                <ul class="jensen-example-data">
                     <li>Retorno da carteira: −5%.</li>
                     <li>Retorno do mercado: −10%.</li>
                     <li>Retorno livre de risco: 5%.</li>
                     <li>Beta: 1,20.</li>
                 </ul>
 
-                <p>
+                <p class="jensen-calculation">
                     <strong>Referência ajustada:</strong><br>
                     5% + 1,20 × (−10% − 5%)<br>
                     = 5% − 18% = −13%.
                 </p>
 
-                <p>
+                <p class="jensen-calculation">
                     <strong>Diferença:</strong><br>
                     D = −5% − (−13%)<br>
                     D = <strong>8 pontos percentuais</strong>.
                 </p>
 
-                <p>
+                <p class="jensen-warning">
                     A carteira perdeu dinheiro,
                     mas perdeu menos que a referência ajustada.
                     A diferença positiva não apaga
                     a perda nominal de 5%.
                 </p>
-
-                <h2>6. O alfa de Jensen por regressão</h2>
+<figure class="jensen-scenarios"><figcaption>Três cenários separados · diferença de um período D</figcaption>
+<div class="jensen-scenario-row"><div><span>Ganho nominal e diferença positiva</span><strong>+1,8 p.p.</strong></div><p>Carteira: 14% · referência ajustada: 12,2%.</p><div class="jensen-diverging-track" aria-hidden="true"><span class="jensen-zero"></span><span class="jensen-gain-fill"></span></div></div>
+<div class="jensen-scenario-row jensen-scenario-negative"><div><span>Ganho nominal e diferença negativa</span><strong>−2,2 p.p.</strong></div><p>Carteira: 10% · referência ajustada: 12,2%.</p><div class="jensen-diverging-track" aria-hidden="true"><span class="jensen-zero"></span><span class="jensen-negative-fill"></span></div></div>
+<div class="jensen-scenario-row"><div><span>Perda nominal e diferença positiva</span><strong>+8 p.p.</strong></div><p>Carteira: −5% · referência ajustada: −13%.</p><div class="jensen-diverging-track" aria-hidden="true"><span class="jensen-zero"></span><span class="jensen-loss-fill"></span></div></div>
+<div class="jensen-scenario-scale" aria-hidden="true"><span>−8 p.p.</span><span>0</span><span>+8 p.p.</span></div>
+<p>As barras usam uma escala comum de −8 a +8 pontos percentuais para a diferença ajustada, não para o retorno da carteira. D positivo pode coexistir com perda de dinheiro e não demonstra alfa persistente.</p></figure>
+</section>
+<section class="lesson-section jensen-regression-section " aria-labelledby="alfa-jensen-capm-avancado-section-7">
+<h2 id="alfa-jensen-capm-avancado-section-7">6. O alfa de Jensen por regressão</h2>
 
                 <p>
                     Para uma série de períodos,
@@ -274,14 +302,14 @@
                     em excesso da taxa livre de risco:
                 </p>
 
-                <p>
+                <p class="jensen-formula">
                     <strong>
                         Rₚ,ₜ − R𝒇,ₜ =
                         αₚ + βₚ(Rₘ,ₜ − R𝒇,ₜ) + εₜ.
                     </strong>
                 </p>
 
-                <ul>
+                <ul class="jensen-regression-parts">
                     <li>
                         <strong>αₚ:</strong>
                         intercepto, associado ao alfa de Jensen.
@@ -303,27 +331,30 @@
                     Reorganizando:
                 </p>
 
-                <p>
+                <p class="jensen-formula">
                     Rₚ,ₜ − [R𝒇,ₜ + βₚ(Rₘ,ₜ − R𝒇,ₜ)]
                     = αₚ + εₜ.
                 </p>
 
-                <p>
+                <p class="jensen-warning">
                     Isso mostra por que a diferença de um período
                     não deve ser interpretada automaticamente
                     como alfa persistente.
                     Ela também contém o componente εₜ.
                 </p>
 
-                <p>
+                <p class="jensen-note">
                     Em uma regressão por mínimos quadrados
                     com intercepto, a média dos resíduos estimados
                     é zero. Assim, a média das diferenças calculadas
                     com o beta dessa regressão corresponde
                     ao intercepto estimado na amostra.
                 </p>
-
-                <h2>7. A frequência precisa acompanhar o resultado</h2>
+<div class="jensen-regression-components"><div><span>Intercepto da regressão</span><strong>αₚ</strong><p>Estimado a partir de uma série de retornos em excesso.</p></div>
+<div><span>Componente específico do período</span><strong>εₜ</strong><p>Também participa da diferença Dₜ = αₚ + εₜ.</p></div></div>
+</section>
+<section class="lesson-section jensen-frequency-section " aria-labelledby="alfa-jensen-capm-avancado-section-8">
+<h2 id="alfa-jensen-capm-avancado-section-8">7. A frequência precisa acompanhar o resultado</h2>
 
                 <p>
                     Se a regressão utiliza retornos mensais,
@@ -332,22 +363,23 @@
                     a unidade acompanha essa frequência.
                 </p>
 
-                <p>
+                <p class="jensen-warning">
                     Não apresente um alfa mensal como anual
                     sem explicar o procedimento.
                     Composição de retornos e comportamento
                     dos resíduos exigem cuidado.
                 </p>
 
-                <p>
+                <p class="jensen-note">
                     Também não confunda o intercepto de uma regressão
                     de retornos totais com o intercepto
                     de uma regressão de retornos em excesso.
                     A distinção importa especialmente
                     quando a taxa livre de risco varia.
                 </p>
-
-                <h2>8. Custos podem mudar a conclusão</h2>
+</section>
+<section class="lesson-section jensen-document " aria-labelledby="alfa-jensen-capm-avancado-section-9">
+<h2 id="alfa-jensen-capm-avancado-section-9">8. Custos podem mudar a conclusão</h2>
 
                 <p>
                     Retome o primeiro exemplo:
@@ -362,7 +394,7 @@
                     O retorno líquido passa a ser 13%.
                 </p>
 
-                <p>
+                <p class="jensen-calculation">
                     <strong>Diferença líquida:</strong><br>
                     13% − 12,2% = 0,8 ponto percentual.
                 </p>
@@ -373,13 +405,17 @@
                     já estão incluídas no retorno.
                 </p>
 
-                <p>
+                <p class="jensen-warning">
                     Não desconte novamente uma taxa
                     que já tenha sido incorporada
                     ao resultado divulgado.
                 </p>
-
-                <h2>9. Alfa estimado não prova habilidade</h2>
+<ol class="jensen-cost-route"><li><span>Diferença bruta do primeiro exemplo</span><strong>1,8 p.p.</strong><small>Carteira: 14% · referência ajustada: 12,2%.</small></li>
+<li><span>Efeito do custo adicional</span><strong>−1 p.p.</strong><small>1% do patrimônio inicial, pago ao final. Retorno líquido: 13%.</small></li>
+<li><span>Diferença líquida do período</span><strong>0,8 p.p.</strong><small>13% − 12,2%, nas condições do exemplo.</small></li></ol>
+</section>
+<section class="lesson-section " aria-labelledby="alfa-jensen-capm-avancado-section-10">
+<h2 id="alfa-jensen-capm-avancado-section-10">9. Alfa estimado não prova habilidade</h2>
 
                 <p>
                     Um intercepto positivo pode refletir
@@ -391,7 +427,7 @@
                     Antes de concluir, examine:
                 </p>
 
-                <ul>
+                <ul class="jensen-checklist">
                     <li>Tamanho e representatividade da amostra.</li>
                     <li>Incerteza estatística do intercepto.</li>
                     <li>Adequação da referência de mercado.</li>
@@ -400,7 +436,7 @@
                     <li>Custos e qualidade dos dados.</li>
                 </ul>
 
-                <p>
+                <p class="jensen-note">
                     Um alfa estimado acima de zero pode
                     ter intervalo de confiança que inclua zero.
                     Métodos de inferência também precisam considerar
@@ -408,22 +444,23 @@
                     e mudanças na variância dos resíduos.
                 </p>
 
-                <p>
+                <p class="jensen-warning">
                     Resultados obtidos após testar muitas estratégias
                     merecem atenção adicional:
                     selecionar apenas os melhores pode
                     exagerar a evidência de desempenho.
                 </p>
-
-                <h2>10. Projeção, realização e regressão</h2>
+</section>
+<section class="lesson-section " aria-labelledby="alfa-jensen-capm-avancado-section-11">
+<h2 id="alfa-jensen-capm-avancado-section-11">10. Projeção, realização e regressão</h2>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table jensen-analysis-table"
                     role="region"
                     aria-label="Diferenças entre formas de comparação de desempenho"
                     tabindex="0"
                 >
-                    <table>
+                    <table><caption>Identifique a informação antes de interpretar o resultado</caption>
                         <thead>
                             <tr>
                                 <th scope="col">Análise</th>
@@ -468,26 +505,27 @@
                     </table>
                 </div>
 
-                <p>
+                <p class="jensen-note">
                     Essas análises se relacionam,
                     mas não são resultados intercambiáveis.
                     Identifique qual delas está sendo apresentada.
                 </p>
-
-                <h2>11. Atividade de reflexão</h2>
+</section>
+<section class="lesson-section lesson-activity " aria-labelledby="alfa-jensen-capm-avancado-section-12">
+<h2 id="alfa-jensen-capm-avancado-section-12">11. Atividade de reflexão</h2>
 
                 <p>
                     Para um período anual:
                 </p>
 
-                <ul>
+                <ul class="jensen-task-data">
                     <li>Retorno realizado da carteira: 11%.</li>
                     <li>Retorno realizado do mercado: 9%.</li>
                     <li>Retorno livre de risco: 4%.</li>
                     <li>Beta utilizado: 0,80.</li>
                 </ul>
 
-                <ol>
+                <ol class="jensen-task-steps">
                     <li>Calcule a referência ajustada pelo beta.</li>
                     <li>Calcule a diferença de desempenho.</li>
                     <li>Compare com a diferença simples para o mercado.</li>
@@ -496,21 +534,21 @@
                     </li>
                 </ol>
 
-                <details>
+                <details class="jensen-answer">
                     <summary>Conferir o raciocínio</summary>
 
-                    <p>
+                    <p class="jensen-calculation">
                         <strong>Referência ajustada:</strong><br>
                         4% + 0,80 × (9% − 4%)<br>
                         = 4% + 4% = 8%.
                     </p>
 
-                    <p>
+                    <p class="jensen-calculation">
                         <strong>Diferença ajustada:</strong><br>
                         11% − 8% = 3 pontos percentuais.
                     </p>
 
-                    <p>
+                    <p class="jensen-calculation">
                         <strong>Diferença simples para o mercado:</strong><br>
                         11% − 9% = 2 pontos percentuais.
                     </p>
@@ -520,15 +558,16 @@
                         porque o ajuste utiliza beta de 0,80.
                     </p>
 
-                    <p>
+                    <p class="jensen-note">
                         Um período não demonstra
                         habilidade persistente.
                         É necessário analisar uma série de resultados,
                         sua incerteza e a adequação do modelo.
                     </p>
                 </details>
-
-                <h2>Resumo da aula</h2>
+</section>
+<section class="lesson-section lesson-summary " aria-labelledby="alfa-jensen-capm-avancado-section-13">
+<h2 id="alfa-jensen-capm-avancado-section-13">Resumo da aula</h2>
 
                 <ul>
                     <li>Superar um índice não é o mesmo que gerar alfa.</li>
@@ -542,8 +581,9 @@
                     Na próxima aula, estudaremos
                     <strong>aplicações e limitações do CAPM</strong>.
                 </p>
-
-                <h2>Referências para aprofundamento</h2>
+</section>
+<section class="lesson-section lesson-references " aria-labelledby="alfa-jensen-capm-avancado-section-14">
+<h2 id="alfa-jensen-capm-avancado-section-14">Referências para aprofundamento</h2>
 
                 <ul>
                     <li>
@@ -584,29 +624,30 @@
                         </a>.
                     </li>
                 </ul>
-            </div>
+</section>
+</div>
 
-            <button
+            <div class="diagnostic-actions"><button
                 class="auth-submit"
                 type="button"
                 data-complete-lesson
                 disabled
             >
                 Verificando progresso...
-            </button>
+            </button></div>
 
             <p data-lesson-progress role="status" aria-live="polite"></p>
 
             <div class="result-actions">
                 <a
-                    class="secondary-button"
+                    class="secondary-action"
                     href="/aulas/avancado/05-capm-e-precificacao-de-ativos/05-capital-market-line-cml.html"
                 >
                     Aula anterior
                 </a>
 
                 <a
-                    class="primary-button"
+                    class="secondary-action"
                     href="/aulas.html?moduloId=1012"
                     data-lesson-back
                 >

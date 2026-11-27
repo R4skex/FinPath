@@ -1,0 +1,944 @@
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes {
+  --aula-accent: #71628f;
+  --aula-soft: #f6f3fa;
+  --aula-border: #dfd7eb;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #a295b7, transparent 75%), #504561;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-hero-panel .ratio-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-hero-panel .ratio-hero-total strong {
+  font-size: 25px;
+  color: #e7dff3;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-summary {
+  padding: 26px;
+  border-color: #504561;
+  background: #504561;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes a:focus-visible, .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-hero-copy {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-hero-panel > div {
+  align-items: flex-start;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-hero-panel strong {
+  max-width: 72%;
+  white-space: normal;
+  text-align: right;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-hero-panel .ratio-hero-total strong {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-note {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-caution {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #edddc3;
+  border-radius: 14px;
+  background: #fffaf1;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-caution strong {
+  color: #8a612b;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-caution p {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-document {
+  padding: 28px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-section h3 {
+  line-height: 1.4;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-document {
+    padding: 20px;
+  }
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-objectives ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-objectives ul li:last-child {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-formula {
+  margin-block: 24px;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-left: 4px solid var(--aula-accent);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: clamp(17px, 2.1vw, 23px);
+  font-weight: 700;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-calculation {
+  margin-block: 24px;
+  padding: 24px;
+  border: 1px dashed var(--aula-border);
+  border-radius: 14px;
+  background: #f8fafc;
+  color: #45617b;
+  font-size: clamp(15px, 1.6vw, 18px);
+  line-height: 2;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-calculation strong {
+  display: inline-block;
+  margin-top: 14px;
+  color: var(--aula-accent);
+  font-size: 21px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes sup, .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes sub {
+  font-size: 0.68em;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes sup {
+  top: -0.55em;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes sub {
+  bottom: -0.2em;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-variables {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-variables li {
+  min-width: 0;
+  margin: 0;
+  padding: 16px 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-variables li strong {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-timeline {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-timeline li {
+  position: relative;
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 14px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-timeline li:first-child {
+  border-color: #e7d8c3;
+  background: #fff8ed;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-timeline li:first-child strong {
+  color: #9a7645;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-timeline span {
+  display: block;
+  color: #71869b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-timeline strong {
+  display: block;
+  margin: 16px 0;
+  color: var(--aula-accent);
+  font-size: clamp(18px, 2vw, 24px);
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-timeline small {
+  display: block;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-checklist {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-checklist li {
+  min-width: 0;
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-checklist li strong {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-checklist li:last-child:nth-child(odd) {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-table {
+  margin: 26px 0;
+  border-color: var(--aula-border);
+  border-radius: 14px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-table table {
+  min-width: 570px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-table th, .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-table td {
+  padding: 18px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-table caption {
+  padding: 18px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-table thead th {
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-table tfoot th, .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-table tfoot td {
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-summary strong {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-content blockquote {
+  padding: 22px;
+  border-color: var(--aula-border);
+  border-left-color: var(--aula-accent);
+  border-radius: 0 14px 14px 0;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 17px;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-timeline {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-objectives ul, .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-variables, .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-checklist {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-formula, .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-calculation {
+    padding: 18px;
+  }
+  .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-calculation strong {
+    font-size: 18px;
+  }
+  .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-table::after {
+    content: "Deslize para consultar todas as colunas";
+    display: block;
+    position: sticky;
+    left: 0;
+    width: fit-content;
+    max-width: 100%;
+    padding: 10px 12px;
+    box-sizing: border-box;
+    color: #64748b;
+    font-size: 11px;
+  }
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-data table {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-data tbody th {
+  width: 68%;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-data td {
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-data .ratio-group-start:not(:first-child) th, .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-data .ratio-group-start:not(:first-child) td {
+  border-top: 3px solid var(--aula-border);
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-margins-table table {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-margins-table td:last-child {
+  color: #60567e;
+  font-weight: 700;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-margins-table th, .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-margins-table td {
+    padding: 14px 9px;
+    font-size: 12px;
+    white-space: normal;
+  }
+  .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-margins-table::after {
+    content: none;
+  }
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-margins {
+  margin: 26px 0;
+  padding: 26px;
+  border: 1px solid var(--aula-border);
+  border-radius: 16px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-margins figcaption {
+  color: #514565;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-margins .ratio-chart-note {
+  margin: 16px 0 0;
+  color: #615b72;
+  font-size: 12px;
+  line-height: 1.75;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-margin-row {
+  margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-margin-row > div:first-child {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 10px;
+  color: #554d66;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-margin-row strong {
+  color: #60567e;
+  font-size: 16px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-margin-row:nth-of-type(2) .ratio-bar span {
+  background: #897da4;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-margin-row:nth-of-type(3) .ratio-bar span {
+  background: #7a8fb1;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-margin-row:nth-of-type(4) .ratio-bar span {
+  background: #627d78;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-bar {
+  height: 13px;
+  border-radius: 20px;
+  background: #e5e1ed;
+  overflow: hidden;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-bar span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: #71628f;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-capital {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 26px 0 32px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-capital > div {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid #9485af;
+  border-radius: 15px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-capital > div:last-child {
+  background: #f2f7fa;
+  border-color: #d4e2ed;
+  border-top-color: #8ba5b8;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-capital > div:last-child strong {
+  color: #516e84;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-capital span {
+  color: #615b72;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-capital strong {
+  display: block;
+  margin: 18px 0;
+  color: #60567e;
+  font-size: 30px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-capital p {
+  margin: 14px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-dupont {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  padding: 0;
+  list-style: none;
+  counter-reset: factor;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-dupont li {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  line-height: 1.9;
+  counter-increment: factor;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-dupont li::before {
+  content: "Fator 0" counter(factor);
+  display: block;
+  margin-bottom: 14px;
+  color: #60567e;
+  font-size: 12px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-dupont-result {
+  margin-top: 22px;
+  padding: 24px;
+  border-radius: 15px;
+  background: #504561;
+  color: #eee8f6;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-dupont-result strong {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-liquidity {
+  margin: 28px 0 0;
+  padding: 26px;
+  border: 1px solid #d0e3dd;
+  border-radius: 16px;
+  background: #f2f8f5;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-liquidity figcaption {
+  color: #3f6559;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-liquidity ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-liquidity li {
+  min-width: 0;
+  margin: 0;
+  padding: 16px;
+  border-top: 3px solid #638b7c;
+  background: #fff;
+  border-radius: 0 0 10px 10px;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-liquidity li:nth-child(2) {
+  border-color: #869fba;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-liquidity li:nth-child(3) {
+  border-color: #b59b7b;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-liquidity li strong {
+  display: block;
+  margin-top: 12px;
+  color: #385f53;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-liquidity > p {
+  margin: 18px 0 0;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-composition {
+  display: flex;
+  height: 24px;
+  margin: 24px 0 18px;
+  overflow: hidden;
+  border-radius: 8px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-composition span:nth-child(1) {
+  width: 20%;
+  background: #638b7c;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-composition span:nth-child(2) {
+  width: 46.6666666667%;
+  background: #869fba;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-composition span:nth-child(3) {
+  flex: 1;
+  background: #b59b7b;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-liquidity-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 22px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-liquidity-cards > div {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid #d0e3dd;
+  border-radius: 12px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-liquidity-cards span {
+  color: #537369;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-liquidity-cards strong {
+  display: block;
+  margin-top: 16px;
+  color: #385f53;
+  font-size: 19px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-debt {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 26px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-debt li {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-debt li:last-child {
+  background: #504561;
+  border-color: #504561;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-debt li:last-child span {
+  color: #d9d0e9;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-debt li:last-child strong {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-debt span {
+  color: #615b72;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-debt strong {
+  display: block;
+  margin-top: 18px;
+  color: #60567e;
+  font-size: 24px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-warning {
+  padding: 22px;
+  border: 1px solid #e9d6b9;
+  border-left: 4px solid #b6915c;
+  border-radius: 12px;
+  background: #fff9ef;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-practice-data {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-practice-data li {
+  min-width: 0;
+  margin: 0;
+  padding: 16px;
+  border: 1px solid var(--aula-border);
+  border-radius: 11px;
+  background: #fff;
+  font-size: 13px;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-dupont, .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-debt {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-capital, .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-liquidity ul, .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-liquidity-cards, .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-practice-data {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-liquidity, .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-margins {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-data th, .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-data td {
+    padding: 14px 10px;
+    font-size: 12px;
+  }
+  .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-data::after {
+    content: none;
+  }
+  .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-margin-row > div:first-child {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .diagnostic-actions, .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .result-actions, .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes [data-lesson-progress], .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-example, .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-summary, .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-concepts ul, .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .ratio-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .diagnostic-actions, .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes .result-actions, .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes [data-lesson-progress], .lesson-page.lesson-design.lesson-indicadores-financeiros-acoes [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=03-indicadores-financeiros.css.map */

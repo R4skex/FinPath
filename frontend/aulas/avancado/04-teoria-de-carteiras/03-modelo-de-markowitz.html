@@ -11,10 +11,11 @@
 
     <title>Modelo de Markowitz | FINPATH</title>
 
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=mercado-intermediario-1">
+    <link rel="stylesheet" href="/styles/aulas/avancado/04-teoria-de-carteiras/03-modelo-de-markowitz.css?v=1">
 </head>
 
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-modelo-markowitz-carteiras-avancado">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -62,14 +63,18 @@
             data-lesson-id="139"
             aria-labelledby="lesson-title"
         >
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>
                     Teoria de carteiras
                 </span>
 
                 <h1 id="lesson-title" data-lesson-title>
                     Modelo de Markowitz
-                </h1>
+                </h1><p class="lesson-hero-subtitle">Das estimativas às escolhas de pesos: compare combinações, aplique restrições e diferencie os objetivos da otimização.</p></div><div class="mark-hero-panel"><span>Mínima variância global do exemplo</span>
+    <div><span>Pesos iniciais · A / B</span><strong>20% / 80%</strong></div>
+    <div><span>Retorno esperado anual</span><strong>7,2%</strong></div>
+    <div class="mark-hero-total"><span>Desvio-padrão anual</span><strong>≈ 8,94%</strong></div>
+    <small>Modelo hipotético: retornos esperados de 12% e 6%, volatilidades de 20% e 10% e correlação zero. Sem vendas a descoberto.</small></div>
             </div>
 
             <p data-lesson-message role="status" aria-live="polite">
@@ -77,14 +82,14 @@
             </p>
 
             <div class="lesson-content" data-lesson-content hidden>
-                <p>
+                <p class="lesson-meta">
                     <strong>Nível:</strong> Avançado ·
                     <strong>Trilha:</strong> Análise de investimentos ·
                     <strong>Módulo:</strong> Teoria de carteiras ·
                     <strong>Aula:</strong> 3 de 7.
                 </p>
 
-                <p>
+                <p class="lesson-intro">
                     Já sabemos calcular o retorno e o risco
                     de uma combinação de ativos.
                     Agora vamos inverter a pergunta:
@@ -92,7 +97,14 @@
                     com a menor variância possível?
                 </p>
 
-                <h2>Objetivos da aula</h2>
+                <nav class="mark-index" aria-label="Nesta aula"><strong>Nesta aula</strong>
+<a href="#modelo-markowitz-carteiras-avancado-section-3">Dados de entrada</a>
+<a href="#modelo-markowitz-carteiras-avancado-section-4">Otimização</a>
+<a href="#modelo-markowitz-carteiras-avancado-section-6">Combinações</a>
+<a href="#modelo-markowitz-carteiras-avancado-section-7">Mínimo global</a>
+<a href="#modelo-markowitz-carteiras-avancado-section-8">Meta de 9%</a>
+<a href="#modelo-markowitz-carteiras-avancado-section-11">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="modelo-markowitz-carteiras-avancado-section-1">
+<h2 id="modelo-markowitz-carteiras-avancado-section-1">Objetivos da aula</h2>
 
                 <ul>
                     <li>Entender a seleção de carteiras por média e variância.</li>
@@ -108,8 +120,9 @@
                     Desconsideramos custos, tributos e movimentações
                     intermediárias.
                 </p>
-
-                <h2>1. A ideia do modelo</h2>
+</section>
+<section class="lesson-section " aria-labelledby="modelo-markowitz-carteiras-avancado-section-2">
+<h2 id="modelo-markowitz-carteiras-avancado-section-2">1. A ideia do modelo</h2>
 
                 <p>
                     A abordagem de Harry Markowitz analisa
@@ -124,15 +137,19 @@
                     esperados não resolve a seleção da carteira.
                 </p>
 
-                <p>
+                <p class="mark-note">
                     Uma formulação comum busca minimizar a variância,
                     exigindo pelo menos determinado retorno esperado
                     e respeitando as restrições de investimento.
                 </p>
+<ol class="mark-process"><li><strong>Estimar</strong><span>Retornos esperados e relações entre os ativos.</span></li>
+<li><strong>Definir as regras</strong><span>Meta de retorno e restrições para os pesos.</span></li>
+<li><strong>Selecionar</strong><span>Menor variância entre as combinações permitidas.</span></li></ol>
+</section>
+<section class="lesson-section " aria-labelledby="modelo-markowitz-carteiras-avancado-section-3">
+<h2 id="modelo-markowitz-carteiras-avancado-section-3">2. Informações necessárias</h2>
 
-                <h2>2. Informações necessárias</h2>
-
-                <ul>
+                <ul class="mark-inputs">
                     <li>
                         <strong>Retornos esperados:</strong>
                         estimativas para cada ativo.
@@ -154,56 +171,58 @@
                     </li>
                 </ul>
 
-                <p>
+                <p class="mark-note">
                     Todas as medidas devem ter bases compatíveis,
                     incluindo horizonte, moeda e tratamento dos retornos.
                     A matriz de covariâncias precisa ser
                     matematicamente consistente.
                 </p>
-
-                <h2>3. O problema de otimização</h2>
+</section>
+<section class="lesson-section mark-document " aria-labelledby="modelo-markowitz-carteiras-avancado-section-4">
+<h2 id="modelo-markowitz-carteiras-avancado-section-4">3. O problema de otimização</h2>
 
                 <p>
                     Para uma carteira de dois ativos,
                     uma versão sem empréstimos ou vendas a descoberto é:
                 </p>
 
-                <p>
+                <p class="mark-calculation">
                     <strong>Minimizar:</strong><br>
                     σₚ² = wₐ²σₐ² + wᵦ²σᵦ²
                     + 2wₐwᵦCov(A, B).
                 </p>
 
-                <p>
+                <p class="mark-constraint-label">
                     <strong>Respeitando:</strong>
                 </p>
 
-                <ul>
+                <ul class="mark-constraints">
                     <li>wₐ + wᵦ = 1.</li>
                     <li>wₐ ≥ 0 e wᵦ ≥ 0.</li>
                     <li>wₐμₐ + wᵦμᵦ ≥ retorno esperado mínimo desejado.</li>
                 </ul>
 
-                <p>
+                <p class="mark-note">
                     A soma dos pesos representa a aplicação
                     de todo o capital disponível.
                     A meta é de retorno esperado:
                     ela não garante o resultado realizado.
                 </p>
-
-                <h2>4. Exemplo com dois ativos</h2>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="modelo-markowitz-carteiras-avancado-section-5">
+<h2 id="modelo-markowitz-carteiras-avancado-section-5">4. Exemplo com dois ativos</h2>
 
                 <p>
                     Considere as seguintes estimativas anuais:
                 </p>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table mark-estimates-table"
                     role="region"
                     aria-label="Estimativas dos ativos do exemplo"
                     tabindex="0"
                 >
-                    <table>
+                    <table><caption>Estimativas anuais dos ativos A e B</caption>
                         <thead>
                             <tr>
                                 <th scope="col">Ativo</th>
@@ -231,7 +250,7 @@
                     </table>
                 </div>
 
-                <p>
+                <p class="mark-note">
                     A correlação estimada é zero.
                     Portanto, a covariância também é zero.
                     Os pesos podem variar entre 0% e 100%.
@@ -241,26 +260,29 @@
                     Se w for o peso de A, o peso de B será 1 − w.
                 </p>
 
-                <p>
+                <p class="mark-calculation">
                     <strong>Retorno esperado:</strong><br>
                     μₚ = 0,12w + 0,06(1 − w)<br>
                     μₚ = 0,06 + 0,06w.
                 </p>
 
-                <p>
+                <p class="mark-calculation">
                     <strong>Variância:</strong><br>
                     σₚ² = 0,04w² + 0,01(1 − w)².
                 </p>
-
-                <h2>5. Comparando algumas combinações</h2>
+<div class="mark-assets"><div><span>Ativo A</span><h3>Retorno esperado: 12%</h3><p>Desvio-padrão: 20%. Variância decimal: 0,04.</p></div>
+<div><span>Ativo B</span><h3>Retorno esperado: 6%</h3><p>Desvio-padrão: 10%. Variância decimal: 0,01.</p></div></div>
+</section>
+<section class="lesson-section " aria-labelledby="modelo-markowitz-carteiras-avancado-section-6">
+<h2 id="modelo-markowitz-carteiras-avancado-section-6">5. Comparando algumas combinações</h2>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table mark-combinations-table"
                     role="region"
                     aria-label="Combinações de pesos e resultados estimados"
                     tabindex="0"
                 >
-                    <table>
+                    <table><caption>Pesos e resultados estimados no mesmo modelo</caption>
                         <thead>
                             <tr>
                                 <th scope="col">Peso de A</th>
@@ -279,7 +301,7 @@
                             </tr>
 
                             <tr>
-                                <th scope="row">20%</th>
+                                <th scope="row" class="mark-minimum-cell">20%</th>
                                 <td>80%</td>
                                 <td>7,2%</td>
                                 <td>8,94%</td>
@@ -293,7 +315,7 @@
                             </tr>
 
                             <tr>
-                                <th scope="row">50%</th>
+                                <th scope="row" class="mark-target-cell">50%</th>
                                 <td>50%</td>
                                 <td>9%</td>
                                 <td>11,18%</td>
@@ -316,7 +338,7 @@
                     </table>
                 </div>
 
-                <p>
+                <p class="mark-note">
                     A carteira com 20% em A apresenta
                     maior retorno esperado e menor volatilidade
                     que a carteira totalmente aplicada em B.
@@ -324,14 +346,28 @@
                     pelos dois critérios analisados.
                 </p>
 
-                <p>
+                <p class="mark-warning">
                     A tabela mostra apenas alguns pesos.
                     Comparar uma lista limitada não prova,
                     por si só, onde está o mínimo entre
                     todas as combinações possíveis.
                 </p>
-
-                <h2>6. Carteira de mínima variância global</h2>
+<figure class="mark-combinations"><figcaption>Algumas combinações no plano de risco e retorno esperado</figcaption>
+<svg viewBox="0 0 600 360" role="img" aria-labelledby="mark-plot-title mark-plot-description" focusable="false">
+<title id="mark-plot-title">Cinco combinações de pesos dos ativos A e B</title>
+<desc id="mark-plot-description">Eixo horizontal: desvio-padrão anual. Eixo vertical: retorno esperado anual. Com 100% em B, desvio de 10% e retorno esperado de 6%. Com 20% em A, desvio aproximado de 8,94% e retorno de 7,2%. Com 50% em A, desvio de 11,18% e retorno de 9%. Com 75% em A, desvio de 15,21% e retorno de 10,5%. Com 100% em A, desvio de 20% e retorno de 12%. São combinações do exemplo, não uma busca completa entre todos os pesos.</desc>
+<rect x="80" y="60" width="440" height="200" rx="10" class="mark-plot-background"/>
+<path d="M80 160H520M300 60V260" class="mark-plot-grid"/>
+<g class="mark-plot-labels"><text x="80" y="26">Retorno esperado (% a.a.)</text>
+<text x="66" y="265" text-anchor="end">6</text><text x="66" y="165" text-anchor="end">9</text><text x="66" y="65" text-anchor="end">12</text>
+<text x="80" y="308" text-anchor="middle">8</text><text x="300" y="308" text-anchor="middle">14</text><text x="520" y="308" text-anchor="middle">20</text>
+<text x="300" y="345" text-anchor="middle">Desvio-padrão (% a.a.)</text></g><circle cx="153.3333" cy="260.0000" r="6" class="mark-plot-point"/><text x="153.3333" y="280.0000" text-anchor="middle" class="mark-point-label">100% B</text><circle cx="114.6233" cy="220.0000" r="6" class="mark-plot-point mark-plot-minimum"/><text x="114.6233" y="202.0000" text-anchor="middle" class="mark-point-label">20% A</text><circle cx="196.6125" cy="160.0000" r="6" class="mark-plot-point mark-plot-target"/><text x="212.6125" y="156.0000" text-anchor="start" class="mark-point-label">50% A</text><circle cx="344.2532" cy="110.0000" r="6" class="mark-plot-point"/><text x="344.2532" y="92.0000" text-anchor="middle" class="mark-point-label">75% A</text><circle cx="520.0000" cy="60.0000" r="6" class="mark-plot-point"/><text x="516.0000" y="42.0000" text-anchor="middle" class="mark-point-label">100% A</text></svg>
+<div class="mark-plot-legend"><span><i class="mark-legend-minimum" aria-hidden="true"></i>20% em A · mínimo global do exemplo</span>
+<span><i class="mark-legend-target" aria-hidden="true"></i>50% em A · atende à meta de 9%</span></div>
+<p>Cada ponto representa uma combinação de pesos. O gráfico seleciona cinco combinações da tabela; a demonstração do mínimo global aparece a seguir.</p></figure>
+</section>
+<section class="lesson-section mark-minimum " aria-labelledby="modelo-markowitz-carteiras-avancado-section-7">
+<h2 id="modelo-markowitz-carteiras-avancado-section-7">6. Carteira de mínima variância global</h2>
 
                 <p>
                     Agora retiramos a meta de retorno e procuramos
@@ -343,13 +379,13 @@
                     Desenvolvendo a expressão do exemplo:
                 </p>
 
-                <p>
+                <p class="mark-calculation">
                     σₚ² = 0,04w² + 0,01(1 − w)²<br>
                     σₚ² = 0,05w² − 0,02w + 0,01<br>
                     σₚ² = 0,05(w − 0,20)² + 0,008.
                 </p>
 
-                <p>
+                <p class="mark-note">
                     Como o termo ao quadrado não pode ser negativo,
                     a menor variância ocorre quando w = 0,20.
                 </p>
@@ -359,7 +395,7 @@
                     20% em A e 80% em B.
                 </p>
 
-                <p>
+                <p class="mark-calculation">
                     <strong>Variância mínima:</strong> 0,008.<br>
                     <strong>Desvio-padrão:</strong>
                     √0,008 ≈ 8,94%.<br>
@@ -373,14 +409,20 @@
                     Ela não é necessariamente a carteira escolhida
                     por todo investidor.
                 </p>
-
-                <h2>7. E se a meta de retorno esperado for 9%?</h2>
+<figure class="mark-minimum-result"><figcaption>Mínimo global para os ativos e as restrições do exemplo</figcaption>
+<div class="mark-allocation-track" aria-hidden="true"><span style="flex:2">20% A</span><span style="flex:8">80% B</span></div>
+<div class="mark-metrics"><div><span>Retorno esperado anual</span><strong>7,2%</strong><small>0,20 × 12% + 0,80 × 6%.</small></div>
+<div><span>Desvio-padrão anual</span><strong>≈ 8,94%</strong><small>Raiz da variância mínima de 0,008.</small></div></div>
+<p>Em w = 0,20, a parcela 0,05(w − 0,20)² é zero. A variância fica em 0,008, o menor valor permitido por essa expressão.</p></figure>
+</section>
+<section class="lesson-section mark-document " aria-labelledby="modelo-markowitz-carteiras-avancado-section-8">
+<h2 id="modelo-markowitz-carteiras-avancado-section-8">7. E se a meta de retorno esperado for 9%?</h2>
 
                 <p>
                     A restrição passa a ser:
                 </p>
 
-                <p>
+                <p class="mark-calculation">
                     0,06 + 0,06w ≥ 0,09<br>
                     0,06w ≥ 0,03<br>
                     w ≥ 0,50.
@@ -398,7 +440,7 @@
                     Assim, o mínimo que atende à meta ocorre em:
                 </p>
 
-                <ul>
+                <ul class="mark-target-data">
                     <li>50% em A e 50% em B.</li>
                     <li>Retorno esperado de 9%.</li>
                     <li>Variância de 0,0125.</li>
@@ -409,8 +451,12 @@
                     O problema com meta de retorno produziu
                     uma solução diferente do mínimo global.
                 </p>
-
-                <h2>8. Metas impossíveis e restrições</h2>
+<div class="mark-objectives-compare"><div><span>Sem meta de retorno mínimo</span><h3>Mínima variância global</h3><p>20% em A e 80% em B.</p><dl><div><dt>Retorno esperado</dt><dd>7,2%</dd></div><div><dt>Desvio-padrão</dt><dd>≈ 8,94%</dd></div></dl></div>
+<div><span>Com meta de retorno esperado ≥ 9%</span><h3>Mínimo que atende à meta</h3><p>50% em A e 50% em B.</p><dl><div><dt>Retorno esperado</dt><dd>9%</dd></div><div><dt>Desvio-padrão</dt><dd>≈ 11,18%</dd></div></dl></div></div>
+<p class="mark-figure-note">A meta altera as combinações permitidas. Os resultados continuam condicionados às estimativas e às restrições do modelo.</p>
+</section>
+<section class="lesson-section mark-feasibility-section " aria-labelledby="modelo-markowitz-carteiras-avancado-section-9">
+<h2 id="modelo-markowitz-carteiras-avancado-section-9">8. Metas impossíveis e restrições</h2>
 
                 <p>
                     Com pesos não negativos que somam 100%,
@@ -429,7 +475,7 @@
                     Outras restrições possíveis incluem:
                 </p>
 
-                <ul>
+                <ul class="mark-extra-constraints">
                     <li>Limite de participação por emissor.</li>
                     <li>Participação máxima por setor.</li>
                     <li>Reserva mínima de liquidez.</li>
@@ -441,10 +487,15 @@
                     de carteiras disponíveis e pode modificar
                     a solução.
                 </p>
+<figure class="mark-feasibility"><figcaption>Verificar se a meta cabe nas condições do exemplo</figcaption>
+<div class="mark-range"><div><span>100% em B</span><strong>6%</strong></div><div><span>100% em A</span><strong>12%</strong></div></div>
+<p>Intervalo de retorno esperado com pesos não negativos que somam 100%.</p>
+<div class="mark-impossible"><span>Meta mínima de 13%</span><strong>Problema inviável</strong><small>O retorno esperado máximo nessas condições é de 12%.</small></div></figure>
+</section>
+<section class="lesson-section mark-caution-section " aria-labelledby="modelo-markowitz-carteiras-avancado-section-10">
+<h2 id="modelo-markowitz-carteiras-avancado-section-10">9. Hipóteses e limitações</h2>
 
-                <h2>9. Hipóteses e limitações</h2>
-
-                <ul>
+                <ul class="mark-limits">
                     <li>
                         <strong>Estimativas incertas:</strong>
                         retornos esperados e covariâncias
@@ -476,7 +527,7 @@
                     </li>
                 </ul>
 
-                <p>
+                <p class="mark-note">
                     Não é necessário assumir retornos normais
                     apenas para calcular médias e variâncias
                     e resolver este problema.
@@ -485,23 +536,24 @@
                     uma justificativa para a aplicação pretendida.
                 </p>
 
-                <p>
+                <p class="mark-warning">
                     Uma solução matemática é condicional
                     às informações fornecidas.
                     Ela precisa de análise econômica,
                     avaliação de cenários e acompanhamento.
                 </p>
+</section>
+<section class="lesson-section lesson-activity " aria-labelledby="modelo-markowitz-carteiras-avancado-section-11">
+<h2 id="modelo-markowitz-carteiras-avancado-section-11">10. Atividade de reflexão</h2>
 
-                <h2>10. Atividade de reflexão</h2>
-
-                <p>
+                <p class="mark-task-scenario">
                     Utilize os mesmos ativos A e B do exemplo:
                     retornos esperados de 12% e 6%,
                     volatilidades de 20% e 10%
                     e correlação zero.
                 </p>
 
-                <ol>
+                <ol class="mark-task-steps">
                     <li>
                         Qual peso de A atende a uma meta
                         de retorno esperado exatamente igual a 7,5%?
@@ -513,10 +565,10 @@
                     </li>
                 </ol>
 
-                <details>
+                <details class="mark-answer">
                     <summary>Conferir o raciocínio</summary>
 
-                    <p>
+                    <p class="mark-calculation">
                         <strong>Peso de A:</strong><br>
                         0,06 + 0,06w = 0,075<br>
                         w = 0,015 ÷ 0,06 = 0,25.
@@ -527,7 +579,7 @@
                         25% em A e 75% em B.
                     </p>
 
-                    <p>
+                    <p class="mark-calculation">
                         <strong>Variância:</strong><br>
                         σₚ² = 0,25² × 0,20²
                         + 0,75² × 0,10²<br>
@@ -535,7 +587,7 @@
                         σₚ² = 0,008125.
                     </p>
 
-                    <p>
+                    <p class="mark-calculation">
                         <strong>Desvio-padrão:</strong><br>
                         σₚ = √0,008125 ≈ 9,01%.
                     </p>
@@ -548,8 +600,9 @@
                         abaixo da meta de 7,5%.
                     </p>
                 </details>
-
-                <h2>Resumo da aula</h2>
+</section>
+<section class="lesson-section lesson-summary " aria-labelledby="modelo-markowitz-carteiras-avancado-section-12">
+<h2 id="modelo-markowitz-carteiras-avancado-section-12">Resumo da aula</h2>
 
                 <ul>
                     <li>O modelo compara retorno esperado e variância.</li>
@@ -563,8 +616,9 @@
                     Na próxima aula, estudaremos
                     <strong>fronteira eficiente</strong>.
                 </p>
-
-                <h2>Referências para aprofundamento</h2>
+</section>
+<section class="lesson-section lesson-references " aria-labelledby="modelo-markowitz-carteiras-avancado-section-13">
+<h2 id="modelo-markowitz-carteiras-avancado-section-13">Referências para aprofundamento</h2>
 
                 <ul>
                     <li>
@@ -594,29 +648,30 @@
                         </a>.
                     </li>
                 </ul>
-            </div>
+</section>
+</div>
 
-            <button
+            <div class="diagnostic-actions"><button
                 class="auth-submit"
                 type="button"
                 data-complete-lesson
                 disabled
             >
                 Verificando progresso...
-            </button>
+            </button></div>
 
             <p data-lesson-progress role="status" aria-live="polite"></p>
 
             <div class="result-actions">
                 <a
-                    class="secondary-button"
+                    class="secondary-action"
                     href="/aulas/avancado/04-teoria-de-carteiras/02-risco-de-uma-carteira-e-diversificacao.html"
                 >
                     Aula anterior
                 </a>
 
                 <a
-                    class="primary-button"
+                    class="secondary-action"
                     href="/aulas.html?moduloId=1011"
                     data-lesson-back
                 >

@@ -10,10 +10,11 @@
 
     <title>Duration modificada | FINPATH</title>
 
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=mercado-intermediario-1">
+    <link rel="stylesheet" href="/styles/aulas/avancado/01-avaliacao-de-renda-fixa/06-duration-modificada.css?v=1">
 </head>
 
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-duration-modificada-renda-fixa">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -61,14 +62,18 @@
             data-lesson-id="117"
             aria-labelledby="lesson-title"
         >
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>
                     Avaliação de renda fixa
                 </span>
 
                 <h1 id="lesson-title" data-lesson-title>
                     Duration modificada
-                </h1>
+                </h1><p class="lesson-hero-subtitle">Da mudança na taxa à estimativa de preço: use a convenção correta, acompanhe os sinais e reconheça os limites da aproximação.</p></div><div class="modified-hero-panel"><span>Título da aula anterior · posição inicial</span>
+    <div><span>Preço e YTM</span><strong>R$ 1.000 · 10% a.a.</strong></div>
+    <div><span>Duration de Macaulay</span><strong>≈ 2,735537 anos</strong></div>
+    <div class="modified-hero-total"><span>Duration modificada</span><strong>≈ 2,486852</strong></div>
+    <small>YTM anual efetiva e fluxos fixos. Exemplo hipotético, sem custos, impostos ou inadimplência.</small></div>
             </div>
 
             <p data-lesson-message role="status" aria-live="polite">
@@ -76,21 +81,25 @@
             </p>
 
             <div class="lesson-content" data-lesson-content hidden>
-                <p>
+                <p class="lesson-meta">
                     <strong>Nível:</strong> Avançado ·
                     <strong>Trilha:</strong> Análise de investimentos ·
                     <strong>Módulo:</strong> Avaliação de renda fixa ·
                     <strong>Aula:</strong> 6 de 8.
                 </p>
 
-                <p>
+                <p class="lesson-intro">
                     Na aula anterior, calculamos o prazo médio ponderado
                     dos pagamentos. Agora utilizaremos essa informação
                     para estimar como o preço de um título reage
                     a pequenas mudanças na taxa de retorno exigida.
                 </p>
 
-                <h2>Objetivos da aula</h2>
+                <nav class="modified-index" aria-label="Nesta aula"><strong>Nesta aula</strong>
+<a href="#duration-modificada-renda-fixa-section-2">Sensibilidade</a><a href="#duration-modificada-renda-fixa-section-4">Variação do preço</a>
+<a href="#duration-modificada-renda-fixa-section-5">Pontos-base</a><a href="#duration-modificada-renda-fixa-section-6">Reprecificação</a>
+<a href="#duration-modificada-renda-fixa-section-7">DV01</a><a href="#duration-modificada-renda-fixa-section-10">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="duration-modificada-renda-fixa-section-1">
+<h2 id="duration-modificada-renda-fixa-section-1">Objetivos da aula</h2>
 
                 <ul>
                     <li>Calcular a duration modificada.</li>
@@ -106,8 +115,9 @@
                     anual. Mantemos a mesma data de avaliação e
                     desconsideramos custos, impostos e inadimplência.
                 </p>
-
-                <h2>1. De prazo médio para sensibilidade</h2>
+</section>
+<section class="lesson-section modified-document " aria-labelledby="duration-modificada-renda-fixa-section-2">
+<h2 id="duration-modificada-renda-fixa-section-2">1. De prazo médio para sensibilidade</h2>
 
                 <p>
                     A Duration de Macaulay resume os prazos dos pagamentos,
@@ -121,14 +131,14 @@
                     nesta aula:
                 </p>
 
-                <p>
+                <p class="modified-formula">
                     <strong>
                         D<sub>mod</sub> =
                         D<sub>Mac</sub> ÷ (1 + y)
                     </strong>
                 </p>
 
-                <ul>
+                <ul class="modified-variables">
                     <li>
                         <strong>D<sub>mod</sub>:</strong>
                         duration modificada.
@@ -156,7 +166,11 @@
                     do preço futuro ou uma garantia de perda máxima.
                 </blockquote>
 
-                <h2>2. Calculando com o título da aula anterior</h2>
+<div class="modified-relationship"><div><span>Macaulay</span><h3>Prazo médio ponderado</h3><p>Resume as datas dos fluxos pelos seus valores presentes.</p></div>
+<div><span>Modificada</span><h3>Sensibilidade à YTM</h3><p>Relaciona a medida à variação aproximada do preço.</p></div></div>
+</section>
+<section class="lesson-section " aria-labelledby="duration-modificada-renda-fixa-section-3">
+<h2 id="duration-modificada-renda-fixa-section-3">2. Calculando com o título da aula anterior</h2>
 
                 <p>
                     Retome o título com nominal de R$ 1.000,
@@ -170,7 +184,7 @@
                     2,735537 anos.
                 </p>
 
-                <p>
+                <p class="modified-calculation">
                     D<sub>mod</sub> = 2,735537… ÷ 1,10<br>
                     <strong>D<sub>mod</sub> ≈ 2,486852.</strong>
                 </p>
@@ -181,14 +195,15 @@
                     de um ponto percentual na YTM,
                     em sentido contrário.
                 </p>
-
-                <h2>3. Estimando a mudança no preço</h2>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="duration-modificada-renda-fixa-section-4">
+<h2 id="duration-modificada-renda-fixa-section-4">3. Estimando a mudança no preço</h2>
 
                 <p>
                     A aproximação de primeira ordem é:
                 </p>
 
-                <p>
+                <p class="modified-formula">
                     <strong>
                         ΔP ÷ P ≈ −D<sub>mod</sub> × Δy
                     </strong>
@@ -209,12 +224,12 @@
 
                 <h3>Exemplo: alta de 10% para 10,5% ao ano</h3>
 
-                <p>
+                <p class="modified-note">
                     A mudança da taxa é:
                     <strong>Δy = 0,105 − 0,10 = 0,005.</strong>
                 </p>
 
-                <p>
+                <p class="modified-calculation">
                     ΔP ÷ P ≈ −2,486852 × 0,005<br>
                     ΔP ÷ P ≈ −0,01243426<br>
                     <strong>Variação aproximada: −1,2434%.</strong>
@@ -224,7 +239,7 @@
                     Para obter o preço estimado:
                 </p>
 
-                <p>
+                <p class="modified-calculation">
                     P<sub>novo</sub> ≈ P ×
                     (1 − D<sub>mod</sub> × Δy)<br>
                     P<sub>novo</sub> ≈ 1.000 ×
@@ -232,7 +247,13 @@
                     <strong>P<sub>novo</sub> ≈ R$ 987,57.</strong>
                 </p>
 
-                <h2>4. Pontos percentuais e pontos-base</h2>
+<ol class="modified-route"><li><strong>Variação da YTM</strong><span>De 10% para 10,5% ao ano.</span><b>Δy = +0,005</b></li>
+<li><strong>Variação relativa do preço</strong><span>−D<sub>mod</sub> × Δy.</span><b>≈ −1,2434%</b></li>
+<li><strong>Preço estimado</strong><span>Aplicação da variação ao preço inicial de R$ 1.000.</span><b>≈ R$ 987,57</b></li></ol>
+<p class="modified-small-note">Mesma data de avaliação e mesmos pagamentos. O resultado é uma aproximação local.</p>
+</section>
+<section class="lesson-section modified-document " aria-labelledby="duration-modificada-renda-fixa-section-5">
+<h2 id="duration-modificada-renda-fixa-section-5">4. Pontos percentuais e pontos-base</h2>
 
                 <p>
                     Um ponto-base corresponde a
@@ -242,7 +263,7 @@
                 </p>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table modified-units"
                     role="region"
                     aria-label="Conversão de mudanças na taxa"
                     tabindex="0"
@@ -296,21 +317,26 @@
                     não é o Δy utilizado na fórmula.
                 </p>
 
-                <p>
+                <p class="modified-note">
                     Também não utilize 0,5 como Δy nesse exemplo:
                     esse número representaria 50 pontos percentuais.
                     Para uma queda de 50 pontos-base,
                     utilize Δy = −0,005.
                 </p>
 
-                <h2>5. Aproximação versus reprecificação</h2>
+<div class="modified-conversion" aria-label="Mudança da taxa de 10% para 10,5% ao ano"><span>Uma mesma alta, três representações</span>
+<dl><div><dt>Pontos-base</dt><dd>50 <small>bps</small></dd></div><div><dt>Pontos percentuais</dt><dd>0,5 <small>p.p.</small></dd></div>
+<div><dt>Decimal para a fórmula</dt><dd>0,005</dd></div></dl></div>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="duration-modificada-renda-fixa-section-6">
+<h2 id="duration-modificada-renda-fixa-section-6">5. Aproximação versus reprecificação</h2>
 
                 <p>
                     Podemos conferir o preço descontando novamente
                     os mesmos pagamentos pela nova YTM:
                 </p>
 
-                <p>
+                <p class="modified-formula">
                     <strong>
                         P(y) = 100 ÷ (1 + y) +
                         100 ÷ (1 + y)² +
@@ -319,7 +345,7 @@
                 </p>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table modified-repricing"
                     role="region"
                     aria-label="Comparação entre duration e reprecificação"
                     tabindex="0"
@@ -385,14 +411,19 @@
                     que permite acrescentar um ajuste de segunda ordem.
                 </p>
 
-                <h2>6. Sensibilidade em reais e DV01</h2>
+<div class="modified-compare"><div><span>Nova YTM de 10,5% ao ano</span><h3>Aproximação pela duration</h3><strong>R$ 987,57</strong><p>Estimativa linear a partir da posição inicial.</p></div>
+<div><span>Mesmos fluxos e mesma data</span><h3>Reprecificação dos pagamentos</h3><strong>R$ 987,67</strong><p>Pagamentos descontados novamente pela nova YTM.</p></div></div>
+<p class="modified-note">As linhas da tabela são cenários independentes. Cada uma parte do preço inicial de R$ 1.000 e da YTM de 10%.</p>
+</section>
+<section class="lesson-section modified-document " aria-labelledby="duration-modificada-renda-fixa-section-7">
+<h2 id="duration-modificada-renda-fixa-section-7">6. Sensibilidade em reais e DV01</h2>
 
                 <p>
                     Para converter a variação relativa
                     em uma estimativa monetária:
                 </p>
 
-                <p>
+                <p class="modified-formula">
                     <strong>
                         ΔP ≈ −P × D<sub>mod</sub> × Δy
                     </strong>
@@ -403,7 +434,7 @@
                     da mudança no valor para um ponto-base:
                 </p>
 
-                <p>
+                <p class="modified-formula">
                     <strong>
                         DV01 ≈ P × D<sub>mod</sub> × 0,0001
                     </strong>
@@ -413,7 +444,7 @@
                     Para uma unidade do título de R$ 1.000:
                 </p>
 
-                <p>
+                <p class="modified-calculation">
                     DV01 ≈ 1.000 × 2,486852 × 0,0001<br>
                     <strong>DV01 ≈ R$ 0,248685 por ponto-base.</strong>
                 </p>
@@ -426,7 +457,13 @@
                     considere o valor total da posição.
                 </p>
 
-                <h2>7. A convenção da taxa importa</h2>
+<div class="modified-dv01"><span>Uma unidade do título do exemplo</span><strong>DV01 ≈ R$ 0,248685</strong><p>Magnitude aproximada da mudança no valor para um ponto-base.</p>
+<div><div><b>Alta de 1 bp na YTM</b><span>Queda aproximada desse valor no preço.</span></div>
+<div><b>Queda de 1 bp na YTM</b><span>Alta aproximada desse valor no preço.</span></div></div>
+<small>Magnitude positiva nesta aula. Para várias unidades, considere o valor total da posição.</small></div>
+</section>
+<section class="lesson-section " aria-labelledby="duration-modificada-renda-fixa-section-8">
+<h2 id="duration-modificada-renda-fixa-section-8">7. A convenção da taxa importa</h2>
 
                 <p>
                     Nos exemplos, y é uma taxa anual efetiva.
@@ -440,7 +477,7 @@
                     para a sensibilidade em relação a j é:
                 </p>
 
-                <p>
+                <p class="modified-formula">
                     <strong>
                         D<sub>mod</sub> =
                         D<sub>Mac</sub> ÷ (1 + j/m)
@@ -461,9 +498,13 @@
                     não produz, em geral, sua taxa semestral equivalente.
                 </p>
 
-                <h2>8. Hipóteses e limites</h2>
+<div class="modified-conventions"><div><span>Convenção dos exemplos</span><h3>Taxa anual efetiva y</h3><p>A relação usa D<sub>Mac</sub> ÷ (1 + y).</p></div>
+<div><span>Outra convenção de cotação</span><h3>Nominal anual j, com m capitalizações</h3><p>A relação apresentada usa D<sub>Mac</sub> ÷ (1 + j/m) e a variação da mesma taxa j.</p></div></div>
+</section>
+<section class="lesson-section modified-warning " aria-labelledby="duration-modificada-renda-fixa-section-9">
+<h2 id="duration-modificada-renda-fixa-section-9">8. Hipóteses e limites</h2>
 
-                <ul>
+                <ul class="modified-checklist">
                     <li>
                         <strong>Mudança pequena:</strong>
                         a estimativa é local; variações maiores
@@ -498,8 +539,9 @@
                     Uma duration calculada hoje não fica
                     permanentemente válida para a posição.
                 </p>
-
-                <h2>Atividade de reflexão</h2>
+</section>
+<section class="lesson-section lesson-activity" aria-labelledby="duration-modificada-renda-fixa-section-10">
+<h2 id="duration-modificada-renda-fixa-section-10">Atividade de reflexão</h2>
 
                 <p>
                     Uma posição vale R$ 2.000 e possui duration modificada
@@ -509,10 +551,10 @@
                     de 25 pontos-base, partindo da mesma posição inicial.
                 </p>
 
-                <details>
+                <details class="modified-answer">
                     <summary>Conferir a resolução</summary>
 
-                    <p>
+                    <p class="modified-calculation">
                         <strong>Alta de 25 pontos-base:</strong><br>
                         Δy = +0,0025.<br>
                         ΔP ÷ P ≈ −4,2 × 0,0025 = −0,0105.<br>
@@ -521,7 +563,7 @@
                         <strong>P<sub>novo</sub> ≈ R$ 1.979,00.</strong>
                     </p>
 
-                    <p>
+                    <p class="modified-calculation">
                         <strong>Queda de 25 pontos-base:</strong><br>
                         Δy = −0,0025.<br>
                         ΔP ÷ P ≈ +0,0105.<br>
@@ -536,8 +578,9 @@
                         completa pode apresentar valores diferentes.
                     </p>
                 </details>
-
-                <h2>Resumo</h2>
+</section>
+<section class="lesson-section lesson-summary" aria-labelledby="duration-modificada-renda-fixa-section-11">
+<h2 id="duration-modificada-renda-fixa-section-11">Resumo</h2>
 
                 <p>
                     A duration modificada transforma informações
@@ -554,8 +597,9 @@
                     e lembre-se de que a medida fornece
                     uma aproximação, não um preço garantido.
                 </p>
-
-                <h2>Referências e leitura complementar</h2>
+</section>
+<section class="lesson-section lesson-references" aria-labelledby="duration-modificada-renda-fixa-section-12">
+<h2 id="duration-modificada-renda-fixa-section-12">Referências e leitura complementar</h2>
 
                 <ul>
                     <li>
@@ -587,7 +631,8 @@
                         Em inglês.
                     </li>
                 </ul>
-            </div>
+</section>
+</div>
 
             <div class="diagnostic-actions">
                 <button

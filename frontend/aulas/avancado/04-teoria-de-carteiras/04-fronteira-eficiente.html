@@ -11,10 +11,11 @@
 
     <title>Fronteira eficiente | FINPATH</title>
 
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=mercado-intermediario-1">
+    <link rel="stylesheet" href="/styles/aulas/avancado/04-teoria-de-carteiras/04-fronteira-eficiente.css?v=1">
 </head>
 
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-fronteira-eficiente-carteiras-avancado">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -62,14 +63,18 @@
             data-lesson-id="140"
             aria-labelledby="lesson-title"
         >
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>
                     Teoria de carteiras
                 </span>
 
                 <h1 id="lesson-title" data-lesson-title>
                     Fronteira eficiente
-                </h1>
+                </h1><p class="lesson-hero-subtitle">Localize as combinações não dominadas e entenda por que eficiência no modelo e adequação ao investidor exigem análises diferentes.</p></div><div class="frontier-hero-panel"><span>No universo de dois ativos deste exemplo</span>
+    <div><span>Mínima variância global</span><strong>Carteira M</strong></div>
+    <div><span>Trecho eficiente</span><strong>M → T</strong></div>
+    <div class="frontier-hero-total"><span>Peso de A na fronteira</span><strong>20% a 100%</strong></div>
+    <small>M combina 20% em A e 80% em B. A fronteira inclui os pesos intermediários até T, totalmente aplicada em A.</small></div>
             </div>
 
             <p data-lesson-message role="status" aria-live="polite">
@@ -77,14 +82,14 @@
             </p>
 
             <div class="lesson-content" data-lesson-content hidden>
-                <p>
+                <p class="lesson-meta">
                     <strong>Nível:</strong> Avançado ·
                     <strong>Trilha:</strong> Análise de investimentos ·
                     <strong>Módulo:</strong> Teoria de carteiras ·
                     <strong>Aula:</strong> 4 de 7.
                 </p>
 
-                <p>
+                <p class="lesson-intro">
                     O modelo de Markowitz permite comparar
                     combinações de ativos.
                     Nesta aula, vamos identificar quais combinações
@@ -92,7 +97,14 @@
                     que não podem ser melhoradas simultaneamente.
                 </p>
 
-                <h2>Objetivos da aula</h2>
+                <nav class="frontier-index" aria-label="Nesta aula"><strong>Nesta aula</strong>
+<a href="#fronteira-eficiente-carteiras-avancado-section-3">Dominância</a>
+<a href="#fronteira-eficiente-carteiras-avancado-section-5">Carteiras do exemplo</a>
+<a href="#fronteira-eficiente-carteiras-avancado-section-7">Gráfico da fronteira</a>
+<a href="#fronteira-eficiente-carteiras-avancado-section-9">Meta de retorno</a>
+<a href="#fronteira-eficiente-carteiras-avancado-section-11">Adequação</a>
+<a href="#fronteira-eficiente-carteiras-avancado-section-12">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="fronteira-eficiente-carteiras-avancado-section-1">
+<h2 id="fronteira-eficiente-carteiras-avancado-section-1">Objetivos da aula</h2>
 
                 <ul>
                     <li>Entender o conjunto de carteiras possíveis.</li>
@@ -106,8 +118,9 @@
                     sem custos, tributos ou movimentações intermediárias.
                     O risco será medido pelo desvio-padrão dos retornos.
                 </p>
-
-                <h2>1. O conjunto de oportunidades</h2>
+</section>
+<section class="lesson-section " aria-labelledby="fronteira-eficiente-carteiras-avancado-section-2">
+<h2 id="fronteira-eficiente-carteiras-avancado-section-2">1. O conjunto de oportunidades</h2>
 
                 <p>
                     Cada combinação permitida de pesos produz
@@ -120,7 +133,7 @@
                     Em uma representação gráfica usual:
                 </p>
 
-                <ul>
+                <ul class="frontier-axes">
                     <li>
                         O eixo horizontal mostra
                         o desvio-padrão do retorno.
@@ -132,21 +145,22 @@
                     </li>
                 </ul>
 
-                <p>
+                <p class="frontier-note">
                     Ir para a direita significa maior volatilidade.
                     Subir significa maior retorno esperado.
                     Nenhum desses movimentos garante
                     o resultado que será realizado.
                 </p>
-
-                <h2>2. Quando uma carteira domina outra?</h2>
+</section>
+<section class="lesson-section frontier-document " aria-labelledby="fronteira-eficiente-carteiras-avancado-section-3">
+<h2 id="fronteira-eficiente-carteiras-avancado-section-3">2. Quando uma carteira domina outra?</h2>
 
                 <p>
                     Na comparação por média e variância,
                     uma carteira domina outra quando apresenta:
                 </p>
 
-                <ul>
+                <ul class="frontier-dominance-rules">
                     <li>Retorno esperado pelo menos igual.</li>
                     <li>Risco igual ou menor.</li>
                     <li>Melhora estrita em pelo menos um desses critérios.</li>
@@ -159,20 +173,21 @@
                     por esses critérios.
                 </p>
 
-                <p>
+                <p class="frontier-note">
                     A comparação pressupõe condições compatíveis,
                     incluindo horizonte e restrições.
                     Outros aspectos podem importar
                     para a decisão real.
                 </p>
-
-                <h2>3. Retomando os ativos A e B</h2>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="fronteira-eficiente-carteiras-avancado-section-4">
+<h2 id="fronteira-eficiente-carteiras-avancado-section-4">3. Retomando os ativos A e B</h2>
 
                 <p>
                     Na aula anterior, utilizamos:
                 </p>
 
-                <ul>
+                <ul class="frontier-model-data">
                     <li>
                         Ativo A: retorno esperado de 12%
                         e desvio-padrão de 20%.
@@ -191,25 +206,26 @@
                     Se w for o peso de A:
                 </p>
 
-                <p>
+                <p class="frontier-calculation">
                     <strong>Retorno esperado:</strong><br>
                     μₚ = 0,06 + 0,06w.
                 </p>
 
-                <p>
+                <p class="frontier-calculation">
                     <strong>Variância:</strong><br>
                     σₚ² = 0,05(w − 0,20)² + 0,008.
                 </p>
-
-                <h2>4. Comparando carteiras possíveis</h2>
+</section>
+<section class="lesson-section " aria-labelledby="fronteira-eficiente-carteiras-avancado-section-5">
+<h2 id="fronteira-eficiente-carteiras-avancado-section-5">4. Comparando carteiras possíveis</h2>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table frontier-portfolios-table"
                     role="region"
                     aria-label="Carteiras possíveis e classificação no exemplo"
                     tabindex="0"
                 >
-                    <table>
+                    <table><caption>Carteiras do mesmo modelo · retornos e riscos anuais</caption>
                         <thead>
                             <tr>
                                 <th scope="col">Carteira</th>
@@ -223,7 +239,7 @@
 
                         <tbody>
                             <tr>
-                                <th scope="row">P</th>
+                                <th scope="row" class="frontier-dominated-cell">P</th>
                                 <td>0%</td>
                                 <td>100%</td>
                                 <td>6%</td>
@@ -232,7 +248,7 @@
                             </tr>
 
                             <tr>
-                                <th scope="row">M</th>
+                                <th scope="row" class="frontier-minimum-cell">M</th>
                                 <td>20%</td>
                                 <td>80%</td>
                                 <td>7,2%</td>
@@ -279,19 +295,20 @@
                     </table>
                 </div>
 
-                <p>
+                <p class="frontier-note">
                     As classificações consideram todas as combinações
                     permitidas pelo exemplo, não apenas
                     as linhas apresentadas na tabela.
                 </p>
-
-                <h2>5. Por que P é dominada?</h2>
+</section>
+<section class="lesson-section frontier-dominance-section " aria-labelledby="fronteira-eficiente-carteiras-avancado-section-6">
+<h2 id="fronteira-eficiente-carteiras-avancado-section-6">5. Por que P é dominada?</h2>
 
                 <p>
                     Compare P e Q:
                 </p>
 
-                <ul>
+                <ul class="frontier-pq-data">
                     <li>P: retorno esperado de 6% e risco de 10%.</li>
                     <li>Q: retorno esperado de 8,4% e risco de 10%.</li>
                 </ul>
@@ -302,7 +319,7 @@
                     Portanto, Q domina P.
                 </p>
 
-                <p>
+                <p class="frontier-note">
                     M também domina P:
                     apresenta retorno esperado maior, de 7,2%,
                     e risco menor, de aproximadamente 8,94%.
@@ -313,8 +330,12 @@
                     não é necessário aceitar P para obter
                     um risco próximo de 10%.
                 </p>
-
-                <h2>6. Identificando a fronteira eficiente</h2>
+<div class="frontier-pq-comparison"><div><span>Carteira P · 100% em B</span><h3>6% de retorno esperado</h3><strong>σ = 10%</strong><p>É dominada por Q no exemplo.</p></div>
+<div><span>Carteira Q · 40% em A e 60% em B</span><h3>8,4% de retorno esperado</h3><strong>σ = 10%</strong><p>Mesmo risco de P e maior retorno esperado.</p></div></div>
+<p class="frontier-figure-note">A comparação usa o desvio-padrão anual e as mesmas estimativas e restrições. O retorno esperado de Q supera o de P em 2,4 pontos percentuais.</p>
+</section>
+<section class="lesson-section frontier-document " aria-labelledby="fronteira-eficiente-carteiras-avancado-section-7">
+<h2 id="fronteira-eficiente-carteiras-avancado-section-7">6. Identificando a fronteira eficiente</h2>
 
                 <p>
                     A fronteira eficiente reúne as carteiras
@@ -329,7 +350,7 @@
                     exige elevar também a volatilidade.
                 </p>
 
-                <p>
+                <p class="frontier-note">
                     Assim, as combinações de 20% até 100% em A
                     formam a fronteira eficiente deste exemplo.
                     Elas incluem os pontos M, Q, R, S e T
@@ -349,8 +370,25 @@
                     superior a partir do ponto de mínima variância,
                     respeitando os limites do conjunto disponível.
                 </p>
-
-                <h2>7. Mínima variância não significa maior retorno</h2>
+<figure class="frontier-chart"><figcaption>Fronteira eficiente do modelo: de M até T</figcaption>
+<svg viewBox="0 0 600 360" role="img" aria-labelledby="frontier-chart-title frontier-chart-description" focusable="false">
+<title id="frontier-chart-title">Trecho eficiente e trecho dominado nas combinações de A e B</title>
+<desc id="frontier-chart-description">Eixo horizontal: desvio-padrão anual. Eixo vertical: retorno esperado anual. A curva tracejada liga P, com risco de 10% e retorno esperado de 6%, a M, com risco aproximado de 8,94% e retorno de 7,2%. Esse trecho é dominado. A curva sólida eficiente começa em M e passa por Q, risco de 10% e retorno de 8,4%; R, risco de 11,18% e retorno de 9%; S, risco de 16,12% e retorno de 10,8%; até T, risco de 20% e retorno de 12%. As curvas incluem os pesos intermediários do modelo.</desc>
+<rect x="80" y="60" width="440" height="200" rx="10" class="frontier-plot-background"/>
+<path d="M80 160H520M300 60V260" class="frontier-plot-grid"/>
+<path d="M153.3333,260.0000 L151.5184,259.0000 L149.7407,258.0000 L148.0008,257.0000 L146.2992,256.0000 L144.6364,255.0000 L143.0131,254.0000 L141.4297,253.0000 L139.8868,252.0000 L138.3849,251.0000 L136.9245,250.0000 L135.5062,249.0000 L134.1305,248.0000 L132.7979,247.0000 L131.5088,246.0000 L130.2639,245.0000 L129.0634,244.0000 L127.9081,243.0000 L126.7982,242.0000 L125.7342,241.0000 L124.7166,240.0000 L123.7458,239.0000 L122.8222,238.0000 L121.9462,237.0000 L121.1181,236.0000 L120.3384,235.0000 L119.6073,234.0000 L118.9251,233.0000 L118.2923,232.0000 L117.7090,231.0000 L117.1755,230.0000 L116.6921,229.0000 L116.2590,228.0000 L115.8764,227.0000 L115.5444,226.0000 L115.2632,225.0000 L115.0330,224.0000 L114.8538,223.0000 L114.7258,222.0000 L114.6489,221.0000 L114.6233,220.0000" class="frontier-dominated-curve"/>
+<path d="M114.6233,220.0000 L114.6489,219.0000 L114.7258,218.0000 L114.8538,217.0000 L115.0330,216.0000 L115.2632,215.0000 L115.5444,214.0000 L115.8764,213.0000 L116.2590,212.0000 L116.6921,211.0000 L117.1755,210.0000 L117.7090,209.0000 L118.2923,208.0000 L118.9251,207.0000 L119.6073,206.0000 L120.3384,205.0000 L121.1181,204.0000 L121.9462,203.0000 L122.8222,202.0000 L123.7458,201.0000 L124.7166,200.0000 L125.7342,199.0000 L126.7982,198.0000 L127.9081,197.0000 L129.0634,196.0000 L130.2639,195.0000 L131.5088,194.0000 L132.7979,193.0000 L134.1305,192.0000 L135.5062,191.0000 L136.9245,190.0000 L138.3849,189.0000 L139.8868,188.0000 L141.4297,187.0000 L143.0131,186.0000 L144.6364,185.0000 L146.2992,184.0000 L148.0008,183.0000 L149.7407,182.0000 L151.5184,181.0000 L153.3333,180.0000 L155.1849,179.0000 L157.0726,178.0000 L158.9959,177.0000 L160.9541,176.0000 L162.9469,175.0000 L164.9736,174.0000 L167.0336,173.0000 L169.1265,172.0000 L171.2518,171.0000 L173.4088,170.0000 L175.5970,169.0000 L177.8160,168.0000 L180.0651,167.0000 L182.3440,166.0000 L184.6520,165.0000 L186.9888,164.0000 L189.3536,163.0000 L191.7462,162.0000 L194.1660,161.0000 L196.6125,160.0000 L199.0852,159.0000 L201.5837,158.0000 L204.1074,157.0000 L206.6561,156.0000 L209.2291,155.0000 L211.8261,154.0000 L214.4466,153.0000 L217.0902,152.0000 L219.7565,151.0000 L222.4450,150.0000 L225.1554,149.0000 L227.8872,148.0000 L230.6400,147.0000 L233.4136,146.0000 L236.2073,145.0000 L239.0210,144.0000 L241.8542,143.0000 L244.7066,142.0000 L247.5778,141.0000 L250.4674,140.0000 L253.3751,139.0000 L256.3007,138.0000 L259.2437,137.0000 L262.2038,136.0000 L265.1807,135.0000 L268.1741,134.0000 L271.1838,133.0000 L274.2093,132.0000 L277.2504,131.0000 L280.3068,130.0000 L283.3782,129.0000 L286.4644,128.0000 L289.5651,127.0000 L292.6800,126.0000 L295.8088,125.0000 L298.9513,124.0000 L302.1073,123.0000 L305.2765,122.0000 L308.4586,121.0000 L311.6534,120.0000 L314.8608,119.0000 L318.0804,118.0000 L321.3121,117.0000 L324.5555,116.0000 L327.8106,115.0000 L331.0772,114.0000 L334.3549,113.0000 L337.6436,112.0000 L340.9431,111.0000 L344.2532,110.0000 L347.5738,109.0000 L350.9046,108.0000 L354.2455,107.0000 L357.5962,106.0000 L360.9567,105.0000 L364.3267,104.0000 L367.7061,103.0000 L371.0947,102.0000 L374.4923,101.0000 L377.8989,100.0000 L381.3142,99.0000 L384.7381,98.0000 L388.1705,97.0000 L391.6111,96.0000 L395.0599,95.0000 L398.5168,94.0000 L401.9815,93.0000 L405.4540,92.0000 L408.9341,91.0000 L412.4218,90.0000 L415.9168,89.0000 L419.4190,88.0000 L422.9284,87.0000 L426.4448,86.0000 L429.9682,85.0000 L433.4983,84.0000 L437.0350,83.0000 L440.5784,82.0000 L444.1282,81.0000 L447.6844,80.0000 L451.2468,79.0000 L454.8154,78.0000 L458.3901,77.0000 L461.9707,76.0000 L465.5572,75.0000 L469.1495,74.0000 L472.7474,73.0000 L476.3510,72.0000 L479.9600,71.0000 L483.5745,70.0000 L487.1943,69.0000 L490.8194,68.0000 L494.4497,67.0000 L498.0850,66.0000 L501.7254,65.0000 L505.3707,64.0000 L509.0209,63.0000 L512.6759,62.0000 L516.3356,61.0000 L520.0000,60.0000" class="frontier-efficient-curve"/>
+<g class="frontier-plot-labels"><text x="80" y="26">Retorno esperado (% a.a.)</text>
+<text x="66" y="265" text-anchor="end">6</text><text x="66" y="165" text-anchor="end">9</text><text x="66" y="65" text-anchor="end">12</text>
+<text x="80" y="308" text-anchor="middle">8</text><text x="300" y="308" text-anchor="middle">14</text><text x="520" y="308" text-anchor="middle">20</text>
+<text x="300" y="345" text-anchor="middle">Desvio-padrão (% a.a.)</text></g><circle cx="153.3333" cy="260.0000" r="6" class="frontier-plot-point frontier-point-dominated"/><text x="153.3333" y="281.0000" text-anchor="middle" class="frontier-point-label">P</text><circle cx="114.6233" cy="220.0000" r="6" class="frontier-plot-point frontier-point-minimum"/><text x="99.6233" y="227.0000" text-anchor="end" class="frontier-point-label">M</text><circle cx="153.3333" cy="180.0000" r="6" class="frontier-plot-point"/><text x="138.3333" y="173.0000" text-anchor="end" class="frontier-point-label">Q</text><circle cx="196.6125" cy="160.0000" r="6" class="frontier-plot-point frontier-point-target"/><text x="211.6125" y="153.0000" text-anchor="start" class="frontier-point-label">R</text><circle cx="377.8989" cy="100.0000" r="6" class="frontier-plot-point"/><text x="391.8989" y="91.0000" text-anchor="start" class="frontier-point-label">S</text><circle cx="520.0000" cy="60.0000" r="6" class="frontier-plot-point"/><text x="523.0000" y="43.0000" text-anchor="middle" class="frontier-point-label">T</text></svg>
+<div class="frontier-chart-legend"><span><i class="frontier-key-efficient" aria-hidden="true"></i>Trecho eficiente · 20% a 100% em A</span>
+<span><i class="frontier-key-dominated" aria-hidden="true"></i>Trecho dominado · menos de 20% em A</span>
+<span><i class="frontier-key-target" aria-hidden="true"></i>R · menor variância com meta de 9%</span></div>
+<p>As curvas foram calculadas com μₚ = 0,06 + 0,06w e σₚ² = 0,05(w − 0,20)² + 0,008, para 0 ≤ w ≤ 1. Os pontos nomeados correspondem à tabela.</p></figure>
+</section>
+<section class="lesson-section " aria-labelledby="fronteira-eficiente-carteiras-avancado-section-8">
+<h2 id="fronteira-eficiente-carteiras-avancado-section-8">7. Mínima variância não significa maior retorno</h2>
 
                 <p>
                     M tem a menor volatilidade do exemplo,
@@ -364,13 +402,17 @@
                     T não domina M porque apresenta maior risco.
                 </p>
 
-                <p>
+                <p class="frontier-warning">
                     As duas são eficientes no conjunto analisado.
                     Isso não significa que sejam igualmente adequadas
                     a qualquer pessoa.
                 </p>
-
-                <h2>8. Uma meta não escolhe qualquer ponto</h2>
+<div class="frontier-tradeoffs"><div><span>Carteira M · mínima variância global</span><h3>Retorno esperado: 7,2%</h3><strong>σ ≈ 8,94%</strong><p>Menor volatilidade no conjunto do exemplo.</p></div>
+<div><span>Carteira T · 100% em A</span><h3>Retorno esperado: 12%</h3><strong>σ = 20%</strong><p>Maior retorno esperado acompanhado de maior volatilidade.</p></div></div>
+<p class="frontier-figure-note">M e T não dominam uma à outra pelos critérios analisados.</p>
+</section>
+<section class="lesson-section frontier-target-section " aria-labelledby="fronteira-eficiente-carteiras-avancado-section-9">
+<h2 id="fronteira-eficiente-carteiras-avancado-section-9">8. Uma meta não escolhe qualquer ponto</h2>
 
                 <p>
                     Suponha a exigência de retorno esperado
@@ -382,7 +424,7 @@
                     Pela fórmula:
                 </p>
 
-                <p>
+                <p class="frontier-calculation">
                     0,06 + 0,06w ≥ 0,09<br>
                     w ≥ 0,50.
                 </p>
@@ -393,21 +435,25 @@
                     50% em A e 50% em B.
                 </p>
 
-                <p>
+                <p class="frontier-note">
                     Escolher S ou T aumenta o retorno esperado,
                     mas também aumenta o risco estimado.
                     É necessário avaliar se essa troca
                     é compatível com o objetivo do investidor.
                 </p>
-
-                <h2>9. O que muda com novos ativos ou limites?</h2>
+<ol class="frontier-target-route"><li><span>Exigir retorno esperado mínimo</span><strong>μₚ ≥ 9%</strong><small>M e Q não atendem à meta.</small></li>
+<li><span>Aplicar a restrição aos pesos</span><strong>wₐ ≥ 50%</strong><small>0,06 + 0,06w ≥ 0,09.</small></li>
+<li><span>Menor variância entre os pesos permitidos</span><strong>Carteira R</strong><small>50% em A e 50% em B. Desvio-padrão de aproximadamente 11,18%.</small></li></ol>
+</section>
+<section class="lesson-section " aria-labelledby="fronteira-eficiente-carteiras-avancado-section-10">
+<h2 id="fronteira-eficiente-carteiras-avancado-section-10">9. O que muda com novos ativos ou limites?</h2>
 
                 <p>
                     A fronteira depende do universo disponível,
                     das estimativas e das restrições.
                 </p>
 
-                <ul>
+                <ul class="frontier-changes">
                     <li>
                         Adicionar um ativo pode criar
                         novas combinações mais favoráveis.
@@ -424,7 +470,7 @@
                     </li>
                 </ul>
 
-                <p>
+                <p class="frontier-note">
                     Se apenas adicionarmos uma opção de investimento,
                     mantendo os dados antigos e permitindo peso zero
                     no novo ativo, as carteiras anteriores
@@ -433,14 +479,15 @@
                     simplesmente por existir essa opção adicional.
                 </p>
 
-                <p>
+                <p class="frontier-warning">
                     Já mudanças nos dados, custos ou restrições
                     podem alterar a comparação.
                 </p>
+</section>
+<section class="lesson-section frontier-caution-section " aria-labelledby="fronteira-eficiente-carteiras-avancado-section-11">
+<h2 id="fronteira-eficiente-carteiras-avancado-section-11">10. Eficiência não é garantia</h2>
 
-                <h2>10. Eficiência não é garantia</h2>
-
-                <p>
+                <p class="frontier-warning">
                     Uma carteira eficiente é eficiente
                     em relação ao modelo utilizado.
                     Ela pode sofrer perdas e apresentar
@@ -452,7 +499,7 @@
                     examine também:
                 </p>
 
-                <ul>
+                <ul class="frontier-checklist">
                     <li>Necessidades de liquidez.</li>
                     <li>Horizonte e obrigações financeiras.</li>
                     <li>Concentração e exposição econômica.</li>
@@ -460,8 +507,9 @@
                     <li>Perdas em cenários de estresse.</li>
                     <li>Incerteza das estimativas.</li>
                 </ul>
-
-                <h2>11. Atividade de reflexão</h2>
+</section>
+<section class="lesson-section lesson-activity " aria-labelledby="fronteira-eficiente-carteiras-avancado-section-12">
+<h2 id="fronteira-eficiente-carteiras-avancado-section-12">11. Atividade de reflexão</h2>
 
                 <p>
                     Considere apenas estas três alternativas
@@ -469,12 +517,12 @@
                 </p>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table frontier-task-table"
                     role="region"
                     aria-label="Alternativas da atividade de reflexão"
                     tabindex="0"
                 >
-                    <table>
+                    <table><caption>Exercício separado · apenas X, Y e Z</caption>
                         <thead>
                             <tr>
                                 <th scope="col">Alternativa</th>
@@ -505,7 +553,7 @@
                     </table>
                 </div>
 
-                <ol>
+                <ol class="frontier-task-steps">
                     <li>Alguma alternativa domina X?</li>
                     <li>Y domina Z?</li>
                     <li>Z domina Y?</li>
@@ -515,7 +563,7 @@
                     </li>
                 </ol>
 
-                <details>
+                <details class="frontier-answer">
                     <summary>Conferir o raciocínio</summary>
 
                     <p>
@@ -543,8 +591,9 @@
                         combinações permitidas.
                     </p>
                 </details>
-
-                <h2>Resumo da aula</h2>
+</section>
+<section class="lesson-section lesson-summary " aria-labelledby="fronteira-eficiente-carteiras-avancado-section-13">
+<h2 id="fronteira-eficiente-carteiras-avancado-section-13">Resumo da aula</h2>
 
                 <ul>
                     <li>Carteiras dominadas têm alternativas superiores.</li>
@@ -558,8 +607,9 @@
                     Na próxima aula, estudaremos
                     <strong>escolha da carteira e restrições</strong>.
                 </p>
-
-                <h2>Referências para aprofundamento</h2>
+</section>
+<section class="lesson-section lesson-references " aria-labelledby="fronteira-eficiente-carteiras-avancado-section-14">
+<h2 id="fronteira-eficiente-carteiras-avancado-section-14">Referências para aprofundamento</h2>
 
                 <ul>
                     <li>
@@ -589,29 +639,30 @@
                         </a>.
                     </li>
                 </ul>
-            </div>
+</section>
+</div>
 
-            <button
+            <div class="diagnostic-actions"><button
                 class="auth-submit"
                 type="button"
                 data-complete-lesson
                 disabled
             >
                 Verificando progresso...
-            </button>
+            </button></div>
 
             <p data-lesson-progress role="status" aria-live="polite"></p>
 
             <div class="result-actions">
                 <a
-                    class="secondary-button"
+                    class="secondary-action"
                     href="/aulas/avancado/04-teoria-de-carteiras/03-modelo-de-markowitz.html"
                 >
                     Aula anterior
                 </a>
 
                 <a
-                    class="primary-button"
+                    class="secondary-action"
                     href="/aulas.html?moduloId=1011"
                     data-lesson-back
                 >

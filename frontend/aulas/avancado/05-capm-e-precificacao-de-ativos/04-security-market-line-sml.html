@@ -11,10 +11,11 @@
 
     <title>Security Market Line — SML | FINPATH</title>
 
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=mercado-intermediario-1">
+    <link rel="stylesheet" href="/styles/aulas/avancado/05-capm-e-precificacao-de-ativos/04-security-market-line-sml.css?v=1">
 </head>
 
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-security-market-line-capm-avancado">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -62,14 +63,18 @@
             data-lesson-id="147"
             aria-labelledby="lesson-title"
         >
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>
                     CAPM e precificação de ativos
                 </span>
 
                 <h1 id="lesson-title" data-lesson-title>
                     Security Market Line — SML
-                </h1>
+                </h1><p class="lesson-hero-subtitle">Leia a relação entre beta e retorno exigido e compare projeções independentes com a linha de referência do CAPM.</p></div><div class="sml-hero-panel"><span>SML do exemplo · taxas anuais nominais</span>
+    <div><span>Intercepto: taxa livre de risco</span><strong>5%</strong></div>
+    <div><span>Inclinação: prêmio de mercado</span><strong>6 p.p.</strong></div>
+    <div class="sml-hero-total"><span>Retorno exigido para β = 1,20</span><strong>12,2%</strong></div>
+    <small>k = 0,05 + 0,06β. No eixo horizontal está o beta; no vertical, o retorno. A posição no gráfico não garante um resultado.</small></div>
             </div>
 
             <p data-lesson-message role="status" aria-live="polite">
@@ -77,21 +82,28 @@
             </p>
 
             <div class="lesson-content" data-lesson-content hidden>
-                <p>
+                <p class="lesson-meta">
                     <strong>Nível:</strong> Avançado ·
                     <strong>Trilha:</strong> Análise de investimentos ·
                     <strong>Módulo:</strong> CAPM e precificação de ativos ·
                     <strong>Aula:</strong> 4 de 7.
                 </p>
 
-                <p>
+                <p class="lesson-intro">
                     Na aula anterior, calculamos o retorno exigido
                     pelo CAPM. Agora vamos representar essa relação
                     em um gráfico e utilizá-la como referência
                     para comparar projeções.
                 </p>
 
-                <h2>Objetivos da aula</h2>
+                <nav class="sml-index" aria-label="Nesta aula"><strong>Nesta aula</strong>
+<a href="#security-market-line-capm-avancado-section-2">Eixos da SML</a>
+<a href="#security-market-line-capm-avancado-section-4">Gráfico</a>
+<a href="#security-market-line-capm-avancado-section-5">Projeção A</a>
+<a href="#security-market-line-capm-avancado-section-6">Projeção B</a>
+<a href="#security-market-line-capm-avancado-section-9">Mudanças na reta</a>
+<a href="#security-market-line-capm-avancado-section-11">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="security-market-line-capm-avancado-section-1">
+<h2 id="security-market-line-capm-avancado-section-1">Objetivos da aula</h2>
 
                 <ul>
                     <li>Identificar os eixos da SML.</li>
@@ -105,21 +117,22 @@
                     Utilizamos taxas anuais nominais na mesma moeda,
                     sem custos ou tributos.
                 </p>
-
-                <h2>1. O que é a SML?</h2>
+</section>
+<section class="lesson-section sml-document " aria-labelledby="security-market-line-capm-avancado-section-2">
+<h2 id="security-market-line-capm-avancado-section-2">1. O que é a SML?</h2>
 
                 <p>
                     A Security Market Line, ou linha de mercado
                     de títulos, representa a equação do CAPM:
                 </p>
 
-                <p>
+                <p class="sml-formula">
                     <strong>
                         kᵢ = R𝒇 + βᵢ × [E(Rₘ) − R𝒇].
                     </strong>
                 </p>
 
-                <ul>
+                <ul class="sml-axes">
                     <li>
                         <strong>Eixo horizontal:</strong>
                         beta, a medida de exposição ao mercado.
@@ -132,36 +145,36 @@
                     </li>
                 </ul>
 
-                <p>
+                <p class="sml-note">
                     A SML utiliza beta, não desvio-padrão.
                     Ela não é o gráfico da fronteira eficiente
                     estudado no módulo anterior.
                 </p>
+</section>
+<section class="lesson-section " aria-labelledby="security-market-line-capm-avancado-section-3">
+<h2 id="security-market-line-capm-avancado-section-3">2. Intercepto e inclinação</h2>
 
-                <h2>2. Intercepto e inclinação</h2>
-
-                <p>
+                <div class="sml-parameters"><div><h3>Intercepto</h3><p>
                     Quando o beta é zero, o retorno indicado
                     pela equação é a taxa livre de risco.
                     Esse é o intercepto da reta.
-                </p>
-
-                <p>
+                </p></div><div><h3>Inclinação</h3><p>
                     A inclinação corresponde ao prêmio esperado
                     de mercado: E(Rₘ) − R𝒇.
                     Com prêmio positivo, a reta é crescente.
-                </p>
+                </p></div></div>
 
                 <p>
                     Para beta igual a 1, o retorno indicado
                     é E(Rₘ), pois:
                 </p>
 
-                <p>
+                <p class="sml-formula">
                     R𝒇 + 1 × [E(Rₘ) − R𝒇] = E(Rₘ).
                 </p>
-
-                <h2>3. Construindo uma SML</h2>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="security-market-line-capm-avancado-section-4">
+<h2 id="security-market-line-capm-avancado-section-4">3. Construindo uma SML</h2>
 
                 <p>
                     Considere taxa livre de risco de 5%
@@ -169,18 +182,18 @@
                     O prêmio de mercado é de 6 pontos percentuais.
                 </p>
 
-                <p>
+                <p class="sml-calculation">
                     <strong>Equação do exemplo:</strong><br>
                     k = 0,05 + 0,06β.
                 </p>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table sml-points-table"
                     role="region"
                     aria-label="Pontos da SML do exemplo"
                     tabindex="0"
                 >
-                    <table>
+                    <table><caption>Pontos da equação k = 0,05 + 0,06β</caption>
                         <thead>
                             <tr>
                                 <th scope="col">Beta</th>
@@ -205,7 +218,7 @@
                             </tr>
 
                             <tr>
-                                <th scope="row">1,20</th>
+                                <th scope="row" class="sml-example-beta">1,20</th>
                                 <td>12,2%</td>
                             </tr>
 
@@ -217,19 +230,10 @@
                     </table>
                 </div>
 
-                <figure>
-                    <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        viewBox="0 0 640 380"
-                        width="100%"
-                        role="img"
-                        aria-labelledby="sml-chart-title sml-chart-description"
-                    >
-                        <title id="sml-chart-title">
+                <figure class="sml-chart"><h3>Mesmo beta, retornos diferentes</h3>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 400" role="img" aria-labelledby="sml-chart-title sml-chart-description" focusable="false"><title id="sml-chart-title">
                             Security Market Line do exemplo
-                        </title>
-
-                        <desc id="sml-chart-description">
+                        </title><desc id="sml-chart-description">
                             A reta começa em beta zero e retorno de 5%.
                             Passa por beta 1 e retorno de 11%.
                             Para beta 1,2, o retorno exigido é 12,2%.
@@ -237,77 +241,20 @@
                             fica acima da reta e a projeção B de 10%
                             fica abaixo.
                         </desc>
-
-                        <rect
-                            x="0" y="0" width="640" height="380"
-                            fill="#ffffff"
-                        />
-
-                        <g
-                            stroke="#e2e8f0"
-                            stroke-width="1"
-                        >
-                            <line x1="80" y1="300" x2="560" y2="300" />
-                            <line x1="80" y1="225" x2="560" y2="225" />
-                            <line x1="80" y1="150" x2="560" y2="150" />
-                            <line x1="80" y1="75" x2="560" y2="75" />
-                        </g>
-
-                        <g stroke="#475569" stroke-width="2">
-                            <line x1="80" y1="45" x2="80" y2="315" />
-                            <line x1="80" y1="315" x2="570" y2="315" />
-                        </g>
-
-                        <g
-                            fill="#334155"
-                            font-family="Arial, sans-serif"
-                            font-size="16"
-                        >
-                            <text x="35" y="305">5%</text>
-                            <text x="35" y="230">8%</text>
-                            <text x="25" y="155">11%</text>
-                            <text x="25" y="80">14%</text>
-
-                            <text x="75" y="340">0</text>
-                            <text x="225" y="340">0,5</text>
-                            <text x="385" y="340">1</text>
-                            <text x="535" y="340">1,5</text>
-
-                            <text x="80" y="25">Retorno anual</text>
-                            <text x="550" y="368">Beta</text>
-                        </g>
-
-                        <line
-                            x1="80" y1="300"
-                            x2="545" y2="75"
-                            stroke="#2563eb"
-                            stroke-width="4"
-                        />
-
-                        <line
-                            x1="452" y1="75"
-                            x2="452" y2="315"
-                            stroke="#94a3b8"
-                            stroke-width="1.5"
-                            stroke-dasharray="6 5"
-                        />
-
-                        <circle cx="452" cy="120" r="6" fill="#2563eb" />
-                        <circle cx="452" cy="75" r="6" fill="#15803d" />
-                        <circle cx="452" cy="175" r="6" fill="#b91c1c" />
-
-                        <g
-                            fill="#0f172a"
-                            font-family="Arial, sans-serif"
-                            font-size="15"
-                        >
-                            <text x="465" y="68">A: 14%</text>
-                            <text x="465" y="126">CAPM: 12,2%</text>
-                            <text x="465" y="194">B: 10%</text>
-                            <text x="435" y="340">1,2</text>
-                            <text x="295" y="180">SML</text>
-                        </g>
-                    </svg>
+<rect x="80" y="60" width="440" height="250" rx="10" class="sml-plot-background"/>
+<path d="M80 310H520M80 235H520M80 160H520M80 85H520" class="sml-plot-grid"/>
+<path d="M80 310L520 85" class="sml-plot-line"/>
+<path d="M432 85V325" class="sml-beta-guide"/>
+<g class="sml-axis-labels"><text x="80" y="26">Retorno anual (%)</text>
+<text x="64" y="315" text-anchor="end">5%</text><text x="64" y="240" text-anchor="end">8%</text><text x="64" y="165" text-anchor="end">11%</text><text x="64" y="90" text-anchor="end">14%</text>
+<text x="80" y="350" text-anchor="middle">0</text><text x="226.666667" y="350" text-anchor="middle">0,5</text><text x="373.333333" y="350" text-anchor="middle">1</text><text x="432" y="350" text-anchor="middle">1,2</text><text x="520" y="350" text-anchor="middle">1,5</text><text x="520" y="390" text-anchor="end">Beta</text></g>
+<circle cx="432" cy="130" r="6" class="sml-point-capm"/>
+<circle cx="432" cy="85" r="6" class="sml-point-above"/>
+<circle cx="432" cy="185" r="6" class="sml-point-below"/>
+<g class="sml-point-labels"><text x="449" y="90">A</text><text x="449" y="135">CAPM</text><text x="449" y="190">B</text></g>
+</svg><dl class="sml-chart-points"><div><dt>A · projeção independente</dt><dd>14%</dd><small>1,8 p.p. acima da SML.</small></div>
+<div><dt>CAPM · retorno exigido</dt><dd>12,2%</dd><small>Referência para beta de 1,20.</small></div>
+<div><dt>B · projeção independente</dt><dd>10%</dd><small>2,2 p.p. abaixo da SML.</small></div></dl>
 
                     <figcaption>
                         Para o mesmo beta de 1,20,
@@ -317,65 +264,68 @@
                         o intervalo relevante ao exemplo.
                     </figcaption>
                 </figure>
-
-                <h2>4. Projeção acima da reta</h2>
+</section>
+<section class="lesson-section sml-above-section " aria-labelledby="security-market-line-capm-avancado-section-5">
+<h2 id="security-market-line-capm-avancado-section-5">4. Projeção acima da reta</h2>
 
                 <p>
                     Suponha que uma análise independente projete
                     retorno de 14% para um ativo com beta de 1,20.
                 </p>
 
-                <p>
+                <p class="sml-calculation">
                     <strong>Retorno exigido pelo CAPM:</strong><br>
                     5% + 1,20 × 6% = 12,2%.
                 </p>
 
-                <p>
+                <p class="sml-calculation">
                     <strong>Diferença projetada:</strong><br>
                     14% − 12,2% = 1,8 ponto percentual.
                 </p>
 
-                <p>
+                <p class="sml-note">
                     A projeção fica acima da SML.
                     Se o CAPM, o beta e a projeção estiverem
                     adequados, isso pode indicar um preço
                     inferior ao valor compatível com essas hipóteses.
                 </p>
 
-                <p>
+                <p class="sml-warning">
                     Essa interpretação é condicional.
                     A diferença também pode decorrer
                     de uma projeção otimista ou de uma
                     estimativa inadequada de risco.
                 </p>
-
-                <h2>5. Projeção abaixo da reta</h2>
+</section>
+<section class="lesson-section sml-below-section " aria-labelledby="security-market-line-capm-avancado-section-6">
+<h2 id="security-market-line-capm-avancado-section-6">5. Projeção abaixo da reta</h2>
 
                 <p>
                     Agora considere retorno projetado de 10%,
                     mantendo o beta de 1,20.
                 </p>
 
-                <p>
+                <p class="sml-calculation">
                     <strong>Diferença projetada:</strong><br>
                     10% − 12,2% = −2,2 pontos percentuais.
                 </p>
 
-                <p>
+                <p class="sml-note">
                     A projeção fica abaixo da SML.
                     Sob as mesmas condições de validade,
                     o preço pode estar acima do valor
                     compatível com o retorno exigido.
                 </p>
 
-                <p>
+                <p class="sml-warning">
                     Estar acima ou abaixo da reta não constitui,
                     sozinho, uma decisão de compra ou venda.
                     É necessário revisar dados, hipóteses,
                     custos e condições do investimento.
                 </p>
-
-                <h2>6. Acima da SML não significa preço mais alto</h2>
+</section>
+<section class="lesson-section sml-price-section " aria-labelledby="security-market-line-capm-avancado-section-7">
+<h2 id="security-market-line-capm-avancado-section-7">6. Acima da SML não significa preço mais alto</h2>
 
                 <p>
                     O eixo vertical mostra retorno,
@@ -393,12 +343,13 @@
                     a interpretação de possível subavaliação.
                 </p>
 
-                <p>
+                <p class="sml-note">
                     Não confunda a posição vertical do ponto
                     com o nível do preço do ativo.
                 </p>
-
-                <h2>7. Equilíbrio e projeções independentes</h2>
+</section>
+<section class="lesson-section " aria-labelledby="security-market-line-capm-avancado-section-8">
+<h2 id="security-market-line-capm-avancado-section-8">7. Equilíbrio e projeções independentes</h2>
 
                 <p>
                     No equilíbrio do CAPM, os retornos esperados
@@ -408,111 +359,106 @@
                     com uma estimativa independente.
                 </p>
 
-                <p>
+                <p class="sml-note">
                     Essa estimativa não se torna verdadeira
                     simplesmente por ter sido colocada no gráfico.
                     A divergência é um ponto de investigação.
                 </p>
 
-                <p>
+                <p class="sml-warning">
                     Também não basta usar o retorno passado
                     de um único ano e chamar a diferença
                     de oportunidade futura.
                     Retorno realizado e retorno esperado
                     são informações diferentes.
                 </p>
+</section>
+<section class="lesson-section sml-document " aria-labelledby="security-market-line-capm-avancado-section-9">
+<h2 id="security-market-line-capm-avancado-section-9">8. Como a reta pode mudar?</h2>
 
-                <h2>8. Como a reta pode mudar?</h2>
-
-                <p>
+                <div class="sml-changes"><div><h3>Deslocamento paralelo</h3><p>
                     Se a taxa livre de risco subir de 5% para 6%
                     e o prêmio de mercado permanecer em
                     6 pontos percentuais, a nova equação será:
-                </p>
-
-                <p>
+                </p><p class="sml-formula">
                     <strong>k = 0,06 + 0,06β.</strong>
-                </p>
-
-                <p>
+                </p><p>
                     A reta se desloca para cima de forma paralela.
                     Nesse caso, o retorno esperado do mercado
                     passa a ser 12%.
-                </p>
-
-                <p>
+                </p></div><div><h3>Maior inclinação</h3><p>
                     Se a taxa livre de risco continuar em 5%
                     e o prêmio aumentar para 7 pontos percentuais:
-                </p>
-
-                <p>
+                </p><p class="sml-formula">
                     <strong>k = 0,05 + 0,07β.</strong>
-                </p>
-
-                <p>
+                </p><p>
                     O intercepto permanece igual,
                     mas a inclinação aumenta.
-                </p>
+                </p></div></div>
 
-                <p>
+                <p class="sml-note">
                     Se a taxa livre de risco mudar enquanto
                     o retorno esperado total do mercado
                     permanecer constante, o prêmio também muda.
                     Por isso, sempre informe o que foi
                     mantido constante na comparação.
                 </p>
+<figure class="sml-change-comparison"><figcaption>Comparação em β = 1,20 · alterações separadas</figcaption>
+<dl class="sml-change-values"><div><dt>SML original</dt><dd>12,2%</dd><small>R𝒇 = 5% · prêmio = 6 p.p.</small></div>
+<div><dt>Maior taxa livre de risco</dt><dd>13,2%</dd><small>R𝒇 = 6% · prêmio mantido em 6 p.p.</small></div>
+<div><dt>Maior prêmio de mercado</dt><dd>13,4%</dd><small>R𝒇 mantida em 5% · prêmio = 7 p.p.</small></div></dl></figure>
+</section>
+<section class="lesson-section sml-document " aria-labelledby="security-market-line-capm-avancado-section-10">
+<h2 id="security-market-line-capm-avancado-section-10">9. SML e CML são diferentes</h2>
 
-                <h2>9. SML e CML são diferentes</h2>
-
-                <p>
+                <div class="sml-versus-cml"><div><h3>SML · eixo de beta</h3><p>
                     A SML utiliza beta no eixo horizontal
                     e a relação de precificação do CAPM
                     pode ser aplicada a ativos e carteiras.
-                </p>
-
-                <p>
+                </p></div><div><h3>CML · eixo de desvio-padrão</h3><p>
                     A Capital Market Line, ou CML,
                     utiliza desvio-padrão e descreve
                     combinações eficientes com a carteira
                     de mercado e o ativo livre de risco,
                     sob as hipóteses do modelo.
-                </p>
+                </p></div></div>
 
-                <p>
+                <p class="sml-note">
                     A próxima aula será dedicada à CML.
                     O primeiro cuidado é não trocar
                     beta e volatilidade nos gráficos.
                 </p>
-
-                <h2>10. Atividade de reflexão</h2>
+</section>
+<section class="lesson-section lesson-activity " aria-labelledby="security-market-line-capm-avancado-section-11">
+<h2 id="security-market-line-capm-avancado-section-11">10. Atividade de reflexão</h2>
 
                 <p>
                     Considere:
                 </p>
 
-                <ul>
+                <ul class="sml-task-data">
                     <li>Taxa livre de risco: 4%.</li>
                     <li>Prêmio esperado de mercado: 5 pontos percentuais.</li>
                     <li>Beta do ativo: 0,80.</li>
                     <li>Retorno projetado por uma análise: 9,5%.</li>
                 </ul>
 
-                <ol>
+                <ol class="sml-task-steps">
                     <li>Qual é o retorno exigido pelo CAPM?</li>
                     <li>A projeção fica acima ou abaixo da SML?</li>
                     <li>Qual é a diferença em pontos percentuais?</li>
                     <li>A diferença garante um ganho futuro?</li>
                 </ol>
 
-                <details>
+                <details class="sml-answer">
                     <summary>Conferir o raciocínio</summary>
 
-                    <p>
+                    <p class="sml-calculation">
                         <strong>Retorno exigido:</strong><br>
                         k = 4% + 0,80 × 5% = 8%.
                     </p>
 
-                    <p>
+                    <p class="sml-calculation">
                         <strong>Diferença:</strong><br>
                         9,5% − 8% = 1,5 ponto percentual.
                     </p>
@@ -530,8 +476,9 @@
                         diferente da projeção.
                     </p>
                 </details>
-
-                <h2>Resumo da aula</h2>
+</section>
+<section class="lesson-section lesson-summary " aria-labelledby="security-market-line-capm-avancado-section-12">
+<h2 id="security-market-line-capm-avancado-section-12">Resumo da aula</h2>
 
                 <ul>
                     <li>A SML representa graficamente o CAPM.</li>
@@ -545,8 +492,9 @@
                     Na próxima aula, estudaremos
                     <strong>Capital Market Line — CML</strong>.
                 </p>
-
-                <h2>Referências para aprofundamento</h2>
+</section>
+<section class="lesson-section lesson-references " aria-labelledby="security-market-line-capm-avancado-section-13">
+<h2 id="security-market-line-capm-avancado-section-13">Referências para aprofundamento</h2>
 
                 <ul>
                     <li>
@@ -576,29 +524,30 @@
                         </a>.
                     </li>
                 </ul>
-            </div>
+</section>
+</div>
 
-            <button
+            <div class="diagnostic-actions"><button
                 class="auth-submit"
                 type="button"
                 data-complete-lesson
                 disabled
             >
                 Verificando progresso...
-            </button>
+            </button></div>
 
             <p data-lesson-progress role="status" aria-live="polite"></p>
 
             <div class="result-actions">
                 <a
-                    class="secondary-button"
+                    class="secondary-action"
                     href="/aulas/avancado/05-capm-e-precificacao-de-ativos/03-capm-e-retorno-exigido.html"
                 >
                     Aula anterior
                 </a>
 
                 <a
-                    class="primary-button"
+                    class="secondary-action"
                     href="/aulas.html?moduloId=1012"
                     data-lesson-back
                 >

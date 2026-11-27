@@ -10,10 +10,11 @@
 
     <title>Convexidade | FINPATH</title>
 
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=mercado-intermediario-1">
+    <link rel="stylesheet" href="/styles/aulas/avancado/01-avaliacao-de-renda-fixa/07-convexidade.css?v=1">
 </head>
 
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-convexidade-renda-fixa">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -61,14 +62,18 @@
             data-lesson-id="118"
             aria-labelledby="lesson-title"
         >
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>
                     Avaliação de renda fixa
                 </span>
 
                 <h1 id="lesson-title" data-lesson-title>
                     Convexidade
-                </h1>
+                </h1><p class="lesson-hero-subtitle">Acrescente a curvatura à estimativa linear e compare o resultado com o novo desconto dos pagamentos.</p></div><div class="convex-hero-panel"><span>Título das aulas anteriores · YTM inicial de 10%</span>
+    <div><span>Preço inicial</span><strong>R$ 1.000</strong></div>
+    <div><span>Duration modificada</span><strong>≈ 2,486852</strong></div>
+    <div class="convex-hero-total"><span>Convexidade</span><strong>≈ 8,756232</strong></div>
+    <small>Pagamentos anuais fixos e YTM efetiva anual. Exemplo hipotético, sem custos, impostos ou inadimplência.</small></div>
             </div>
 
             <p data-lesson-message role="status" aria-live="polite">
@@ -76,14 +81,14 @@
             </p>
 
             <div class="lesson-content" data-lesson-content hidden>
-                <p>
+                <p class="lesson-meta">
                     <strong>Nível:</strong> Avançado ·
                     <strong>Trilha:</strong> Análise de investimentos ·
                     <strong>Módulo:</strong> Avaliação de renda fixa ·
                     <strong>Aula:</strong> 7 de 8.
                 </p>
 
-                <p>
+                <p class="lesson-intro">
                     Na aula anterior, estimamos mudanças de preço
                     utilizando a duration modificada.
                     A aproximação foi útil, mas não coincidiu
@@ -91,7 +96,11 @@
                     A convexidade ajuda a explicar e reduzir essa diferença.
                 </p>
 
-                <h2>Objetivos da aula</h2>
+                <nav class="convex-index" aria-label="Nesta aula"><strong>Nesta aula</strong>
+<a href="#convexidade-renda-fixa-section-2">Reta e curva</a><a href="#convexidade-renda-fixa-section-3">Fórmula</a>
+<a href="#convexidade-renda-fixa-section-5">Duration + convexidade</a><a href="#convexidade-renda-fixa-section-6">Comparação dos preços</a>
+<a href="#convexidade-renda-fixa-section-7">Alta e queda</a><a href="#convexidade-renda-fixa-section-10">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="convexidade-renda-fixa-section-1">
+<h2 id="convexidade-renda-fixa-section-1">Objetivos da aula</h2>
 
                 <ul>
                     <li>Entender a curvatura da relação entre preço e taxa.</li>
@@ -108,8 +117,9 @@
                     de avaliação e desconsideramos custos,
                     impostos e inadimplência.
                 </p>
-
-                <h2>1. Por que a duration não fornece o preço exato?</h2>
+</section>
+<section class="lesson-section convex-document " aria-labelledby="convexidade-renda-fixa-section-2">
+<h2 id="convexidade-renda-fixa-section-2">1. Por que a duration não fornece o preço exato?</h2>
 
                 <p>
                     A duration modificada utiliza uma aproximação
@@ -136,21 +146,36 @@
                     A combinação continua sendo uma aproximação.
                 </blockquote>
 
-                <h2>2. Fórmula da convexidade</h2>
+<figure class="convex-graph"><figcaption>Inclinação local e curvatura são informações diferentes</figcaption>
+<svg viewBox="0 0 640 310" role="img" aria-labelledby="convex-graph-title convex-graph-desc" focusable="false">
+<title id="convex-graph-title">Esquema da relação entre preço e taxa com convexidade positiva</title>
+<desc id="convex-graph-desc">Uma curva de preço decrescente e convexa fica acima da sua reta tangente, tocando-a na taxa de referência. A reta representa a aproximação linear local da duration. O desenho é ilustrativo, sem escala numérica.</desc>
+<path class="convex-axis" d="M50 30V260H610"/>
+<path class="convex-reference" d="M330 150V260"/>
+<path class="convex-tangent" d="M80 80L580 220"/>
+<path class="convex-curve" d="M80 55Q330 175 580 195"/>
+<circle class="convex-point" cx="330" cy="150" r="6"/>
+<g class="convex-labels"><text x="50" y="18">Preço</text><text x="610" y="288" text-anchor="end">Taxa</text>
+<text x="330" y="288" text-anchor="middle">Taxa de referência</text></g></svg>
+<ul class="convex-legend"><li><span aria-hidden="true"></span>Curva de preço</li><li><span aria-hidden="true"></span>Aproximação linear da duration</li></ul>
+<p>Esquema ilustrativo, sem escala numérica. O ajuste de convexidade acrescenta informação à estimativa local; a combinação continua sendo uma aproximação.</p></figure>
+</section>
+<section class="lesson-section " aria-labelledby="convexidade-renda-fixa-section-3">
+<h2 id="convexidade-renda-fixa-section-3">2. Fórmula da convexidade</h2>
 
                 <p>
                     Para pagamentos anuais e YTM anual efetiva y,
                     utilizaremos a convexidade normalizada:
                 </p>
 
-                <p>
+                <p class="convex-formula">
                     <strong>
                         C = Σ [t × (t + 1) × FC<sub>t</sub>
                         ÷ (1 + y)<sup>t + 2</sup>] ÷ P
                     </strong>
                 </p>
 
-                <ul>
+                <ul class="convex-variables">
                     <li>
                         <strong>C:</strong>
                         convexidade na convenção apresentada.
@@ -173,7 +198,7 @@
                     </li>
                 </ul>
 
-                <p>
+                <p class="convex-note">
                     Nesta definição, C corresponde à segunda derivada
                     do preço em relação à taxa, dividida pelo preço.
                     Não é uma porcentagem de retorno nem um prazo
@@ -186,8 +211,9 @@
                     para a mesma variável de taxa empregada
                     na duration e na variação Δy.
                 </p>
-
-                <h2>3. Exemplo: o mesmo título das aulas anteriores</h2>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="convexidade-renda-fixa-section-4">
+<h2 id="convexidade-renda-fixa-section-4">3. Exemplo: o mesmo título das aulas anteriores</h2>
 
                 <p>
                     Considere nominal de R$ 1.000,
@@ -252,7 +278,7 @@
                     e dividindo pelo preço:
                 </p>
 
-                <p>
+                <p class="convex-calculation">
                     C ≈ 8.756,232498 ÷ 1.000<br>
                     <strong>C ≈ 8,756232.</strong>
                 </p>
@@ -262,14 +288,15 @@
                     Mantenha mais casas decimais durante os cálculos
                     e arredonde os resultados finais.
                 </p>
-
-                <h2>4. Combinando duration e convexidade</h2>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="convexidade-renda-fixa-section-5">
+<h2 id="convexidade-renda-fixa-section-5">4. Combinando duration e convexidade</h2>
 
                 <p>
                     A estimativa da variação relativa do preço é:
                 </p>
 
-                <p>
+                <p class="convex-formula">
                     <strong>
                         ΔP ÷ P ≈
                         −D<sub>mod</sub> × Δy
@@ -287,7 +314,7 @@
                     Para estimar o novo preço:
                 </p>
 
-                <p>
+                <p class="convex-formula">
                     <strong>
                         P<sub>novo</sub> ≈
                         P × [1 − D<sub>mod</sub> × Δy
@@ -303,23 +330,23 @@
                     <strong>Δy = 0,01.</strong>
                 </p>
 
-                <p>
+                <p class="convex-calculation convex-linear-effect">
                     Efeito da duration:<br>
                     −2,486852 × 0,01 ≈ −0,02486852.
                 </p>
 
-                <p>
+                <p class="convex-calculation convex-curvature-effect">
                     Ajuste de convexidade:<br>
                     ½ × 8,756232 × 0,01² ≈ 0,00043781.
                 </p>
 
-                <p>
+                <p class="convex-calculation">
                     Variação relativa combinada:<br>
                     −0,02486852 + 0,00043781 ≈ −0,02443071.<br>
                     <strong>Variação aproximada: −2,4431%.</strong>
                 </p>
 
-                <p>
+                <p class="convex-calculation">
                     P<sub>novo</sub> ≈
                     1.000 × (1 − 0,02443071).<br>
                     <strong>P<sub>novo</sub> ≈ R$ 975,57.</strong>
@@ -333,7 +360,11 @@
                     a estimativa do valor reprecificado.
                 </p>
 
-                <h2>5. Comparando diferentes mudanças de taxa</h2>
+<div class="convex-result"><span>YTM de 10% para 11% · Δy = +0,01</span><strong>Preço estimado ≈ R$ 975,57</strong>
+<p>Duration e convexidade combinadas. O resultado considera a mesma data, os mesmos pagamentos e a convenção anual da aula.</p></div>
+</section>
+<section class="lesson-section convex-document " aria-labelledby="convexidade-renda-fixa-section-6">
+<h2 id="convexidade-renda-fixa-section-6">5. Comparando diferentes mudanças de taxa</h2>
 
                 <p>
                     Todas as linhas abaixo partem do mesmo preço
@@ -343,7 +374,7 @@
                 </p>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table convex-comparison-table"
                     role="region"
                     aria-label="Comparação das estimativas com e sem convexidade"
                     tabindex="0"
@@ -398,7 +429,7 @@
                     A reprecificação utiliza:
                 </p>
 
-                <p>
+                <p class="convex-formula">
                     <strong>
                         P(y) = 100 ÷ (1 + y)
                         + 100 ÷ (1 + y)²
@@ -413,7 +444,13 @@
                     ainda apresentam uma pequena diferença.
                 </p>
 
-                <h2>6. Por que o ajuste é positivo nos dois sentidos?</h2>
+<div class="convex-comparison"><div><span>Primeira ordem</span><h3>Só duration</h3><strong>R$ 975,13</strong><p>Aproximação linear.</p></div>
+<div><span>Segunda ordem</span><h3>Duration + convexidade</h3><strong>R$ 975,57</strong><p>Estimativa com o ajuste de curvatura.</p></div>
+<div><span>Fluxos redescontados</span><h3>Reprecificação</h3><strong>R$ 975,56</strong><p>Novo desconto dos pagamentos a 11% ao ano.</p></div></div>
+<p class="convex-small-note">Comparação da linha de 11% da tabela. Valores arredondados para centavos.</p>
+</section>
+<section class="lesson-section " aria-labelledby="convexidade-renda-fixa-section-7">
+<h2 id="convexidade-renda-fixa-section-7">6. Por que o ajuste é positivo nos dois sentidos?</h2>
 
                 <p>
                     Quando a convexidade é positiva,
@@ -423,7 +460,7 @@
                     é elevada ao quadrado.
                 </p>
 
-                <ul>
+                <ul class="convex-directions">
                     <li>
                         <strong>Na alta da taxa:</strong>
                         o ajuste reduz a queda estimada
@@ -450,9 +487,15 @@
                     não elimina os demais riscos do investimento.
                 </p>
 
-                <h2>7. Hipóteses e limitações</h2>
+<div class="convex-square"><span>O sinal da mudança desaparece no quadrado</span>
+<div><div><strong>(+0,01)² = 0,0001</strong><small>Alta de 100 pontos-base.</small></div>
+<div><strong>(−0,01)² = 0,0001</strong><small>Queda de 100 pontos-base.</small></div></div>
+<p>Com C positiva, o ajuste ½ × C × (Δy)² é positivo nos dois cenários. Isso não torna necessariamente positiva a variação total do preço.</p></div>
+</section>
+<section class="lesson-section convex-warning " aria-labelledby="convexidade-renda-fixa-section-8">
+<h2 id="convexidade-renda-fixa-section-8">7. Hipóteses e limitações</h2>
 
-                <ul>
+                <ul class="convex-checklist">
                     <li>
                         <strong>Aproximação local:</strong>
                         mesmo com convexidade, mudanças muito grandes
@@ -495,8 +538,9 @@
                     Compare preço, rendimento, duration,
                     risco e condições contratuais.
                 </p>
-
-                <h2>Conceitos importantes</h2>
+</section>
+<section class="lesson-section lesson-concepts" aria-labelledby="convexidade-renda-fixa-section-9">
+<h2 id="convexidade-renda-fixa-section-9">Conceitos importantes</h2>
 
                 <ul>
                     <li>
@@ -523,8 +567,9 @@
                         expressa em formato decimal.
                     </li>
                 </ul>
-
-                <h2>Atividade de reflexão</h2>
+</section>
+<section class="lesson-section lesson-activity" aria-labelledby="convexidade-renda-fixa-section-10">
+<h2 id="convexidade-renda-fixa-section-10">Atividade de reflexão</h2>
 
                 <p>
                     Uma posição hipotética vale R$ 1.000,
@@ -540,10 +585,10 @@
                     da mesma posição inicial.
                 </p>
 
-                <details>
+                <details class="convex-answer">
                     <summary>Conferir a resolução</summary>
 
-                    <p>
+                    <p class="convex-calculation">
                         <strong>Alta de 100 pontos-base:</strong><br>
                         Δy = +0,01.<br>
                         ΔP ÷ P ≈ −4 × 0,01
@@ -555,7 +600,7 @@
                         </strong>
                     </p>
 
-                    <p>
+                    <p class="convex-calculation">
                         <strong>Queda de 100 pontos-base:</strong><br>
                         Δy = −0,01.<br>
                         ΔP ÷ P ≈ −4 × (−0,01)
@@ -574,8 +619,9 @@
                         Os resultados continuam sendo aproximações.
                     </p>
                 </details>
-
-                <h2>Resumo</h2>
+</section>
+<section class="lesson-section lesson-summary" aria-labelledby="convexidade-renda-fixa-section-11">
+<h2 id="convexidade-renda-fixa-section-11">Resumo</h2>
 
                 <p>
                     A duration modificada fornece uma estimativa linear.
@@ -597,8 +643,9 @@
                     relacionando a qualidade do emissor
                     às taxas exigidas e à avaliação dos títulos.
                 </p>
-
-                <h2>Referências e leitura complementar</h2>
+</section>
+<section class="lesson-section lesson-references" aria-labelledby="convexidade-renda-fixa-section-12">
+<h2 id="convexidade-renda-fixa-section-12">Referências e leitura complementar</h2>
 
                 <ul>
                     <li>
@@ -626,7 +673,8 @@
                         Em inglês.
                     </li>
                 </ul>
-            </div>
+</section>
+</div>
 
             <div class="diagnostic-actions">
                 <button

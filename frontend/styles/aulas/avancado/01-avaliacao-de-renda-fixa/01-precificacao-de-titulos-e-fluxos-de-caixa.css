@@ -1,0 +1,700 @@
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa {
+  --aula-accent: #638a9a;
+  --aula-soft: #f2f7fa;
+  --aula-border: #d2e3eb;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #88a7b6, transparent 75%), #315264;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-hero-panel .price-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-hero-panel .price-hero-total strong {
+  font-size: 25px;
+  color: #d9eef8;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-summary {
+  padding: 26px;
+  border-color: #315264;
+  background: #315264;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-precificacao-renda-fixa [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa a:focus-visible, .lesson-page.lesson-design.lesson-precificacao-renda-fixa [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-hero-copy {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-hero-panel > div {
+  align-items: flex-start;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-hero-panel strong {
+  max-width: 72%;
+  white-space: normal;
+  text-align: right;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-hero-panel .price-hero-total strong {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-note {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-caution {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #edddc3;
+  border-radius: 14px;
+  background: #fffaf1;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-caution strong {
+  color: #8a612b;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-caution p {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-document {
+  padding: 28px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-section h3 {
+  line-height: 1.4;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-document {
+    padding: 20px;
+  }
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-objectives ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-objectives ul li:last-child {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-formula {
+  margin-block: 24px;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-left: 4px solid var(--aula-accent);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: clamp(17px, 2.1vw, 23px);
+  font-weight: 700;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-calculation {
+  margin-block: 24px;
+  padding: 24px;
+  border: 1px dashed var(--aula-border);
+  border-radius: 14px;
+  background: #f8fafc;
+  color: #45617b;
+  font-size: clamp(15px, 1.6vw, 18px);
+  line-height: 2;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-calculation strong {
+  display: inline-block;
+  margin-top: 14px;
+  color: var(--aula-accent);
+  font-size: 21px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa sup, .lesson-page.lesson-design.lesson-precificacao-renda-fixa sub {
+  font-size: 0.68em;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa sup {
+  top: -0.55em;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa sub {
+  bottom: -0.2em;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-variables {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-variables li {
+  min-width: 0;
+  margin: 0;
+  padding: 16px 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-variables li strong {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-timeline {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-timeline li {
+  position: relative;
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 14px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-timeline li:first-child {
+  border-color: #e7d8c3;
+  background: #fff8ed;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-timeline li:first-child strong {
+  color: #9a7645;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-timeline span {
+  display: block;
+  color: #71869b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-timeline strong {
+  display: block;
+  margin: 16px 0;
+  color: var(--aula-accent);
+  font-size: clamp(18px, 2vw, 24px);
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-timeline small {
+  display: block;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-checklist {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-checklist li {
+  min-width: 0;
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-checklist li strong {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-checklist li:last-child:nth-child(odd) {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-table {
+  margin: 26px 0;
+  border-color: var(--aula-border);
+  border-radius: 14px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-table table {
+  min-width: 570px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-table th, .lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-table td {
+  padding: 18px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-table caption {
+  padding: 18px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-table thead th {
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-table tfoot th, .lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-table tfoot td {
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-summary strong {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-content blockquote {
+  padding: 22px;
+  border-color: var(--aula-border);
+  border-left-color: var(--aula-accent);
+  border-radius: 0 14px 14px 0;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 17px;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-timeline {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-objectives ul, .lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-variables, .lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-checklist {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-formula, .lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-calculation {
+    padding: 18px;
+  }
+  .lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-calculation strong {
+    font-size: 18px;
+  }
+  .lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-table::after {
+    content: "Deslize para consultar todas as colunas";
+    display: block;
+    position: sticky;
+    left: 0;
+    width: fit-content;
+    max-width: 100%;
+    padding: 10px 12px;
+    box-sizing: border-box;
+    color: #64748b;
+    font-size: 11px;
+  }
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-components, .lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-roles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-components > li, .lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-components > div, .lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-roles > li, .lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-roles > div {
+  min-width: 0;
+  margin: 0;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-radius: 15px;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-components li strong, .lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-roles li strong {
+  display: block;
+  margin-bottom: 12px;
+  color: #557f90;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-components span, .lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-roles span {
+  color: #6e8893;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-components h3, .lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-roles h3 {
+  margin: 14px 0;
+  color: #557f90;
+  font-size: 22px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-components p, .lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-roles p {
+  margin: 12px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-roles > div:last-child {
+  border-color: #d9ddec;
+  background: #f3f4fb;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-roles > div:last-child h3 {
+  color: #6d769d;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-total {
+  margin-top: 24px;
+  padding: 26px;
+  border-radius: 15px;
+  background: #315264;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-total > span {
+  color: #c6dce7;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-total > strong {
+  display: block;
+  margin: 18px 0 24px;
+  color: #e3f3fa;
+  font-size: clamp(17px, 2vw, 23px);
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-total > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 20px;
+  border-top: 1px solid #678594;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-total > div span {
+  color: #c6dce7;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-total > div b {
+  color: #fff;
+  font-size: 30px;
+}
+.lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-total p {
+  margin: 16px 0 0;
+  color: #d7e7ef;
+  font-size: 13px;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-components, .lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-roles {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-total {
+    padding: 20px;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-precificacao-renda-fixa .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-precificacao-renda-fixa .diagnostic-actions, .lesson-page.lesson-design.lesson-precificacao-renda-fixa .result-actions, .lesson-page.lesson-design.lesson-precificacao-renda-fixa [data-lesson-progress], .lesson-page.lesson-design.lesson-precificacao-renda-fixa [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-precificacao-renda-fixa .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-example, .lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-summary, .lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-concepts ul, .lesson-page.lesson-design.lesson-precificacao-renda-fixa .price-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-precificacao-renda-fixa .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-precificacao-renda-fixa .diagnostic-actions, .lesson-page.lesson-design.lesson-precificacao-renda-fixa .result-actions, .lesson-page.lesson-design.lesson-precificacao-renda-fixa [data-lesson-progress], .lesson-page.lesson-design.lesson-precificacao-renda-fixa [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=01-precificacao-de-titulos-e-fluxos-de-caixa.css.map */

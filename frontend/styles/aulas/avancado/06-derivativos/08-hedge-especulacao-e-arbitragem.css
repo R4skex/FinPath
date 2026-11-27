@@ -1,0 +1,1152 @@
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado {
+  --aula-accent: #4c7b85;
+  --aula-soft: #f2f8fa;
+  --aula-border: #d0e2e4;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #7d9d9a, transparent 75%), #273f51;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-hero-panel .purpose-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-hero-panel .purpose-hero-total strong {
+  font-size: 25px;
+  color: #c9e7d9;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-summary {
+  padding: 26px;
+  border-color: #273f51;
+  background: #273f51;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado a:focus-visible, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-hero-copy {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-hero-panel > div {
+  align-items: flex-start;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-hero-panel strong {
+  max-width: 72%;
+  white-space: normal;
+  text-align: right;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-hero-panel .purpose-hero-total strong {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-note {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-caution {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #edddc3;
+  border-radius: 14px;
+  background: #fffaf1;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-caution strong {
+  color: #8a612b;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-caution p {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-document {
+  padding: 28px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-section h3 {
+  line-height: 1.4;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-document {
+    padding: 20px;
+  }
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-objectives ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-objectives ul li:last-child {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-formula {
+  margin-block: 24px;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-left: 4px solid var(--aula-accent);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: clamp(17px, 2.1vw, 23px);
+  font-weight: 700;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-calculation {
+  margin-block: 24px;
+  padding: 24px;
+  border: 1px dashed var(--aula-border);
+  border-radius: 14px;
+  background: #f8fafc;
+  color: #45617b;
+  font-size: clamp(15px, 1.6vw, 18px);
+  line-height: 2;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-calculation strong {
+  display: inline-block;
+  margin-top: 14px;
+  color: var(--aula-accent);
+  font-size: 21px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado sup, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado sub {
+  font-size: 0.68em;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado sup {
+  top: -0.55em;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado sub {
+  bottom: -0.2em;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-variables {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-variables li {
+  min-width: 0;
+  margin: 0;
+  padding: 16px 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-variables li strong {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-timeline {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-timeline li {
+  position: relative;
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 14px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-timeline li:first-child {
+  border-color: #e7d8c3;
+  background: #fff8ed;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-timeline li:first-child strong {
+  color: #9a7645;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-timeline span {
+  display: block;
+  color: #71869b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-timeline strong {
+  display: block;
+  margin: 16px 0;
+  color: var(--aula-accent);
+  font-size: clamp(18px, 2vw, 24px);
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-timeline small {
+  display: block;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-checklist {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-checklist li {
+  min-width: 0;
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-checklist li strong {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-checklist li:last-child:nth-child(odd) {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-table {
+  margin: 26px 0;
+  border-color: var(--aula-border);
+  border-radius: 14px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-table table {
+  min-width: 570px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-table th, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-table td {
+  padding: 18px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-table caption {
+  padding: 18px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-table thead th {
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-table tfoot th, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-table tfoot td {
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-summary strong {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-content blockquote {
+  padding: 22px;
+  border-color: var(--aula-border);
+  border-left-color: var(--aula-accent);
+  border-radius: 0 14px 14px 0;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 17px;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-timeline {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-objectives ul, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-variables, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-checklist {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-formula, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-calculation {
+    padding: 18px;
+  }
+  .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-calculation strong {
+    font-size: 18px;
+  }
+  .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-table::after {
+    content: "Deslize para consultar todas as colunas";
+    display: block;
+    position: sticky;
+    left: 0;
+    width: fit-content;
+    max-width: 100%;
+    padding: 10px 12px;
+    box-sizing: border-box;
+    color: #64748b;
+    font-size: 11px;
+  }
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-hero-panel strong {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-warning {
+  padding: 22px;
+  border: 1px solid #e6d9c3;
+  border-left: 4px solid #b39a6f;
+  border-radius: 12px;
+  background: #fff9ef;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-calculation strong {
+  display: block;
+  margin: 0 0 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-calculation strong + br {
+  display: none;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-formula strong {
+  color: inherit;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-comparison table {
+  min-width: 0;
+  table-layout: fixed;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-comparison th, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-comparison td {
+  white-space: normal;
+  text-align: left;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-comparison thead th:first-child {
+  width: 30%;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-comparison tbody th {
+  color: #517b6b;
+  background: #f2f8f5;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-comparison tbody tr:nth-child(2) th {
+  color: #796594;
+  background: #f8f5fc;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-comparison tbody tr:last-child th {
+  color: #557b9b;
+  background: #f3f7fc;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-hedge-table table {
+  min-width: 700px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-hedge-table thead th {
+  white-space: normal;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-hedge-table tbody td:last-child {
+  color: #517b6b;
+  background: #f2f8f5;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-hedge-chart {
+  margin: 28px 0 0;
+  padding: 26px;
+  border: 1px solid var(--aula-border);
+  border-radius: 15px;
+  background: #f4f9f8;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-hedge-chart figcaption {
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-hedge-chart svg {
+  display: block;
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+  margin: 26px auto 0;
+  overflow: visible;
+  font-family: inherit;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-hedge-chart > p {
+  margin: 24px 0 0;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-plot-background {
+  fill: #fff;
+  stroke: #d0e2e4;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-plot-grid {
+  fill: none;
+  stroke: #bdcdd5;
+  stroke-width: 1.5;
+  stroke-dasharray: 5 5;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-revenue-physical {
+  fill: none;
+  stroke: #6c8aaa;
+  stroke-width: 4;
+  stroke-dasharray: 10 7;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-revenue-combined {
+  fill: none;
+  stroke: #517b6b;
+  stroke-width: 4;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-axis-labels {
+  fill: #657e85;
+  font-size: 15px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-chart-legend {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 26px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-chart-legend li {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-chart-legend strong {
+  display: block;
+  margin: 14px 0 10px;
+  color: #6c8aaa;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-chart-legend li:last-child strong {
+  color: #517b6b;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-chart-legend span {
+  display: block;
+  color: #657e85;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-chart-legend .purpose-key-physical, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-chart-legend .purpose-key-combined {
+  width: 38px;
+  height: 0;
+  border-top: 4px dashed #6c8aaa;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-chart-legend .purpose-key-combined {
+  border-top-style: solid;
+  border-color: #517b6b;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-mismatch-section {
+  padding: 28px;
+  border: 1px solid #e6d8cd;
+  border-top: 3px solid #bb9879;
+  border-radius: 16px;
+  background: #fffdf9;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-coverage {
+  margin: 26px 0 0;
+  padding: 26px;
+  border: 1px solid #e6d8cd;
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-coverage figcaption {
+  color: #956f50;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-coverage dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 24px 0 0;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-coverage dl > div {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid #d0e3dc;
+  border-top: 3px solid #91ada4;
+  border-radius: 12px;
+  background: #f2f8f5;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-coverage dl > div:last-child {
+  border-color: #e6d8cd;
+  border-top-color: #bb9879;
+  background: #fdf8f3;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-coverage dl > div:last-child dd {
+  color: #956f50;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-coverage dt {
+  color: #657e85;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-coverage dd {
+  margin: 18px 0 0;
+  color: #517b6b;
+  font-size: 23px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-coverage p {
+  margin: 24px 0 0;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-coverage-track {
+  display: flex;
+  gap: 4px;
+  height: 22px;
+  margin-top: 26px;
+  overflow: hidden;
+  border-radius: 8px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-coverage-track span {
+  flex: 1;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-coverage-track .purpose-covered {
+  background: #91ada4;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-coverage-track .purpose-excess {
+  background: #bb9879;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-speculation-section {
+  padding: 28px;
+  border: 1px solid #dcd6eb;
+  border-top: 3px solid #a093bb;
+  border-radius: 16px;
+  background: #fdfbff;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-directional-results {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 26px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-directional-results li {
+  min-width: 0;
+  margin: 0;
+  padding: 24px;
+  border: 1px solid #d0e3dc;
+  border-top: 3px solid #91ada4;
+  border-radius: 13px;
+  background: #f2f8f5;
+  color: #517b6b;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-directional-results li:last-child {
+  border-color: #e6d8cd;
+  border-top-color: #bb9879;
+  background: #fdf8f3;
+  color: #956f50;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-arbitrage-section, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-carry-section {
+  padding: 28px;
+  border: 1px solid #d2dfea;
+  border-top: 3px solid #8aa5bb;
+  border-radius: 16px;
+  background: #fcfdff;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-arbitrage-data, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-execution-checks {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 26px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-arbitrage-data li, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-execution-checks li {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 13px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-arbitrage-data li:last-child:nth-child(odd), .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-execution-checks li:last-child:nth-child(odd) {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-stage-title {
+  margin: 32px 0 20px;
+  color: var(--aula-accent);
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-stage-title strong {
+  color: inherit;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-today-steps, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-maturity-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: stage;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-today-steps li, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-maturity-steps li {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid #d2dfea;
+  border-top: 3px solid #8aa5bb;
+  border-radius: 13px;
+  background: #f3f7fc;
+  font-size: 14px;
+  line-height: 1.8;
+  counter-increment: stage;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-today-steps li::before, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-maturity-steps li::before {
+  content: "0" counter(stage);
+  display: block;
+  margin-bottom: 18px;
+  color: #557b9b;
+  font-size: 22px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-maturity-steps {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-maturity-steps li {
+  border-color: #d0e3dc;
+  border-top-color: #91ada4;
+  background: #f2f8f5;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-maturity-steps li::before {
+  color: #517b6b;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-arbitrage-ledger {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 26px 0 0;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-arbitrage-ledger > div {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 13px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-arbitrage-ledger > div:last-child {
+  border-color: #355950;
+  background: #355950;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-arbitrage-ledger > div:last-child dt {
+  color: #d4e8df;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-arbitrage-ledger > div:last-child dd {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-arbitrage-ledger dt {
+  color: #657e85;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-arbitrage-ledger dd {
+  margin: 18px 0 0;
+  color: var(--aula-accent);
+  font-size: 27px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-small-note {
+  margin: 18px 0 0;
+  color: #657e85;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-execution-checks {
+  counter-reset: check;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-execution-checks li {
+  border-top: 3px solid #bba47c;
+  background: #fdfaf4;
+  counter-increment: check;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-execution-checks li::before {
+  content: "0" counter(check);
+  display: block;
+  margin-bottom: 16px;
+  color: var(--aula-accent);
+  font-size: 22px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-participants {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 26px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-participants > div {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid #d0e3dc;
+  border-top: 3px solid #91ada4;
+  border-radius: 14px;
+  background: #f2f8f5;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-participants > div:nth-child(2) {
+  border-color: #dcd6eb;
+  border-top-color: #a093bb;
+  background: #f8f5fc;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-participants > div:nth-child(2) span {
+  color: #796594;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-participants > div:last-child {
+  border-color: #d2dfea;
+  border-top-color: #8aa5bb;
+  background: #f3f7fc;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-participants > div:last-child span {
+  color: #557b9b;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-participants span {
+  display: block;
+  margin-bottom: 18px;
+  color: #517b6b;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-participants p {
+  margin: 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-classification-tasks {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 26px 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: task;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-classification-tasks li {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 13px;
+  background: #fff;
+  font-size: 14px;
+  line-height: 1.8;
+  counter-increment: task;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-classification-tasks li::before {
+  content: "0" counter(task);
+  display: block;
+  margin-bottom: 16px;
+  color: var(--aula-accent);
+  font-size: 22px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-task-data {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 26px 0;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-task-data > div {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 13px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-task-data dt {
+  color: #657e85;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-task-data dd {
+  margin: 16px 0 0;
+  color: var(--aula-accent);
+  font-size: 24px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-answer-classifications {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 20px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-answer-classifications li {
+  min-width: 0;
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-answer-classifications strong {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-answer > .purpose-calculation {
+  margin: 20px;
+}
+.lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-summary ul li {
+  color: #e0e7f4;
+}
+@media (max-width: 820px) {
+  .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-today-steps, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-arbitrage-ledger, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-participants, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-classification-tasks, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-answer-classifications {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 640px) {
+  .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-chart-legend, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-coverage dl, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-directional-results, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-arbitrage-data, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-maturity-steps, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-execution-checks, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-task-data {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-hedge-chart, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-mismatch-section, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-coverage, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-speculation-section, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-arbitrage-section, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-carry-section {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-comparison th, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-comparison td {
+    padding: 14px 10px;
+    font-size: 12px;
+  }
+  .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-comparison thead th:first-child {
+    width: 36%;
+  }
+  .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-comparison::after {
+    content: none;
+  }
+  .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-axis-labels {
+    font-size: 30px;
+  }
+  .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-hero-panel > div.purpose-hero-total, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-hero-panel > div:nth-of-type(2) {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-hero-panel > div.purpose-hero-total strong, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-hero-panel > div:nth-of-type(2) strong {
+    max-width: none;
+    text-align: left;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .diagnostic-actions, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .result-actions, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado [data-lesson-progress], .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-example, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-summary, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-concepts ul, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .purpose-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .diagnostic-actions, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado .result-actions, .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado [data-lesson-progress], .lesson-page.lesson-design.lesson-finalidades-derivativos-avancado [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=08-hedge-especulacao-e-arbitragem.css.map */

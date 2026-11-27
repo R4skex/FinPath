@@ -11,10 +11,11 @@
 
     <title>Value at Risk — VaR | FINPATH</title>
 
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=mercado-intermediario-1">
+    <link rel="stylesheet" href="/styles/aulas/avancado/03-risco-e-retorno-avancado/07-value-at-risk-var.css?v=1">
 </head>
 
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-value-at-risk-avancado">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -62,14 +63,18 @@
             data-lesson-id="135"
             aria-labelledby="lesson-title"
         >
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>
                     Risco e retorno avançado
                 </span>
 
                 <h1 id="lesson-title" data-lesson-title>
                     Value at Risk — VaR
-                </h1>
+                </h1><p class="lesson-hero-subtitle">Localize o quantil de perdas, acompanhe os cenários além desse ponto e compare VaR e Expected Shortfall.</p></div><div class="var-hero-panel"><span>Carteira hipotética de R$ 100.000</span>
+    <div><span>Horizonte das perdas</span><strong>1 dia</strong></div>
+    <div><span>Nível de confiança</span><strong>95%</strong></div>
+    <div class="var-hero-total"><span>VaR diário de 95%</span><strong>R$ 2.000</strong></div>
+    <small>Exemplo dos cem cenários. O VaR identifica um quantil; perdas superiores continuam possíveis.</small></div>
             </div>
 
             <p data-lesson-message role="status" aria-live="polite">
@@ -77,14 +82,14 @@
             </p>
 
             <div class="lesson-content" data-lesson-content hidden>
-                <p>
+                <p class="lesson-meta">
                     <strong>Nível:</strong> Avançado ·
                     <strong>Trilha:</strong> Análise de investimentos ·
                     <strong>Módulo:</strong> Risco e retorno avançado ·
                     <strong>Aula:</strong> 7 de 8.
                 </p>
 
-                <p>
+                <p class="lesson-intro">
                     Até aqui, utilizamos medidas de dispersão
                     e de associação entre retornos.
                     Agora vamos estudar uma medida que identifica
@@ -92,7 +97,14 @@
                     o Value at Risk, ou VaR.
                 </p>
 
-                <h2>Objetivos da aula</h2>
+                <nav class="var-index" aria-label="Nesta aula"><strong>Nesta aula</strong>
+<a href="#value-at-risk-avancado-section-2">Conceito e leitura</a>
+<a href="#value-at-risk-avancado-section-5">Cem cenários</a>
+<a href="#value-at-risk-avancado-section-7">Métodos</a>
+<a href="#value-at-risk-avancado-section-8">Limites</a>
+<a href="#value-at-risk-avancado-section-9">Expected Shortfall</a>
+<a href="#value-at-risk-avancado-section-11">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="value-at-risk-avancado-section-1">
+<h2 id="value-at-risk-avancado-section-1">Objetivos da aula</h2>
 
                 <ul>
                     <li>Interpretar o VaR com horizonte e confiança.</li>
@@ -106,8 +118,9 @@
                     hipotéticos. Desconsideramos custos,
                     tributos e movimentações externas à carteira.
                 </p>
-
-                <h2>1. O que é o VaR?</h2>
+</section>
+<section class="lesson-section var-document " aria-labelledby="value-at-risk-avancado-section-2">
+<h2 id="value-at-risk-avancado-section-2">1. O que é o VaR?</h2>
 
                 <p>
                     O VaR é um quantil da distribuição de perdas
@@ -120,24 +133,25 @@
                     Nesta aula, adotaremos:
                 </p>
 
-                <p>
+                <p class="var-formula">
                     <strong>
                         Perda = valor inicial − valor final da carteira.
                     </strong>
                 </p>
 
-                <ul>
+                <ul class="var-loss-signs">
                     <li>Uma perda positiva representa redução de valor.</li>
                     <li>Uma perda negativa representa ganho.</li>
                 </ul>
 
-                <p>
+                <p class="var-note">
                     Pela convenção utilizada aqui, o VaR de 95%
                     é o menor valor cuja probabilidade acumulada
                     de perda até esse ponto atinge pelo menos 95%.
                 </p>
-
-                <h2>2. Como interpretar?</h2>
+</section>
+<section class="lesson-section " aria-labelledby="value-at-risk-avancado-section-3">
+<h2 id="value-at-risk-avancado-section-3">2. Como interpretar?</h2>
 
                 <p>
                     Considere uma carteira de R$ 100.000 com
@@ -151,21 +165,24 @@
                     corresponde a 5%.
                 </p>
 
-                <p>
+                <p class="var-warning">
                     Isso não significa que R$ 2.000 seja a maior
                     perda possível. Também não garante que
                     a estimativa represente corretamente o futuro.
                 </p>
 
-                <p>
+                <p class="var-note">
                     O nível de confiança descreve a distribuição
                     modelada das perdas. Ele não significa que
                     o modelo tenha “95% de chance de estar certo”.
                 </p>
+<div class="var-reading"><div><span>Horizonte do exemplo</span><strong>Um dia</strong><p>Perda diária medida em relação à carteira de R$ 100.000.</p></div>
+<div><span>Probabilidade sob o modelo</span><strong>No máximo 5%</strong><p>De a perda em um dia superar R$ 2.000.</p></div></div>
+</section>
+<section class="lesson-section " aria-labelledby="value-at-risk-avancado-section-4">
+<h2 id="value-at-risk-avancado-section-4">3. Três informações que precisam acompanhar o VaR</h2>
 
-                <h2>3. Três informações que precisam acompanhar o VaR</h2>
-
-                <ul>
+                <ul class="var-context">
                     <li>
                         <strong>Horizonte:</strong>
                         um dia, dez dias ou outro período.
@@ -182,13 +199,14 @@
                     </li>
                 </ul>
 
-                <p>
+                <p class="var-note">
                     Valores calculados com horizontes ou métodos
                     diferentes não devem ser comparados
                     sem examinar essas diferenças.
                 </p>
-
-                <h2>4. Exemplo com cem cenários</h2>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="value-at-risk-avancado-section-5">
+<h2 id="value-at-risk-avancado-section-5">4. Exemplo com cem cenários</h2>
 
                 <p>
                     Suponha cem cenários diários igualmente prováveis
@@ -197,12 +215,12 @@
                 </p>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table var-distribution-table"
                     role="region"
                     aria-label="Distribuição de cem cenários de perdas diárias"
                     tabindex="0"
                 >
-                    <table>
+                    <table><caption>Perdas diárias ordenadas · cada cenário tem peso de 1%</caption>
                         <thead>
                             <tr>
                                 <th scope="col">Perda por cenário</th>
@@ -231,7 +249,7 @@
                             </tr>
 
                             <tr>
-                                <th scope="row">R$ 2.000</th>
+                                <th scope="row" class="var-quantile-95">R$ 2.000</th>
                                 <td>5</td>
                                 <td>95%</td>
                             </tr>
@@ -255,7 +273,7 @@
                             </tr>
 
                             <tr>
-                                <th scope="row">R$ 6.000</th>
+                                <th scope="row" class="var-quantile-99">R$ 6.000</th>
                                 <td>1</td>
                                 <td>99%</td>
                             </tr>
@@ -269,14 +287,14 @@
                     </table>
                 </div>
 
-                <p>
+                <p class="var-note">
                     Ordenamos as perdas da menor para a maior.
                     Para este exemplo, usamos o quantil empírico
                     sem interpolação: posição igual ao arredondamento
                     para cima de confiança × quantidade de cenários.
                 </p>
 
-                <p>
+                <p class="var-calculation">
                     <strong>VaR de 95%:</strong><br>
                     Posição = 0,95 × 100 = 95.<br>
                     A 95ª perda ordenada é R$ 2.000.<br>
@@ -289,7 +307,7 @@
                     é R$ 10.000, muito acima do VaR.
                 </p>
 
-                <p>
+                <p class="var-calculation">
                     <strong>VaR de 99%:</strong><br>
                     A 99ª perda ordenada é R$ 6.000.<br>
                     VaR diário de 99% = <strong>R$ 6.000</strong>.
@@ -301,14 +319,23 @@
                     convenções de interpolação diferentes;
                     por isso, o método do quantil precisa ser informado.
                 </p>
-
-                <h2>5. VaR em reais e em percentual</h2>
+<figure class="var-scenarios"><figcaption>Onde ficam as posições 95, 99 e 100?</figcaption>
+<p>Cem blocos representam os cem cenários, ordenados da menor para a maior perda, da esquerda para a direita e de cima para baixo. Cada bloco tem probabilidade de 1%.</p>
+<ol class="var-scenario-grid" aria-hidden="true"><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body"></li><li class="var-body var-position-95">95</li><li class="var-tail"></li><li class="var-tail"></li><li class="var-tail"></li><li class="var-tail var-position-99">99</li><li class="var-tail var-position-100">100</li></ol>
+<div class="var-scenario-legend"><span><i aria-hidden="true"></i>Posições 1 a 95</span><span><i aria-hidden="true"></i>Cinco cenários acima do VaR de 95%</span></div>
+<div class="var-quantiles"><div><span>95ª posição · acumulada de 95%</span><h3>R$ 2.000</h3><p>VaR diário de 95%.</p></div>
+<div><span>99ª posição · acumulada de 99%</span><h3>R$ 6.000</h3><p>VaR diário de 99%.</p></div>
+<div><span>100ª posição · acumulada de 100%</span><h3>R$ 10.000</h3><p>Maior perda entre os cenários desta tabela.</p></div></div>
+<p>Há cinco perdas acima de R$ 2.000 e uma acima de R$ 6.000 nesta distribuição. Convenção: quantil empírico sem interpolação.</p></figure>
+</section>
+<section class="lesson-section " aria-labelledby="value-at-risk-avancado-section-6">
+<h2 id="value-at-risk-avancado-section-6">5. VaR em reais e em percentual</h2>
 
                 <p>
                     Na carteira de R$ 100.000:
                 </p>
 
-                <ul>
+                <ul class="var-percentages">
                     <li>
                         R$ 2.000 ÷ R$ 100.000 = 2%:
                         VaR diário de 95%.
@@ -320,24 +347,23 @@
                     </li>
                 </ul>
 
-                <p>
+                <p class="var-note">
                     O percentual não é a probabilidade de perda.
                     Ele expressa o valor do quantil em relação
                     ao patrimônio inicial.
                 </p>
+</section>
+<section class="lesson-section " aria-labelledby="value-at-risk-avancado-section-7">
+<h2 id="value-at-risk-avancado-section-7">6. Principais métodos de estimação</h2>
 
-                <h2>6. Principais métodos de estimação</h2>
-
-                <h3>Simulação histórica</h3>
+                <div class="var-methods"><div><h3>Simulação histórica</h3>
 
                 <p>
                     Aplica movimentos históricos dos fatores de risco
                     às posições atuais e ordena os resultados.
                     A escolha da janela e a representatividade
                     do passado influenciam a estimativa.
-                </p>
-
-                <h3>Método paramétrico</h3>
+                </p></div><div><h3>Método paramétrico</h3>
 
                 <p>
                     Assume uma distribuição e estima seus parâmetros.
@@ -345,13 +371,13 @@
                     o VaR em reais pode ser calculado por:
                 </p>
 
-                <p>
+                <p class="var-formula">
                     <strong>
                         VaR = V₀ × (z × σ − μ).
                     </strong>
                 </p>
 
-                <ul>
+                <ul class="var-variables">
                     <li><strong>V₀:</strong> valor inicial.</li>
                     <li><strong>z:</strong> quantil normal da confiança.</li>
                     <li><strong>σ:</strong> desvio-padrão do retorno.</li>
@@ -364,27 +390,26 @@
                     utilizamos z ≈ 1,645:
                 </p>
 
-                <p>
+                <p class="var-calculation">
                     VaR ≈ R$ 100.000 × (1,645 × 0,01 − 0)<br>
                     VaR ≈ <strong>R$ 1.645</strong>.
                 </p>
 
-                <p>
+                <p class="var-warning">
                     Este é um modelo separado do exemplo dos cem
                     cenários. O resultado depende da hipótese normal,
                     que pode representar mal perdas extremas.
-                </p>
-
-                <h3>Simulação de Monte Carlo</h3>
+                </p></div><div><h3>Simulação de Monte Carlo</h3>
 
                 <p>
                     Gera cenários por um modelo probabilístico,
                     reavalia a carteira e calcula o quantil das perdas.
                     Muitos cenários não corrigem hipóteses inadequadas
                     sobre distribuições, dependências ou preços.
-                </p>
-
-                <h2>7. O que o VaR não mostra?</h2>
+                </p></div></div>
+</section>
+<section class="lesson-section var-caution-section " aria-labelledby="value-at-risk-avancado-section-8">
+<h2 id="value-at-risk-avancado-section-8">7. O que o VaR não mostra?</h2>
 
                 <p>
                     O VaR identifica um ponto da distribuição,
@@ -399,14 +424,18 @@
                     Entretanto, o cenário extremo teria piorado muito.
                 </p>
 
-                <p>
+                <p class="var-warning">
                     Também não podemos converter automaticamente
                     um VaR diário em mensal multiplicando
                     pelo número de dias. A mudança de horizonte
                     exige hipóteses compatíveis com o modelo.
                 </p>
-
-                <h2>8. Introdução ao Expected Shortfall</h2>
+<div class="var-extremes"><div><span>Distribuição original da aula</span><h3>VaR de 95%: R$ 2.000</h3><p>Maior perda entre os cem cenários:</p><strong>R$ 10.000</strong></div>
+<div><span>Alterando somente a maior perda</span><h3>VaR de 95%: R$ 2.000</h3><p>Maior perda entre os cem cenários:</p><strong>R$ 50.000</strong></div></div>
+<p class="var-figure-note">O quantil de 95% permanece na mesma posição. A gravidade do pior cenário mudou.</p>
+</section>
+<section class="lesson-section var-document " aria-labelledby="value-at-risk-avancado-section-9">
+<h2 id="value-at-risk-avancado-section-9">8. Introdução ao Expected Shortfall</h2>
 
                 <p>
                     O Expected Shortfall, ou ES, considera a média
@@ -420,7 +449,7 @@
                     selecionamos as cinco maiores perdas:
                 </p>
 
-                <p>
+                <p class="var-calculation">
                     ES = (R$ 2.500 + R$ 3.000 + R$ 4.000
                     + R$ 6.000 + R$ 10.000) ÷ 5<br>
                     ES = R$ 25.500 ÷ 5<br>
@@ -434,7 +463,7 @@
                     um ponto de corte e a média da cauda.
                 </p>
 
-                <p>
+                <p class="var-note">
                     Quando existem probabilidades concentradas
                     no próprio ponto de corte, o cálculo do ES
                     precisa ponderar a parcela necessária
@@ -443,14 +472,22 @@
                     estritamente superiores ao VaR.
                 </p>
 
-                <p>
+                <p class="var-warning">
                     O ES também não é uma perda máxima garantida.
                     Sua qualidade depende dos dados e do modelo.
                 </p>
+<figure class="var-tail-average"><figcaption>ES de 95%: média das cinco maiores perdas do exemplo</figcaption>
+<ol class="var-tail-values"><li><span>96ª posição</span><strong>R$ 2.500</strong></li><li><span>97ª posição</span><strong>R$ 3.000</strong></li>
+<li><span>98ª posição</span><strong>R$ 4.000</strong></li><li><span>99ª posição</span><strong>R$ 6.000</strong></li><li><span>100ª posição</span><strong>R$ 10.000</strong></li></ol>
+<div class="var-tail-calculation"><span>Somar R$ 25.500 e dividir por cinco cenários de mesmo peso</span><strong>R$&nbsp;25.500 ÷ 5 = R$&nbsp;5.100</strong></div>
+<div class="var-measures"><div><span>VaR diário de 95% · ponto de corte</span><strong>R$ 2.000</strong><small>95ª perda ordenada.</small></div>
+<div><span>ES diário de 95% · média da cauda</span><strong>R$ 5.100</strong><small>Média dos piores 5% dos cenários.</small></div></div>
+<p>A mesma carteira, o mesmo horizonte diário e a mesma distribuição. O VaR e o ES descrevem aspectos diferentes das perdas.</p></figure>
+</section>
+<section class="lesson-section " aria-labelledby="value-at-risk-avancado-section-10">
+<h2 id="value-at-risk-avancado-section-10">9. Como acompanhar uma estimativa?</h2>
 
-                <h2>9. Como acompanhar uma estimativa?</h2>
-
-                <ul>
+                <ul class="var-checklist">
                     <li>
                         <strong>Backtesting:</strong>
                         compare previsões anteriores com perdas
@@ -476,22 +513,23 @@
                     </li>
                 </ul>
 
-                <p>
+                <p class="var-note">
                     Um VaR de 95% não implica exatamente cinco
                     ultrapassagens em cada cem dias.
                     A contagem realizada varia, e poucos eventos
                     não validam ou invalidam sozinhos o modelo.
                 </p>
+</section>
+<section class="lesson-section lesson-activity " aria-labelledby="value-at-risk-avancado-section-11">
+<h2 id="value-at-risk-avancado-section-11">10. Atividade de reflexão</h2>
 
-                <h2>10. Atividade de reflexão</h2>
-
-                <p>
+                <p class="var-task-scenario">
                     Uma carteira de R$ 50.000 apresenta
                     VaR diário de 99% estimado em 3%.
                     Em um dia, ela sofre perda de R$ 4.000.
                 </p>
 
-                <ol>
+                <ol class="var-task-steps">
                     <li>Qual é o VaR em reais?</li>
                     <li>A perda observada ultrapassou o VaR?</li>
                     <li>O VaR era uma promessa de perda máxima?</li>
@@ -501,10 +539,10 @@
                     </li>
                 </ol>
 
-                <details>
+                <details class="var-answer">
                     <summary>Conferir o raciocínio</summary>
 
-                    <p>
+                    <p class="var-calculation">
                         <strong>VaR em reais:</strong><br>
                         R$ 50.000 × 3% = R$ 1.500.
                     </p>
@@ -528,8 +566,9 @@
                         das hipóteses e das condições de mercado.
                     </p>
                 </details>
-
-                <h2>Resumo da aula</h2>
+</section>
+<section class="lesson-section lesson-summary " aria-labelledby="value-at-risk-avancado-section-12">
+<h2 id="value-at-risk-avancado-section-12">Resumo da aula</h2>
 
                 <ul>
                     <li>VaR é um quantil de perdas.</li>
@@ -543,8 +582,9 @@
                     Na próxima aula, estudaremos
                     <strong>testes de estresse</strong>.
                 </p>
-
-                <h2>Referências para aprofundamento</h2>
+</section>
+<section class="lesson-section lesson-references " aria-labelledby="value-at-risk-avancado-section-13">
+<h2 id="value-at-risk-avancado-section-13">Referências para aprofundamento</h2>
 
                 <ul>
                     <li>
@@ -573,29 +613,30 @@
                         </a>.
                     </li>
                 </ul>
-            </div>
+</section>
+</div>
 
-            <button
+            <div class="diagnostic-actions"><button
                 class="auth-submit"
                 type="button"
                 data-complete-lesson
                 disabled
             >
                 Verificando progresso...
-            </button>
+            </button></div>
 
             <p data-lesson-progress role="status" aria-live="polite"></p>
 
             <div class="result-actions">
                 <a
-                    class="secondary-button"
+                    class="secondary-action"
                     href="/aulas/avancado/03-risco-e-retorno-avancado/06-correlacao-e-seus-limites.html"
                 >
                     Aula anterior
                 </a>
 
                 <a
-                    class="primary-button"
+                    class="secondary-action"
                     href="/aulas.html?moduloId=9"
                     data-lesson-back
                 >

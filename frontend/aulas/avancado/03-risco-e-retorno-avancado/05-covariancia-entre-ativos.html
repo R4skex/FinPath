@@ -11,10 +11,11 @@
 
     <title>Covariância entre ativos | FINPATH</title>
 
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=mercado-intermediario-1">
+    <link rel="stylesheet" href="/styles/aulas/avancado/03-risco-e-retorno-avancado/05-covariancia-entre-ativos.css?v=1">
 </head>
 
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-covariancia-ativos-avancado">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -62,14 +63,18 @@
             data-lesson-id="133"
             aria-labelledby="lesson-title"
         >
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>
                     Risco e retorno avançado
                 </span>
 
                 <h1 id="lesson-title" data-lesson-title>
                     Covariância entre ativos
-                </h1>
+                </h1><p class="lesson-hero-subtitle">Observe os retornos em pares, compare cada um com a própria média e acompanhe seu efeito no risco da carteira.</p></div><div class="cov-hero-panel"><span>Modelo de cenários desta aula</span>
+    <div><span>Retorno esperado de A · μₐ</span><strong>5%</strong></div>
+    <div><span>Retorno esperado de B · μᵦ</span><strong>4%</strong></div>
+    <div class="cov-hero-total"><span>Covariância · retornos decimais</span><strong>−0,006</strong></div>
+    <small>Retornos anuais hipotéticos. A covariância expressa variação conjunta; seu valor não é uma taxa de retorno.</small></div>
             </div>
 
             <p data-lesson-message role="status" aria-live="polite">
@@ -77,14 +82,14 @@
             </p>
 
             <div class="lesson-content" data-lesson-content hidden>
-                <p>
+                <p class="lesson-meta">
                     <strong>Nível:</strong> Avançado ·
                     <strong>Trilha:</strong> Análise de investimentos ·
                     <strong>Módulo:</strong> Risco e retorno avançado ·
                     <strong>Aula:</strong> 5 de 8.
                 </p>
 
-                <p>
+                <p class="lesson-intro">
                     Nas aulas anteriores, analisamos a dispersão dos
                     retornos e as origens do risco.
                     Agora vamos observar dois ativos em conjunto:
@@ -92,7 +97,14 @@
                     o que acontece com o outro?
                 </p>
 
-                <h2>Objetivos da aula</h2>
+                <nav class="cov-index" aria-label="Nesta aula"><strong>Nesta aula</strong>
+<a href="#covariancia-ativos-avancado-section-2">Sinais e desvios</a>
+<a href="#covariancia-ativos-avancado-section-4">Cenários pareados</a>
+<a href="#covariancia-ativos-avancado-section-5">Cálculo</a>
+<a href="#covariancia-ativos-avancado-section-7">Risco da carteira</a>
+<a href="#covariancia-ativos-avancado-section-8">Amostra histórica</a>
+<a href="#covariancia-ativos-avancado-section-10">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="covariancia-ativos-avancado-section-1">
+<h2 id="covariancia-ativos-avancado-section-1">Objetivos da aula</h2>
 
                 <ul>
                     <li>Entender o significado da covariância.</li>
@@ -107,52 +119,54 @@
                     nominais e sem custos, tributos ou movimentações
                     intermediárias.
                 </p>
-
-                <h2>1. O que a covariância mede?</h2>
+</section>
+<section class="lesson-section " aria-labelledby="covariancia-ativos-avancado-section-2">
+<h2 id="covariancia-ativos-avancado-section-2">1. O que a covariância mede?</h2>
 
                 <p>
                     A covariância resume como dois retornos variam
                     conjuntamente em relação às suas próprias médias.
                 </p>
 
-                <ul>
-                    <li>
+                <ul class="cov-signs">
+                    <li class="cov-sign-positive"><span aria-hidden="true">Sinais iguais</span>
                         <strong>Positiva:</strong>
                         predominam produtos de desvios com o mesmo sinal.
                     </li>
 
-                    <li>
+                    <li class="cov-sign-negative"><span aria-hidden="true">Sinais opostos</span>
                         <strong>Negativa:</strong>
                         predominam produtos de desvios com sinais opostos.
                     </li>
 
-                    <li>
+                    <li class="cov-sign-zero"><span aria-hidden="true">Compensação na média</span>
                         <strong>Zero:</strong>
                         os produtos dos desvios se compensam na média.
                         Isso não garante independência.
                     </li>
                 </ul>
 
-                <p>
+                <p class="cov-note">
                     A comparação é com a média de cada ativo.
                     Dois retornos podem ser positivos e, ainda assim,
                     um estar acima da própria média e o outro abaixo.
                 </p>
-
-                <h2>2. Covariância de cenários conjuntos</h2>
+</section>
+<section class="lesson-section cov-document " aria-labelledby="covariancia-ativos-avancado-section-3">
+<h2 id="covariancia-ativos-avancado-section-3">2. Covariância de cenários conjuntos</h2>
 
                 <p>
                     Quando conhecemos as probabilidades dos cenários:
                 </p>
 
-                <p>
+                <p class="cov-formula">
                     <strong>
                         Cov(A, B) =
                         Σ pᵢ × (Rₐᵢ − μₐ) × (Rᵦᵢ − μᵦ).
                     </strong>
                 </p>
 
-                <ul>
+                <ul class="cov-variables">
                     <li><strong>pᵢ:</strong> probabilidade do cenário.</li>
                     <li><strong>Rₐᵢ:</strong> retorno de A nesse cenário.</li>
                     <li><strong>Rᵦᵢ:</strong> retorno de B no mesmo cenário.</li>
@@ -160,25 +174,29 @@
                     <li><strong>μᵦ:</strong> retorno esperado de B.</li>
                 </ul>
 
-                <p>
+                <p class="cov-note">
                     Precisamos conhecer quais retornos ocorrem juntos.
                     Duas listas separadas de resultados possíveis,
                     sem informação sobre sua combinação, não bastam.
                 </p>
-
-                <h2>3. Exemplo com dois ativos</h2>
+<ol class="cov-method"><li><strong>Parear</strong><span>A e B no mesmo cenário.</span></li>
+<li><strong>Comparar</strong><span>Cada retorno com a própria média.</span></li>
+<li><strong>Ponderar</strong><span>Produto dos desvios × probabilidade.</span></li></ol>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="covariancia-ativos-avancado-section-4">
+<h2 id="covariancia-ativos-avancado-section-4">3. Exemplo com dois ativos</h2>
 
                 <p>
                     Considere a seguinte distribuição conjunta:
                 </p>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table cov-scenarios-table"
                     role="region"
                     aria-label="Cenários conjuntos dos ativos A e B"
                     tabindex="0"
                 >
-                    <table>
+                    <table><caption>Retornos anuais de A e B no mesmo cenário</caption>
                         <thead>
                             <tr>
                                 <th scope="col">Cenário</th>
@@ -213,7 +231,7 @@
                     </table>
                 </div>
 
-                <p>
+                <p class="cov-calculation">
                     <strong>Retorno esperado de A:</strong><br>
                     μₐ = 0,25 × (−0,10)
                     + 0,50 × 0,05
@@ -221,27 +239,30 @@
                     μₐ = 0,05 = 5%.
                 </p>
 
-                <p>
+                <p class="cov-calculation">
                     <strong>Retorno esperado de B:</strong><br>
                     μᵦ = 0,25 × 0,12
                     + 0,50 × 0,04
                     + 0,25 × (−0,04)<br>
                     μᵦ = 0,04 = 4%.
                 </p>
-
-                <h2>4. Calcule os produtos dos desvios</h2>
+<div class="cov-means"><div><span>Referência para os desvios de A</span><strong>μₐ = 5%</strong></div>
+<div><span>Referência para os desvios de B</span><strong>μᵦ = 4%</strong></div></div>
+</section>
+<section class="lesson-section cov-document " aria-labelledby="covariancia-ativos-avancado-section-5">
+<h2 id="covariancia-ativos-avancado-section-5">4. Calcule os produtos dos desvios</h2>
 
                 <p>
                     Utilizando retornos decimais:
                 </p>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table cov-products-table"
                     role="region"
                     aria-label="Cálculo dos produtos ponderados dos desvios"
                     tabindex="0"
                 >
-                    <table>
+                    <table><caption>Desvios em decimais e contribuições ponderadas</caption>
                         <thead>
                             <tr>
                                 <th scope="col">Cenário</th>
@@ -280,7 +301,7 @@
                     </table>
                 </div>
 
-                <p>
+                <p class="cov-calculation">
                     <strong>Covariância:</strong><br>
                     Cov(A, B) = −0,003 + 0 − 0,003<br>
                     Cov(A, B) = <strong>−0,006</strong>.
@@ -293,13 +314,32 @@
                     são iguais às respectivas médias.
                 </p>
 
-                <p>
+                <p class="cov-warning">
                     Esse resultado não significa perda de 0,6%,
                     probabilidade negativa ou retorno da carteira.
                     Trata-se de uma medida de variação conjunta.
                 </p>
-
-                <h2>5. Como isso aparece em uma carteira?</h2>
+<figure class="cov-scatter"><figcaption>Três cenários, cada retorno comparado com a própria média</figcaption>
+<svg viewBox="0 0 520 350" role="img" aria-labelledby="cov-scatter-title cov-scatter-description" focusable="false">
+<title id="cov-scatter-title">Desvios de A e B nos três cenários</title>
+<desc id="cov-scatter-description">Eixo horizontal: desvio de A, em pontos percentuais. Eixo vertical: desvio de B, em pontos percentuais. Cenário 1: menos 15 e mais 8, probabilidade de 25%. Cenário 2: zero e zero, probabilidade de 50%. Cenário 3: mais 15 e menos 8, probabilidade de 25%. Cada cenário é um ponto.</desc>
+<rect x="60" y="40" width="400" height="240" rx="10" class="cov-plot-background"/>
+<path d="M60 160H460M260 40V280" class="cov-plot-axes"/>
+<g class="cov-plot-labels"><text x="60" y="24">Desvio de B (p.p.)</text>
+<text x="48" y="45" text-anchor="end">+12</text><text x="48" y="165" text-anchor="end">0</text><text x="48" y="285" text-anchor="end">−12</text>
+<text x="60" y="305" text-anchor="middle">−20</text><text x="260" y="305" text-anchor="middle">0</text><text x="460" y="305" text-anchor="middle">+20</text>
+<text x="260" y="337" text-anchor="middle">Desvio de A (p.p.)</text></g>
+<circle cx="110" cy="80" r="7" class="cov-plot-point"/><circle cx="260" cy="160" r="7" class="cov-plot-point cov-plot-neutral"/><circle cx="410" cy="240" r="7" class="cov-plot-point"/>
+<g class="cov-point-labels"><text x="110" y="62" text-anchor="middle">C1 · 25%</text><text x="275" y="147">C2 · 50%</text><text x="410" y="265" text-anchor="middle">C3 · 25%</text></g></svg>
+<p>Em C1, A está 15 p.p. abaixo da própria média e B está 8 p.p. acima. Em C3, os desvios se invertem. Em C2, ambos são zero.</p></figure>
+<figure class="cov-contributions"><figcaption>Do produto dos desvios à covariância</figcaption>
+<ol><li><span>Cenário 1 · p = 25%</span><strong>−0,003</strong><small>0,25 × (−0,15) × 0,08.</small></li>
+<li><span>Cenário 2 · p = 50%</span><strong>0</strong><small>0,50 × 0 × 0.</small></li>
+<li><span>Cenário 3 · p = 25%</span><strong>−0,003</strong><small>0,25 × 0,15 × (−0,08).</small></li></ol>
+<div class="cov-total"><span>Soma das contribuições ponderadas</span><strong>Cov(A, B) = −0,006</strong><small>Covariância calculada com retornos decimais.</small></div></figure>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="covariancia-ativos-avancado-section-6">
+<h2 id="covariancia-ativos-avancado-section-6">5. Como isso aparece em uma carteira?</h2>
 
                 <p>
                     Suponha uma carteira com 50% em A e 50% em B.
@@ -307,13 +347,14 @@
                     dos retornos dos dois ativos.
                 </p>
 
-                <div
-                    class="lesson-table"
+                <div class="cov-allocation"><span>Ativo A · 50%</span><span>Ativo B · 50%</span></div>
+<div
+                    class="lesson-table cov-portfolio-table"
                     role="region"
                     aria-label="Retornos da carteira com pesos iguais"
                     tabindex="0"
                 >
-                    <table>
+                    <table><caption>Retorno da carteira em cada cenário conjunto</caption>
                         <thead>
                             <tr>
                                 <th scope="col">Cenário</th>
@@ -348,26 +389,27 @@
                     O retorno esperado da carteira é:
                 </p>
 
-                <p>
+                <p class="cov-formula">
                     <strong>
                         μₚ = 0,50 × 5% + 0,50 × 4% = 4,5%.
                     </strong>
                 </p>
 
-                <p>
+                <p class="cov-note">
                     Neste modelo, os movimentos de A e B se compensam
                     parcialmente. O resultado depende dos pesos
                     e da distribuição conjunta escolhida.
                 </p>
-
-                <h2>6. A covariância na fórmula do risco</h2>
+</section>
+<section class="lesson-section cov-document " aria-labelledby="covariancia-ativos-avancado-section-7">
+<h2 id="covariancia-ativos-avancado-section-7">6. A covariância na fórmula do risco</h2>
 
                 <p>
                     Para uma carteira de dois ativos com pesos fixados
                     no início do período:
                 </p>
 
-                <p>
+                <p class="cov-formula">
                     <strong>
                         σₚ² = wₐ²σₐ² + wᵦ²σᵦ²
                         + 2wₐwᵦCov(A, B).
@@ -379,7 +421,7 @@
                     calculadas com as probabilidades dos cenários, são:
                 </p>
 
-                <ul>
+                <ul class="cov-asset-variances">
                     <li><strong>Ativo A:</strong> σₐ² = 0,01125.</li>
                     <li><strong>Ativo B:</strong> σᵦ² = 0,00320.</li>
                 </ul>
@@ -388,7 +430,7 @@
                     Com pesos iguais:
                 </p>
 
-                <p>
+                <p class="cov-calculation">
                     σₚ² = 0,50² × 0,01125
                     + 0,50² × 0,00320
                     + 2 × 0,50 × 0,50 × (−0,006)<br>
@@ -396,7 +438,7 @@
                     σₚ² = 0,0006125.
                 </p>
 
-                <p>
+                <p class="cov-calculation">
                     <strong>Desvio-padrão da carteira:</strong><br>
                     σₚ = √0,0006125 ≈ 0,02475 = 2,47%.
                 </p>
@@ -406,14 +448,14 @@
                     da carteira:
                 </p>
 
-                <p>
+                <p class="cov-calculation">
                     σₚ² = 0,25 × (0,01 − 0,045)²
                     + 0,50 × (0,045 − 0,045)²
                     + 0,25 × (0,08 − 0,045)²<br>
                     σₚ² = 0,0006125.
                 </p>
 
-                <p>
+                <p class="cov-note">
                     Para posições compradas, com pesos positivos,
                     uma covariância negativa reduz o termo conjunto.
                     Uma covariância positiva também pode ser compatível
@@ -421,15 +463,23 @@
                     das variâncias, dos pesos e da intensidade
                     da relação entre os retornos.
                 </p>
-
-                <h2>7. Covariância de uma amostra histórica</h2>
+<figure class="cov-decomposition"><figcaption>As três parcelas da variância da carteira</figcaption>
+<ol><li><span>Parcela de A · wₐ²σₐ²</span><strong>+0,0028125</strong><small>0,50² × 0,01125.</small></li>
+<li><span>Parcela de B · wᵦ²σᵦ²</span><strong>+0,0008000</strong><small>0,50² × 0,00320.</small></li>
+<li><span>Termo conjunto · 2wₐwᵦCov(A, B)</span><strong>−0,0030000</strong><small>2 × 0,50 × 0,50 × (−0,006).</small></li></ol>
+<div class="cov-risk-results"><div><span>Variância da carteira</span><strong>σₚ² = 0,0006125</strong><small>Soma das três parcelas.</small></div>
+<div><span>Desvio-padrão do retorno anual</span><strong>σₚ ≈ 2,47%</strong><small>Raiz quadrada da variância, apresentada como percentual.</small></div></div>
+<p>Os pesos são 50% em A e 50% em B. O termo conjunto negativo reduz a variância neste modelo, sem torná-la zero.</p></figure>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="covariancia-ativos-avancado-section-8">
+<h2 id="covariancia-ativos-avancado-section-8">7. Covariância de uma amostra histórica</h2>
 
                 <p>
                     Se utilizarmos observações históricas pareadas,
                     a fórmula amostral usual é:
                 </p>
 
-                <p>
+                <p class="cov-formula">
                     <strong>
                         sₐᵦ =
                         Σ[(Rₐₜ − R̄ₐ) × (Rᵦₜ − R̄ᵦ)]
@@ -437,7 +487,7 @@
                     </strong>
                 </p>
 
-                <p>
+                <p class="cov-note">
                     Cada observação de A precisa corresponder
                     ao mesmo período da observação de B.
                     Não misture, por exemplo, janeiro de A com fevereiro de B.
@@ -457,23 +507,31 @@
                     −0,012, 0 e −0,012.
                 </p>
 
-                <p>
+                <p class="cov-calculation">
                     <strong>Covariância amostral:</strong><br>
                     sₐᵦ = (−0,012 + 0 − 0,012) ÷ (3 − 1)<br>
                     sₐᵦ = <strong>−0,012</strong>.
                 </p>
 
-                <p>
+                <p class="cov-warning">
                     O resultado difere do modelo de cenários
                     porque mudaram a interpretação dos dados,
                     a ponderação e o divisor.
                     Três observações servem apenas para ilustrar
                     a conta, não para produzir uma estimativa robusta.
                 </p>
+<figure class="cov-historical"><figcaption>Exercício histórico separado · três anos pareados</figcaption>
+<ol><li><span>Observação 01</span><strong>A: −10%</strong><strong>B: 12%</strong></li>
+<li><span>Observação 02</span><strong>A: 5%</strong><strong>B: 4%</strong></li>
+<li><span>Observação 03</span><strong>A: 20%</strong><strong>B: −4%</strong></li></ol>
+<div class="cov-divisor"><span>Soma dos produtos dos desvios ÷ (n − 1)</span><strong>−0,024 ÷ 2 = −0,012</strong><small>Uma observação por ano; sem os pesos 25%, 50% e 25% do modelo de cenários.</small></div></figure>
+<div class="cov-models"><div><span>Distribuição de cenários</span><h3>Cov(A, B) = −0,006</h3><p>Ponderação pelas probabilidades de 25%, 50% e 25%.</p></div>
+<div><span>Amostra de três anos</span><h3>sₐᵦ = −0,012</h3><p>Soma dos produtos dividida por n − 1, que é igual a 2.</p></div></div>
+</section>
+<section class="lesson-section cov-caution-section " aria-labelledby="covariancia-ativos-avancado-section-9">
+<h2 id="covariancia-ativos-avancado-section-9">8. Escala e limitações</h2>
 
-                <h2>8. Escala e limitações</h2>
-
-                <ul>
+                <ul class="cov-limits">
                     <li>
                         <strong>A escala importa:</strong>
                         usar 10 no lugar de 0,10 multiplica cada retorno
@@ -503,19 +561,20 @@
                         iguais no futuro ou durante crises.
                     </li>
                 </ul>
-
-                <h2>9. Atividade de reflexão</h2>
+</section>
+<section class="lesson-section lesson-activity " aria-labelledby="covariancia-ativos-avancado-section-10">
+<h2 id="covariancia-ativos-avancado-section-10">9. Atividade de reflexão</h2>
 
                 <p>
                     Considere dois cenários igualmente prováveis:
                 </p>
 
-                <ul>
+                <ul class="cov-task-data">
                     <li>Cenário 1: A retorna 0% e B retorna 10%.</li>
                     <li>Cenário 2: A retorna 10% e B retorna 0%.</li>
                 </ul>
 
-                <ol>
+                <ol class="cov-task-steps">
                     <li>Calcule o retorno esperado de cada ativo.</li>
                     <li>Calcule os desvios em cada cenário.</li>
                     <li>Calcule a covariância com retornos decimais.</li>
@@ -529,7 +588,7 @@
                     </li>
                 </ol>
 
-                <details>
+                <details class="cov-answer">
                     <summary>Conferir o raciocínio</summary>
 
                     <p>
@@ -537,13 +596,13 @@
                         ambos os ativos apresentam retorno esperado de 5%.
                     </p>
 
-                    <p>
+                    <p class="cov-calculation">
                         <strong>Desvios:</strong><br>
                         Cenário 1: A = −0,05 e B = 0,05.<br>
                         Cenário 2: A = 0,05 e B = −0,05.
                     </p>
 
-                    <p>
+                    <p class="cov-calculation">
                         <strong>Covariância:</strong><br>
                         Cov(A, B) =
                         0,50 × (−0,05) × 0,05
@@ -562,8 +621,9 @@
                         Não constitui garantia de retorno no mundo real.
                     </p>
                 </details>
-
-                <h2>Resumo da aula</h2>
+</section>
+<section class="lesson-section lesson-summary " aria-labelledby="covariancia-ativos-avancado-section-11">
+<h2 id="covariancia-ativos-avancado-section-11">Resumo da aula</h2>
 
                 <ul>
                     <li>A covariância utiliza produtos de desvios.</li>
@@ -577,8 +637,9 @@
                     Na próxima aula, estudaremos
                     <strong>correlação e seus limites</strong>.
                 </p>
-
-                <h2>Referências para aprofundamento</h2>
+</section>
+<section class="lesson-section lesson-references " aria-labelledby="covariancia-ativos-avancado-section-12">
+<h2 id="covariancia-ativos-avancado-section-12">Referências para aprofundamento</h2>
 
                 <ul>
                     <li>
@@ -606,29 +667,30 @@
                         </a>.
                     </li>
                 </ul>
-            </div>
+</section>
+</div>
 
-            <button
+            <div class="diagnostic-actions"><button
                 class="auth-submit"
                 type="button"
                 data-complete-lesson
                 disabled
             >
                 Verificando progresso...
-            </button>
+            </button></div>
 
             <p data-lesson-progress role="status" aria-live="polite"></p>
 
             <div class="result-actions">
                 <a
-                    class="secondary-button"
+                    class="secondary-action"
                     href="/aulas/avancado/03-risco-e-retorno-avancado/04-risco-sistematico-e-nao-sistematico.html"
                 >
                     Aula anterior
                 </a>
 
                 <a
-                    class="primary-button"
+                    class="secondary-action"
                     href="/aulas.html?moduloId=9"
                     data-lesson-back
                 >

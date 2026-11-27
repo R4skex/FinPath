@@ -11,10 +11,11 @@
 
     <title>CAPM e retorno exigido | FINPATH</title>
 
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=mercado-intermediario-1">
+    <link rel="stylesheet" href="/styles/aulas/avancado/05-capm-e-precificacao-de-ativos/03-capm-e-retorno-exigido.css?v=1">
 </head>
 
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-retorno-exigido-capm-avancado">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -62,14 +63,19 @@
             data-lesson-id="146"
             aria-labelledby="lesson-title"
         >
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>
                     CAPM e precificação de ativos
                 </span>
 
                 <h1 id="lesson-title" data-lesson-title>
                     CAPM e retorno exigido
-                </h1>
+                </h1><p class="lesson-hero-subtitle">Reúna taxa livre de risco, beta e prêmio de mercado para calcular o retorno exigido e acompanhar sua aplicação ao valor presente.</p></div><div class="capm-hero-panel"><span>Entradas hipotéticas · mesmo ano e mesma moeda</span>
+    <div><span>Taxa livre de risco</span><strong>5%</strong></div>
+    <div><span>Beta do ativo</span><strong>1,20</strong></div>
+    <div><span>Prêmio esperado de mercado</span><strong>6 p.p.</strong></div>
+    <div class="capm-hero-total"><span>Retorno exigido pelo modelo</span><strong>12,2%</strong></div>
+    <small>5% + 1,20 × (11% − 5%). Resultado anual nominal, dependente das hipóteses e sem garantia de realização.</small></div>
             </div>
 
             <p data-lesson-message role="status" aria-live="polite">
@@ -77,21 +83,28 @@
             </p>
 
             <div class="lesson-content" data-lesson-content hidden>
-                <p>
+                <p class="lesson-meta">
                     <strong>Nível:</strong> Avançado ·
                     <strong>Trilha:</strong> Análise de investimentos ·
                     <strong>Módulo:</strong> CAPM e precificação de ativos ·
                     <strong>Aula:</strong> 3 de 7.
                 </p>
 
-                <p>
+                <p class="lesson-intro">
                     Já estudamos beta, taxa livre de risco
                     e prêmio esperado de mercado.
                     Agora vamos reunir essas informações
                     no Capital Asset Pricing Model, ou CAPM.
                 </p>
 
-                <h2>Objetivos da aula</h2>
+                <nav class="capm-index" aria-label="Nesta aula"><strong>Nesta aula</strong>
+<a href="#retorno-exigido-capm-avancado-section-2">Fórmula</a>
+<a href="#retorno-exigido-capm-avancado-section-3">Cálculo completo</a>
+<a href="#retorno-exigido-capm-avancado-section-4">Diferentes betas</a>
+<a href="#retorno-exigido-capm-avancado-section-6">Valor presente</a>
+<a href="#retorno-exigido-capm-avancado-section-8">Hipóteses e limites</a>
+<a href="#retorno-exigido-capm-avancado-section-10">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="retorno-exigido-capm-avancado-section-1">
+<h2 id="retorno-exigido-capm-avancado-section-1">Objetivos da aula</h2>
 
                 <ul>
                     <li>Calcular o retorno exigido pelo CAPM.</li>
@@ -105,8 +118,9 @@
                     Os exemplos utilizam retornos anuais nominais,
                     na mesma moeda, sem custos ou tributos.
                 </p>
-
-                <h2>1. A relação proposta pelo CAPM</h2>
+</section>
+<section class="lesson-section capm-document " aria-labelledby="retorno-exigido-capm-avancado-section-2">
+<h2 id="retorno-exigido-capm-avancado-section-2">1. A relação proposta pelo CAPM</h2>
 
                 <p>
                     O CAPM relaciona o retorno esperado
@@ -119,13 +133,13 @@
                     para estimar um retorno exigido:
                 </p>
 
-                <p>
+                <p class="capm-formula">
                     <strong>
                         kᵢ = R𝒇 + βᵢ × [E(Rₘ) − R𝒇].
                     </strong>
                 </p>
 
-                <ul>
+                <ul class="capm-variables">
                     <li>
                         <strong>kᵢ:</strong>
                         retorno exigido estimado pelo modelo.
@@ -147,35 +161,36 @@
                     </li>
                 </ul>
 
-                <p>
+                <p class="capm-note">
                     Em equilíbrio, sob as hipóteses do CAPM,
                     o retorno esperado do ativo corresponde
                     ao retorno exigido pela relação.
                 </p>
-
-                <h2>2. Exemplo completo</h2>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="retorno-exigido-capm-avancado-section-3">
+<h2 id="retorno-exigido-capm-avancado-section-3">2. Exemplo completo</h2>
 
                 <p>
                     Considere:
                 </p>
 
-                <ul>
+                <ul class="capm-inputs">
                     <li>Taxa livre de risco: 5% ao ano.</li>
                     <li>Retorno esperado do mercado: 11% ao ano.</li>
                     <li>Beta do ativo: 1,20.</li>
                 </ul>
 
-                <p>
+                <p class="capm-calculation">
                     <strong>Prêmio esperado de mercado:</strong><br>
                     11% − 5% = 6 pontos percentuais.
                 </p>
 
-                <p>
+                <p class="capm-calculation">
                     <strong>Prêmio ajustado pelo beta:</strong><br>
                     1,20 × 6% = 7,2%.
                 </p>
 
-                <p>
+                <p class="capm-calculation">
                     <strong>Retorno exigido:</strong><br>
                     kᵢ = 5% + 7,2% = 12,2% ao ano.
                 </p>
@@ -184,19 +199,27 @@
                     Em decimais:
                 </p>
 
-                <p>
+                <p class="capm-calculation">
                     kᵢ = 0,05 + 1,20 × (0,11 − 0,05)<br>
                     kᵢ = 0,122 = <strong>12,2%</strong>.
                 </p>
 
-                <p>
+                <p class="capm-warning">
                     O beta multiplica o prêmio de mercado,
                     não o retorno total do mercado.
                     Os 7,2 pontos percentuais já estão
                     incluídos no retorno exigido de 12,2%.
                 </p>
-
-                <h2>3. Comparando diferentes betas</h2>
+<ol class="capm-calculation-route"><li><span>Calcular o prêmio de mercado</span><strong>6 p.p.</strong><small>11% − 5%.</small></li>
+<li><span>Ajustar o prêmio pelo beta</span><strong>7,2 p.p.</strong><small>1,20 × 6 pontos percentuais.</small></li>
+<li><span>Somar a taxa livre de risco</span><strong>12,2%</strong><small>5% + 7,2 pontos percentuais.</small></li></ol>
+<figure class="capm-composition"><figcaption>Como se formam os 12,2% ao ano</figcaption>
+<div class="capm-composition-bar" aria-hidden="true"><span class="capm-base-share"></span><span class="capm-asset-share"></span></div>
+<dl class="capm-components"><div><dt>Taxa livre de risco</dt><dd>5%</dd></div><div><dt>Prêmio do ativo pelo modelo</dt><dd>7,2 p.p.</dd></div></dl>
+<p>As partes representam contribuições ao retorno exigido, não pesos de uma carteira. O prêmio do ativo já integra os 12,2%.</p></figure>
+</section>
+<section class="lesson-section " aria-labelledby="retorno-exigido-capm-avancado-section-4">
+<h2 id="retorno-exigido-capm-avancado-section-4">3. Comparando diferentes betas</h2>
 
                 <p>
                     Mantenha a taxa livre de risco em 5%
@@ -204,12 +227,12 @@
                 </p>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table capm-betas-table"
                     role="region"
                     aria-label="Retornos exigidos para diferentes betas"
                     tabindex="0"
                 >
-                    <table>
+                    <table><caption>Mesma taxa livre de risco de 5% · mesmo prêmio de mercado de 6 p.p.</caption>
                         <thead>
                             <tr>
                                 <th scope="col">Beta</th>
@@ -238,7 +261,7 @@
                             </tr>
 
                             <tr>
-                                <th scope="row">1,20</th>
+                                <th scope="row" class="capm-example-beta">1,20</th>
                                 <td>7,2 pontos percentuais</td>
                                 <td>12,2%</td>
                             </tr>
@@ -252,20 +275,30 @@
                     </table>
                 </div>
 
-                <p>
+                <p class="capm-note">
                     Com prêmio de mercado positivo,
                     um beta maior produz maior retorno exigido,
                     mantendo as demais entradas constantes.
                 </p>
 
-                <p>
+                <p class="capm-warning">
                     Beta zero não significa ausência de risco.
                     O ativo pode apresentar risco específico,
                     mesmo que o CAPM indique retorno exigido
                     igual à taxa livre de risco.
                 </p>
-
-                <h2>4. Por que a volatilidade total não aparece?</h2>
+<figure class="capm-beta-comparison"><figcaption>A base permanece em 5%; o prêmio varia com o beta</figcaption><div class="capm-beta-row"><div><span>β = 0,00</span><strong>5%</strong></div>
+<div class="capm-beta-track" aria-hidden="true"><span class="capm-base-segment" style="width: 35.714286%"></span><span class="capm-premium-segment" style="width: 0.000000%"></span></div></div><div class="capm-beta-row"><div><span>β = 0,50</span><strong>8%</strong></div>
+<div class="capm-beta-track" aria-hidden="true"><span class="capm-base-segment" style="width: 35.714286%"></span><span class="capm-premium-segment" style="width: 21.428571%"></span></div></div><div class="capm-beta-row"><div><span>β = 1,00</span><strong>11%</strong></div>
+<div class="capm-beta-track" aria-hidden="true"><span class="capm-base-segment" style="width: 35.714286%"></span><span class="capm-premium-segment" style="width: 42.857143%"></span></div></div><div class="capm-beta-row"><div><span>β = 1,20</span><strong>12,2%</strong></div>
+<div class="capm-beta-track" aria-hidden="true"><span class="capm-base-segment" style="width: 35.714286%"></span><span class="capm-premium-segment" style="width: 51.428571%"></span></div></div><div class="capm-beta-row"><div><span>β = 1,50</span><strong>14%</strong></div>
+<div class="capm-beta-track" aria-hidden="true"><span class="capm-base-segment" style="width: 35.714286%"></span><span class="capm-premium-segment" style="width: 64.285714%"></span></div></div>
+<div class="capm-beta-scale" aria-hidden="true"><span>0%</span><span>14% a.a.</span></div>
+<div class="capm-legend"><span><i class="capm-base-key" aria-hidden="true"></i>Taxa livre de risco: 5%</span><span><i class="capm-premium-key" aria-hidden="true"></i>Prêmio do ativo: β × 6 p.p.</span></div>
+<p>As barras usam uma escala comum de 0% a 14% ao ano, cobrindo os valores da tabela. A relação mantém as outras entradas constantes e não prevê o retorno realizado.</p></figure>
+</section>
+<section class="lesson-section capm-risk-section " aria-labelledby="retorno-exigido-capm-avancado-section-5">
+<h2 id="retorno-exigido-capm-avancado-section-5">4. Por que a volatilidade total não aparece?</h2>
 
                 <p>
                     O modelo considera investidores capazes
@@ -275,15 +308,16 @@
                     representada pelo beta.
                 </p>
 
-                <p>
+                <p class="capm-warning">
                     Concentrar o patrimônio em uma empresa
                     não garante um prêmio adicional pelo CAPM.
                     Isso não torna a concentração segura:
                     apenas significa que o modelo não remunera
                     automaticamente esse risco adicional.
                 </p>
-
-                <h2>5. Aplicação ao valor presente</h2>
+</section>
+<section class="lesson-section capm-present-section " aria-labelledby="retorno-exigido-capm-avancado-section-6">
+<h2 id="retorno-exigido-capm-avancado-section-6">5. Aplicação ao valor presente</h2>
 
                 <p>
                     Suponha um direito financeiro
@@ -298,51 +332,52 @@
                     o retorno exigido é de 12,2%.
                 </p>
 
-                <p>
+                <p class="capm-calculation">
                     <strong>Valor presente estimado:</strong><br>
                     V₀ = recebimento esperado ÷ (1 + retorno exigido)<br>
                     V₀ = R$ 112,20 ÷ 1,122<br>
                     V₀ = <strong>R$ 100,00</strong>.
                 </p>
 
-                <p>
+                <p class="capm-note">
                     O resultado depende do recebimento esperado,
                     do beta e das demais hipóteses.
                     O desconto não transforma o recebimento
                     em um pagamento garantido.
                 </p>
+<ol class="capm-discount-route"><li><span>Daqui a um ano · recebimento esperado</span><strong>R$ 112,20</strong><small>Valor incerto do direito financeiro.</small></li>
+<li><span>Descontar pelo retorno exigido</span><strong>÷ 1,122</strong><small>Fator: 1 + 12,2%.</small></li>
+<li><span>Hoje · valor presente estimado</span><strong>R$ 100,00</strong><small>R$ 112,20 ÷ 1,122.</small></li></ol>
+</section>
+<section class="lesson-section capm-document " aria-labelledby="retorno-exigido-capm-avancado-section-7">
+<h2 id="retorno-exigido-capm-avancado-section-7">6. Custo do capital próprio e WACC</h2>
 
-                <h2>6. Custo do capital próprio e WACC</h2>
-
-                <p>
+                <div class="capm-flows"><div><h3>Capital próprio</h3><p>
                     O CAPM pode ser utilizado para estimar
                     o custo do capital próprio,
                     com beta compatível com a exposição
                     dos acionistas.
-                </p>
-
-                <p>
+                </p><p>
                     Essa taxa não deve ser aplicada
                     automaticamente a qualquer fluxo
                     de uma empresa.
-                </p>
-
-                <p>
+                </p></div><div><h3>Fluxos da firma</h3><p>
                     Fluxos destinados aos acionistas
                     e fluxos destinados ao conjunto
                     dos financiadores são diferentes.
                     Na avaliação de fluxo de caixa livre
                     da firma, pode ser necessário utilizar
                     um WACC calculado de forma consistente.
-                </p>
+                </p></div></div>
 
-                <p>
+                <p class="capm-note">
                     Taxa e fluxo devem ser compatíveis
                     em risco, moeda, prazo
                     e base nominal ou real.
                 </p>
-
-                <h2>7. Hipóteses e limitações</h2>
+</section>
+<section class="lesson-section " aria-labelledby="retorno-exigido-capm-avancado-section-8">
+<h2 id="retorno-exigido-capm-avancado-section-8">7. Hipóteses e limitações</h2>
 
                 <p>
                     A formulação clássica utiliza simplificações,
@@ -362,7 +397,7 @@
                     Na prática:
                 </p>
 
-                <ul>
+                <ul class="capm-checklist">
                     <li>O beta precisa ser estimado e pode mudar.</li>
                     <li>O prêmio esperado de mercado é incerto.</li>
                     <li>Um índice não representa todo o mercado teórico.</li>
@@ -377,16 +412,20 @@
                     um beta de 1,40 produziria:
                 </p>
 
-                <p>
+                <p class="capm-formula">
                     k = 5% + 1,40 × 6% = 13,4%.
                 </p>
 
-                <p>
+                <p class="capm-warning">
                     A conta é exata para as entradas,
                     mas as entradas continuam sendo estimativas.
                 </p>
-
-                <h2>8. Retorno exigido não é retorno realizado</h2>
+<div class="capm-sensitivity"><div><span>Beta do exemplo inicial</span><h3>β = 1,20</h3><strong>k = 12,2%</strong></div>
+<div><span>Outra entrada plausível</span><h3>β = 1,40</h3><strong>k = 13,4%</strong></div></div>
+<p class="capm-figure-note">Com taxa livre de risco e prêmio de mercado constantes, a diferença de 0,20 no beta altera o retorno exigido em 1,2 ponto percentual: 0,20 × 6 p.p.</p>
+</section>
+<section class="lesson-section capm-caution-section " aria-labelledby="retorno-exigido-capm-avancado-section-9">
+<h2 id="retorno-exigido-capm-avancado-section-9">8. Retorno exigido não é retorno realizado</h2>
 
                 <p>
                     Um retorno exigido de 12,2%
@@ -400,40 +439,41 @@
                     O CAPM estabelece uma relação
                     de precificação sob suas hipóteses.
                 </p>
-
-                <h2>9. Atividade de reflexão</h2>
+</section>
+<section class="lesson-section lesson-activity " aria-labelledby="retorno-exigido-capm-avancado-section-10">
+<h2 id="retorno-exigido-capm-avancado-section-10">9. Atividade de reflexão</h2>
 
                 <p>
                     Considere:
                 </p>
 
-                <ul>
+                <ul class="capm-task-data">
                     <li>Taxa livre de risco: 4% ao ano.</li>
                     <li>Retorno esperado do mercado: 9% ao ano.</li>
                     <li>Beta do ativo: 0,80.</li>
                 </ul>
 
-                <ol>
+                <ol class="capm-task-steps">
                     <li>Qual é o prêmio esperado de mercado?</li>
                     <li>Qual é o prêmio do ativo pelo CAPM?</li>
                     <li>Qual é o retorno exigido?</li>
                     <li>Esse resultado representa uma garantia?</li>
                 </ol>
 
-                <details>
+                <details class="capm-answer">
                     <summary>Conferir o raciocínio</summary>
 
-                    <p>
+                    <p class="capm-calculation">
                         <strong>Prêmio de mercado:</strong><br>
                         9% − 4% = 5 pontos percentuais.
                     </p>
 
-                    <p>
+                    <p class="capm-calculation">
                         <strong>Prêmio do ativo:</strong><br>
                         0,80 × 5% = 4 pontos percentuais.
                     </p>
 
-                    <p>
+                    <p class="capm-calculation">
                         <strong>Retorno exigido:</strong><br>
                         k = 4% + 4% = 8% ao ano.
                     </p>
@@ -444,8 +484,9 @@
                         Não é uma promessa de rendimento.
                     </p>
                 </details>
-
-                <h2>Resumo da aula</h2>
+</section>
+<section class="lesson-section lesson-summary " aria-labelledby="retorno-exigido-capm-avancado-section-11">
+<h2 id="retorno-exigido-capm-avancado-section-11">Resumo da aula</h2>
 
                 <ul>
                     <li>CAPM combina taxa livre de risco, beta e prêmio.</li>
@@ -459,8 +500,9 @@
                     Na próxima aula, estudaremos
                     <strong>Security Market Line — SML</strong>.
                 </p>
-
-                <h2>Referências para aprofundamento</h2>
+</section>
+<section class="lesson-section lesson-references " aria-labelledby="retorno-exigido-capm-avancado-section-12">
+<h2 id="retorno-exigido-capm-avancado-section-12">Referências para aprofundamento</h2>
 
                 <ul>
                     <li>
@@ -490,29 +532,30 @@
                         </a>.
                     </li>
                 </ul>
-            </div>
+</section>
+</div>
 
-            <button
+            <div class="diagnostic-actions"><button
                 class="auth-submit"
                 type="button"
                 data-complete-lesson
                 disabled
             >
                 Verificando progresso...
-            </button>
+            </button></div>
 
             <p data-lesson-progress role="status" aria-live="polite"></p>
 
             <div class="result-actions">
                 <a
-                    class="secondary-button"
+                    class="secondary-action"
                     href="/aulas/avancado/05-capm-e-precificacao-de-ativos/02-taxa-livre-de-risco-e-premio-pelo-risco.html"
                 >
                     Aula anterior
                 </a>
 
                 <a
-                    class="primary-button"
+                    class="secondary-action"
                     href="/aulas.html?moduloId=1012"
                     data-lesson-back
                 >

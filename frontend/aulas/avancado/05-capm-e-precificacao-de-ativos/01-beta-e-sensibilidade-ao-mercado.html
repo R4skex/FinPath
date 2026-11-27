@@ -11,10 +11,11 @@
 
     <title>Beta e sensibilidade ao mercado | FINPATH</title>
 
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=mercado-intermediario-1">
+    <link rel="stylesheet" href="/styles/aulas/avancado/05-capm-e-precificacao-de-ativos/01-beta-e-sensibilidade-ao-mercado.css?v=1">
 </head>
 
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-beta-sensibilidade-capm-avancado">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -62,14 +63,18 @@
             data-lesson-id="144"
             aria-labelledby="lesson-title"
         >
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>
                     CAPM e precificação de ativos
                 </span>
 
                 <h1 id="lesson-title" data-lesson-title>
                     Beta e sensibilidade ao mercado
-                </h1>
+                </h1><p class="lesson-hero-subtitle">Da covariância à inclinação da linha: calcule o beta e interprete a sensibilidade à referência de mercado.</p></div><div class="beta-hero-panel"><span>Estimativas anuais compatíveis · exemplo</span>
+    <div><span>Covariância com a referência</span><strong>0,027</strong></div>
+    <div><span>Variância da referência</span><strong>0,0225</strong></div>
+    <div class="beta-hero-total"><span>Beta do ativo</span><strong>1,20</strong></div>
+    <small>Ativo com volatilidade de 30%, referência com 15% e correlação de 0,60. Beta é sensibilidade, não uma porcentagem de volatilidade.</small></div>
             </div>
 
             <p data-lesson-message role="status" aria-live="polite">
@@ -77,14 +82,14 @@
             </p>
 
             <div class="lesson-content" data-lesson-content hidden>
-                <p>
+                <p class="lesson-meta">
                     <strong>Nível:</strong> Avançado ·
                     <strong>Trilha:</strong> Análise de investimentos ·
                     <strong>Módulo:</strong> CAPM e precificação de ativos ·
                     <strong>Aula:</strong> 1 de 7.
                 </p>
 
-                <p>
+                <p class="lesson-intro">
                     No módulo anterior, analisamos o risco
                     das combinações de investimentos.
                     Agora vamos medir a sensibilidade linear
@@ -92,7 +97,14 @@
                     a uma referência de mercado.
                 </p>
 
-                <h2>Objetivos da aula</h2>
+                <nav class="beta-index" aria-label="Nesta aula"><strong>Nesta aula</strong>
+<a href="#beta-sensibilidade-capm-avancado-section-2">Fórmula</a>
+<a href="#beta-sensibilidade-capm-avancado-section-4">Cálculo</a>
+<a href="#beta-sensibilidade-capm-avancado-section-5">Interpretação</a>
+<a href="#beta-sensibilidade-capm-avancado-section-7">Gráfico do exemplo</a>
+<a href="#beta-sensibilidade-capm-avancado-section-8">Beta da carteira</a>
+<a href="#beta-sensibilidade-capm-avancado-section-10">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="beta-sensibilidade-capm-avancado-section-1">
+<h2 id="beta-sensibilidade-capm-avancado-section-1">Objetivos da aula</h2>
 
                 <ul>
                     <li>Calcular o beta a partir de covariância e variância.</li>
@@ -107,8 +119,9 @@
                     retornos do mesmo período e na mesma moeda.
                     Desconsideramos custos e tributos.
                 </p>
-
-                <h2>1. O que é beta?</h2>
+</section>
+<section class="lesson-section beta-document " aria-labelledby="beta-sensibilidade-capm-avancado-section-2">
+<h2 id="beta-sensibilidade-capm-avancado-section-2">1. O que é beta?</h2>
 
                 <p>
                     Beta mede a sensibilidade linear do retorno
@@ -120,13 +133,13 @@
                     Uma forma de calculá-lo é:
                 </p>
 
-                <p>
+                <p class="beta-formula">
                     <strong>
                         βᵢ = Cov(Rᵢ, Rₘ) ÷ Var(Rₘ).
                     </strong>
                 </p>
 
-                <ul>
+                <ul class="beta-variables">
                     <li><strong>βᵢ:</strong> beta do ativo.</li>
                     <li><strong>Rᵢ:</strong> retorno do ativo.</li>
                     <li><strong>Rₘ:</strong> retorno da referência de mercado.</li>
@@ -140,13 +153,14 @@
                     </li>
                 </ul>
 
-                <p>
+                <p class="beta-warning">
                     O denominador precisa ser positivo.
                     Se a referência não variar,
                     essa razão não permite estimar o beta.
                 </p>
-
-                <h2>2. Qual mercado?</h2>
+</section>
+<section class="lesson-section " aria-labelledby="beta-sensibilidade-capm-avancado-section-3">
+<h2 id="beta-sensibilidade-capm-avancado-section-3">2. Qual mercado?</h2>
 
                 <p>
                     O beta sempre depende da referência utilizada.
@@ -163,20 +177,25 @@
                     considerados pelo CAPM teórico.
                 </p>
 
-                <p>
+                <p class="beta-note">
                     Ao informar um beta, identifique o índice,
                     o intervalo de dados, a frequência dos retornos
                     e o método utilizado.
                 </p>
-
-                <h2>3. Beta, correlação e volatilidade</h2>
+<div class="beta-context"><div><span>01</span><h3>Referência</h3><p>Qual índice foi utilizado?</p></div>
+<div><span>02</span><h3>Amostra</h3><p>Qual intervalo de dados foi analisado?</p></div>
+<div><span>03</span><h3>Frequência</h3><p>Como os retornos foram medidos?</p></div>
+<div><span>04</span><h3>Método</h3><p>Como a estimativa foi calculada?</p></div></div>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="beta-sensibilidade-capm-avancado-section-4">
+<h2 id="beta-sensibilidade-capm-avancado-section-4">3. Beta, correlação e volatilidade</h2>
 
                 <p>
                     Como a covariância pode ser escrita
                     em função da correlação:
                 </p>
 
-                <p>
+                <p class="beta-formula">
                     <strong>
                         βᵢ = ρᵢₘ × (σᵢ ÷ σₘ).
                     </strong>
@@ -186,13 +205,13 @@
                     Considere estimativas anuais compatíveis:
                 </p>
 
-                <ul>
+                <ul class="beta-inputs">
                     <li>Volatilidade do ativo: 30%.</li>
                     <li>Volatilidade da referência: 15%.</li>
                     <li>Correlação entre os retornos: 0,60.</li>
                 </ul>
 
-                <p>
+                <p class="beta-calculation">
                     βᵢ = 0,60 × (0,30 ÷ 0,15)<br>
                     βᵢ = 0,60 × 2<br>
                     βᵢ = <strong>1,20</strong>.
@@ -202,28 +221,32 @@
                     Podemos conferir pela covariância:
                 </p>
 
-                <p>
+                <p class="beta-calculation">
                     Cov(Rᵢ, Rₘ) = 0,60 × 0,30 × 0,15 = 0,027.<br>
                     Var(Rₘ) = 0,15² = 0,0225.<br>
                     βᵢ = 0,027 ÷ 0,0225 = 1,20.
                 </p>
 
-                <p>
+                <p class="beta-note">
                     Nesse exemplo, a volatilidade do ativo
                     é o dobro da volatilidade da referência,
                     mas o beta é 1,20, não 2.
                     A correlação também participa do cálculo.
                 </p>
-
-                <h2>4. Como interpretar diferentes valores?</h2>
+<ol class="beta-calculation-route"><li><span>Correlação dos retornos</span><strong>0,60</strong><small>Participa do cálculo da sensibilidade.</small></li>
+<li><span>Razão das volatilidades</span><strong>2</strong><small>30% ÷ 15% = 2.</small></li>
+<li><span>Produto: beta do ativo</span><strong>1,20</strong><small>0,60 × 2 = 1,20.</small></li></ol>
+</section>
+<section class="lesson-section " aria-labelledby="beta-sensibilidade-capm-avancado-section-5">
+<h2 id="beta-sensibilidade-capm-avancado-section-5">4. Como interpretar diferentes valores?</h2>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table beta-interpretation-table"
                     role="region"
                     aria-label="Interpretação de diferentes valores de beta"
                     tabindex="0"
                 >
-                    <table>
+                    <table><caption>Beta · sensibilidade linear à referência escolhida</caption>
                         <thead>
                             <tr>
                                 <th scope="col">Beta</th>
@@ -274,32 +297,33 @@
                     </table>
                 </div>
 
-                <p>
+                <p class="beta-note">
                     Beta não fica limitado ao intervalo
                     de −1 a +1.
                     Esse limite pertence à correlação de Pearson.
                 </p>
 
-                <p>
+                <p class="beta-warning">
                     Um beta baixo ou zero não significa
                     ausência de risco.
                     O ativo pode apresentar variações específicas
                     relevantes e outros tipos de exposição.
                 </p>
-
-                <h2>5. Beta como inclinação de uma regressão</h2>
+</section>
+<section class="lesson-section beta-regression-section " aria-labelledby="beta-sensibilidade-capm-avancado-section-6">
+<h2 id="beta-sensibilidade-capm-avancado-section-6">5. Beta como inclinação de uma regressão</h2>
 
                 <p>
                     Uma representação linear dos retornos é:
                 </p>
 
-                <p>
+                <p class="beta-formula">
                     <strong>
                         Rᵢ,ₜ = aᵢ + βᵢRₘ,ₜ + εᵢ,ₜ.
                     </strong>
                 </p>
 
-                <ul>
+                <ul class="beta-regression-parts">
                     <li><strong>aᵢ:</strong> intercepto da relação.</li>
                     <li><strong>βᵢ:</strong> inclinação da relação.</li>
                     <li>
@@ -315,21 +339,25 @@
                     no retorno ajustado pela linha estimada.
                 </p>
 
-                <p>
+                <p class="beta-warning">
                     Isso não significa que, se o mercado
                     subir 1%, o ativo necessariamente subirá 1,20%.
                     O intercepto e o resultado específico
                     também participam do retorno observado.
                 </p>
 
-                <p>
+                <p class="beta-note">
                     O modelo linear de retornos não é,
                     por si só, a equação de precificação do CAPM.
                     Essa distinção será desenvolvida
                     nas próximas aulas.
                 </p>
-
-                <h2>6. Exemplo com três observações</h2>
+<div class="beta-sensitivity"><div><span>Variação no retorno da referência</span><strong>+1 p.p.</strong></div>
+<div><span>Variação no retorno ajustado pela linha</span><strong>+1,20 p.p.</strong></div></div>
+<p class="beta-figure-note">Leitura da inclinação com beta de 1,20. O retorno observado também depende do intercepto e do resíduo.</p>
+</section>
+<section class="lesson-section beta-document " aria-labelledby="beta-sensibilidade-capm-avancado-section-7">
+<h2 id="beta-sensibilidade-capm-avancado-section-7">6. Exemplo com três observações</h2>
 
                 <p>
                     Para ilustrar a conta, considere três
@@ -337,12 +365,12 @@
                 </p>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table beta-sample-table"
                     role="region"
                     aria-label="Retornos mensais hipotéticos do ativo e da referência"
                     tabindex="0"
                 >
-                    <table>
+                    <table><caption>Três observações mensais · exemplo construído</caption>
                         <thead>
                             <tr>
                                 <th scope="col">Mês</th>
@@ -379,25 +407,25 @@
                     Em decimais, os desvios são:
                 </p>
 
-                <ul>
+                <ul class="beta-deviations">
                     <li>Referência: −0,04; 0; 0,04.</li>
                     <li>Ativo: −0,06; 0; 0,06.</li>
                 </ul>
 
-                <p>
+                <p class="beta-calculation">
                     <strong>Covariância amostral:</strong><br>
                     sᵢₘ = [(-0,06) × (-0,04) + 0 + 0,06 × 0,04]
                     ÷ (3 − 1)<br>
                     sᵢₘ = 0,0048 ÷ 2 = 0,0024.
                 </p>
 
-                <p>
+                <p class="beta-calculation">
                     <strong>Variância amostral da referência:</strong><br>
                     sₘ² = [(-0,04)² + 0² + 0,04²] ÷ (3 − 1)<br>
                     sₘ² = 0,0032 ÷ 2 = 0,0016.
                 </p>
 
-                <p>
+                <p class="beta-calculation">
                     <strong>Beta estimado:</strong><br>
                     β̂ = 0,0024 ÷ 0,0016 = 1,50.
                 </p>
@@ -406,7 +434,7 @@
                     O intercepto da linha é:
                 </p>
 
-                <p>
+                <p class="beta-calculation">
                     â = média do ativo − β̂ × média da referência<br>
                     â = 0,01 − 1,50 × 0 = 0,01.
                 </p>
@@ -416,25 +444,39 @@
                     estão exatamente sobre a linha:
                 </p>
 
-                <p>
+                <p class="beta-formula">
                     <strong>Rᵢ = 0,01 + 1,50Rₘ.</strong>
                 </p>
 
-                <p>
+                <p class="beta-warning">
                     Essa correspondência perfeita foi construída
                     para facilitar o aprendizado.
                     Três observações não bastam para uma estimativa
                     confiável de uso prático.
                 </p>
 
-                <p>
+                <p class="beta-note">
                     O intercepto de 1% dessa regressão de retornos
                     totais não deve ser chamado automaticamente
                     de alfa de Jensen.
                     Estudaremos essa medida em uma aula própria.
                 </p>
-
-                <h2>7. Beta de uma carteira</h2>
+<figure class="beta-chart"><figcaption>Três pontos sobre a linha do exemplo</figcaption>
+<svg viewBox="0 0 600 410" role="img" aria-labelledby="beta-chart-title beta-chart-description" focusable="false">
+<title id="beta-chart-title">Retornos mensais: beta de 1,50 e intercepto de 1%</title>
+<desc id="beta-chart-description">No eixo horizontal está o retorno da referência; no vertical, o retorno do ativo, ambos em porcentagem. Os pares são: mês 1, menos 4 e menos 5; mês 2, zero e 1; mês 3, 4 e 7. Os três pontos estão na linha retorno do ativo igual a 1% mais 1,50 vezes o retorno da referência. A relação perfeita foi construída para ilustrar a conta, não é uma previsão.</desc>
+<rect x="70" y="70" width="460" height="240" rx="10" class="beta-plot-background"/>
+<path d="M70 210H530M300 70V310" class="beta-plot-grid"/>
+<path d="M70 310L530 70" class="beta-regression-line"/>
+<g class="beta-axis-labels"><text x="70" y="26">Retorno do ativo (%)</text>
+<text x="56" y="315" text-anchor="end">−5</text><text x="56" y="215" text-anchor="end">0</text><text x="56" y="75" text-anchor="end">7</text>
+<text x="70" y="345" text-anchor="middle">−4</text><text x="300" y="345" text-anchor="middle">0</text><text x="530" y="345" text-anchor="middle">4</text>
+<text x="300" y="390" text-anchor="middle">Retorno da referência (%)</text></g><circle cx="70.00" cy="310.00" r="6" class="beta-plot-point"/><text x="86.00" y="294.00" text-anchor="start" class="beta-point-label">Mês 1</text><circle cx="300.00" cy="190.00" r="6" class="beta-plot-point"/><text x="316.00" y="174.00" text-anchor="start" class="beta-point-label">Mês 2</text><circle cx="530.00" cy="70.00" r="6" class="beta-plot-point"/><text x="514.00" y="98.00" text-anchor="end" class="beta-point-label">Mês 3</text></svg>
+<dl class="beta-chart-results"><div><dt>Inclinação estimada</dt><dd>β̂ = 1,50</dd></div><div><dt>Intercepto mensal</dt><dd>â = 1%</dd></div></dl>
+<p>Rᵢ = 0,01 + 1,50Rₘ, usando retornos em decimais. Este exemplo mensal é separado do cálculo anterior com estimativas anuais. Três observações não sustentam uma estimativa confiável para uso prático.</p></figure>
+</section>
+<section class="lesson-section beta-portfolio-section " aria-labelledby="beta-sensibilidade-capm-avancado-section-8">
+<h2 id="beta-sensibilidade-capm-avancado-section-8">7. Beta de uma carteira</h2>
 
                 <p>
                     Para pesos definidos e betas calculados
@@ -442,7 +484,7 @@
                     o beta da carteira é a média ponderada:
                 </p>
 
-                <p>
+                <p class="beta-formula">
                     <strong>βₚ = Σ wᵢβᵢ.</strong>
                 </p>
 
@@ -450,27 +492,33 @@
                     Considere uma carteira com:
                 </p>
 
-                <ul>
+                <ul class="beta-portfolio-data">
                     <li>40% em A, com beta de 1,50.</li>
                     <li>60% em B, com beta de 0,50.</li>
                 </ul>
 
-                <p>
+                <p class="beta-calculation">
                     βₚ = 0,40 × 1,50 + 0,60 × 0,50<br>
                     βₚ = 0,60 + 0,30<br>
                     βₚ = <strong>0,90</strong>.
                 </p>
 
-                <p>
+                <p class="beta-note">
                     O resultado resume a sensibilidade
                     da carteira à referência.
                     Ele não informa sozinho sua volatilidade,
                     sua perda máxima ou seu retorno esperado.
                 </p>
+<figure class="beta-portfolio"><figcaption>Contribuições ponderadas ao beta da carteira</figcaption>
+<div class="beta-contributions"><div><span>Ativo A · peso de 40%</span><h3>0,40 × 1,50</h3><strong>0,60</strong></div>
+<div><span>Ativo B · peso de 60%</span><h3>0,60 × 0,50</h3><strong>0,30</strong></div></div>
+<div class="beta-portfolio-total"><span>Soma das contribuições</span><strong>βₚ = 0,90</strong></div>
+<p>Os valores 0,60 e 0,30 são contribuições ao beta, não percentuais de retorno. Os betas dos ativos usam a mesma referência e base.</p></figure>
+</section>
+<section class="lesson-section " aria-labelledby="beta-sensibilidade-capm-avancado-section-9">
+<h2 id="beta-sensibilidade-capm-avancado-section-9">8. Cuidados ao estimar</h2>
 
-                <h2>8. Cuidados ao estimar</h2>
-
-                <ul>
+                <ul class="beta-checklist">
                     <li>
                         <strong>Referência:</strong>
                         documente qual índice foi utilizado.
@@ -512,31 +560,32 @@
                     a sensibilidade ao mercado.
                 </p>
 
-                <p>
+                <p class="beta-warning">
                     Também é necessário informar se a estimação
                     utiliza retornos totais ou retornos
                     em excesso da taxa livre de risco.
                     Não misture procedimentos diferentes
                     como se fossem necessariamente equivalentes.
                 </p>
-
-                <h2>9. Atividade de reflexão</h2>
+</section>
+<section class="lesson-section lesson-activity " aria-labelledby="beta-sensibilidade-capm-avancado-section-10">
+<h2 id="beta-sensibilidade-capm-avancado-section-10">9. Atividade de reflexão</h2>
 
                 <p>
                     Uma análise apresenta:
                 </p>
 
-                <ul>
+                <ul class="beta-task-data">
                     <li>Covariância do ativo com o mercado: 0,012.</li>
                     <li>Variância do mercado: 0,010.</li>
                 </ul>
 
-                <p>
+                <p class="beta-note">
                     As medidas utilizam os mesmos retornos
                     e o mesmo intervalo.
                 </p>
 
-                <ol>
+                <ol class="beta-task-steps">
                     <li>Calcule o beta.</li>
                     <li>
                         Esse beta representa uma volatilidade
@@ -552,10 +601,10 @@
                     </li>
                 </ol>
 
-                <details>
+                <details class="beta-answer">
                     <summary>Conferir o raciocínio</summary>
 
-                    <p>
+                    <p class="beta-calculation">
                         <strong>Beta:</strong><br>
                         β = 0,012 ÷ 0,010 = 1,20.
                     </p>
@@ -580,8 +629,9 @@
                         uma forma de estabelecer essa relação.
                     </p>
                 </details>
-
-                <h2>Resumo da aula</h2>
+</section>
+<section class="lesson-section lesson-summary " aria-labelledby="beta-sensibilidade-capm-avancado-section-11">
+<h2 id="beta-sensibilidade-capm-avancado-section-11">Resumo da aula</h2>
 
                 <ul>
                     <li>Beta utiliza covariância e variância do mercado.</li>
@@ -595,8 +645,9 @@
                     Na próxima aula, estudaremos
                     <strong>taxa livre de risco e prêmio pelo risco</strong>.
                 </p>
-
-                <h2>Referências para aprofundamento</h2>
+</section>
+<section class="lesson-section lesson-references " aria-labelledby="beta-sensibilidade-capm-avancado-section-12">
+<h2 id="beta-sensibilidade-capm-avancado-section-12">Referências para aprofundamento</h2>
 
                 <ul>
                     <li>
@@ -615,29 +666,30 @@
                         </a>.
                     </li>
                 </ul>
-            </div>
+</section>
+</div>
 
-            <button
+            <div class="diagnostic-actions"><button
                 class="auth-submit"
                 type="button"
                 data-complete-lesson
                 disabled
             >
                 Verificando progresso...
-            </button>
+            </button></div>
 
             <p data-lesson-progress role="status" aria-live="polite"></p>
 
             <div class="result-actions">
                 <a
-                    class="secondary-button"
+                    class="secondary-action"
                     href="/trilha.html?trilhaId=3"
                 >
                     Voltar à trilha
                 </a>
 
                 <a
-                    class="primary-button"
+                    class="secondary-action"
                     href="/aulas.html?moduloId=1012"
                     data-lesson-back
                 >

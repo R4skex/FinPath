@@ -11,10 +11,11 @@
 
     <title>Correlação e seus limites | FINPATH</title>
 
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=mercado-intermediario-1">
+    <link rel="stylesheet" href="/styles/aulas/avancado/03-risco-e-retorno-avancado/06-correlacao-e-seus-limites.css?v=1">
 </head>
 
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-correlacao-limites-avancado">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -62,14 +63,18 @@
             data-lesson-id="134"
             aria-labelledby="lesson-title"
         >
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>
                     Risco e retorno avançado
                 </span>
 
                 <h1 id="lesson-title" data-lesson-title>
                     Correlação e seus limites
-                </h1>
+                </h1><p class="lesson-hero-subtitle">Da covariância à escala de −1 a +1: interprete a relação linear e reconheça o que o coeficiente deixa de mostrar.</p></div><div class="corr-hero-panel"><span>Exemplo numérico desta aula</span>
+    <div><span>Desvio-padrão anual de A</span><strong>20%</strong></div>
+    <div><span>Desvio-padrão anual de B</span><strong>10%</strong></div>
+    <div class="corr-hero-total"><span>Correlação de Pearson · ρₐᵦ</span><strong>0,25</strong></div>
+    <small>Distribuição hipotética com covariância de 0,005. O coeficiente mede direção e intensidade da associação linear.</small></div>
             </div>
 
             <p data-lesson-message role="status" aria-live="polite">
@@ -77,21 +82,28 @@
             </p>
 
             <div class="lesson-content" data-lesson-content hidden>
-                <p>
+                <p class="lesson-meta">
                     <strong>Nível:</strong> Avançado ·
                     <strong>Trilha:</strong> Análise de investimentos ·
                     <strong>Módulo:</strong> Risco e retorno avançado ·
                     <strong>Aula:</strong> 6 de 8.
                 </p>
 
-                <p>
+                <p class="lesson-intro">
                     A covariância mostrou como os retornos variam
                     conjuntamente. Agora vamos padronizar essa medida
                     para interpretar a direção e a intensidade
                     de uma relação linear.
                 </p>
 
-                <h2>Objetivos da aula</h2>
+                <nav class="corr-index" aria-label="Nesta aula"><strong>Nesta aula</strong>
+<a href="#correlacao-limites-avancado-section-3">Escala e interpretação</a>
+<a href="#correlacao-limites-avancado-section-4">Cálculo</a>
+<a href="#correlacao-limites-avancado-section-6">Risco da carteira</a>
+<a href="#correlacao-limites-avancado-section-7">Relação não linear</a>
+<a href="#correlacao-limites-avancado-section-8">Correlação indefinida</a>
+<a href="#correlacao-limites-avancado-section-10">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="correlacao-limites-avancado-section-1">
+<h2 id="correlacao-limites-avancado-section-1">Objetivos da aula</h2>
 
                 <ul>
                     <li>Calcular o coeficiente de correlação de Pearson.</li>
@@ -106,48 +118,50 @@
                     de períodos compatíveis, sem custos,
                     tributos ou movimentações intermediárias.
                 </p>
-
-                <h2>1. Da covariância à correlação</h2>
+</section>
+<section class="lesson-section corr-document " aria-labelledby="correlacao-limites-avancado-section-2">
+<h2 id="correlacao-limites-avancado-section-2">1. Da covariância à correlação</h2>
 
                 <p>
                     A correlação de Pearson divide a covariância
                     pelo produto dos desvios-padrão:
                 </p>
 
-                <p>
+                <p class="corr-formula">
                     <strong>
                         ρₐᵦ = Cov(A, B) ÷ (σₐ × σᵦ).
                     </strong>
                 </p>
 
-                <ul>
+                <ul class="corr-variables">
                     <li><strong>ρₐᵦ:</strong> correlação entre A e B.</li>
                     <li><strong>Cov(A, B):</strong> covariância dos retornos.</li>
                     <li><strong>σₐ e σᵦ:</strong> desvios-padrão dos retornos.</li>
                 </ul>
 
-                <p>
+                <p class="corr-note">
                     Os desvios-padrão precisam ser positivos
                     e as medidas devem usar a mesma base de dados
                     ou distribuição.
                 </p>
 
-                <p>
+                <p class="corr-note">
                     Para uma amostra histórica, utilizamos a covariância
                     amostral e os desvios-padrão amostrais correspondentes.
                     Não misture estimativas calculadas com períodos
                     ou observações diferentes.
                 </p>
-
-                <h2>2. Como interpretar o resultado?</h2>
+</section>
+<section class="lesson-section " aria-labelledby="correlacao-limites-avancado-section-3">
+<h2 id="correlacao-limites-avancado-section-3">2. Como interpretar o resultado?</h2>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table corr-interpretation-table"
                     role="region"
                     aria-label="Interpretação da correlação de Pearson"
                     tabindex="0"
                 >
-                    <table>
+                    <table><caption>Direção e intensidade da associação linear</caption>
                         <thead>
                             <tr>
                                 <th scope="col">Valor</th>
@@ -184,52 +198,68 @@
                     </table>
                 </div>
 
-                <p>
+                <p class="corr-note">
                     Quanto mais próximo de 1 estiver o valor absoluto,
                     mais intensa é a relação linear.
                     O sinal indica sua direção.
                 </p>
 
-                <p>
+                <p class="corr-warning">
                     Uma correlação de 0,70 não significa
                     que os ativos se movimentam juntos em 70% dos dias.
                     Uma correlação de −0,50 também não significa
                     perda de 50%.
                 </p>
-
-                <h2>3. Exemplo numérico</h2>
+<figure class="corr-spectrum"><figcaption>Uma escala para relações lineares, quando o coeficiente está definido</figcaption>
+<div class="corr-spectrum-track" aria-hidden="true"><i></i></div>
+<div class="corr-spectrum-labels"><span>−1</span><span>0</span><span>+1</span></div>
+<div class="corr-spectrum-meanings"><div><strong>Negativa perfeita</strong><small>Extremo −1.</small></div>
+<div><strong>Sem associação linear medida</strong><small>Coeficiente igual a zero.</small></div>
+<div><strong>Positiva perfeita</strong><small>Extremo +1.</small></div></div>
+<p>O sinal indica a direção. A proximidade de −1 ou de +1 indica maior intensidade da relação linear.</p></figure>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="correlacao-limites-avancado-section-4">
+<h2 id="correlacao-limites-avancado-section-4">3. Exemplo numérico</h2>
 
                 <p>
                     Considere as seguintes medidas anuais
                     de uma distribuição hipotética:
                 </p>
 
-                <ul>
+                <ul class="corr-inputs">
                     <li>Desvio-padrão de A: 20% = 0,20.</li>
                     <li>Desvio-padrão de B: 10% = 0,10.</li>
                     <li>Covariância entre A e B: 0,005.</li>
                 </ul>
 
-                <p>
+                <p class="corr-calculation">
                     <strong>Cálculo:</strong><br>
                     ρₐᵦ = 0,005 ÷ (0,20 × 0,10)<br>
                     ρₐᵦ = 0,005 ÷ 0,02<br>
                     ρₐᵦ = <strong>0,25</strong>.
                 </p>
 
-                <p>
+                <p class="corr-note">
                     O resultado indica associação linear positiva.
                     Ele não informa, sozinho, o retorno esperado
                     de cada ativo nem o risco total de uma carteira.
                 </p>
-
-                <h2>4. Retomando o exemplo da aula anterior</h2>
+<figure class="corr-normalization"><figcaption>Dois dados de dispersão e uma covariância na mesma distribuição</figcaption>
+<ol><li><span>Produto dos desvios-padrão</span><strong>0,02</strong><small>0,20 × 0,10.</small></li>
+<li><span>Padronizar a covariância</span><strong>0,005 ÷ 0,02</strong><small>Covariância dividida pelo produto dos desvios-padrão.</small></li>
+<li><span>Coeficiente padronizado</span><strong>ρₐᵦ = 0,25</strong><small>Associação linear positiva.</small></li></ol>
+<div class="corr-marker-caption">Posição do coeficiente 0,25 na escala</div>
+<div class="corr-example-scale" aria-hidden="true"><i class="corr-center"></i><i class="corr-marker" style="left:62.5%"></i></div>
+<div class="corr-spectrum-labels" aria-hidden="true"><span>−1</span><span>0</span><span>+1</span></div></figure>
+</section>
+<section class="lesson-section corr-previous " aria-labelledby="correlacao-limites-avancado-section-5">
+<h2 id="correlacao-limites-avancado-section-5">4. Retomando o exemplo da aula anterior</h2>
 
                 <p>
                     Na distribuição conjunta da aula de covariância:
                 </p>
 
-                <ul>
+                <ul class="corr-previous-data">
                     <li>Variância de A: 0,01125.</li>
                     <li>Variância de B: 0,00320.</li>
                     <li>Covariância: −0,006.</li>
@@ -239,7 +269,7 @@
                     Portanto:
                 </p>
 
-                <p>
+                <p class="corr-calculation">
                     ρₐᵦ = −0,006 ÷ (√0,01125 × √0,00320)<br>
                     ρₐᵦ = −0,006 ÷ 0,006<br>
                     ρₐᵦ = <strong>−1</strong>.
@@ -252,22 +282,25 @@
                     teve desvio-padrão de aproximadamente 2,47%.
                 </p>
 
-                <p>
+                <p class="corr-warning">
                     Isso acontece porque os ativos possuem
                     desvios-padrão diferentes.
                     A correlação de −1, por si só,
                     não faz qualquer combinação ter variância zero.
                     Os pesos também importam.
                 </p>
-
-                <h2>5. Correlação na fórmula da carteira</h2>
+<div class="corr-previous-results"><div><span>Relação linear dos retornos naquele modelo</span><strong>ρₐᵦ = −1</strong><small>Negativa perfeita.</small></div>
+<div><span>Carteira com 50% em A e 50% em B</span><strong>σₚ ≈ 2,47%</strong><small>Os desvios-padrão dos ativos são diferentes; os pesos também importam.</small></div></div>
+</section>
+<section class="lesson-section corr-document " aria-labelledby="correlacao-limites-avancado-section-6">
+<h2 id="correlacao-limites-avancado-section-6">5. Correlação na fórmula da carteira</h2>
 
                 <p>
                     Substituindo a covariância por
                     ρₐᵦ × σₐ × σᵦ:
                 </p>
 
-                <p>
+                <p class="corr-formula">
                     <strong>
                         σₚ² = wₐ²σₐ² + wᵦ²σᵦ²
                         + 2wₐwᵦρₐᵦσₐσᵦ.
@@ -280,7 +313,7 @@
                     e pesos de 50% em cada ativo.
                 </p>
 
-                <p>
+                <p class="corr-calculation">
                     σₚ² = 0,50² × 0,20²
                     + 0,50² × 0,10²
                     + 2 × 0,50 × 0,50 × 0,25 × 0,20 × 0,10<br>
@@ -288,7 +321,7 @@
                     σₚ² = 0,015.
                 </p>
 
-                <p>
+                <p class="corr-formula">
                     <strong>
                         σₚ = √0,015 ≈ 12,25%.
                     </strong>
@@ -300,25 +333,34 @@
                     é menor porque a correlação é inferior a +1.
                 </p>
 
-                <p>
+                <p class="corr-warning">
                     Isso não significa que a carteira tenha risco
                     menor que o de cada ativo: neste exemplo,
                     sua volatilidade supera os 10% de B.
                 </p>
-
-                <h2>6. Correlação zero não significa independência</h2>
+<figure class="corr-volatility"><figcaption>Compare as volatilidades e a referência ponderada</figcaption>
+<p>Exemplo com σₐ = 20%, σᵦ = 10%, ρₐᵦ = 0,25 e pesos de 50% em cada ativo.</p>
+<div class="corr-volatility-row"><div><span>Ativo B</span><strong>10%</strong></div><div class="corr-volatility-track" aria-hidden="true"><i style="width:50%"></i></div></div>
+<div class="corr-volatility-row corr-volatility-portfolio"><div><span>Carteira 50% / 50%</span><strong>≈ 12,25%</strong></div><div class="corr-volatility-track" aria-hidden="true"><i style="width:61.25%"></i></div></div>
+<div class="corr-volatility-row corr-volatility-reference"><div><span>Média ponderada dos desvios-padrão</span><strong>15%</strong></div><div class="corr-volatility-track" aria-hidden="true"><i style="width:75%"></i></div></div>
+<div class="corr-volatility-row corr-volatility-a"><div><span>Ativo A</span><strong>20%</strong></div><div class="corr-volatility-track" aria-hidden="true"><i style="width:100%"></i></div></div>
+<div class="corr-volatility-axis" aria-hidden="true"><span>0%</span><span>Escala comum</span><span>20%</span></div>
+<p>Os 15% são uma referência obtida pela média ponderada dos desvios-padrão individuais. A volatilidade calculada para a carteira é aproximadamente 12,25%, acima dos 10% de B.</p></figure>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="correlacao-limites-avancado-section-7">
+<h2 id="correlacao-limites-avancado-section-7">6. Correlação zero não significa independência</h2>
 
                 <p>
                     Considere três cenários igualmente prováveis:
                 </p>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table corr-nonlinear-table"
                     role="region"
                     aria-label="Exemplo de relação não linear com correlação zero"
                     tabindex="0"
                 >
-                    <table>
+                    <table><caption>Três cenários igualmente prováveis</caption>
                         <thead>
                             <tr>
                                 <th scope="col">Cenário</th>
@@ -362,12 +404,28 @@
                     Existe uma dependência clara, mas ela não é linear.
                 </p>
 
-                <p>
+                <p class="corr-note">
                     Portanto, correlação zero não permite concluir
                     que dois retornos sejam independentes.
                 </p>
-
-                <h2>7. E se um retorno for constante?</h2>
+<figure class="corr-nonlinear"><figcaption>Correlação zero com uma relação não linear: B = |A|</figcaption>
+<svg viewBox="0 0 520 350" role="img" aria-labelledby="corr-nonlinear-title corr-nonlinear-description" focusable="false">
+<title id="corr-nonlinear-title">Retornos de A e B nos três cenários da aula</title>
+<desc id="corr-nonlinear-description">Eixo horizontal: retorno de A em porcentagem. Eixo vertical: retorno de B em porcentagem. Cenário 1: A menos 10 e B mais 10. Cenário 2: ambos zero. Cenário 3: A mais 10 e B mais 10. Cada cenário tem probabilidade de um terço. B é igual ao valor absoluto de A.</desc>
+<rect x="60" y="40" width="400" height="240" rx="10" class="corr-plot-background"/>
+<path d="M60 240H460M260 40V280M60 80H460" class="corr-plot-axes"/>
+<g class="corr-plot-labels"><text x="60" y="24">Retorno de B (%)</text>
+<text x="48" y="85" text-anchor="end">10</text><text x="48" y="245" text-anchor="end">0</text>
+<text x="100" y="305" text-anchor="middle">−10</text><text x="260" y="305" text-anchor="middle">0</text><text x="420" y="305" text-anchor="middle">+10</text>
+<text x="260" y="337" text-anchor="middle">Retorno de A (%)</text></g>
+<circle cx="100" cy="80" r="7" class="corr-plot-point"/><circle cx="260" cy="240" r="7" class="corr-plot-point"/><circle cx="420" cy="80" r="7" class="corr-plot-point"/>
+<g class="corr-point-labels"><text x="100" y="62" text-anchor="middle">Cenário 1</text><text x="260" y="266" text-anchor="middle">Cenário 2</text><text x="420" y="62" text-anchor="middle">Cenário 3</text></g></svg>
+<p>Quando A é −10% ou +10%, B é 10%. Quando A é zero, B também é zero. Os pontos representam apenas os três cenários definidos.</p>
+<div class="corr-dependence"><div><span>Coeficiente de Pearson</span><strong>ρₐᵦ = 0</strong></div>
+<div><span>Relação entre os retornos</span><strong>B = |A|</strong><small>Dependência não linear no modelo.</small></div></div></figure>
+</section>
+<section class="lesson-section corr-undefined-section " aria-labelledby="correlacao-limites-avancado-section-8">
+<h2 id="correlacao-limites-avancado-section-8">7. E se um retorno for constante?</h2>
 
                 <p>
                     Se um ativo apresentar exatamente o mesmo retorno
@@ -375,15 +433,19 @@
                     O denominador da fórmula da correlação também será zero.
                 </p>
 
-                <p>
+                <p class="corr-warning">
                     Nesse caso, a correlação de Pearson é
                     <strong>indefinida</strong>.
                     Não deve ser registrada automaticamente como zero.
                 </p>
+<ol class="corr-undefined-steps"><li><span>Exemplo: B é constante</span><strong>σᵦ = 0</strong></li>
+<li><span>Produto no denominador</span><strong>σₐ × σᵦ = 0</strong></li>
+<li><span>Correlação de Pearson</span><strong>Indefinida</strong><small>A fórmula exigiria divisão por zero.</small></li></ol>
+</section>
+<section class="lesson-section corr-caution-section " aria-labelledby="correlacao-limites-avancado-section-9">
+<h2 id="correlacao-limites-avancado-section-9">8. Cuidados com dados históricos</h2>
 
-                <h2>8. Cuidados com dados históricos</h2>
-
-                <ul>
+                <ul class="corr-checklist">
                     <li>
                         <strong>Use retornos comparáveis:</strong>
                         alinhe datas, frequência, moeda e tratamento
@@ -415,31 +477,32 @@
                     </li>
                 </ul>
 
-                <p>
+                <p class="corr-warning">
                     A correlação estimada no passado pode mudar.
                     Em períodos de estresse, relações entre ativos
                     podem se alterar e reduzir a proteção esperada.
                 </p>
 
-                <p>
+                <p class="corr-note">
                     Também não podemos concluir causalidade
                     apenas pelo coeficiente.
                     Dois ativos podem reagir a um mesmo fator externo.
                 </p>
-
-                <h2>9. Atividade de reflexão</h2>
+</section>
+<section class="lesson-section lesson-activity " aria-labelledby="correlacao-limites-avancado-section-10">
+<h2 id="correlacao-limites-avancado-section-10">9. Atividade de reflexão</h2>
 
                 <p>
                     Uma análise apresenta:
                 </p>
 
-                <ul>
+                <ul class="corr-inputs corr-task-data">
                     <li>Desvio-padrão de A: 20%.</li>
                     <li>Desvio-padrão de B: 5%.</li>
                     <li>Covariância entre A e B: 0,006.</li>
                 </ul>
 
-                <ol>
+                <ol class="corr-task-steps">
                     <li>Calcule a correlação.</li>
                     <li>Qual é a direção da associação linear?</li>
                     <li>
@@ -452,10 +515,10 @@
                     </li>
                 </ol>
 
-                <details>
+                <details class="corr-answer">
                     <summary>Conferir o raciocínio</summary>
 
-                    <p>
+                    <p class="corr-calculation">
                         <strong>Correlação:</strong><br>
                         ρₐᵦ = 0,006 ÷ (0,20 × 0,05)<br>
                         ρₐᵦ = 0,006 ÷ 0,01<br>
@@ -474,8 +537,9 @@
                         pois a fórmula exigiria divisão por zero.
                     </p>
                 </details>
-
-                <h2>Resumo da aula</h2>
+</section>
+<section class="lesson-section lesson-summary " aria-labelledby="correlacao-limites-avancado-section-11">
+<h2 id="correlacao-limites-avancado-section-11">Resumo da aula</h2>
 
                 <ul>
                     <li>A correlação padroniza a covariância.</li>
@@ -489,8 +553,9 @@
                     Na próxima aula, estudaremos
                     <strong>Value at Risk — VaR</strong>.
                 </p>
-
-                <h2>Referências para aprofundamento</h2>
+</section>
+<section class="lesson-section lesson-references " aria-labelledby="correlacao-limites-avancado-section-12">
+<h2 id="correlacao-limites-avancado-section-12">Referências para aprofundamento</h2>
 
                 <ul>
                     <li>
@@ -518,29 +583,30 @@
                         </a>.
                     </li>
                 </ul>
-            </div>
+</section>
+</div>
 
-            <button
+            <div class="diagnostic-actions"><button
                 class="auth-submit"
                 type="button"
                 data-complete-lesson
                 disabled
             >
                 Verificando progresso...
-            </button>
+            </button></div>
 
             <p data-lesson-progress role="status" aria-live="polite"></p>
 
             <div class="result-actions">
                 <a
-                    class="secondary-button"
+                    class="secondary-action"
                     href="/aulas/avancado/03-risco-e-retorno-avancado/05-covariancia-entre-ativos.html"
                 >
                     Aula anterior
                 </a>
 
                 <a
-                    class="primary-button"
+                    class="secondary-action"
                     href="/aulas.html?moduloId=9"
                     data-lesson-back
                 >

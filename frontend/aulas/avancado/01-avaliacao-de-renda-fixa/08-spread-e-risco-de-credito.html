@@ -10,10 +10,11 @@
 
     <title>Spread e risco de crédito | FINPATH</title>
 
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=mercado-intermediario-1">
+    <link rel="stylesheet" href="/styles/aulas/avancado/01-avaliacao-de-renda-fixa/08-spread-e-risco-de-credito.css?v=1">
 </head>
 
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-spread-credito-renda-fixa">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -61,14 +62,18 @@
             data-lesson-id="119"
             aria-labelledby="lesson-title"
         >
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>
                     Avaliação de renda fixa
                 </span>
 
                 <h1 id="lesson-title" data-lesson-title>
                     Spread e risco de crédito
-                </h1>
+                </h1><p class="lesson-hero-subtitle">Relacione remuneração, referência e risco de crédito — e examine quem deve pagar, as condições da emissão e a recuperação possível.</p></div><div class="spread-hero-panel"><span>Spread simples · exemplo hipotético</span>
+    <div><span>Taxa do título</span><strong>13% ao ano</strong></div>
+    <div><span>Referência comparável</span><strong>10% ao ano</strong></div>
+    <div class="spread-hero-total"><span>Diferença</span><strong>3 p.p. · 300 bps</strong></div>
+    <small>Spread não é probabilidade de inadimplência. Compare taxas com prazos e convenções compatíveis.</small></div>
             </div>
 
             <p data-lesson-message role="status" aria-live="polite">
@@ -76,21 +81,26 @@
             </p>
 
             <div class="lesson-content" data-lesson-content hidden>
-                <p>
+                <p class="lesson-meta">
                     <strong>Nível:</strong> Avançado ·
                     <strong>Trilha:</strong> Análise de investimentos ·
                     <strong>Módulo:</strong> Avaliação de renda fixa ·
                     <strong>Aula:</strong> 8 de 8.
                 </p>
 
-                <p>
+                <p class="lesson-intro">
                     Nas aulas anteriores, estudamos os fluxos dos títulos
                     e sua sensibilidade às taxas. Agora vamos analisar
                     por que emissores diferentes podem precisar oferecer
                     remunerações diferentes, mesmo para prazos semelhantes.
                 </p>
 
-                <h2>Objetivos da aula</h2>
+                <nav class="spread-index" aria-label="Nesta aula"><strong>Nesta aula</strong>
+<a href="#spread-credito-renda-fixa-section-2">Risco de crédito</a><a href="#spread-credito-renda-fixa-section-3">Spread</a>
+<a href="#spread-credito-renda-fixa-section-4">Efeito no preço</a><a href="#spread-credito-renda-fixa-section-5">Perda esperada</a>
+<a href="#spread-credito-renda-fixa-section-7">Ratings</a><a href="#spread-credito-renda-fixa-section-11">Pratique</a>
+<a href="#spread-credito-renda-fixa-section-13">Encerramento</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="spread-credito-renda-fixa-section-1">
+<h2 id="spread-credito-renda-fixa-section-1">Objetivos da aula</h2>
 
                 <ul>
                     <li>Identificar diferentes manifestações do risco de crédito.</li>
@@ -106,8 +116,9 @@
                     pagamentos nominais fixos e taxas efetivas anuais,
                     sem custos ou impostos.
                 </p>
-
-                <h2>1. O que é risco de crédito?</h2>
+</section>
+<section class="lesson-section spread-document " aria-labelledby="spread-credito-renda-fixa-section-2">
+<h2 id="spread-credito-renda-fixa-section-2">1. O que é risco de crédito?</h2>
 
                 <p>
                     Risco de crédito envolve a possibilidade de
@@ -125,7 +136,7 @@
                     e reduzir o preço do título.
                 </p>
 
-                <ul>
+                <ul class="spread-risks">
                     <li>
                         <strong>Inadimplência:</strong>
                         descumprimento das obrigações.
@@ -147,8 +158,9 @@
                     Ela não significa que todos os pagamentos
                     serão necessariamente realizados.
                 </blockquote>
-
-                <h2>2. O que é spread?</h2>
+</section>
+<section class="lesson-section " aria-labelledby="spread-credito-renda-fixa-section-3">
+<h2 id="spread-credito-renda-fixa-section-3">2. O que é spread?</h2>
 
                 <p>
                     Neste contexto, spread é a diferença entre
@@ -156,7 +168,7 @@
                     No cálculo simples:
                 </p>
 
-                <p>
+                <p class="spread-formula">
                     <strong>
                         Spread = taxa do título − taxa de referência
                     </strong>
@@ -167,7 +179,7 @@
                     e a referência comparável é 10% ao ano:
                 </p>
 
-                <p>
+                <p class="spread-calculation">
                     Spread = 13% − 10%.<br>
                     <strong>
                         Spread = 3 pontos percentuais,
@@ -175,7 +187,7 @@
                     </strong>
                 </p>
 
-                <p>
+                <p class="spread-note">
                     Isso não significa que a probabilidade
                     de inadimplência seja 3%.
                     A diferença pode incorporar prêmio de crédito,
@@ -191,7 +203,7 @@
 
                 <h3>Comparações precisam ser consistentes</h3>
 
-                <ul>
+                <ul class="spread-checklist">
                     <li>Mesma moeda e convenções compatíveis.</li>
                     <li>Prazos e distribuição dos pagamentos comparáveis.</li>
                     <li>Mesmo tipo de taxa ou indexador.</li>
@@ -206,14 +218,21 @@
                     como livre de todos os riscos.
                 </p>
 
-                <h2>3. Como o spread afeta o preço?</h2>
+<div class="spread-composition"><span>Decomposição didática do exemplo · taxas anuais comparáveis</span>
+<div class="spread-rate-bar" aria-hidden="true"><span></span><span></span></div>
+<dl><div><dt>Referência</dt><dd>10% <small>ao ano</small></dd></div><div><dt>Spread</dt><dd>3 <small>pontos percentuais</small></dd></div>
+<div><dt>Taxa do título</dt><dd>13% <small>ao ano</small></dd></div></dl>
+<p>A faixa representa a soma utilizada no exemplo. A diferença pode incorporar crédito, liquidez e outras características; não mede diretamente a chance de inadimplência.</p></div>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="spread-credito-renda-fixa-section-4">
+<h2 id="spread-credito-renda-fixa-section-4">3. Como o spread afeta o preço?</h2>
 
                 <p>
                     Vamos utilizar uma decomposição didática,
                     com taxas anuais comparáveis:
                 </p>
 
-                <p>
+                <p class="spread-formula">
                     <strong>
                         Taxa exigida = taxa de referência + spread
                     </strong>
@@ -229,7 +248,7 @@
                     O preço calculado com uma taxa constante y é:
                 </p>
 
-                <p>
+                <p class="spread-formula">
                     <strong>
                         P = 100 ÷ (1 + y)
                         + 100 ÷ (1 + y)²
@@ -238,7 +257,7 @@
                 </p>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table spread-scenario-table"
                     role="region"
                     aria-label="Efeito das mudanças na referência e no spread"
                     tabindex="0"
@@ -317,20 +336,27 @@
                     de forma consistente.
                 </p>
 
-                <h2>4. Perda esperada: PD, LGD e EAD</h2>
+<div class="spread-scenarios"><div><span>Referência mantida em 10%</span><h3>Inicial</h3><p>Spread de 3 p.p. · taxa total de 13%.</p><strong>R$ 929,17</strong></div>
+<div><span>Referência mantida em 10%</span><h3>Abertura do spread</h3><p>Spread de 5 p.p. · taxa total de 15%.</p><strong>R$ 885,84</strong></div>
+<div><span>Referência mantida em 10%</span><h3>Fechamento do spread</h3><p>Spread de 2 p.p. · taxa total de 12%.</p><strong>R$ 951,96</strong></div></div>
+<div class="spread-caution"><strong>A queda do preço não revela sozinha o que mudou</strong>
+<p>Na última linha da tabela, a referência sobe para 12% e o spread permanece em 3 p.p. A taxa total também chega a 15%, com preço de R$ 885,84.</p></div>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="spread-credito-renda-fixa-section-5">
+<h2 id="spread-credito-renda-fixa-section-5">4. Perda esperada: PD, LGD e EAD</h2>
 
                 <p>
                     Uma representação simplificada da perda esperada
                     de crédito, para um horizonte definido, é:
                 </p>
 
-                <p>
+                <p class="spread-formula">
                     <strong>
                         Perda esperada = PD × LGD × EAD
                     </strong>
                 </p>
 
-                <ul>
+                <ul class="spread-loss-components">
                     <li>
                         <strong>PD — Probability of Default:</strong>
                         probabilidade estimada de inadimplência
@@ -356,7 +382,7 @@
                     e LGD de 60%.
                 </p>
 
-                <p>
+                <p class="spread-calculation">
                     Perda esperada = 0,02 × 0,60 × 1.000.<br>
                     <strong>Perda esperada = R$ 12,00.</strong>
                 </p>
@@ -367,7 +393,7 @@
                     a uma recuperação de 40% se houver inadimplência.
                 </p>
 
-                <p>
+                <p class="spread-note">
                     A perda esperada não significa que o investidor
                     perderá exatamente R$ 12.
                     É uma média estimada de possíveis resultados.
@@ -383,7 +409,14 @@
                     afetam o resultado.
                 </p>
 
-                <h2>5. Spread não é igual à perda esperada</h2>
+<div class="spread-loss"><span>Exemplo com horizonte de um ano</span><dl>
+<div><dt>PD</dt><dd>2%</dd><small>0,02 em decimal.</small></div>
+<div><dt>LGD</dt><dd>60%</dd><small>0,60 em decimal.</small></div>
+<div><dt>EAD</dt><dd>R$ 1.000</dd><small>Exposição considerada.</small></div></dl>
+<div class="spread-loss-result"><span>0,02 × 0,60 × R$ 1.000</span><strong>R$ 12 de perda esperada</strong><p>1,2% da exposição. É uma média estimada, não uma perda certa nesse valor.</p></div></div>
+</section>
+<section class="lesson-section spread-warning " aria-labelledby="spread-credito-renda-fixa-section-6">
+<h2 id="spread-credito-renda-fixa-section-6">5. Spread não é igual à perda esperada</h2>
 
                 <p>
                     O spread observado não precisa coincidir
@@ -411,7 +444,11 @@
                     e dependem de hipóteses.
                 </p>
 
-                <h2>6. Ratings e análise do emissor</h2>
+<div class="spread-distinction"><div><span>Diferença de rendimento</span><h3>Spread</h3><p>Taxa do título em relação à referência definida.</p></div>
+<div><span>Média estimada das perdas</span><h3>Perda esperada</h3><p>Depende de PD, LGD, EAD, horizonte e hipóteses.</p></div></div>
+</section>
+<section class="lesson-section spread-document " aria-labelledby="spread-credito-renda-fixa-section-7">
+<h2 id="spread-credito-renda-fixa-section-7">6. Ratings e análise do emissor</h2>
 
                 <p>
                     Rating é uma avaliação de risco de crédito
@@ -427,7 +464,7 @@
                     Ratings também podem ser revisados.
                 </p>
 
-                <p>
+                <p class="spread-note">
                     Uma nota não é garantia de pagamento
                     nem recomendação automática de compra.
                     Ela também não resume todos os riscos
@@ -436,7 +473,7 @@
 
                 <h3>Informações que complementam o rating</h3>
 
-                <ul>
+                <ul class="spread-analysis">
                     <li>Capacidade de geração de caixa.</li>
                     <li>Endividamento e calendário das dívidas.</li>
                     <li>Recursos disponíveis para os pagamentos próximos.</li>
@@ -451,8 +488,9 @@
                     É necessário avaliar o que pode comprometer
                     os pagamentos e quais perdas seriam possíveis.
                 </p>
-
-                <h2>7. Garantias, prioridade e condições contratuais</h2>
+</section>
+<section class="lesson-section " aria-labelledby="spread-credito-renda-fixa-section-8">
+<h2 id="spread-credito-renda-fixa-section-8">7. Garantias, prioridade e condições contratuais</h2>
 
                 <p>
                     A análise não termina no nome do emissor.
@@ -461,7 +499,7 @@
                     o recebimento e a recuperação dos valores.
                 </p>
 
-                <ul>
+                <ul class="spread-checklist">
                     <li>
                         <strong>Garantias:</strong>
                         identifique o bem, direito ou responsável,
@@ -491,7 +529,7 @@
                     </li>
                 </ul>
 
-                <p>
+                <p class="spread-note">
                     Ter garantia não assegura recuperação
                     integral ou imediata.
                     Valor de venda, custos, prazo
@@ -499,8 +537,9 @@
                     Confirme as regras aplicáveis
                     ao instrumento concreto.
                 </p>
-
-                <h2>8. Comparando dois títulos</h2>
+</section>
+<section class="lesson-section spread-document " aria-labelledby="spread-credito-renda-fixa-section-9">
+<h2 id="spread-credito-renda-fixa-section-9">8. Comparando dois títulos</h2>
 
                 <p>
                     Antes de escolher entre duas remunerações,
@@ -576,8 +615,9 @@
                         </tbody>
                     </table>
                 </div>
-
-                <h2>Conceitos importantes</h2>
+</section>
+<section class="lesson-section lesson-concepts" aria-labelledby="spread-credito-renda-fixa-section-10">
+<h2 id="spread-credito-renda-fixa-section-10">Conceitos importantes</h2>
 
                 <ul>
                     <li>
@@ -603,8 +643,9 @@
                         conforme horizonte e hipóteses.
                     </li>
                 </ul>
-
-                <h2>Atividade de reflexão</h2>
+</section>
+<section class="lesson-section lesson-activity" aria-labelledby="spread-credito-renda-fixa-section-11">
+<h2 id="spread-credito-renda-fixa-section-11">Atividade de reflexão</h2>
 
                 <p>
                     Um título apresenta taxa de 12,5% ao ano,
@@ -626,10 +667,10 @@
                     uma probabilidade de inadimplência?
                 </p>
 
-                <details>
+                <details class="spread-answer">
                     <summary>Conferir a resolução</summary>
 
-                    <p>
+                    <p class="spread-calculation">
                         Spread = 12,5% − 9%.<br>
                         <strong>
                             Spread = 3,5 pontos percentuais
@@ -637,7 +678,7 @@
                         </strong>
                     </p>
 
-                    <p>
+                    <p class="spread-calculation">
                         Perda esperada = 0,03 × 0,50 × 2.000.<br>
                         <strong>
                             Perda esperada = R$ 30,00,
@@ -654,8 +695,9 @@
                         e hipóteses próprios.
                     </p>
                 </details>
-
-                <h2>Resumo</h2>
+</section>
+<section class="lesson-section lesson-summary" aria-labelledby="spread-credito-renda-fixa-section-12">
+<h2 id="spread-credito-renda-fixa-section-12">Resumo</h2>
 
                 <p>
                     O risco de crédito envolve a possibilidade
@@ -672,8 +714,9 @@
                     como partes da análise,
                     sem transformá-los em garantias.
                 </p>
-
-                <h2>Encerramento do módulo</h2>
+</section>
+<section class="lesson-section spread-closing " aria-labelledby="spread-credito-renda-fixa-section-13">
+<h2 id="spread-credito-renda-fixa-section-13">Encerramento do módulo</h2>
 
                 <p>
                     Neste módulo, você estudou precificação,
@@ -693,7 +736,13 @@
                     a possibilidade de cumprimento das obrigações.
                 </p>
 
-                <h2>Referências e leitura complementar</h2>
+<ol class="spread-module-map"><li><span>Fluxos e avaliação</span><strong>Precificação e YTM</strong></li>
+<li><span>Taxas e vencimentos</span><strong>Preço, taxa e curva de juros</strong></li>
+<li><span>Sensibilidade</span><strong>Durations e convexidade</strong></li>
+<li><span>Cumprimento das obrigações</span><strong>Spread e risco de crédito</strong></li></ol>
+</section>
+<section class="lesson-section lesson-references" aria-labelledby="spread-credito-renda-fixa-section-14">
+<h2 id="spread-credito-renda-fixa-section-14">Referências e leitura complementar</h2>
 
                 <ul>
                     <li>
@@ -728,7 +777,8 @@
                         Em inglês.
                     </li>
                 </ul>
-            </div>
+</section>
+</div>
 
             <div class="diagnostic-actions">
                 <button

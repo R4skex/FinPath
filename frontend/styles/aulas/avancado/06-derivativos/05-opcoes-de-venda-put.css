@@ -1,0 +1,1110 @@
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado {
+  --aula-accent: #547894;
+  --aula-soft: #f4f8fc;
+  --aula-border: #d2dfea;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #7e9c9d, transparent 75%), #283e54;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-hero-panel .put-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-hero-panel .put-hero-total strong {
+  font-size: 25px;
+  color: #c7e8df;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-summary {
+  padding: 26px;
+  border-color: #283e54;
+  background: #283e54;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado a:focus-visible, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-hero-copy {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-hero-panel > div {
+  align-items: flex-start;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-hero-panel strong {
+  max-width: 72%;
+  white-space: normal;
+  text-align: right;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-hero-panel .put-hero-total strong {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-note {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-caution {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #edddc3;
+  border-radius: 14px;
+  background: #fffaf1;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-caution strong {
+  color: #8a612b;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-caution p {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-document {
+  padding: 28px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-section h3 {
+  line-height: 1.4;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-document {
+    padding: 20px;
+  }
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-objectives ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-objectives ul li:last-child {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-formula {
+  margin-block: 24px;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-left: 4px solid var(--aula-accent);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: clamp(17px, 2.1vw, 23px);
+  font-weight: 700;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-calculation {
+  margin-block: 24px;
+  padding: 24px;
+  border: 1px dashed var(--aula-border);
+  border-radius: 14px;
+  background: #f8fafc;
+  color: #45617b;
+  font-size: clamp(15px, 1.6vw, 18px);
+  line-height: 2;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-calculation strong {
+  display: inline-block;
+  margin-top: 14px;
+  color: var(--aula-accent);
+  font-size: 21px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado sup, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado sub {
+  font-size: 0.68em;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado sup {
+  top: -0.55em;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado sub {
+  bottom: -0.2em;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-variables {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-variables li {
+  min-width: 0;
+  margin: 0;
+  padding: 16px 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-variables li strong {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-timeline {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-timeline li {
+  position: relative;
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 14px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-timeline li:first-child {
+  border-color: #e7d8c3;
+  background: #fff8ed;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-timeline li:first-child strong {
+  color: #9a7645;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-timeline span {
+  display: block;
+  color: #71869b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-timeline strong {
+  display: block;
+  margin: 16px 0;
+  color: var(--aula-accent);
+  font-size: clamp(18px, 2vw, 24px);
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-timeline small {
+  display: block;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-checklist {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-checklist li {
+  min-width: 0;
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-checklist li strong {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-checklist li:last-child:nth-child(odd) {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-table {
+  margin: 26px 0;
+  border-color: var(--aula-border);
+  border-radius: 14px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-table table {
+  min-width: 570px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-table th, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-table td {
+  padding: 18px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-table caption {
+  padding: 18px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-table thead th {
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-table tfoot th, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-table tfoot td {
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-summary strong {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-content blockquote {
+  padding: 22px;
+  border-color: var(--aula-border);
+  border-left-color: var(--aula-accent);
+  border-radius: 0 14px 14px 0;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 17px;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-timeline {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-objectives ul, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-variables, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-checklist {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-formula, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-calculation {
+    padding: 18px;
+  }
+  .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-calculation strong {
+    font-size: 18px;
+  }
+  .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-table::after {
+    content: "Deslize para consultar todas as colunas";
+    display: block;
+    position: sticky;
+    left: 0;
+    width: fit-content;
+    max-width: 100%;
+    padding: 10px 12px;
+    box-sizing: border-box;
+    color: #64748b;
+    font-size: 11px;
+  }
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-warning {
+  padding: 22px;
+  border: 1px solid #e6d9c3;
+  border-left: 4px solid #b39a6f;
+  border-radius: 12px;
+  background: #fff9ef;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-calculation strong {
+  display: block;
+  margin: 0 0 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-calculation strong + br {
+  display: none;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-formula strong {
+  color: inherit;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-participants, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-counterparties, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-holder-limits {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 26px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-participants > li, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-participants > div, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-counterparties > li, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-counterparties > div, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-holder-limits > li, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-holder-limits > div {
+  min-width: 0;
+  margin: 0;
+  padding: 24px;
+  border: 1px solid #d2dfea;
+  border-top: 3px solid #8aa5bb;
+  border-radius: 14px;
+  background: #f4f8fc;
+  font-size: 14px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-participants > li:last-child, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-participants > div:last-child, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-counterparties > li:last-child, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-counterparties > div:last-child, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-holder-limits > li:last-child, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-holder-limits > div:last-child {
+  border-color: #e6d8cd;
+  border-top-color: #bb9879;
+  background: #fdf8f3;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-participants > li:last-child strong, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-participants > div:last-child strong, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-counterparties > li:last-child strong, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-counterparties > div:last-child strong, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-holder-limits > li:last-child strong, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-holder-limits > div:last-child strong {
+  color: #956f50;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-participants strong, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-counterparties strong, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-holder-limits strong {
+  display: block;
+  margin-bottom: 16px;
+  color: #547894;
+  font-size: 21px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-contract-data, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-portfolio-inputs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 26px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-contract-data li, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-portfolio-inputs li {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 13px;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-contract-data li:last-child {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-payoff-section, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-result-section, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-holder-section, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-settlement-section {
+  padding: 28px;
+  border: 1px solid #d2dfea;
+  border-top: 3px solid #8aa5bb;
+  border-radius: 16px;
+  background: #fcfdff;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-result-section {
+  border-color: #d5e5df;
+  border-top-color: #8cab9c;
+  background: #fcfefc;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-variables {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-scenarios-table table {
+  min-width: 0;
+  table-layout: fixed;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-scenarios-table th, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-scenarios-table td {
+  white-space: normal;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-scenarios-table thead th:first-child {
+  width: 34%;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-scenarios-table tbody tr:first-child td:last-child {
+  color: #4e7e68;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-scenarios-table tbody tr:nth-child(2) th, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-scenarios-table tbody tr:nth-child(2) td {
+  background: #f4f8fc;
+  color: #547894;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-scenarios-table tbody tr:nth-child(n+3) td:last-child {
+  color: #956f50;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-payoff-chart {
+  margin: 28px 0 0;
+  padding: 26px;
+  border: 1px solid var(--aula-border);
+  border-radius: 15px;
+  background: #f5f9fc;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-payoff-chart figcaption {
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-payoff-chart svg {
+  display: block;
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+  margin: 26px auto 0;
+  overflow: visible;
+  font-family: inherit;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-payoff-chart > p {
+  margin: 24px 0 0;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-plot-background {
+  fill: #fff;
+  stroke: #d2dfea;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-plot-grid {
+  fill: none;
+  stroke: #b5c9d7;
+  stroke-width: 1.5;
+  stroke-dasharray: 5 5;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-curve-payoff {
+  fill: none;
+  stroke: #598b79;
+  stroke-width: 4;
+  stroke-dasharray: 10 7;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-curve-result {
+  fill: none;
+  stroke: #547894;
+  stroke-width: 4;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-balance-point {
+  fill: #547894;
+  stroke: #fff;
+  stroke-width: 2;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-axis-labels {
+  fill: #657d8a;
+  font-size: 15px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-chart-legend, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-chart-landmarks {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 26px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-chart-legend > li, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-chart-legend > div, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-chart-landmarks > li, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-chart-landmarks > div {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-chart-legend strong, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-chart-landmarks strong {
+  display: block;
+  margin: 14px 0 10px;
+  color: #598b79;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-chart-legend li:last-child strong, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-chart-landmarks li:last-child strong {
+  color: #547894;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-chart-legend span, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-chart-landmarks span {
+  display: block;
+  color: #657d8a;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-chart-legend .put-key-payoff, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-chart-legend .put-key-result, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-chart-landmarks .put-key-payoff, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-chart-landmarks .put-key-result {
+  width: 38px;
+  height: 0;
+  border-top: 4px dashed #598b79;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-chart-legend .put-key-result, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-chart-landmarks .put-key-result {
+  border-top-style: solid;
+  border-color: #547894;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-chart-legend dt, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-chart-landmarks dt {
+  color: #657d8a;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-chart-legend dd, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-chart-landmarks dd {
+  margin: 16px 0;
+  color: var(--aula-accent);
+  font-size: 25px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-chart-legend p, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-chart-landmarks p {
+  margin: 0;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-balance-zones, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-moneyness, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-protection-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 26px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-balance-zones li, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-moneyness li, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-protection-route li {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid #8aa5bb;
+  border-radius: 13px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-balance-zones strong, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-moneyness strong, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-protection-route strong {
+  display: block;
+  margin: 0 0 16px;
+  color: var(--aula-accent);
+  font-size: 19px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-balance-zones li:first-child {
+  border-color: #d5e5df;
+  border-top-color: #8cab9c;
+  background: #f3f9f5;
+  color: #4e7e68;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-balance-zones li:last-child {
+  border-color: #e6d8cd;
+  border-top-color: #bb9879;
+  background: #fdf8f3;
+  color: #956f50;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-moneyness li:nth-child(2) {
+  border-color: #ded6eb;
+  border-top-color: #a293ba;
+  background: #f8f5fc;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-moneyness li:nth-child(2) strong {
+  color: #796294;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-moneyness li:last-child {
+  border-color: #e6d8cd;
+  border-top-color: #bb9879;
+  background: #fdf8f3;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-moneyness li:last-child strong {
+  color: #956f50;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-holder-limits {
+  margin-bottom: 0;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-holder-limits > div:first-child {
+  border-color: #e6d8cd;
+  border-top-color: #bb9879;
+  background: #fdf8f3;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-holder-limits > div:first-child strong {
+  color: #956f50;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-holder-limits > div:last-child {
+  border-color: #d5e5df;
+  border-top-color: #8cab9c;
+  background: #f3f9f5;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-holder-limits > div:last-child strong {
+  color: #4e7e68;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-holder-limits span {
+  color: #657d8a;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-holder-limits strong {
+  margin: 20px 0;
+  font-size: 29px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-holder-limits p {
+  margin: 0;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-counterparties {
+  margin-bottom: 0;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-counterparties span {
+  color: #657d8a;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-counterparties strong {
+  margin: 20px 0;
+  font-size: 29px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-counterparties p {
+  margin: 0;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-small-note {
+  margin: 18px 0 0;
+  color: #657d8a;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-writer-section {
+  padding: 28px;
+  border: 1px solid #e6d8cd;
+  border-top: 3px solid #bb9879;
+  border-radius: 16px;
+  background: #fffdf9;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-protection-section {
+  padding: 28px;
+  border: 1px solid #d5e5df;
+  border-top: 3px solid #8cab9c;
+  border-radius: 16px;
+  background: #fcfefc;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-protection-table table {
+  min-width: 800px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-protection-table tbody td:nth-last-child(2) {
+  color: #4e7e68;
+  background: #f3f9f5;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-protection-route {
+  margin-bottom: 0;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-protection-route li:nth-child(2) {
+  border-color: #ded6eb;
+  border-top-color: #a293ba;
+  background: #f8f5fc;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-protection-route li:nth-child(2) strong {
+  color: #796294;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-protection-route li:last-child {
+  border-color: #d5e5df;
+  border-top-color: #8cab9c;
+  background: #f3f9f5;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-protection-route li:last-child strong {
+  color: #4e7e68;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-protection-route span, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-protection-route small {
+  display: block;
+  color: #657d8a;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-protection-route strong {
+  margin: 18px 0;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-protection-floor {
+  margin: 26px 0 0;
+  padding: 26px;
+  border-radius: 14px;
+  background: #355b52;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-protection-floor span {
+  color: #d1e7df;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-protection-floor strong {
+  display: block;
+  margin: 20px 0;
+  color: #fff;
+  font-size: 32px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-protection-floor p {
+  margin: 0;
+  color: #d1e7df;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-protection-care {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 26px;
+  counter-reset: care;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-protection-care > div {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  counter-increment: care;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-protection-care > div::before {
+  content: "0" counter(care);
+  display: block;
+  margin-bottom: 20px;
+  color: var(--aula-accent);
+  font-size: 22px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-protection-care p {
+  margin: 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-settlement-section {
+  border-color: #ded6eb;
+  border-top-color: #a293ba;
+  background: #fdfbff;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-task-data, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-task-steps {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 26px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-task-data li, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-task-steps li {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 13px;
+  background: #fff;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-task-steps {
+  counter-reset: task;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-task-steps li {
+  counter-increment: task;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-task-steps li::before {
+  content: "0" counter(task);
+  display: block;
+  margin-bottom: 16px;
+  color: var(--aula-accent);
+  font-size: 22px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-task-steps li:last-child:nth-child(odd) {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-answer > .put-calculation {
+  margin: 20px;
+}
+.lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-summary ul li {
+  color: #e0e7f4;
+}
+@media (max-width: 820px) {
+  .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-balance-zones, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-moneyness, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-protection-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 640px) {
+  .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-participants, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-counterparties, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-holder-limits, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-contract-data, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-variables, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-chart-legend, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-chart-landmarks, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-portfolio-inputs, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-protection-care, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-task-data, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-task-steps {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-payoff-section, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-result-section, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-payoff-chart, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-holder-section, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-writer-section, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-protection-section, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-protection-floor, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-settlement-section {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-scenarios-table th, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-scenarios-table td {
+    padding: 14px 8px;
+    font-size: 12px;
+  }
+  .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-scenarios-table::after {
+    content: none;
+  }
+  .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-axis-labels {
+    font-size: 30px;
+  }
+  .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-hero-panel > div.put-hero-total {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-hero-panel > div.put-hero-total strong {
+    max-width: none;
+    white-space: nowrap;
+    text-align: left;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .diagnostic-actions, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .result-actions, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado [data-lesson-progress], .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-example, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-summary, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-concepts ul, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .put-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .diagnostic-actions, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado .result-actions, .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado [data-lesson-progress], .lesson-page.lesson-design.lesson-opcoes-venda-put-derivativos-avancado [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=05-opcoes-de-venda-put.css.map */

@@ -10,10 +10,11 @@
 
     <title>Estrutura a termo das taxas de juros | FINPATH</title>
 
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=mercado-intermediario-1">
+    <link rel="stylesheet" href="/styles/aulas/avancado/01-avaliacao-de-renda-fixa/04-estrutura-a-termo-das-taxas-de-juros.css?v=1">
 </head>
 
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-estrutura-termo-renda-fixa">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -61,14 +62,18 @@
             data-lesson-id="115"
             aria-labelledby="lesson-title"
         >
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>
                     Avaliação de renda fixa
                 </span>
 
                 <h1 id="lesson-title" data-lesson-title>
                     Estrutura a termo das taxas de juros
-                </h1>
+                </h1><p class="lesson-hero-subtitle">Relacione taxas e vencimentos, identifique intervalos futuros e aplique a taxa adequada a cada pagamento.</p></div><div class="term-hero-panel"><span>Curva spot hipotética · mesma data</span>
+    <div><span>De hoje até 1 ano</span><strong>10% ao ano</strong></div>
+    <div><span>De hoje até 2 anos</span><strong>12% ao ano</strong></div>
+    <div class="term-hero-total"><span>De hoje até 3 anos</span><strong>13% ao ano</strong></div>
+    <small>Taxas efetivas anuais do exemplo, sem custos, impostos ou inadimplência. Não são cotações atuais.</small></div>
             </div>
 
             <p data-lesson-message role="status" aria-live="polite">
@@ -76,14 +81,14 @@
             </p>
 
             <div class="lesson-content" data-lesson-content hidden>
-                <p>
+                <p class="lesson-meta">
                     <strong>Nível:</strong> Avançado ·
                     <strong>Trilha:</strong> Análise de investimentos ·
                     <strong>Módulo:</strong> Avaliação de renda fixa ·
                     <strong>Aula:</strong> 4 de 8.
                 </p>
 
-                <p>
+                <p class="lesson-intro">
                     Nas aulas anteriores, utilizamos uma única taxa para
                     descontar os pagamentos de um título. No mercado,
                     diferentes vencimentos podem exigir taxas diferentes.
@@ -91,7 +96,11 @@
                     a estrutura a termo das taxas de juros.
                 </p>
 
-                <h2>Objetivos da aula</h2>
+                <nav class="term-index" aria-label="Nesta aula"><strong>Nesta aula</strong>
+<a href="#estrutura-termo-renda-fixa-section-2">Curva de juros</a><a href="#estrutura-termo-renda-fixa-section-4">Formatos</a>
+<a href="#estrutura-termo-renda-fixa-section-5">Forward implícita</a><a href="#estrutura-termo-renda-fixa-section-7">Desconto dos fluxos</a>
+<a href="#estrutura-termo-renda-fixa-section-8">Spot e YTM</a><a href="#estrutura-termo-renda-fixa-section-11">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="estrutura-termo-renda-fixa-section-1">
+<h2 id="estrutura-termo-renda-fixa-section-1">Objetivos da aula</h2>
 
                 <ul>
                     <li>Interpretar uma curva de juros.</li>
@@ -107,8 +116,9 @@
                     Desconsideramos impostos, custos e inadimplência.
                     Nenhuma das taxas apresentadas representa uma cotação atual.
                 </p>
-
-                <h2>1. O que é a estrutura a termo?</h2>
+</section>
+<section class="lesson-section term-document " aria-labelledby="estrutura-termo-renda-fixa-section-2">
+<h2 id="estrutura-termo-renda-fixa-section-2">1. O que é a estrutura a termo?</h2>
 
                 <p>
                     A estrutura a termo relaciona taxas de juros e prazos
@@ -128,7 +138,7 @@
                 </p>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table term-spots"
                     role="region"
                     aria-label="Exemplo de curva spot hipotética"
                     tabindex="0"
@@ -170,7 +180,22 @@
                     que o segundo ano, isoladamente, tenha taxa de 12%.
                 </p>
 
-                <h2>2. Taxa spot: de hoje até um vencimento</h2>
+<figure class="term-curve"><figcaption>Três vencimentos, uma mesma data de referência</figcaption>
+<svg viewBox="0 0 620 310" role="img" aria-labelledby="term-curve-title term-curve-desc" focusable="false">
+<title id="term-curve-title">Curva spot hipotética crescente</title>
+<desc id="term-curve-desc">Taxas anuais: 10% no prazo de um ano, 12% em dois anos e 13% em três anos. O eixo horizontal representa o prazo a partir de hoje.</desc>
+<g class="term-grid"><path d="M70 220H575M70 165H575M70 110H575M70 55H575"/></g>
+<path class="term-axis" d="M70 35V250H575"/>
+<g class="term-labels"><text x="54" y="225" text-anchor="end">10%</text><text x="54" y="170" text-anchor="end">11%</text>
+<text x="54" y="115" text-anchor="end">12%</text><text x="54" y="60" text-anchor="end">13%</text>
+<text x="120" y="278" text-anchor="middle">1 ano</text><text x="325" y="278" text-anchor="middle">2 anos</text><text x="530" y="278" text-anchor="middle">3 anos</text></g>
+<path class="term-curve-line" d="M120 220L325 110L530 55"/>
+<g class="term-points"><circle cx="120" cy="220" r="6"/><circle cx="325" cy="110" r="6"/><circle cx="530" cy="55" r="6"/></g>
+<g class="term-values"><text x="120" y="198" text-anchor="middle">10%</text><text x="325" y="88" text-anchor="middle">12%</text><text x="530" y="33" text-anchor="middle">13%</text></g></svg>
+<p>Taxa spot efetiva anual × prazo a partir de hoje. A linha apenas conecta os três pontos da tabela; não define taxas para os prazos entre eles.</p></figure>
+</section>
+<section class="lesson-section " aria-labelledby="estrutura-termo-renda-fixa-section-3">
+<h2 id="estrutura-termo-renda-fixa-section-3">2. Taxa spot: de hoje até um vencimento</h2>
 
                 <p>
                     A taxa spot, ou taxa à vista para determinado prazo,
@@ -183,7 +208,7 @@
                     de n anos, o valor presente de um pagamento FC é:
                 </p>
 
-                <p>
+                <p class="term-formula">
                     <strong>
                         VP = FC ÷ (1 + z<sub>n</sub>)<sup>n</sup>
                     </strong>
@@ -194,32 +219,33 @@
                     ao ano, o fator de acumulação é:
                 </p>
 
-                <p>
+                <p class="term-formula">
                     <strong>1,12² = 1,2544.</strong>
                 </p>
 
-                <p>
+                <p class="term-note">
                     Isso corresponde a 25,44% acumulados nos dois anos.
                     Não devemos substituir a capitalização composta
                     por uma soma simples de 12% com 12%.
                 </p>
+</section>
+<section class="lesson-section " aria-labelledby="estrutura-termo-renda-fixa-section-4">
+<h2 id="estrutura-termo-renda-fixa-section-4">3. Formatos da curva</h2>
 
-                <h2>3. Formatos da curva</h2>
-
-                <ul>
-                    <li>
+                <ul class="term-shapes">
+                    <li><svg viewBox="0 0 110 80" aria-hidden="true" focusable="false"><path class="term-mini-axis" d="M8 8V72H104"/><path class="term-mini-line" d="M10 60L100 15"/></svg>
                         <strong>Crescente:</strong> taxas maiores
                         para prazos mais longos.
                     </li>
-                    <li>
+                    <li><svg viewBox="0 0 110 80" aria-hidden="true" focusable="false"><path class="term-mini-axis" d="M8 8V72H104"/><path class="term-mini-line" d="M10 15L100 60"/></svg>
                         <strong>Decrescente ou invertida:</strong>
                         taxas menores para prazos mais longos.
                     </li>
-                    <li>
+                    <li><svg viewBox="0 0 110 80" aria-hidden="true" focusable="false"><path class="term-mini-axis" d="M8 8V72H104"/><path class="term-mini-line" d="M10 38H100"/></svg>
                         <strong>Aproximadamente plana:</strong>
                         taxas semelhantes nos prazos considerados.
                     </li>
-                    <li>
+                    <li><svg viewBox="0 0 110 80" aria-hidden="true" focusable="false"><path class="term-mini-axis" d="M8 8V72H104"/><path class="term-mini-line" d="M10 60Q55 -10 100 45"/></svg>
                         <strong>Com curvaturas:</strong>
                         taxas podem subir em alguns trechos e cair em outros.
                     </li>
@@ -236,8 +262,10 @@
                     de curto prazo subirão exatamente até as taxas
                     indicadas nos vencimentos mais longos.
                 </blockquote>
-
-                <h2>4. Taxa forward: um intervalo futuro</h2>
+<p class="term-small-note">Esquemas de taxa × prazo, sem escala numérica.</p>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="estrutura-termo-renda-fixa-section-5">
+<h2 id="estrutura-termo-renda-fixa-section-5">4. Taxa forward: um intervalo futuro</h2>
 
                 <p>
                     A taxa forward, ou taxa a termo implícita,
@@ -262,7 +290,7 @@
                     Para taxas anuais efetivas:
                 </p>
 
-                <p>
+                <p class="term-formula">
                     <strong>
                         (1 + z<sub>2</sub>)² =
                         (1 + z<sub>1</sub>) ×
@@ -274,7 +302,7 @@
                     Logo:
                 </p>
 
-                <p>
+                <p class="term-formula">
                     <strong>
                         f<sub>1,2</sub> =
                         (1 + z<sub>2</sub>)² ÷
@@ -289,7 +317,7 @@
                     e 12% ao ano para dois anos:
                 </p>
 
-                <p>
+                <p class="term-calculation">
                     f<sub>1,2</sub> = 1,12² ÷ 1,10 − 1<br>
                     f<sub>1,2</sub> = 1,2544 ÷ 1,10 − 1<br>
                     <strong>
@@ -318,7 +346,7 @@
                     expressos em anos e com taxas anuais efetivas:
                 </p>
 
-                <p>
+                <p class="term-formula">
                     <strong>
                         f<sub>m,n</sub> =
                         [(1 + z<sub>n</sub>)<sup>n</sup> ÷
@@ -333,7 +361,15 @@
                     Outros regimes e convenções exigem ajustes.
                 </p>
 
-                <h2>5. Forward implícita não é taxa futura garantida</h2>
+<div class="term-paths"><span>Dois caminhos equivalentes no exemplo matemático</span>
+<div class="term-path-labels" aria-hidden="true"><span>Hoje</span><span>Final do ano 1</span><span>Final do ano 2</span></div>
+<div class="term-whole"><strong>Spot de 2 anos · 12% ao ano</strong><small>De hoje até o final do segundo ano.</small></div>
+<div class="term-split"><div><strong>Spot de 1 ano · 10%</strong><small>Primeiro ano.</small></div>
+<div><strong>Forward ≈ 14,04%</strong><small>Intervalo entre os anos 1 e 2.</small></div></div>
+<p>R$ 1.000 chegam a R$ 1.254,40 nos dois caminhos, utilizando a forward sem arredondamento e as hipóteses da aula.</p></div>
+</section>
+<section class="lesson-section term-warning " aria-labelledby="estrutura-termo-renda-fixa-section-6">
+<h2 id="estrutura-termo-renda-fixa-section-6">5. Forward implícita não é taxa futura garantida</h2>
 
                 <p>
                     A forward é calculada com os preços e taxas disponíveis
@@ -355,7 +391,11 @@
                     de uma estratégia sem restrições.
                 </p>
 
-                <h2>6. Descontando cada fluxo pela sua taxa spot</h2>
+<div class="term-distinction"><div><span>Informação da avaliação</span><h3>Forward implícita hoje</h3><p>Calculada a partir dos preços e taxas disponíveis nesta data.</p></div>
+<div><span>Condição a contratar</span><h3>Taxa disponível no futuro</h3><p>Pode ser diferente. A espera não assegura a forward calculada hoje.</p></div></div>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="estrutura-termo-renda-fixa-section-7">
+<h2 id="estrutura-termo-renda-fixa-section-7">6. Descontando cada fluxo pela sua taxa spot</h2>
 
                 <p>
                     Considere um título que paga R$ 100 em um ano
@@ -364,7 +404,7 @@
                     consideradas adequadas ao exemplo.
                 </p>
 
-                <p>
+                <p class="term-formula">
                     <strong>
                         P = 100 ÷ 1,10 + 1.100 ÷ 1,12²
                     </strong>
@@ -424,7 +464,12 @@
                     a taxa específica do primeiro vencimento.
                 </p>
 
-                <h2>7. Curva spot e YTM não são a mesma coisa</h2>
+<div class="term-discount"><div><span>Pagamento em 1 ano</span><strong>R$ 100</strong><p>Desconto com spot de <b>10% ao ano</b>.</p><small>Valor presente ≈ R$ 90,91.</small></div>
+<div><span>Pagamento em 2 anos</span><strong>R$ 1.100</strong><p>Desconto com spot de <b>12% ao ano</b>.</p><small>Valor presente ≈ R$ 876,91.</small></div></div>
+<div class="term-total"><span>Soma dos valores presentes</span><strong>R$ 967,82</strong><p>Preço calculado com uma taxa spot específica para cada vencimento. Valores exibidos arredondados.</p></div>
+</section>
+<section class="lesson-section term-document " aria-labelledby="estrutura-termo-renda-fixa-section-8">
+<h2 id="estrutura-termo-renda-fixa-section-8">7. Curva spot e YTM não são a mesma coisa</h2>
 
                 <p>
                     A YTM resume o preço e os pagamentos de um título
@@ -461,9 +506,13 @@
                     Essas etapas dependem da metodologia adotada.
                 </p>
 
-                <h2>8. Movimentos da curva</h2>
+<div class="term-compare"><div><span>Taxas por prazo</span><h3>Curva spot</h3><p>Taxas para avaliar pagamentos em diferentes vencimentos.</p></div>
+<div><span>Uma taxa para os fluxos do título</span><h3>YTM</h3><p>TIR que resume preço e pagamentos do título.</p></div></div>
+</section>
+<section class="lesson-section " aria-labelledby="estrutura-termo-renda-fixa-section-9">
+<h2 id="estrutura-termo-renda-fixa-section-9">8. Movimentos da curva</h2>
 
-                <ul>
+                <ul class="term-movements">
                     <li>
                         <strong>Deslocamento aproximadamente paralelo:</strong>
                         vários prazos mudam em magnitude semelhante.
@@ -486,8 +535,9 @@
                     Não é suficiente olhar somente para a Selic atual
                     ou para uma única taxa longa.
                 </p>
-
-                <h2>Conceitos importantes</h2>
+</section>
+<section class="lesson-section lesson-concepts" aria-labelledby="estrutura-termo-renda-fixa-section-10">
+<h2 id="estrutura-termo-renda-fixa-section-10">Conceitos importantes</h2>
 
                 <ul>
                     <li>
@@ -513,8 +563,9 @@
                         à exposição ao prazo e aos riscos correspondentes.
                     </li>
                 </ul>
-
-                <h2>Atividade de reflexão</h2>
+</section>
+<section class="lesson-section lesson-activity" aria-labelledby="estrutura-termo-renda-fixa-section-11">
+<h2 id="estrutura-termo-renda-fixa-section-11">Atividade de reflexão</h2>
 
                 <p>
                     Em uma curva hipotética, a spot de um ano é 8%
@@ -528,10 +579,10 @@
                     esperar um ano antes de contratar uma aplicação?
                 </p>
 
-                <details>
+                <details class="term-answer">
                     <summary>Conferir a resolução</summary>
 
-                    <p>
+                    <p class="term-calculation">
                         f<sub>1,2</sub> = 1,10² ÷ 1,08 − 1<br>
                         f<sub>1,2</sub> = 1,21 ÷ 1,08 − 1<br>
                         <strong>
@@ -546,8 +597,9 @@
                         exige uma contratação apropriada.
                     </p>
                 </details>
-
-                <h2>Resumo</h2>
+</section>
+<section class="lesson-section lesson-summary" aria-labelledby="estrutura-termo-renda-fixa-section-12">
+<h2 id="estrutura-termo-renda-fixa-section-12">Resumo</h2>
 
                 <p>
                     A curva de juros relaciona taxas e vencimentos
@@ -568,8 +620,9 @@
                     relacionando o prazo dos pagamentos
                     aos seus valores presentes.
                 </p>
-
-                <h2>Referências e leitura complementar</h2>
+</section>
+<section class="lesson-section lesson-references" aria-labelledby="estrutura-termo-renda-fixa-section-13">
+<h2 id="estrutura-termo-renda-fixa-section-13">Referências e leitura complementar</h2>
 
                 <ul>
                     <li>
@@ -595,7 +648,8 @@
                         Estudo publicado pelo Banco Central do Brasil.
                     </li>
                 </ul>
-            </div>
+</section>
+</div>
 
             <div class="diagnostic-actions">
                 <button

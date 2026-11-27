@@ -11,10 +11,11 @@
 
     <title>Ajuste diário, margens e alavancagem | FINPATH</title>
 
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=mercado-intermediario-1">
+    <link rel="stylesheet" href="/styles/aulas/avancado/06-derivativos/03-ajuste-diario-margens-e-alavancagem.css?v=1">
 </head>
 
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-margens-alavancagem-derivativos-avancado">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -62,14 +63,18 @@
             data-lesson-id="153"
             aria-labelledby="lesson-title"
         >
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>
                     Derivativos
                 </span>
 
                 <h1 id="lesson-title" data-lesson-title>
                     Ajuste diário, margens e alavancagem
-                </h1>
+                </h1><p class="lesson-hero-subtitle">Acompanhe o caixa dia a dia, separe garantia de resultado e relacione a exposição ao capital destinado à operação.</p></div><div class="margin-hero-panel"><span>Capital do exemplo · duas funções</span>
+    <div><span>Garantia bloqueada</span><strong>R$ 2.000</strong></div>
+    <div><span>Reserva disponível para ajustes</span><strong>R$ 500</strong></div>
+    <div class="margin-hero-total"><span>Capital próprio inicial</span><strong>R$ 2.500</strong></div>
+    <small>Exposição inicial de R$ 10.000. A separação entre garantia e reserva é uma hipótese didática; as regras reais dependem da operação.</small></div>
             </div>
 
             <p data-lesson-message role="status" aria-live="polite">
@@ -77,14 +82,14 @@
             </p>
 
             <div class="lesson-content" data-lesson-content hidden>
-                <p>
+                <p class="lesson-meta">
                     <strong>Nível:</strong> Avançado ·
                     <strong>Trilha:</strong> Análise de investimentos ·
                     <strong>Módulo:</strong> Derivativos ·
                     <strong>Aula:</strong> 3 de 9.
                 </p>
 
-                <p>
+                <p class="lesson-intro">
                     Um contrato futuro pode terminar com resultado
                     positivo e, mesmo assim, exigir pagamentos
                     durante sua manutenção.
@@ -92,7 +97,13 @@
                     e relacioná-los ao capital disponível.
                 </p>
 
-                <h2>Objetivos da aula</h2>
+                <nav class="margin-index" aria-label="Nesta aula"><strong>Nesta aula</strong>
+<a href="#margens-alavancagem-derivativos-avancado-section-3">Garantia e ajuste</a>
+<a href="#margens-alavancagem-derivativos-avancado-section-5">Caixa diário</a>
+<a href="#margens-alavancagem-derivativos-avancado-section-8">Alavancagem</a>
+<a href="#margens-alavancagem-derivativos-avancado-section-10">Limite da perda?</a>
+<a href="#margens-alavancagem-derivativos-avancado-section-13">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="margens-alavancagem-derivativos-avancado-section-1">
+<h2 id="margens-alavancagem-derivativos-avancado-section-1">Objetivos da aula</h2>
 
                 <ul>
                     <li>Calcular ajustes de um contrato linear.</li>
@@ -108,8 +119,9 @@
                     tributos, rendimentos das garantias
                     e mudanças de preço durante a execução.
                 </p>
-
-                <h2>1. O que é ajuste diário?</h2>
+</section>
+<section class="lesson-section margin-document " aria-labelledby="margens-alavancagem-derivativos-avancado-section-2">
+<h2 id="margens-alavancagem-derivativos-avancado-section-2">1. O que é ajuste diário?</h2>
 
                 <p>
                     É a liquidação dos ganhos e das perdas
@@ -123,7 +135,7 @@
                     cotado em reais por unidade:
                 </p>
 
-                <p>
+                <p class="margin-calculation">
                     <strong>Ajuste do comprado:</strong><br>
                     Q × (preço de ajuste atual − referência anterior).
                 </p>
@@ -134,13 +146,14 @@
                     o preço da operação, conforme a regra aplicável.
                 </p>
 
-                <p>
+                <p class="margin-note">
                     Contratos reais podem utilizar multiplicadores,
                     fatores de atualização e outras convenções.
                     Consulte sua especificação antes de calcular.
                 </p>
-
-                <h2>2. Margem de garantia não é ajuste</h2>
+</section>
+<section class="lesson-section " aria-labelledby="margens-alavancagem-derivativos-avancado-section-3">
+<h2 id="margens-alavancagem-derivativos-avancado-section-3">2. Margem de garantia não é ajuste</h2>
 
                 <p>
                     A margem é uma garantia exigida
@@ -149,7 +162,7 @@
                     do resultado apurado.
                 </p>
 
-                <ul>
+                <ul class="margin-distinctions">
                     <li>
                         Depositar uma garantia não significa,
                         por si só, realizar uma perda.
@@ -166,20 +179,23 @@
                     </li>
                 </ul>
 
-                <p>
+                <p class="margin-warning">
                     A forma de movimentação da garantia
                     e do caixa depende da estrutura da conta.
                     Não suponha que qualquer ativo depositado
                     possa ser usado imediatamente para pagar ajustes.
                 </p>
-
-                <h2>3. Organizando o exemplo</h2>
+<div class="margin-roles"><div><span>Garantia</span><h3>Recursos comprometidos</h3><p>Apoiam o cumprimento das obrigações. O depósito, por si só, não representa uma perda.</p></div>
+<div><span>Ajuste</span><h3>Resultado liquidado</h3><p>Gera recebimento ou pagamento conforme o ganho ou a perda apurados.</p></div></div>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="margens-alavancagem-derivativos-avancado-section-4">
+<h2 id="margens-alavancagem-derivativos-avancado-section-4">3. Organizando o exemplo</h2>
 
                 <p>
                     Considere uma posição comprada com:
                 </p>
 
-                <ul>
+                <ul class="margin-inputs">
                     <li>Exposição total a 100 unidades.</li>
                     <li>Preço inicial de R$ 100 por unidade.</li>
                     <li>Valor nocional inicial de R$ 10.000.</li>
@@ -193,15 +209,20 @@
                     para os ajustes.
                 </p>
 
-                <p>
+                <p class="margin-note">
                     Neste exercício, a exigência de garantia
                     não muda durante os três dias.
                     Os pagamentos são feitos pela reserva disponível.
                     Essa organização é uma hipótese didática,
                     não uma descrição universal das contas reais.
                 </p>
-
-                <h2>4. Acompanhando os ajustes</h2>
+<figure class="margin-capital"><figcaption>Como os R$ 2.500 iniciais estão organizados</figcaption>
+<div class="margin-capital-track" aria-hidden="true"><span class="margin-blocked"></span><span class="margin-available"></span></div>
+<dl><div><dt>Garantia bloqueada · 80% do capital</dt><dd>R$ 2.000</dd></div><div><dt>Reserva para ajustes · 20% do capital</dt><dd>R$ 500</dd></div></dl>
+<p>A barra representa a divisão do capital próprio de R$ 2.500, não a exposição nocional de R$ 10.000. A garantia permanece bloqueada no exercício.</p></figure>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="margens-alavancagem-derivativos-avancado-section-5">
+<h2 id="margens-alavancagem-derivativos-avancado-section-5">4. Acompanhando os ajustes</h2>
 
                 <p>
                     Os preços de ajuste passam de R$ 100
@@ -210,12 +231,12 @@
                 </p>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table margin-daily-table"
                     role="region"
                     aria-label="Ajustes diários e saldo disponível do exemplo"
                     tabindex="0"
                 >
-                    <table>
+                    <table><caption>Posição comprada · 100 unidades · garantia constante de R$ 2.000</caption>
                         <thead>
                             <tr>
                                 <th scope="col">Momento</th>
@@ -257,32 +278,47 @@
                     </table>
                 </div>
 
-                <p>
+                <p class="margin-calculation">
                     <strong>Cálculos:</strong><br>
                     Dia 1: 100 × (98 − 100) = −R$ 200.<br>
                     Dia 2: 100 × (95 − 98) = −R$ 300.<br>
                     Dia 3: 100 × (101 − 95) = +R$ 600.
                 </p>
 
-                <p>
+                <p class="margin-calculation">
                     <strong>Resultado acumulado:</strong><br>
                     −R$ 200 − R$ 300 + R$ 600 = +R$ 100.
                 </p>
 
-                <p>
+                <p class="margin-warning">
                     A posição terminou com ganho de R$ 100,
                     mas consumiu toda a reserva de R$ 500
                     antes da recuperação.
                 </p>
-
-                <h2>5. Não conte a garantia como despesa</h2>
+<figure class="margin-reserve-chart"><figcaption>A reserva chega a zero antes do ganho final</figcaption>
+<svg viewBox="0 0 620 420" role="img" aria-labelledby="margin-chart-title margin-chart-description" focusable="false">
+<title id="margin-chart-title">Reserva disponível após cada ajuste diário</title>
+<desc id="margin-chart-description">Eixo horizontal: início, dia 1, dia 2 e dia 3. Eixo vertical: reserva em reais de zero a 600. A reserva inicia em 500, cai para 300 após pagar 200, chega a zero após pagar 300 e termina em 600 após receber 600. A linha apenas conecta os saldos observados depois dos ajustes; não descreve movimentos intradiários. Os 2.000 reais de garantia bloqueada não estão incluídos.</desc>
+<rect x="80" y="70" width="440" height="240" rx="10" class="margin-plot-background"/>
+<path d="M80 190H520M80 310H520" class="margin-plot-grid"/>
+<polyline points="80.000000,110.000000 226.666667,190.000000 373.333333,310.000000 520.000000,70.000000" class="margin-reserve-line"/>
+<g class="margin-axis-labels"><text x="80" y="26">Reserva disponível (R$)</text><text x="64" y="75" text-anchor="end">600</text><text x="64" y="195" text-anchor="end">300</text><text x="64" y="315" text-anchor="end">0</text>
+<text x="80" y="362" text-anchor="middle">Início</text><text x="226.666667" y="362" text-anchor="middle">Dia 1</text><text x="373.333333" y="362" text-anchor="middle">Dia 2</text><text x="520" y="362" text-anchor="middle">Dia 3</text></g>
+<circle cx="80.000000" cy="110.000000" r="6" class="margin-reserve-point"/><text x="94.000000" y="94.000000" text-anchor="start" class="margin-value-label">500</text><circle cx="226.666667" cy="190.000000" r="6" class="margin-reserve-point"/><text x="240.666667" y="174.000000" text-anchor="start" class="margin-value-label">300</text><circle cx="373.333333" cy="310.000000" r="6" class="margin-reserve-point"/><text x="387.333333" y="294.000000" text-anchor="start" class="margin-value-label">0</text><circle cx="520.000000" cy="70.000000" r="6" class="margin-reserve-point"/><text x="506.000000" y="54.000000" text-anchor="end" class="margin-value-label">600</text></svg>
+<ol class="margin-cash-stages"><li><span>Dia 1 · paga R$ 200</span><strong>R$ 300</strong><small>Reserva restante.</small></li>
+<li class="margin-zero-stage"><span>Dia 2 · paga R$ 300</span><strong>R$ 0</strong><small>Toda a reserva foi consumida.</small></li>
+<li><span>Dia 3 · recebe R$ 600</span><strong>R$ 600</strong><small>Reserva no encerramento.</small></li></ol>
+<p>Os pontos são saldos após cada ajuste, sem incluir a garantia bloqueada. As linhas conectam esses saldos e não representam o caixa a cada instante do dia.</p></figure>
+</section>
+<section class="lesson-section margin-equity-section " aria-labelledby="margens-alavancagem-derivativos-avancado-section-6">
+<h2 id="margens-alavancagem-derivativos-avancado-section-6">5. Não conte a garantia como despesa</h2>
 
                 <p>
                     Depois do encerramento e da liberação
                     da garantia, nas condições simplificadas:
                 </p>
 
-                <p>
+                <p class="margin-calculation">
                     Patrimônio final =
                     R$ 2.000 de garantia liberada
                     + R$ 600 disponíveis<br>
@@ -301,8 +337,12 @@
                     da liquidação das obrigações e dos prazos
                     e procedimentos aplicáveis.
                 </p>
-
-                <h2>6. Reforço de garantia</h2>
+<div class="margin-equity-total"><span>Após encerramento e liberação · condições do exercício</span>
+<dl><div><dt>Garantia liberada</dt><dd>R$ 2.000</dd></div><div><dt>Reserva final</dt><dd>R$ 600</dd></div><div><dt>Patrimônio final</dt><dd>R$ 2.600</dd></div></dl>
+<p>R$ 2.600 finais − R$ 2.500 iniciais = R$ 100 de ganho. A liberação da garantia não é um ganho adicional.</p></div>
+</section>
+<section class="lesson-section margin-topup-section " aria-labelledby="margens-alavancagem-derivativos-avancado-section-7">
+<h2 id="margens-alavancagem-derivativos-avancado-section-7">6. Reforço de garantia</h2>
 
                 <p>
                     A exigência de garantia pode aumentar
@@ -318,7 +358,7 @@
                     R$ 600 adicionais em garantia elegível.
                 </p>
 
-                <p>
+                <p class="margin-warning">
                     Esse reforço não é automaticamente
                     uma nova perda de R$ 600.
                     Ele representa recursos adicionais
@@ -331,8 +371,12 @@
                     não houver um ajuste negativo
                     do mesmo valor.
                 </p>
-
-                <h2>7. O que é alavancagem neste exemplo?</h2>
+<div class="margin-topup"><span>Exemplo separado · aumento da exigência</span>
+<dl><div><dt>Garantia antes</dt><dd>R$ 2.000</dd></div><div><dt>Nova exigência</dt><dd>R$ 2.600</dd></div><div><dt>Reforço necessário</dt><dd>R$ 600</dd></div></dl>
+<p>São recursos adicionais comprometidos como garantia elegível. Este caso não altera retroativamente a hipótese de garantia constante no exemplo dos três dias.</p></div>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="margens-alavancagem-derivativos-avancado-section-8">
+<h2 id="margens-alavancagem-derivativos-avancado-section-8">7. O que é alavancagem neste exemplo?</h2>
 
                 <p>
                     Uma medida simples é comparar
@@ -340,14 +384,14 @@
                     destinado à operação:
                 </p>
 
-                <p>
+                <p class="margin-formula">
                     <strong>
                         Alavancagem nocional =
                         exposição nocional ÷ capital próprio.
                     </strong>
                 </p>
 
-                <p>
+                <p class="margin-calculation">
                     R$ 10.000 ÷ R$ 2.500 = 4 vezes.
                 </p>
 
@@ -358,27 +402,30 @@
                     de qualquer derivativo.
                 </p>
 
-                <p>
+                <p class="margin-warning">
                     Dividir o nocional apenas pela garantia
                     de R$ 2.000 produziria 5 vezes.
                     Porém, isso excluiria a reserva de R$ 500.
                     Sempre informe qual capital está
                     no denominador.
                 </p>
-
-                <h2>8. Pequena oscilação, grande efeito no capital</h2>
+<dl class="margin-leverage"><div><dt>Exposição nocional inicial</dt><dd>R$ 10.000</dd></div><div><dt>Capital próprio total</dt><dd>R$ 2.500</dd></div><div><dt>Razão entre os dois valores</dt><dd>4 vezes</dd></div></dl>
+<p class="margin-note">O denominador inclui R$ 2.000 de garantia e R$ 500 de reserva. A razão mede a exposição nocional em relação ao capital definido no exemplo.</p>
+</section>
+<section class="lesson-section " aria-labelledby="margens-alavancagem-derivativos-avancado-section-9">
+<h2 id="margens-alavancagem-derivativos-avancado-section-9">8. Pequena oscilação, grande efeito no capital</h2>
 
                 <p>
                     No segundo dia, o preço estava em R$ 95,
                     uma queda de 5% em relação aos R$ 100 iniciais.
                 </p>
 
-                <p>
+                <p class="margin-calculation">
                     <strong>Resultado acumulado:</strong><br>
                     100 × (95 − 100) = −R$ 500.
                 </p>
 
-                <p>
+                <p class="margin-calculation">
                     <strong>Impacto sobre o capital inicial:</strong><br>
                     −R$ 500 ÷ R$ 2.500 = −20%.
                 </p>
@@ -396,14 +443,19 @@
                     daquele capital inicial.
                 </p>
 
-                <p>
+                <p class="margin-note">
                     Essas relações dependem da exposição linear
                     e das simplificações do exercício.
                     Não devem ser transferidas automaticamente
                     para opções ou outros contratos.
                 </p>
-
-                <h2>9. A margem limita a perda?</h2>
+<div class="margin-impact"><div><span>Dia 2 · referência em R$ 95</span><h3>Movimento desfavorável</h3>
+<dl><div><dt>Variação da referência</dt><dd>−5%</dd></div><div><dt>Impacto no capital inicial</dt><dd>−20%</dd></div></dl><p>Perda acumulada de R$ 500 sobre R$ 2.500.</p></div>
+<div><span>Encerramento · referência em R$ 101</span><h3>Movimento favorável</h3>
+<dl><div><dt>Variação da referência</dt><dd>+1%</dd></div><div><dt>Impacto no capital inicial</dt><dd>+4%</dd></div></dl><p>Ganho acumulado de R$ 100 sobre R$ 2.500.</p></div></div>
+</section>
+<section class="lesson-section margin-stress-section " aria-labelledby="margens-alavancagem-derivativos-avancado-section-10">
+<h2 id="margens-alavancagem-derivativos-avancado-section-10">9. A margem limita a perda?</h2>
 
                 <p>
                     Não. Considere um cenário alternativo
@@ -411,7 +463,7 @@
                     para R$ 70, mantendo a posição comprada.
                 </p>
 
-                <p>
+                <p class="margin-calculation">
                     <strong>Resultado:</strong><br>
                     100 × (70 − 100) = −R$ 3.000.
                 </p>
@@ -430,13 +482,20 @@
                     precisam ser examinados.
                 </p>
 
-                <p>
+                <p class="margin-warning">
                     Uma liquidação compulsória não garante
                     execução exatamente no preço necessário
                     para limitar a perda ao dinheiro depositado.
                 </p>
-
-                <h2>10. Hedge também exige caixa</h2>
+<figure class="margin-loss-comparison"><figcaption>Uma perda pode superar a garantia e o capital</figcaption>
+<p>Cenário alternativo: referência de R$ 100 para R$ 70. Compare valores em reais na mesma escala, de zero a R$ 3.000.</p>
+<div class="margin-money-row"><div><span>Garantia inicial</span><strong>R$ 2.000</strong></div><div class="margin-money-track" aria-hidden="true"><span class="margin-guarantee-bar" style="width:66.666667%"></span></div></div>
+<div class="margin-money-row"><div><span>Capital próprio inicial</span><strong>R$ 2.500</strong></div><div class="margin-money-track" aria-hidden="true"><span class="margin-capital-bar" style="width:83.333333%"></span></div></div>
+<div class="margin-money-row"><div><span>Magnitude da perda no cenário</span><strong>R$ 3.000</strong></div><div class="margin-money-track" aria-hidden="true"><span class="margin-loss-bar" style="width:100%"></span></div></div>
+<p>O resultado é −R$ 3.000. As barras comparam magnitudes e não representam quantias a somar. O cenário é separado da trajetória dos três dias.</p></figure>
+</section>
+<section class="lesson-section margin-hedge-section " aria-labelledby="margens-alavancagem-derivativos-avancado-section-11">
+<h2 id="margens-alavancagem-derivativos-avancado-section-11">10. Hedge também exige caixa</h2>
 
                 <p>
                     Um produtor que vende futuros para proteger
@@ -458,10 +517,14 @@
                     A proteção precisa incluir
                     um planejamento de liquidez.
                 </p>
+<div class="margin-hedge-flows"><div><span>Durante a proteção</span><strong>Ajustes a pagar</strong><p>O produtor vendido em futuros pode pagar ajustes quando o preço futuro sobe.</p></div>
+<div><span>Em outra data</span><strong>Receita da venda física</strong><p>O produto pode se valorizar, mas o dinheiro da venda pode chegar depois.</p></div></div>
+<p class="margin-note">Compensação econômica e disponibilidade de caixa em cada data são aspectos diferentes da proteção.</p>
+</section>
+<section class="lesson-section " aria-labelledby="margens-alavancagem-derivativos-avancado-section-12">
+<h2 id="margens-alavancagem-derivativos-avancado-section-12">11. Cuidados de acompanhamento</h2>
 
-                <h2>11. Cuidados de acompanhamento</h2>
-
-                <ul>
+                <ul class="margin-checklist">
                     <li>Calcule a exposição total, não apenas a margem.</li>
                     <li>Conheça horários e prazos dos pagamentos.</li>
                     <li>Considere reforços de garantia.</li>
@@ -470,19 +533,20 @@
                     <li>Entenda as condições de encerramento compulsório.</li>
                 </ul>
 
-                <p>
+                <p class="margin-warning">
                     Recursos usados para uma obrigação próxima
                     não devem ser confundidos com uma reserva
                     disponível para ajustes imprevistos.
                 </p>
-
-                <h2>12. Atividade de reflexão</h2>
+</section>
+<section class="lesson-section lesson-activity " aria-labelledby="margens-alavancagem-derivativos-avancado-section-13">
+<h2 id="margens-alavancagem-derivativos-avancado-section-13">12. Atividade de reflexão</h2>
 
                 <p>
                     Uma posição comprada possui:
                 </p>
 
-                <ul>
+                <ul class="margin-task-data">
                     <li>Exposição a 200 unidades.</li>
                     <li>Preço inicial de R$ 50 por unidade.</li>
                     <li>Capital próprio destinado à operação: R$ 2.500.</li>
@@ -493,7 +557,7 @@
                     Desconsidere custos e demais efeitos.
                 </p>
 
-                <ol>
+                <ol class="margin-task-steps">
                     <li>Qual é o nocional inicial?</li>
                     <li>Qual é a alavancagem nocional inicial?</li>
                     <li>Qual é o resultado acumulado?</li>
@@ -501,25 +565,25 @@
                     <li>A garantia depositada define a perda máxima?</li>
                 </ol>
 
-                <details>
+                <details class="margin-answer">
                     <summary>Conferir o raciocínio</summary>
 
-                    <p>
+                    <p class="margin-calculation">
                         <strong>Nocional inicial:</strong><br>
                         200 × R$ 50 = R$ 10.000.
                     </p>
 
-                    <p>
+                    <p class="margin-calculation">
                         <strong>Alavancagem inicial:</strong><br>
                         R$ 10.000 ÷ R$ 2.500 = 4 vezes.
                     </p>
 
-                    <p>
+                    <p class="margin-calculation">
                         <strong>Resultado acumulado:</strong><br>
                         200 × (47 − 50) = −R$ 600.
                     </p>
 
-                    <p>
+                    <p class="margin-calculation">
                         <strong>Impacto no capital:</strong><br>
                         −R$ 600 ÷ R$ 2.500 = −24%.
                     </p>
@@ -537,8 +601,9 @@
                         às obrigações da posição.
                     </p>
                 </details>
-
-                <h2>Resumo da aula</h2>
+</section>
+<section class="lesson-section lesson-summary " aria-labelledby="margens-alavancagem-derivativos-avancado-section-14">
+<h2 id="margens-alavancagem-derivativos-avancado-section-14">Resumo da aula</h2>
 
                 <ul>
                     <li>Ajustes liquidam resultados ao longo da posição.</li>
@@ -552,8 +617,9 @@
                     Na próxima aula, estudaremos
                     <strong>opções de compra — call</strong>.
                 </p>
-
-                <h2>Referências para aprofundamento</h2>
+</section>
+<section class="lesson-section lesson-references " aria-labelledby="margens-alavancagem-derivativos-avancado-section-15">
+<h2 id="margens-alavancagem-derivativos-avancado-section-15">Referências para aprofundamento</h2>
 
                 <ul>
                     <li>
@@ -592,29 +658,30 @@
                         </a>.
                     </li>
                 </ul>
-            </div>
+</section>
+</div>
 
-            <button
+            <div class="diagnostic-actions"><button
                 class="auth-submit"
                 type="button"
                 data-complete-lesson
                 disabled
             >
                 Verificando progresso...
-            </button>
+            </button></div>
 
             <p data-lesson-progress role="status" aria-live="polite"></p>
 
             <div class="result-actions">
                 <a
-                    class="secondary-button"
+                    class="secondary-action"
                     href="/aulas/avancado/06-derivativos/02-contratos-a-termo-e-futuros.html"
                 >
                     Aula anterior
                 </a>
 
                 <a
-                    class="primary-button"
+                    class="secondary-action"
                     href="/aulas.html?moduloId=1013"
                     data-lesson-back
                 >

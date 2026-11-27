@@ -7,10 +7,11 @@
 
     <title>Relação entre preço e taxa de juros | FINPATH</title>
 
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=mercado-intermediario-1">
+    <link rel="stylesheet" href="/styles/aulas/avancado/01-avaliacao-de-renda-fixa/03-relacao-entre-preco-e-taxa-de-juros.css?v=1">
 </head>
 
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-preco-taxa-renda-fixa">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -58,9 +59,13 @@
             data-lesson-id="114"
             aria-labelledby="lesson-title"
         >
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>Avaliação de renda fixa</span>
-                <h1 id="lesson-title" data-lesson-title>Relação entre preço e taxa de juros</h1>
+                <h1 id="lesson-title" data-lesson-title>Relação entre preço e taxa de juros</h1><p class="lesson-hero-subtitle">Compare o mesmo título em diferentes taxas e acompanhe o que muda no preço, nos pagamentos e no retorno.</p></div><div class="change-hero-panel"><span>Mesmos fluxos · mesma data de avaliação</span>
+    <div><span>Taxa de 8% ao ano</span><strong>R$ 1.035,67</strong></div>
+    <div><span>Taxa de 10% ao ano</span><strong>R$ 1.000,00</strong></div>
+    <div class="change-hero-total"><span>Taxa de 12% ao ano</span><strong>R$ 966,20</strong></div>
+    <small>Título hipotético com cupom anual de R$ 100 e R$ 1.100 no segundo ano. Sem custos, impostos ou inadimplência.</small></div>
             </div>
 
             <p data-lesson-message role="status" aria-live="polite">
@@ -68,20 +73,24 @@
             </p>
 
             <div class="lesson-content" data-lesson-content hidden>
-                <p>
+                <p class="lesson-meta">
                     <strong>Nível:</strong> Avançado ·
                     <strong>Trilha:</strong> Análise de investimentos ·
                     <strong>Módulo:</strong> Avaliação de renda fixa ·
                     <strong>Aula:</strong> 3 de 8.
                 </p>
 
-                <p>
+                <p class="lesson-intro">
                     Um título com pagamentos fixos pode apresentar preços diferentes
                     ao longo do tempo. A taxa exigida para adquirir seus fluxos muda
                     conforme as condições de mercado, mesmo que o contrato permaneça igual.
                 </p>
 
-                <h2>Objetivos da aula</h2>
+                <nav class="change-index" aria-label="Nesta aula"><strong>Nesta aula</strong>
+<a href="#preco-taxa-renda-fixa-section-2">Taxa e preço</a><a href="#preco-taxa-renda-fixa-section-3">Três cenários</a>
+<a href="#preco-taxa-renda-fixa-section-4">Ágio e deságio</a><a href="#preco-taxa-renda-fixa-section-5">Mercado e curva</a>
+<a href="#preco-taxa-renda-fixa-section-6">Venda após o cupom</a><a href="#preco-taxa-renda-fixa-section-10">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="preco-taxa-renda-fixa-section-1">
+<h2 id="preco-taxa-renda-fixa-section-1">Objetivos da aula</h2>
                 <ul>
                     <li>Explicar a relação inversa entre taxa de desconto e preço de fluxos fixos.</li>
                     <li>Identificar títulos negociados ao par, com ágio ou com deságio.</li>
@@ -95,13 +104,14 @@
                     completos e taxa efetiva anual constante em cada cenário.
                     Os cálculos não incluem custos, impostos ou inadimplência.
                 </p>
-
-                <h2>1. Por que a taxa maior reduz o preço?</h2>
+</section>
+<section class="lesson-section change-document " aria-labelledby="preco-taxa-renda-fixa-section-2">
+<h2 id="preco-taxa-renda-fixa-section-2">1. Por que a taxa maior reduz o preço?</h2>
                 <p>
                     Para os mesmos fluxos futuros positivos, avaliados na mesma data,
                     o preço é obtido descontando cada pagamento:
                 </p>
-                <p><strong>P = Σ [FC<sub>t</sub> ÷ (1 + y)<sup>t</sup>]</strong></p>
+                <p class="change-formula"><strong>P = Σ [FC<sub>t</sub> ÷ (1 + y)<sup>t</sup>]</strong></p>
                 <p>
                     Se a taxa y aumenta, os fatores de desconto ficam maiores e
                     os valores presentes diminuem. Se y diminui, ocorre o contrário.
@@ -118,15 +128,20 @@
                     A taxa do cupom não é reajustada apenas porque a taxa de mercado mudou.
                 </p>
 
-                <h2>2. O mesmo título em três cenários</h2>
+<div class="change-direction"><div><span>Taxa exigida maior</span><strong><span aria-hidden="true">↑</span> Taxa</strong><p><span aria-hidden="true">↓</span> Menor preço calculado</p></div>
+<div><span>Taxa exigida menor</span><strong><span aria-hidden="true">↓</span> Taxa</strong><p><span aria-hidden="true">↑</span> Maior preço calculado</p></div></div>
+<p class="change-small-note">A comparação mantém os pagamentos futuros positivos e os prazos inalterados.</p>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="preco-taxa-renda-fixa-section-3">
+<h2 id="preco-taxa-renda-fixa-section-3">2. O mesmo título em três cenários</h2>
                 <p>
                     Considere valor nominal de R$ 1.000, cupom anual de R$ 100 e
                     vencimento em dois anos. Os recebimentos são R$ 100 no primeiro ano
                     e R$ 1.100 no segundo, incluindo a devolução do principal.
                 </p>
-                <p><strong>P = 100 ÷ (1 + y) + 1.100 ÷ (1 + y)<sup>2</sup></strong></p>
+                <p class="change-formula"><strong>P = 100 ÷ (1 + y) + 1.100 ÷ (1 + y)<sup>2</sup></strong></p>
 
-                <div class="lesson-table" role="region"
+                <div class="lesson-table change-scenarios" role="region"
                      aria-label="Preço do mesmo título em diferentes taxas de desconto" tabindex="0">
                     <table>
                         <caption>Três taxas, mesmos pagamentos e mesma data de referência</caption>
@@ -145,7 +160,7 @@
                     </table>
                 </div>
 
-                <p>
+                <p class="change-calculation">
                     Por exemplo, a 12%: P = 100 ÷ 1,12 + 1.100 ÷ 1,12² ≈
                     <strong>R$ 966,20</strong>. Calculamos com precisão e arredondamos
                     o resultado final para centavos.
@@ -158,8 +173,13 @@
                     percentuais simétricas de preço; estudaremos essa curvatura em convexidade.
                 </p>
 
-                <h2>3. Ágio, deságio e negociação ao par</h2>
-                <ul>
+<div class="change-variation"><div><span>De 10% para 8% ao ano</span><h3>−2 pontos percentuais na taxa</h3><strong>+3,57%</strong><p>Variação aproximada no preço.</p></div>
+<div><span>De 10% para 12% ao ano</span><h3>+2 pontos percentuais na taxa</h3><strong>−3,38%</strong><p>Variação aproximada no preço.</p></div></div>
+<p class="change-note">Variação da taxa em pontos percentuais e variação percentual do preço são medidas diferentes.</p>
+</section>
+<section class="lesson-section " aria-labelledby="preco-taxa-renda-fixa-section-4">
+<h2 id="preco-taxa-renda-fixa-section-4">3. Ágio, deságio e negociação ao par</h2>
+                <ul class="change-premiums">
                     <li><strong>Ao par:</strong> preço igual ao valor nominal de referência.</li>
                     <li><strong>Com ágio:</strong> preço superior ao valor nominal de referência.</li>
                     <li><strong>Com deságio:</strong> preço inferior ao valor nominal de referência.</li>
@@ -175,23 +195,22 @@
                     corridos e observar a convenção do instrumento. Não classifique
                     automaticamente todo preço acima do nominal como efeito exclusivo da taxa.
                 </p>
-                <p>
+                <p class="change-note">
                     Deságio, isoladamente, não indica uma oportunidade de ganho garantido.
                     O preço pode refletir taxa exigida mais alta, risco de crédito,
                     baixa liquidez ou outras características.
                 </p>
-
-                <h2>4. Marcação a mercado e evolução na curva</h2>
-                <p>
+</section>
+<section class="lesson-section change-document " aria-labelledby="preco-taxa-renda-fixa-section-5">
+<h2 id="preco-taxa-renda-fixa-section-5">4. Marcação a mercado e evolução na curva</h2>
+                <div class="change-valuations"><div><span>Condições correntes</span><p>
                     <strong>Marcação a mercado</strong> é a avaliação do ativo com base
                     nas condições correntes, por preços observados ou metodologias adequadas.
                     Alterações nas taxas exigidas podem aumentar ou reduzir o valor apresentado.
-                </p>
-                <p>
-                    A <strong>evolução na curva</strong> acompanha a apropriação da
+                </p></div><div><span>Condições da aquisição</span><p><strong>A evolução na curva</strong> acompanha a apropriação da
                     remuneração conforme as condições da aquisição. Ela serve de referência,
                     mas não é necessariamente o preço disponível para vender naquele momento.
-                </p>
+                </p></div></div>
                 <p>
                     Uma desvalorização antes da venda já representa redução no valor de
                     mercado da posição. A venda define o resultado realizado da negociação.
@@ -202,8 +221,9 @@
                     preço. Condições de negociação, diferença entre compra e venda,
                     custos e disponibilidade de compradores podem afetar o valor recebido.
                 </p>
-
-                <h2>5. Passagem do tempo e pagamento de cupom</h2>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="preco-taxa-renda-fixa-section-6">
+<h2 id="preco-taxa-renda-fixa-section-6">5. Passagem do tempo e pagamento de cupom</h2>
                 <p>
                     A tabela anterior compara taxas na mesma data. Agora avançaremos um ano:
                     o investidor comprou por R$ 1.000 e acaba de receber o primeiro cupom de
@@ -213,7 +233,7 @@
                     Se a taxa exigida continuar em 10%, o preço logo após o cupom será
                     1.100 ÷ 1,10 = R$ 1.000. Se a taxa passar para 15%, será:
                 </p>
-                <p><strong>P = 1.100 ÷ 1,15 ≈ R$ 956,52.</strong></p>
+                <p class="change-formula"><strong>P = 1.100 ÷ 1,15 ≈ R$ 956,52.</strong></p>
                 <p>
                     Não desconte novamente os R$ 100 já recebidos como se ainda fizessem
                     parte do título. Na avaliação após um pagamento, entram somente os fluxos restantes.
@@ -223,7 +243,7 @@
                 <p>
                     Suponha venda pelo preço calculado, logo após o recebimento do cupom:
                 </p>
-                <p>
+                <p class="change-calculation">
                     Retorno no ano = (cupom recebido + preço de venda − preço pago) ÷ preço pago<br>
                     Retorno = (100 + 956,521739… − 1.000) ÷ 1.000<br>
                     <strong>Retorno ≈ 5,65% no ano, antes de custos e impostos.</strong>
@@ -234,7 +254,16 @@
                     não mostra todo o retorno da posição.
                 </p>
 
-                <h2>6. O que acontece se o título for mantido?</h2>
+<ol class="change-timeline" aria-label="Fluxos da venda um ano após a compra">
+<li><span>Compra · hoje</span><strong>− R$ 1.000</strong><small>Saída inicial do investidor.</small></li>
+<li><span>Um ano depois</span><strong>+ R$ 100</strong><small>Primeiro cupom já recebido.</small></li>
+<li><span>Venda após o cupom</span><strong>+ R$ 956,52</strong><small>Preço calculado com taxa de 15% ao ano.</small></li></ol>
+<div class="change-result"><span>Resultado combinado do exemplo</span><strong>≈ 5,65% no ano</strong>
+<p>O cupom e a venda entram no retorno. Os pagamentos posteriores não são somados novamente.</p>
+<small>Antes de custos e impostos. Venda hipotética pelo preço calculado.</small></div>
+</section>
+<section class="lesson-section " aria-labelledby="preco-taxa-renda-fixa-section-7">
+<h2 id="preco-taxa-renda-fixa-section-7">6. O que acontece se o título for mantido?</h2>
                 <p>
                     Em um título prefixado com pagamentos contratuais fixos, uma mudança
                     da taxa de mercado não altera, por si só, esses pagamentos.
@@ -247,14 +276,15 @@
                     O resultado acumulado também depende do destino dado ao cupom anterior,
                     como estudamos na aula de YTM.
                 </p>
-                <p>
+                <p class="change-note">
                     Manter até o vencimento não elimina risco de crédito, inflação ou
                     necessidade de dinheiro antes do prazo. Também não garante que o
                     principal devolvido seja igual ao preço pago: um comprador com ágio
                     pode ter desembolsado mais que o nominal.
                 </p>
-
-                <h2>7. A taxa relevante não é somente a Selic</h2>
+</section>
+<section class="lesson-section change-document " aria-labelledby="preco-taxa-renda-fixa-section-8">
+<h2 id="preco-taxa-renda-fixa-section-8">7. A taxa relevante não é somente a Selic</h2>
                 <p>
                     A taxa utilizada para avaliar um título depende do prazo, do risco,
                     da liquidez e das condições do instrumento. A Selic é uma referência
@@ -271,24 +301,28 @@
                     exigem examinar também como seus pagamentos podem mudar.
                 </p>
 
-                <h2>Erros comuns</h2>
-                <ul>
+<ul class="change-factors" aria-label="Fatores da taxa de avaliação citados na aula"><li>Prazo</li><li>Risco</li><li>Liquidez</li><li>Condições do instrumento</li></ul>
+</section>
+<section class="lesson-section " aria-labelledby="preco-taxa-renda-fixa-section-9">
+<h2 id="preco-taxa-renda-fixa-section-9">Erros comuns</h2>
+                <ul class="change-checklist">
                     <li>Comparar preços de datas diferentes sem considerar o prazo restante e os pagamentos ocorridos.</li>
                     <li>Confundir aumento de dois pontos percentuais da taxa com variação de 2% no preço.</li>
                     <li>Interpretar preço abaixo do nominal como garantia de investimento barato.</li>
                     <li>Somar novamente cupons já recebidos ao preço dos fluxos restantes.</li>
                     <li>Aplicar a relação de fluxos fixos a todos os produtos sem examinar o contrato.</li>
                 </ul>
-
-                <h2>Atividade de reflexão</h2>
+</section>
+<section class="lesson-section lesson-activity" aria-labelledby="preco-taxa-renda-fixa-section-10">
+<h2 id="preco-taxa-renda-fixa-section-10">Atividade de reflexão</h2>
                 <p>
                     Um título sem cupons paga R$ 1.100 daqui a um ano. Na mesma data de
                     avaliação, quanto vale com taxa de desconto de 8% ao ano? E com 12%?
                     O valor prometido no vencimento muda apenas por causa dessa comparação?
                 </p>
-                <details>
+                <details class="change-answer">
                     <summary>Conferir a resolução</summary>
-                    <p>
+                    <p class="change-calculation">
                         A 8%: P = 1.100 ÷ 1,08 ≈ <strong>R$ 1.018,52</strong>.<br>
                         A 12%: P = 1.100 ÷ 1,12 ≈ <strong>R$ 982,14</strong>.
                     </p>
@@ -298,8 +332,9 @@
                         Isso não é garantia de recebimento nem de negociação pelo preço calculado.
                     </p>
                 </details>
-
-                <h2>Resumo</h2>
+</section>
+<section class="lesson-section lesson-summary" aria-labelledby="preco-taxa-renda-fixa-section-11">
+<h2 id="preco-taxa-renda-fixa-section-11">Resumo</h2>
                 <p>
                     Para fluxos fixos e prazos iguais, preço e taxa de desconto se movem
                     em sentidos opostos. Ágio e deságio comparam preço e valor nominal;
@@ -310,15 +345,17 @@
                     Na próxima aula, estudaremos a <strong>estrutura a termo das taxas
                     de juros</strong>, relacionando as taxas aos diferentes vencimentos.
                 </p>
-
-                <h2>Referências e leitura complementar</h2>
+</section>
+<section class="lesson-section lesson-references" aria-labelledby="preco-taxa-renda-fixa-section-12">
+<h2 id="preco-taxa-renda-fixa-section-12">Referências e leitura complementar</h2>
                 <ul>
                     <li>ASSAF NETO, Alexandre. <cite>Mercado Financeiro</cite>. Atlas.</li>
                     <li>SEC — Investor.gov. <a href="https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-86">Fixed Income Investments — When Interest Rates Go Up, Prices of Fixed-Rate Bonds Fall</a> (em inglês).</li>
                     <li>TESOURO NACIONAL. <a href="https://www.tesourodireto.com.br/sobre-o-tesouro/regras-e-regulamento">Tesouro Direto: regras e regulamento</a>, seções sobre preços e venda antecipada.</li>
                     <li>B3. <a href="https://b3.com.br/data/files/0E/43/E2/24/ED7998101DBF7498AC094EA8/Metodologia%20de%20Apre%C3%A7amento%20-%20Titulos%20Publicos.pdf">Metodologia de Apreçamento de Títulos Públicos</a>.</li>
                 </ul>
-            </div>
+</section>
+</div>
 
             <div class="diagnostic-actions">
                 <button class="auth-submit" type="button" data-complete-lesson disabled>

@@ -1,0 +1,910 @@
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa {
+  --aula-accent: #6b958a;
+  --aula-soft: #f2f8f5;
+  --aula-border: #d2e4dc;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #8fac9f, transparent 75%), #355a54;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-hero-panel .term-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-hero-panel .term-hero-total strong {
+  font-size: 25px;
+  color: #def0e6;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-summary {
+  padding: 26px;
+  border-color: #355a54;
+  background: #355a54;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa a:focus-visible, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-hero-copy {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-hero-panel > div {
+  align-items: flex-start;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-hero-panel strong {
+  max-width: 72%;
+  white-space: normal;
+  text-align: right;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-hero-panel .term-hero-total strong {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-note {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-caution {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #edddc3;
+  border-radius: 14px;
+  background: #fffaf1;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-caution strong {
+  color: #8a612b;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-caution p {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-document {
+  padding: 28px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-section h3 {
+  line-height: 1.4;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-document {
+    padding: 20px;
+  }
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-objectives ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-objectives ul li:last-child {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-formula {
+  margin-block: 24px;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-left: 4px solid var(--aula-accent);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: clamp(17px, 2.1vw, 23px);
+  font-weight: 700;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-calculation {
+  margin-block: 24px;
+  padding: 24px;
+  border: 1px dashed var(--aula-border);
+  border-radius: 14px;
+  background: #f8fafc;
+  color: #45617b;
+  font-size: clamp(15px, 1.6vw, 18px);
+  line-height: 2;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-calculation strong {
+  display: inline-block;
+  margin-top: 14px;
+  color: var(--aula-accent);
+  font-size: 21px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa sup, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa sub {
+  font-size: 0.68em;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa sup {
+  top: -0.55em;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa sub {
+  bottom: -0.2em;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-variables {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-variables li {
+  min-width: 0;
+  margin: 0;
+  padding: 16px 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-variables li strong {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-timeline {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-timeline li {
+  position: relative;
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 14px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-timeline li:first-child {
+  border-color: #e7d8c3;
+  background: #fff8ed;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-timeline li:first-child strong {
+  color: #9a7645;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-timeline span {
+  display: block;
+  color: #71869b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-timeline strong {
+  display: block;
+  margin: 16px 0;
+  color: var(--aula-accent);
+  font-size: clamp(18px, 2vw, 24px);
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-timeline small {
+  display: block;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-checklist {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-checklist li {
+  min-width: 0;
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-checklist li strong {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-checklist li:last-child:nth-child(odd) {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-table {
+  margin: 26px 0;
+  border-color: var(--aula-border);
+  border-radius: 14px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-table table {
+  min-width: 570px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-table th, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-table td {
+  padding: 18px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-table caption {
+  padding: 18px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-table thead th {
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-table tfoot th, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-table tfoot td {
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-summary strong {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-content blockquote {
+  padding: 22px;
+  border-color: var(--aula-border);
+  border-left-color: var(--aula-accent);
+  border-radius: 0 14px 14px 0;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 17px;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-timeline {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-objectives ul, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-variables, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-checklist {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-formula, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-calculation {
+    padding: 18px;
+  }
+  .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-calculation strong {
+    font-size: 18px;
+  }
+  .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-table::after {
+    content: "Deslize para consultar todas as colunas";
+    display: block;
+    position: sticky;
+    left: 0;
+    width: fit-content;
+    max-width: 100%;
+    padding: 10px 12px;
+    box-sizing: border-box;
+    color: #64748b;
+    font-size: 11px;
+  }
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-curve {
+  margin: 26px 0 0;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-radius: 16px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-curve figcaption {
+  color: #587f7b;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-curve > svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 20px 0;
+  overflow: visible;
+  font-family: inherit;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-curve > p {
+  margin: 12px 0 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-grid path {
+  fill: none;
+  stroke: #d9e7e4;
+  stroke-dasharray: 4 5;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-axis {
+  fill: none;
+  stroke: #a1b8b3;
+  stroke-width: 1.5;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-labels {
+  fill: #66817d;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-values {
+  fill: #527c75;
+  font-size: 16px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-curve-line {
+  fill: none;
+  stroke: #709c92;
+  stroke-width: 3;
+  stroke-linejoin: round;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-points circle {
+  fill: #527c75;
+  stroke: #fff;
+  stroke-width: 2;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-shapes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-shapes li {
+  min-width: 0;
+  margin: 0;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-radius: 15px;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-shapes strong {
+  display: block;
+  margin: 18px 0 12px;
+  color: #587f7b;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-shapes svg {
+  display: block;
+  width: 110px;
+  height: 80px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-shapes .term-mini-axis {
+  fill: none;
+  stroke: #bccfca;
+  stroke-width: 1.5;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-shapes .term-mini-line {
+  fill: none;
+  stroke: #709c92;
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-paths {
+  margin-top: 26px;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-radius: 16px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-paths > span {
+  color: #66817d;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-paths > p {
+  margin: 20px 0 0;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-path-labels {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 24px 0 16px;
+  font-size: 11px;
+  color: #6d8580;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-path-labels span {
+  flex: 1;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-path-labels span:nth-child(2) {
+  text-align: center;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-path-labels span:last-child {
+  text-align: right;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-whole {
+  padding: 20px;
+  border: 1px solid #cddfd9;
+  border-radius: 12px;
+  background: #e8f3ed;
+  color: #557c68;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-split {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-split > div {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid #d2e0ed;
+  border-radius: 12px;
+  background: #f1f6fb;
+  color: #5a7e9b;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-split > div:last-child {
+  border-color: #dfd7eb;
+  background: #f7f4fb;
+  color: #806c97;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-whole strong, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-split strong {
+  display: block;
+  font-size: 19px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-whole small, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-split small {
+  display: block;
+  margin-top: 12px;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-distinction, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-compare, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-discount {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0 0;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-distinction > div, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-compare > div, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-discount > div {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-radius: 15px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-distinction span, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-compare span, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-discount span {
+  color: #708983;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-distinction h3, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-compare h3, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-discount h3 {
+  margin: 14px 0;
+  color: #587f7b;
+  font-size: 21px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-distinction p, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-compare p, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-discount p {
+  margin: 14px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-distinction > div:last-child, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-compare > div:last-child, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-discount > div:last-child {
+  border-color: #d7dded;
+  background: #f3f5fb;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-distinction > div:last-child h3, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-compare > div:last-child h3, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-discount > div:last-child h3 {
+  color: #6c7f9f;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-warning {
+  padding: 28px;
+  border: 1px solid #e9dcc7;
+  border-top: 3px solid #c4a77d;
+  border-radius: 18px;
+  background: #fffcf6;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-warning h2 {
+  color: #896d44;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-discount strong {
+  display: block;
+  margin: 16px 0;
+  color: #587f7b;
+  font-size: 29px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-discount p b {
+  color: #587f7b;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-discount small {
+  display: block;
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-total {
+  margin-top: 24px;
+  padding: 26px;
+  border-radius: 15px;
+  background: #355a54;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-total > span {
+  color: #c7ddd6;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-total strong {
+  display: block;
+  margin: 16px 0;
+  color: #fff;
+  font-size: 32px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-total p {
+  margin: 14px 0 0;
+  color: #dbeae4;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-movements {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-movements li {
+  min-width: 0;
+  margin: 0;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid #8cad9f;
+  border-radius: 15px;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-movements strong {
+  display: block;
+  margin-bottom: 14px;
+  color: #587f7b;
+  font-size: 18px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-spots table {
+  min-width: 0;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-movements {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-shapes, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-split, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-distinction, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-compare, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-discount {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-curve, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-paths, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-warning, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-total {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-path-labels {
+    display: none;
+  }
+  .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-whole {
+    margin-top: 20px;
+  }
+  .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-curve .term-labels {
+    font-size: 16px;
+  }
+  .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-curve .term-values {
+    font-size: 19px;
+  }
+  .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-spots::after {
+    content: none;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .diagnostic-actions, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .result-actions, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa [data-lesson-progress], .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-example, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-summary, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-concepts ul, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .term-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .diagnostic-actions, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa .result-actions, .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa [data-lesson-progress], .lesson-page.lesson-design.lesson-estrutura-termo-renda-fixa [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=04-estrutura-a-termo-das-taxas-de-juros.css.map */

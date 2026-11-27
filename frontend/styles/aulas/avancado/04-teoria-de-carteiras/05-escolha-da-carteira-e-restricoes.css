@@ -1,0 +1,1033 @@
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado {
+  --aula-accent: #52759e;
+  --aula-soft: #f2f6fc;
+  --aula-border: #d0deef;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #7e9dbf, transparent 75%), #253e59;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-hero-panel .choice-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-hero-panel .choice-hero-total strong {
+  font-size: 25px;
+  color: #d6e6ff;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-summary {
+  padding: 26px;
+  border-color: #253e59;
+  background: #253e59;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado a:focus-visible, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-hero-copy {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-hero-panel > div {
+  align-items: flex-start;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-hero-panel strong {
+  max-width: 72%;
+  white-space: normal;
+  text-align: right;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-hero-panel .choice-hero-total strong {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-note {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-caution {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #edddc3;
+  border-radius: 14px;
+  background: #fffaf1;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-caution strong {
+  color: #8a612b;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-caution p {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-document {
+  padding: 28px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-section h3 {
+  line-height: 1.4;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-document {
+    padding: 20px;
+  }
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-objectives ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-objectives ul li:last-child {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-formula {
+  margin-block: 24px;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-left: 4px solid var(--aula-accent);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: clamp(17px, 2.1vw, 23px);
+  font-weight: 700;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-calculation {
+  margin-block: 24px;
+  padding: 24px;
+  border: 1px dashed var(--aula-border);
+  border-radius: 14px;
+  background: #f8fafc;
+  color: #45617b;
+  font-size: clamp(15px, 1.6vw, 18px);
+  line-height: 2;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-calculation strong {
+  display: inline-block;
+  margin-top: 14px;
+  color: var(--aula-accent);
+  font-size: 21px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado sup, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado sub {
+  font-size: 0.68em;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado sup {
+  top: -0.55em;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado sub {
+  bottom: -0.2em;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-variables {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-variables li {
+  min-width: 0;
+  margin: 0;
+  padding: 16px 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-variables li strong {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-timeline {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-timeline li {
+  position: relative;
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 14px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-timeline li:first-child {
+  border-color: #e7d8c3;
+  background: #fff8ed;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-timeline li:first-child strong {
+  color: #9a7645;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-timeline span {
+  display: block;
+  color: #71869b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-timeline strong {
+  display: block;
+  margin: 16px 0;
+  color: var(--aula-accent);
+  font-size: clamp(18px, 2vw, 24px);
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-timeline small {
+  display: block;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-checklist {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-checklist li {
+  min-width: 0;
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-checklist li strong {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-checklist li:last-child:nth-child(odd) {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-table {
+  margin: 26px 0;
+  border-color: var(--aula-border);
+  border-radius: 14px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-table table {
+  min-width: 570px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-table th, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-table td {
+  padding: 18px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-table caption {
+  padding: 18px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-table thead th {
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-table tfoot th, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-table tfoot td {
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-summary strong {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-content blockquote {
+  padding: 22px;
+  border-color: var(--aula-border);
+  border-left-color: var(--aula-accent);
+  border-radius: 0 14px 14px 0;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 17px;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-timeline {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-objectives ul, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-variables, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-checklist {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-formula, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-calculation {
+    padding: 18px;
+  }
+  .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-calculation strong {
+    font-size: 18px;
+  }
+  .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-table::after {
+    content: "Deslize para consultar todas as colunas";
+    display: block;
+    position: sticky;
+    left: 0;
+    width: fit-content;
+    max-width: 100%;
+    padding: 10px 12px;
+    box-sizing: border-box;
+    color: #64748b;
+    font-size: 11px;
+  }
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-route li {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-risk-comparison {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 26px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-risk-comparison > div {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid #d0deef;
+  border-top: 3px solid #789bc3;
+  border-radius: 14px;
+  background: #f3f7fd;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-risk-comparison > div:last-child {
+  border-color: #dbd6e9;
+  border-top-color: #a295b7;
+  background: #f8f5fc;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-risk-comparison > div:last-child h3 {
+  color: #71628a;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-risk-comparison h3 {
+  margin: 0 0 18px;
+  color: #4c709a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-risk-comparison p {
+  margin: 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-knowledge {
+  padding: 28px;
+  border: 1px solid #dbd6e9;
+  border-top: 3px solid #a295b7;
+  border-radius: 16px;
+  background: #fcfaff;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-goals, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-policy-items, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-liquidity-checks, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-task-steps {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 26px 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: item;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-goals li, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-policy-items li, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-liquidity-checks li, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-task-steps li {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 13px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: item;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-goals li::before, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-policy-items li::before, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-liquidity-checks li::before, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-task-steps li::before {
+  content: "0" counter(item);
+  display: block;
+  margin-bottom: 16px;
+  color: var(--aula-accent);
+  font-size: 22px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-goals li:last-child:nth-child(odd), .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-policy-items li:last-child:nth-child(odd), .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-liquidity-checks li:last-child:nth-child(odd), .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-task-steps li:last-child:nth-child(odd) {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-policy-items li {
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-inputs, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-task-data {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 26px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-inputs li, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-task-data li {
+  min-width: 0;
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid #789bc3;
+  border-radius: 13px;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-task-data {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-task-data li {
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-constraints-table table {
+  min-width: 0;
+  table-layout: fixed;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-constraints-table th, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-constraints-table td {
+  white-space: normal;
+  text-align: left;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-constraints-table thead th:first-child {
+  width: 35%;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-constraints-table tbody th {
+  color: #4c709a;
+  background: #f8fafd;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-warning {
+  padding: 22px;
+  border: 1px solid #e7d7c1;
+  border-left: 4px solid #b59469;
+  border-radius: 12px;
+  background: #fff9ef;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-allocation, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-feasibility, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-liquidity {
+  margin: 28px 0 0;
+  padding: 26px;
+  border: 1px solid var(--aula-border);
+  border-radius: 16px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-allocation figcaption, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-feasibility figcaption, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-liquidity figcaption {
+  margin-bottom: 24px;
+  color: #43658a;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-allocation > p, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-feasibility > p, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-liquidity > p {
+  margin: 20px 0 0;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-allocation-bar, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-liquidity-bar {
+  display: flex;
+  height: 22px;
+  overflow: hidden;
+  border-radius: 8px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-allocation-bar span, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-liquidity-bar span {
+  display: block;
+  height: 100%;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-allocation-a {
+  width: 40%;
+  background: #537fae;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-allocation-b {
+  width: 60%;
+  background: #a0b4d3;
+  border-left: 2px solid #fff;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-allocation-legend, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 22px 0 0;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-allocation-legend > div, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-metrics > div {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-allocation-legend > div {
+  padding: 18px;
+  border: 1px solid #d0deef;
+  border-top: 3px solid #537fae;
+  border-radius: 12px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-allocation-legend > div:last-child {
+  border-top-color: #a0b4d3;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-allocation-legend span, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-allocation-legend small {
+  display: block;
+  color: #60748b;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-allocation-legend strong {
+  display: block;
+  margin: 12px 0;
+  color: #43658a;
+  font-size: 28px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-metrics {
+  padding-top: 22px;
+  border-top: 1px solid var(--aula-border);
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-metrics dt {
+  color: #60748b;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-metrics dd {
+  margin: 12px 0 0;
+  color: #43658a;
+  font-size: 29px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-conflict-section {
+  padding: 28px;
+  border: 1px solid #e7d7c1;
+  border-top: 3px solid #b59469;
+  border-radius: 16px;
+  background: #fffcf8;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-feasibility {
+  border-color: #e7d7c1;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-feasibility figcaption {
+  color: #8a6a41;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-feasibility-row {
+  margin: 24px 0 0;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-feasibility-row > div:first-child {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 12px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-feasibility-row span {
+  color: #56708b;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-feasibility-row strong {
+  flex-shrink: 0;
+  white-space: nowrap;
+  color: #43658a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-feasibility-row small {
+  display: block;
+  margin-top: 10px;
+  color: #60748b;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-weight-track {
+  height: 16px;
+  overflow: hidden;
+  border-radius: 6px;
+  background: #eaf0f6;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-weight-track span {
+  display: block;
+  height: 100%;
+  border-radius: 6px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-policy-fill {
+  width: 40%;
+  background: #537fae;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-target-fill {
+  width: 50%;
+  background: #b59469;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-required strong {
+  color: #8a6a41;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-scale {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 18px;
+  color: #60748b;
+  font-size: 11px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-verdict {
+  padding: 22px;
+  border: 1px solid #e7d7c1;
+  border-radius: 12px;
+  background: #fff9ef;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-verdict strong {
+  display: block;
+  margin-bottom: 12px;
+  color: #8a6a41;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-liquidity-section {
+  padding: 28px;
+  border: 1px solid #c9e0db;
+  border-top: 3px solid #7da79c;
+  border-radius: 16px;
+  background: #fbfefd;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-liquidity {
+  background: #f2f8f6;
+  border-color: #c9e0db;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-liquidity figcaption {
+  color: #45756a;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-liquidity-total {
+  margin-bottom: 24px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-liquidity-total span {
+  display: block;
+  color: #607d77;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-liquidity-total strong {
+  display: block;
+  margin-top: 10px;
+  color: #45756a;
+  font-size: clamp(24px, 3vw, 32px);
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-due-share {
+  width: 15%;
+  background: #4c8878;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-other-share {
+  width: 85%;
+  background: #c9e0db;
+  border-left: 2px solid #fff;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-liquidity-legend {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin: 24px 0 0;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-liquidity-legend > div {
+  min-width: 0;
+  padding-left: 14px;
+  border-left: 3px solid #4c8878;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-liquidity-legend > div:last-child {
+  border-left-color: #c9e0db;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-liquidity-legend dt {
+  color: #607d77;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-liquidity-legend dd {
+  margin: 12px 0 0;
+  color: #45756a;
+  font-size: 23px;
+  font-weight: 700;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-liquidity-legend dd span {
+  display: block;
+  font-size: 16px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-liquidity-checks li {
+  background: #fff;
+  border-color: #c9e0db;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-review-section {
+  padding: 28px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid #789bc3;
+  border-radius: 16px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-review-section .choice-note {
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-task-brief {
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-left: 4px solid var(--aula-accent);
+  border-radius: 12px;
+  background: #fff;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-task-steps li {
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-answer > .choice-calculation {
+  margin: 20px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-answer .choice-calculation strong {
+  display: block;
+  margin: 0 0 12px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-answer .choice-calculation strong + br {
+  display: none;
+}
+.lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-summary ul li {
+  color: #e0e7f4;
+}
+@media (max-width: 820px) {
+  .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-task-data {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 640px) {
+  .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-risk-comparison, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-goals, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-policy-items, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-liquidity-checks, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-task-steps, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-inputs {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-knowledge, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-conflict-section, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-liquidity-section, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-review-section {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-allocation, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-feasibility, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-liquidity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-constraints-table th, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-constraints-table td {
+    padding: 14px 10px;
+    font-size: 12px;
+  }
+  .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-constraints-table thead th:first-child {
+    width: 40%;
+  }
+  .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-constraints-table::after {
+    content: none;
+  }
+  .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-allocation-legend, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-metrics, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-liquidity-legend {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-risk-comparison > div {
+    padding: 20px;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .diagnostic-actions, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .result-actions, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado [data-lesson-progress], .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-example, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-summary, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-concepts ul, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .choice-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .diagnostic-actions, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado .result-actions, .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado [data-lesson-progress], .lesson-page.lesson-design.lesson-escolha-restricoes-carteiras-avancado [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=05-escolha-da-carteira-e-restricoes.css.map */

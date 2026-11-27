@@ -11,10 +11,11 @@
 
     <title>Risco de uma carteira e diversificação | FINPATH</title>
 
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=mercado-intermediario-1">
+    <link rel="stylesheet" href="/styles/aulas/avancado/04-teoria-de-carteiras/02-risco-de-uma-carteira-e-diversificacao.css?v=1">
 </head>
 
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-risco-diversificacao-carteiras-avancado">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -62,14 +63,18 @@
             data-lesson-id="138"
             aria-labelledby="lesson-title"
         >
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>
                     Teoria de carteiras
                 </span>
 
                 <h1 id="lesson-title" data-lesson-title>
                     Risco de uma carteira e diversificação
-                </h1>
+                </h1><p class="lesson-hero-subtitle">Combine pesos, volatilidades e correlações para acompanhar o risco da carteira e os limites da diversificação.</p></div><div class="diversify-hero-panel"><span>Exemplo com dois ativos</span>
+    <div><span>Pesos iniciais · A / B</span><strong>50% / 50%</strong></div>
+    <div><span>Correlação dos retornos</span><strong>0</strong></div>
+    <div class="diversify-hero-total"><span>Volatilidade da carteira</span><strong>≈ 11,18% a.a.</strong></div>
+    <small>Modelo hipotético: volatilidades anuais de 20% para A e de 10% para B, sob as condições descritas na aula.</small></div>
             </div>
 
             <p data-lesson-message role="status" aria-live="polite">
@@ -77,21 +82,28 @@
             </p>
 
             <div class="lesson-content" data-lesson-content hidden>
-                <p>
+                <p class="lesson-meta">
                     <strong>Nível:</strong> Avançado ·
                     <strong>Trilha:</strong> Análise de investimentos ·
                     <strong>Módulo:</strong> Teoria de carteiras ·
                     <strong>Aula:</strong> 2 de 7.
                 </p>
 
-                <p>
+                <p class="lesson-intro">
                     Na aula anterior, calculamos o retorno da carteira
                     pela média ponderada dos retornos.
                     Para calcular seu risco, também precisamos
                     observar como as posições variam em conjunto.
                 </p>
 
-                <h2>Objetivos da aula</h2>
+                <nav class="diversify-index" aria-label="Nesta aula"><strong>Nesta aula</strong>
+<a href="#risco-diversificacao-carteiras-avancado-section-3">Fórmula</a>
+<a href="#risco-diversificacao-carteiras-avancado-section-4">Exemplo</a>
+<a href="#risco-diversificacao-carteiras-avancado-section-5">Correlação</a>
+<a href="#risco-diversificacao-carteiras-avancado-section-6">Compensação e pesos</a>
+<a href="#risco-diversificacao-carteiras-avancado-section-7">Muitos ativos</a>
+<a href="#risco-diversificacao-carteiras-avancado-section-10">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="risco-diversificacao-carteiras-avancado-section-1">
+<h2 id="risco-diversificacao-carteiras-avancado-section-1">Objetivos da aula</h2>
 
                 <ul>
                     <li>Calcular a variância de uma carteira de dois ativos.</li>
@@ -106,8 +118,9 @@
                     movimentações intermediárias.
                     Os pesos são definidos no início do período.
                 </p>
-
-                <h2>1. Qual medida de risco estamos utilizando?</h2>
+</section>
+<section class="lesson-section " aria-labelledby="risco-diversificacao-carteiras-avancado-section-2">
+<h2 id="risco-diversificacao-carteiras-avancado-section-2">1. Qual medida de risco estamos utilizando?</h2>
 
                 <p>
                     Nesta aula, mediremos risco pela variância
@@ -116,27 +129,30 @@
                     dos resultados da carteira.
                 </p>
 
-                <p>
+                <p class="diversify-warning">
                     Ela não resume todos os aspectos relevantes:
                     crédito, liquidez, perdas extremas e capacidade
                     de cumprir obrigações também precisam
                     de avaliação própria.
                 </p>
-
-                <h2>2. Fórmula para dois ativos</h2>
+<div class="diversify-measures"><div><span>Variância dos retornos</span><h3>σₚ²</h3><p>Medida de dispersão utilizada no cálculo da carteira.</p></div>
+<div><span>Desvio-padrão dos retornos</span><h3>σₚ</h3><p>Raiz quadrada da variância, na escala dos retornos.</p></div></div>
+</section>
+<section class="lesson-section diversify-document " aria-labelledby="risco-diversificacao-carteiras-avancado-section-3">
+<h2 id="risco-diversificacao-carteiras-avancado-section-3">2. Fórmula para dois ativos</h2>
 
                 <p>
                     Para uma carteira com ativos A e B:
                 </p>
 
-                <p>
+                <p class="diversify-formula">
                     <strong>
                         σₚ² = wₐ²σₐ² + wᵦ²σᵦ²
                         + 2wₐwᵦρₐᵦσₐσᵦ.
                     </strong>
                 </p>
 
-                <ul>
+                <ul class="diversify-variables">
                     <li><strong>σₚ²:</strong> variância da carteira.</li>
                     <li><strong>wₐ e wᵦ:</strong> pesos iniciais.</li>
                     <li><strong>σₐ e σᵦ:</strong> desvios-padrão.</li>
@@ -148,24 +164,25 @@
                     extraímos sua raiz quadrada:
                 </p>
 
-                <p>
+                <p class="diversify-formula">
                     <strong>σₚ = √σₚ².</strong>
                 </p>
 
-                <p>
+                <p class="diversify-note">
                     Utilize retornos e volatilidades em decimais:
                     20% corresponde a 0,20.
                     Todas as estimativas devem ter o mesmo horizonte
                     e uma base de cálculo compatível.
                 </p>
-
-                <h2>3. Exemplo com pesos iguais</h2>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="risco-diversificacao-carteiras-avancado-section-4">
+<h2 id="risco-diversificacao-carteiras-avancado-section-4">3. Exemplo com pesos iguais</h2>
 
                 <p>
                     Considere:
                 </p>
 
-                <ul>
+                <ul class="diversify-example-data">
                     <li>Peso de A: 50%.</li>
                     <li>Peso de B: 50%.</li>
                     <li>Desvio-padrão de A: 20% ao ano.</li>
@@ -177,7 +194,7 @@
                     Substituindo na fórmula:
                 </p>
 
-                <p>
+                <p class="diversify-calculation">
                     σₚ² = 0,50² × 0,20²
                     + 0,50² × 0,10²
                     + 2 × 0,50 × 0,50 × 0 × 0,20 × 0,10<br>
@@ -185,7 +202,7 @@
                     σₚ² = 0,0125.
                 </p>
 
-                <p>
+                <p class="diversify-formula">
                     <strong>
                         σₚ = √0,0125 ≈ 11,18% ao ano.
                     </strong>
@@ -198,14 +215,21 @@
                     entre os retornos.
                 </p>
 
-                <p>
+                <p class="diversify-warning">
                     Observe que 11,18% é menor que 15%,
                     mas maior que os 10% do ativo B.
                     A combinação não ficou menos volátil
                     que cada um dos ativos isoladamente.
                 </p>
-
-                <h2>4. Alterando apenas a correlação</h2>
+<figure class="diversify-decomposition"><figcaption>As três parcelas da variância neste exemplo</figcaption>
+<ol><li><span>Parcela de A · wₐ²σₐ²</span><strong>0,01</strong><small>0,50² × 0,20².</small></li>
+<li><span>Parcela de B · wᵦ²σᵦ²</span><strong>0,0025</strong><small>0,50² × 0,10².</small></li>
+<li><span>Termo conjunto · ρₐᵦ = 0</span><strong>0</strong><small>2 × 0,50 × 0,50 × 0 × 0,20 × 0,10.</small></li></ol>
+<div class="diversify-results"><div><span>Variância da carteira</span><strong>σₚ² = 0,0125</strong><small>Soma das três parcelas, usando decimais.</small></div>
+<div><span>Desvio-padrão anual</span><strong>σₚ ≈ 11,18%</strong><small>Raiz quadrada da variância, apresentada como percentual.</small></div></div></figure>
+</section>
+<section class="lesson-section diversify-document " aria-labelledby="risco-diversificacao-carteiras-avancado-section-5">
+<h2 id="risco-diversificacao-carteiras-avancado-section-5">4. Alterando apenas a correlação</h2>
 
                 <p>
                     Mantendo os mesmos pesos e volatilidades,
@@ -214,12 +238,12 @@
                 </p>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table diversify-correlation-table"
                     role="region"
                     aria-label="Efeito da correlação sobre a volatilidade da carteira"
                     tabindex="0"
                 >
-                    <table>
+                    <table><caption>Mesmos pesos e volatilidades · cinco correlações hipotéticas</caption>
                         <thead>
                             <tr>
                                 <th scope="col">Correlação</th>
@@ -268,20 +292,30 @@
                     informações constantes.
                 </p>
 
-                <p>
+                <p class="diversify-note">
                     Não é necessário ter correlação negativa
                     para que exista benefício de diversificação.
                     Na linha de correlação +0,50, a volatilidade
                     já é inferior à média ponderada de 15%.
                 </p>
-
-                <h2>5. Por que correlação −1 não zerou o risco?</h2>
+<figure class="diversify-correlations"><figcaption>Como a volatilidade varia ao mudar somente a correlação</figcaption>
+<p>Pesos de 50% em A e 50% em B. Volatilidades anuais de 20% e 10%. As barras usam uma escala comum de 0% a 15% ao ano.</p>
+<div class="diversify-correlation-row"><div><span>ρ = +1,00</span><strong>15,00%</strong></div><div class="diversify-bar" aria-hidden="true"><i style="width:100%"></i></div></div>
+<div class="diversify-correlation-row"><div><span>ρ = +0,50</span><strong>≈ 13,23%</strong></div><div class="diversify-bar" aria-hidden="true"><i style="width:88.191710369%"></i></div></div>
+<div class="diversify-correlation-row diversify-base-case"><div><span>ρ = 0,00 · exemplo anterior</span><strong>≈ 11,18%</strong></div><div class="diversify-bar" aria-hidden="true"><i style="width:74.53559925%"></i></div></div>
+<div class="diversify-correlation-row"><div><span>ρ = −0,50</span><strong>≈ 8,66%</strong></div><div class="diversify-bar" aria-hidden="true"><i style="width:57.735026919%"></i></div></div>
+<div class="diversify-correlation-row"><div><span>ρ = −1,00</span><strong>5,00%</strong></div><div class="diversify-bar" aria-hidden="true"><i style="width:33.333333333%"></i></div></div>
+<div class="diversify-axis" aria-hidden="true"><span>0%</span><span>Desvio-padrão anual</span><span>15%</span></div>
+<p>Com os demais dados fixos, a redução da correlação diminui a variância para esses pesos positivos. A correlação +0,50 já produz volatilidade abaixo da referência ponderada de 15%.</p></figure>
+</section>
+<section class="lesson-section diversify-compensation " aria-labelledby="risco-diversificacao-carteiras-avancado-section-6">
+<h2 id="risco-diversificacao-carteiras-avancado-section-6">5. Por que correlação −1 não zerou o risco?</h2>
 
                 <p>
                     Com correlação −1, a fórmula pode ser escrita como:
                 </p>
 
-                <p>
+                <p class="diversify-formula">
                     <strong>
                         σₚ² = (wₐσₐ − wᵦσᵦ)².
                     </strong>
@@ -291,7 +325,7 @@
                     Com metade do capital em cada posição:
                 </p>
 
-                <p>
+                <p class="diversify-calculation">
                     σₚ = |0,50 × 0,20 − 0,50 × 0,10|<br>
                     σₚ = 0,05 = 5%.
                 </p>
@@ -305,19 +339,22 @@
                     Neste modelo específico, para obter variância zero:
                 </p>
 
-                <p>
+                <p class="diversify-calculation">
                     wₐ × 0,20 = (1 − wₐ) × 0,10<br>
                     0,30wₐ = 0,10<br>
                     wₐ = 1/3 e wᵦ = 2/3.
                 </p>
 
-                <p>
+                <p class="diversify-warning">
                     Essa compensação depende de correlação
                     exatamente igual a −1 e das demais hipóteses.
                     Não constitui garantia de proteção no mundo real.
                 </p>
-
-                <h2>6. O que muda com muitos ativos?</h2>
+<div class="diversify-compensation-cases"><div><span>ρ = −1 · metade em cada ativo</span><h3>50% em A / 50% em B</h3><strong>σₚ = 5%</strong><p>0,50 × 0,20 = 0,10 e 0,50 × 0,10 = 0,05. As exposições não se compensam integralmente.</p></div>
+<div><span>ρ = −1 · pesos do modelo de compensação</span><h3>1/3 em A / 2/3 em B</h3><strong>σₚ = 0</strong><p>(1/3) × 0,20 = (2/3) × 0,10. A compensação exata depende das hipóteses desse modelo.</p></div></div>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="risco-diversificacao-carteiras-avancado-section-7">
+<h2 id="risco-diversificacao-carteiras-avancado-section-7">6. O que muda com muitos ativos?</h2>
 
                 <p>
                     Em uma carteira com várias posições,
@@ -335,7 +372,7 @@
                     Nesse caso:
                 </p>
 
-                <p>
+                <p class="diversify-formula">
                     <strong>
                         σₚ² = σ² × [ρ + (1 − ρ) ÷ n].
                     </strong>
@@ -345,7 +382,7 @@
                     Para dez ativos:
                 </p>
 
-                <p>
+                <p class="diversify-calculation">
                     σₚ² = 0,20² × [0,25 + 0,75 ÷ 10]<br>
                     σₚ² = 0,04 × 0,325 = 0,013<br>
                     σₚ = √0,013 ≈ 11,40%.
@@ -358,32 +395,40 @@
                     A volatilidade se aproxima de:
                 </p>
 
-                <p>
+                <p class="diversify-formula">
                     √(0,04 × 0,25) = 10%.
                 </p>
 
-                <p>
+                <p class="diversify-note">
                     Mesmo aumentando indefinidamente a quantidade,
                     o risco não desaparece nesse modelo.
                     A parcela comum permanece.
                 </p>
 
-                <p>
+                <p class="diversify-warning">
                     Ativos reais não apresentam necessariamente
                     volatilidades iguais ou uma correlação única.
                     A fórmula simplificada serve para mostrar
                     o mecanismo, não para substituir
                     a análise das exposições.
                 </p>
-
-                <h2>7. Diversificação econômica</h2>
+<figure class="diversify-common-risk"><figcaption>Mais posições: o limite do modelo simplificado</figcaption>
+<p>Ativos com pesos iguais, volatilidade individual de 20% e correlação de 0,25 entre qualquer par.</p>
+<div class="diversify-quantity-row"><div><span>Uma posição · volatilidade individual</span><strong>20%</strong></div><div class="diversify-bar" aria-hidden="true"><i style="width:100%"></i></div></div>
+<div class="diversify-quantity-row"><div><span>Dez ativos no modelo</span><strong>≈ 11,40%</strong></div><div class="diversify-bar" aria-hidden="true"><i style="width:57.008771255%"></i></div></div>
+<div class="diversify-quantity-row diversify-limit-row"><div><span>Limite quando a quantidade cresce muito</span><strong>10%</strong></div><div class="diversify-bar" aria-hidden="true"><i style="width:50%"></i></div></div>
+<div class="diversify-axis" aria-hidden="true"><span>0%</span><span>Escala comum</span><span>20%</span></div>
+<div class="diversify-common-note"><strong>A parcela comum permanece</strong><p>O termo 0,75 ÷ n diminui com o número de ativos. Mantidas as hipóteses, a volatilidade se aproxima de 10%.</p></div></figure>
+</section>
+<section class="lesson-section " aria-labelledby="risco-diversificacao-carteiras-avancado-section-8">
+<h2 id="risco-diversificacao-carteiras-avancado-section-8">7. Diversificação econômica</h2>
 
                 <p>
                     Contar posições é apenas uma parte da análise.
                     Examine também:
                 </p>
 
-                <ul>
+                <ul class="diversify-exposures">
                     <li>Emissores e grupos econômicos.</li>
                     <li>Setores e fontes de receita.</li>
                     <li>Países e moedas de exposição.</li>
@@ -392,15 +437,16 @@
                     <li>Pesos e concentração nas maiores posições.</li>
                 </ul>
 
-                <p>
+                <p class="diversify-note">
                     Fundos com nomes diferentes podem conter
                     os mesmos ativos. Empresas de setores distintos
                     podem depender de um mesmo fator econômico.
                 </p>
+</section>
+<section class="lesson-section diversify-caution-section " aria-labelledby="risco-diversificacao-carteiras-avancado-section-9">
+<h2 id="risco-diversificacao-carteiras-avancado-section-9">8. Limitações da análise</h2>
 
-                <h2>8. Limitações da análise</h2>
-
-                <ul>
+                <ul class="diversify-limits">
                     <li>
                         <strong>Estimativas mudam:</strong>
                         volatilidades e correlações históricas
@@ -426,27 +472,28 @@
                     </li>
                 </ul>
 
-                <p>
+                <p class="diversify-warning">
                     Use cenários e testes de estresse
                     para complementar o cálculo.
                     Uma estimativa baixa de volatilidade
                     não garante ausência de perdas.
                 </p>
-
-                <h2>9. Atividade de reflexão</h2>
+</section>
+<section class="lesson-section lesson-activity " aria-labelledby="risco-diversificacao-carteiras-avancado-section-10">
+<h2 id="risco-diversificacao-carteiras-avancado-section-10">9. Atividade de reflexão</h2>
 
                 <p>
                     Considere uma carteira com:
                 </p>
 
-                <ul>
+                <ul class="diversify-task-data">
                     <li>60% no ativo A e 40% no ativo B.</li>
                     <li>Volatilidade anual de A: 20%.</li>
                     <li>Volatilidade anual de B: 10%.</li>
                     <li>Correlação entre os retornos: 0,25.</li>
                 </ul>
 
-                <ol>
+                <ol class="diversify-task-steps">
                     <li>Calcule a variância da carteira.</li>
                     <li>Calcule seu desvio-padrão.</li>
                     <li>Compare com a média ponderada das volatilidades.</li>
@@ -456,10 +503,10 @@
                     </li>
                 </ol>
 
-                <details>
+                <details class="diversify-answer">
                     <summary>Conferir o raciocínio</summary>
 
-                    <p>
+                    <p class="diversify-calculation">
                         σₚ² = 0,60² × 0,20²
                         + 0,40² × 0,10²
                         + 2 × 0,60 × 0,40 × 0,25 × 0,20 × 0,10<br>
@@ -467,12 +514,12 @@
                         σₚ² = 0,0184.
                     </p>
 
-                    <p>
+                    <p class="diversify-calculation">
                         <strong>Desvio-padrão:</strong><br>
                         σₚ = √0,0184 ≈ 13,56%.
                     </p>
 
-                    <p>
+                    <p class="diversify-calculation">
                         <strong>Média ponderada:</strong><br>
                         0,60 × 20% + 0,40 × 10% = 16%.
                     </p>
@@ -482,8 +529,9 @@
                         mas permanece acima dos 10% do ativo B.
                     </p>
                 </details>
-
-                <h2>Resumo da aula</h2>
+</section>
+<section class="lesson-section lesson-summary " aria-labelledby="risco-diversificacao-carteiras-avancado-section-11">
+<h2 id="risco-diversificacao-carteiras-avancado-section-11">Resumo da aula</h2>
 
                 <ul>
                     <li>Pesos, volatilidades e relações conjuntas importam.</li>
@@ -497,8 +545,9 @@
                     Na próxima aula, estudaremos
                     <strong>o modelo de Markowitz</strong>.
                 </p>
-
-                <h2>Referências para aprofundamento</h2>
+</section>
+<section class="lesson-section lesson-references " aria-labelledby="risco-diversificacao-carteiras-avancado-section-12">
+<h2 id="risco-diversificacao-carteiras-avancado-section-12">Referências para aprofundamento</h2>
 
                 <ul>
                     <li>
@@ -516,29 +565,30 @@
                         </a>.
                     </li>
                 </ul>
-            </div>
+</section>
+</div>
 
-            <button
+            <div class="diagnostic-actions"><button
                 class="auth-submit"
                 type="button"
                 data-complete-lesson
                 disabled
             >
                 Verificando progresso...
-            </button>
+            </button></div>
 
             <p data-lesson-progress role="status" aria-live="polite"></p>
 
             <div class="result-actions">
                 <a
-                    class="secondary-button"
+                    class="secondary-action"
                     href="/aulas/avancado/04-teoria-de-carteiras/01-pesos-dos-ativos-e-retorno-da-carteira.html"
                 >
                     Aula anterior
                 </a>
 
                 <a
-                    class="primary-button"
+                    class="secondary-action"
                     href="/aulas.html?moduloId=1011"
                     data-lesson-back
                 >

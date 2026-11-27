@@ -1,0 +1,947 @@
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado {
+  --aula-accent: #566d9b;
+  --aula-soft: #f3f5fc;
+  --aula-border: #d5dff0;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .result-card {
+  max-width: 1040px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .study-breadcrumb {
+  max-width: 1040px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .result-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 40px;
+  border: 0;
+  background: radial-gradient(ellipse at top right, #8b9fc1, transparent 75%), #303f62;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .result-header h1 {
+  color: #fff;
+  font-size: clamp(28px, 3.3vw, 39px);
+  line-height: 1.18;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .result-header .auth-eyebrow {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .result-header .lesson-hero-subtitle {
+  margin: 18px 0 0;
+  color: #d5dfea;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-hero-panel {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #edf3ff;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-hero-panel > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-hero-panel > div:not(.goal-example-track) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-hero-panel strong {
+  color: #fff;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-hero-panel .return-hero-total {
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-hero-panel .return-hero-total strong {
+  font-size: 25px;
+  color: #dee9fc;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-hero-panel > small {
+  display: block;
+  margin-top: 12px;
+  color: #d5dfea;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-content {
+  margin: 0;
+  padding: 24px 40px 0;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-meta {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2eaf2;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-intro {
+  margin: 24px 0;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2eaf2;
+  font-size: 12px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-index strong {
+  margin-right: 6px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-index a {
+  padding: 7px 11px;
+  border: 1px solid var(--aula-border);
+  border-radius: 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  text-decoration: none;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-index a:hover {
+  border-color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-section {
+  margin-top: 36px;
+  scroll-margin-top: 24px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-section h2 {
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-objectives {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-objectives h2 {
+  color: #0f172a;
+  font-size: 20px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  counter-reset: goal;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-objectives li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+  counter-increment: goal;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-objectives li::before {
+  content: "0" counter(goal);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-example {
+  padding: 28px;
+  border-color: #dce6f2;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(30, 64, 100, 0.04);
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-example h2 {
+  color: #0f172a;
+  font-size: 25px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-concepts ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-concepts ul li {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-concepts ul strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-summary {
+  padding: 26px;
+  border-color: #303f62;
+  background: #303f62;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-summary h2 {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-summary p {
+  color: #d5dfea;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-activity {
+  padding: 26px;
+  border-color: var(--aula-border);
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-activity h2 {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: route;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-route li {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  counter-increment: route;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-route li::before {
+  content: "0" counter(route);
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-route strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-route span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-small-note {
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-references h2 {
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .diagnostic-actions {
+  margin: 30px 40px 0;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .result-actions {
+  margin: 20px 40px 32px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado [data-lesson-message]:not(:empty), .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado [data-lesson-progress] {
+  margin-inline: 40px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado [data-lesson-message]:not(:empty) {
+  margin-top: 20px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado a:focus-visible, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado [tabindex]:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: 3px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-answer {
+  margin-top: 16px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-answer {
+  overflow: hidden;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-answer summary {
+  padding: 16px 20px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-answer summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-answer summary:focus-visible {
+  outline: 2px solid var(--aula-accent);
+  outline-offset: -3px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-answer h2 {
+  margin: 20px 20px 12px;
+  font-size: 18px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-answer > p {
+  margin: 0 20px 20px;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-hero-copy {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-hero-panel > div {
+  align-items: flex-start;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-hero-panel strong {
+  max-width: 72%;
+  white-space: normal;
+  text-align: right;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-hero-panel .return-hero-total strong {
+  font-size: 23px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-note {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-left: 3px solid var(--aula-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-caution {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #edddc3;
+  border-radius: 14px;
+  background: #fffaf1;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-caution strong {
+  color: #8a612b;
+  font-size: 17px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-caution p {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-document {
+  padding: 28px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 18px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-section h3 {
+  line-height: 1.4;
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-document {
+    padding: 20px;
+  }
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-objectives ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-objectives ul li:last-child {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-formula {
+  margin-block: 24px;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-left: 4px solid var(--aula-accent);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: clamp(17px, 2.1vw, 23px);
+  font-weight: 700;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-calculation {
+  margin-block: 24px;
+  padding: 24px;
+  border: 1px dashed var(--aula-border);
+  border-radius: 14px;
+  background: #f8fafc;
+  color: #45617b;
+  font-size: clamp(15px, 1.6vw, 18px);
+  line-height: 2;
+  overflow-wrap: anywhere;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-calculation strong {
+  display: inline-block;
+  margin-top: 14px;
+  color: var(--aula-accent);
+  font-size: 21px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado sup, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado sub {
+  font-size: 0.68em;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado sup {
+  top: -0.55em;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado sub {
+  bottom: -0.2em;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-variables {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-variables li {
+  min-width: 0;
+  margin: 0;
+  padding: 16px 18px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  background: var(--aula-soft);
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-variables li strong {
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-timeline {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-timeline li {
+  position: relative;
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid var(--aula-accent);
+  border-radius: 14px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-timeline li:first-child {
+  border-color: #e7d8c3;
+  background: #fff8ed;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-timeline li:first-child strong {
+  color: #9a7645;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-timeline span {
+  display: block;
+  color: #71869b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-timeline strong {
+  display: block;
+  margin: 16px 0;
+  color: var(--aula-accent);
+  font-size: clamp(18px, 2vw, 24px);
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-timeline small {
+  display: block;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-checklist {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-checklist li {
+  min-width: 0;
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-radius: 14px;
+  background: var(--aula-soft);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-checklist li strong {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-checklist li:last-child:nth-child(odd) {
+  grid-column: 1/-1;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-table {
+  margin: 26px 0;
+  border-color: var(--aula-border);
+  border-radius: 14px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-table table {
+  min-width: 570px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-table th, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-table td {
+  padding: 18px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-table caption {
+  padding: 18px;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-table thead th {
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-table tfoot th, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-table tfoot td {
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-summary strong {
+  color: #fff;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-content blockquote {
+  padding: 22px;
+  border-color: var(--aula-border);
+  border-left-color: var(--aula-accent);
+  border-radius: 0 14px 14px 0;
+  background: var(--aula-soft);
+  color: var(--aula-accent);
+  font-size: 17px;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-timeline {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-objectives ul, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-variables, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-checklist {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-formula, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-calculation {
+    padding: 18px;
+  }
+  .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-calculation strong {
+    font-size: 18px;
+  }
+  .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-table::after {
+    content: "Deslize para consultar todas as colunas";
+    display: block;
+    position: sticky;
+    left: 0;
+    width: fit-content;
+    max-width: 100%;
+    padding: 10px 12px;
+    box-sizing: border-box;
+    color: #64748b;
+    font-size: 11px;
+  }
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-observed, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-compounding, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-weighted {
+  margin: 26px 0;
+  padding: 26px;
+  border: 1px solid var(--aula-border);
+  border-radius: 16px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-observed figcaption, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-compounding figcaption, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-weighted figcaption {
+  color: #3d527d;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-observed ol, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-compounding ol, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-weighted ol {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-observed li, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-compounding li, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-weighted li {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 13px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-observed li span, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-compounding li span, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-weighted li span {
+  color: #5a6b86;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-observed li strong, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-compounding li strong, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-weighted li strong {
+  display: block;
+  margin: 18px 0;
+  color: #45618c;
+  font-size: 25px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-observed small, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-compounding small, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-weighted small {
+  display: block;
+  color: #526879;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-observed > p, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-compounding > p, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-weighted > p {
+  margin: 20px 0 0;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-result, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-compound-result {
+  padding: 24px;
+  border-radius: 14px;
+  background: #303f62;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-result > span, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-compound-result > span {
+  color: #d5e0f5;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-result > strong, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-compound-result > strong {
+  display: block;
+  margin: 18px 0;
+  color: #fff;
+  font-size: clamp(24px, 2.8vw, 31px);
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-result p, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-compound-result p {
+  margin: 16px 0 0;
+  color: #e2eaf7;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-compounding li:last-child {
+  background: #fff9f0;
+  border-color: #e7dac6;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-compounding li:last-child strong {
+  color: #896b41;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-compound-result {
+  background: #66533b;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-compound-result > span {
+  color: #ecddc6;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-compound-result p {
+  color: #f1e7d9;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-measures {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 26px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-measures > div {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid #8b9fc1;
+  border-radius: 14px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-measures > div:nth-child(2) {
+  border-color: #dcddec;
+  border-top-color: #9b96ba;
+  background: #f5f4fa;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-measures > div:nth-child(2) strong {
+  color: #6c608a;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-measures > div:last-child {
+  border-color: #cfe1d9;
+  border-top-color: #83a191;
+  background: #f1f7f4;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-measures > div:last-child strong {
+  color: #426b5d;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-measures span {
+  color: #5a6b86;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-measures strong {
+  display: block;
+  margin: 18px 0;
+  color: #45618c;
+  font-size: 32px;
+  line-height: 1.4;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-measures small {
+  display: block;
+  color: #526879;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-measures-table table, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-probabilities-table table {
+  min-width: 0;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-measures-table th, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-measures-table td, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-probabilities-table th, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-probabilities-table td {
+  white-space: normal;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-measures-table tbody th, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-probabilities-table tbody th {
+  width: 26%;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-measures-table td:last-child, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-probabilities-table td:last-child {
+  color: #45618c;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-measures-table th:last-child, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-measures-table td:last-child {
+  white-space: nowrap;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-averages {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 26px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-averages > div {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-top: 3px solid #8b9fc1;
+  border-radius: 14px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-averages > div:last-child {
+  border-color: #e7dac6;
+  border-top-color: #b49a72;
+  background: #fff9f0;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-averages > div:last-child h3 {
+  color: #896b41;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-averages span {
+  color: #5a6b86;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-averages h3 {
+  margin: 18px 0;
+  color: #45618c;
+  font-size: 29px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-averages p {
+  margin: 16px 0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-averages small {
+  display: block;
+  color: #526879;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-horizon {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 26px;
+  padding: 24px;
+  border: 1px solid var(--aula-border);
+  border-radius: 16px;
+  background: var(--aula-soft);
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-horizon > div {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid var(--aula-border);
+  border-radius: 13px;
+  background: #fff;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-horizon span {
+  color: #5a6b86;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-horizon strong {
+  display: block;
+  margin-top: 18px;
+  color: #45618c;
+  font-size: 25px;
+  line-height: 1.5;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-horizon p {
+  grid-column: 1/-1;
+  margin: 0;
+  font-size: 13px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-weighted li:first-child {
+  background: #fff9f0;
+  border-color: #e7dac6;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-weighted li:first-child strong, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-weighted li:first-child b {
+  color: #896b41;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-weighted li:last-child {
+  background: #f1f7f4;
+  border-color: #cfe1d9;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-weighted li:last-child strong, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-weighted li:last-child b {
+  color: #426b5d;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-weighted li strong {
+  font-size: 22px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-weighted b {
+  display: block;
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid #dce3ed;
+  color: #45618c;
+  font-size: 14px;
+  line-height: 1.7;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-probability-strip {
+  display: flex;
+  height: 40px;
+  margin-top: 24px;
+  overflow: hidden;
+  border-radius: 9px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-probability-strip span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-probability-strip span:nth-child(1) {
+  width: 25%;
+  background: #8a6c46;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-probability-strip span:nth-child(2) {
+  width: 50%;
+  background: #49658d;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-probability-strip span:nth-child(3) {
+  width: 25%;
+  background: #426b5d;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-warning {
+  padding: 22px;
+  border: 1px solid #e7dac6;
+  border-left: 4px solid #b59462;
+  border-radius: 12px;
+  background: #fff9f0;
+  font-size: 14px;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-caution-section {
+  padding: 28px;
+  border: 1px solid #e7dac6;
+  border-top: 3px solid #b59462;
+  border-radius: 16px;
+  background: #fffcf7;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-caution-section h2 {
+  color: #896835;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-practice {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-practice li {
+  min-width: 0;
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--aula-border);
+  border-radius: 12px;
+  background: #fff;
+  font-size: 14px;
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-observed ol, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-compounding ol, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-weighted ol, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-measures, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-practice {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-averages, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-horizon {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-observed, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-compounding, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-weighted, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-result, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-compound-result, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-horizon, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-caution-section {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-measures-table th, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-measures-table td, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-probabilities-table th, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-probabilities-table td {
+    padding: 14px 9px;
+    font-size: 12px;
+  }
+  .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-measures-table::after, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-probabilities-table::after {
+    content: none;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .result-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+  .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-hero-panel {
+    max-width: 440px;
+  }
+  .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-content {
+    padding-inline: 24px;
+  }
+  .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-objectives ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-objectives ul li {
+    padding: 14px 18px;
+  }
+  .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-objectives ul li::before {
+    display: inline-block;
+    margin: 0 12px 0 0;
+    font-size: 15px;
+  }
+  .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .diagnostic-actions, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .result-actions, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado [data-lesson-progress], .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado [data-lesson-message]:not(:empty) {
+    margin-inline: 24px;
+  }
+}
+@media (max-width: 520px) {
+  .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .result-header {
+    padding: 24px 20px;
+  }
+  .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-content {
+    padding-inline: 20px;
+  }
+  .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-section h2 {
+    font-size: 22px;
+  }
+  .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-example, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-summary, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-activity {
+    padding: 20px;
+  }
+  .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-concepts ul, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .return-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .lesson-references h2 {
+    font-size: 17px;
+  }
+  .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .diagnostic-actions, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado .result-actions, .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado [data-lesson-progress], .lesson-page.lesson-design.lesson-retorno-observado-esperado-avancado [data-lesson-message]:not(:empty) {
+    margin-inline: 20px;
+  }
+}
+
+/*# sourceMappingURL=01-retorno-observado-e-retorno-esperado.css.map */

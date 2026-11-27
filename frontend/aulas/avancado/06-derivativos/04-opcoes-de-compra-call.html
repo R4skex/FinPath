@@ -11,10 +11,11 @@
 
     <title>Opções de compra — call | FINPATH</title>
 
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=mercado-intermediario-1">
+    <link rel="stylesheet" href="/styles/aulas/avancado/06-derivativos/04-opcoes-de-compra-call.css?v=1">
 </head>
 
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-opcoes-compra-call-derivativos-avancado">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -62,14 +63,18 @@
             data-lesson-id="154"
             aria-labelledby="lesson-title"
         >
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>
                     Derivativos
                 </span>
 
                 <h1 id="lesson-title" data-lesson-title>
                     Opções de compra — call
-                </h1>
+                </h1><p class="lesson-hero-subtitle">Entenda o direito de comprar, acompanhe o efeito do prêmio e descubra quando o payoff se transforma em resultado positivo.</p></div><div class="call-hero-panel"><span>Call financeira · exemplo da aula</span>
+    <div><span>Preço de exercício por unidade</span><strong>R$ 50</strong></div>
+    <div><span>Prêmio por unidade</span><strong>R$ 3</strong></div>
+    <div class="call-hero-total"><span>Equilíbrio no vencimento</span><strong>R$ 53</strong></div>
+    <small>Exposição a 100 unidades. Prêmio total de R$ 300, sem custos, tributos ou valor do dinheiro no tempo.</small></div>
             </div>
 
             <p data-lesson-message role="status" aria-live="polite">
@@ -77,14 +82,14 @@
             </p>
 
             <div class="lesson-content" data-lesson-content hidden>
-                <p>
+                <p class="lesson-meta">
                     <strong>Nível:</strong> Avançado ·
                     <strong>Trilha:</strong> Análise de investimentos ·
                     <strong>Módulo:</strong> Derivativos ·
                     <strong>Aula:</strong> 4 de 9.
                 </p>
 
-                <p>
+                <p class="lesson-intro">
                     Termos e futuros estabelecem compromissos.
                     Uma opção introduz uma estrutura diferente:
                     seu titular adquire um direito,
@@ -92,7 +97,14 @@
                     a obrigação correspondente.
                 </p>
 
-                <h2>Objetivos da aula</h2>
+                <nav class="call-index" aria-label="Nesta aula"><strong>Nesta aula</strong>
+<a href="#opcoes-compra-call-derivativos-avancado-section-2">Direito e obrigação</a>
+<a href="#opcoes-compra-call-derivativos-avancado-section-4">Payoff</a>
+<a href="#opcoes-compra-call-derivativos-avancado-section-6">Cenários e gráfico</a>
+<a href="#opcoes-compra-call-derivativos-avancado-section-8">Equilíbrio</a>
+<a href="#opcoes-compra-call-derivativos-avancado-section-10">Lançador</a>
+<a href="#opcoes-compra-call-derivativos-avancado-section-13">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="opcoes-compra-call-derivativos-avancado-section-1">
+<h2 id="opcoes-compra-call-derivativos-avancado-section-1">Objetivos da aula</h2>
 
                 <ul>
                     <li>Entender o direito de uma call.</li>
@@ -109,8 +121,9 @@
                     Os resultados calculados referem-se
                     ao vencimento, salvo indicação diferente.
                 </p>
-
-                <h2>1. O que é uma call?</h2>
+</section>
+<section class="lesson-section " aria-labelledby="opcoes-compra-call-derivativos-avancado-section-2">
+<h2 id="opcoes-compra-call-derivativos-avancado-section-2">1. O que é uma call?</h2>
 
                 <p>
                     Uma opção de compra, ou call,
@@ -126,7 +139,7 @@
                     entregar o ativo.
                 </p>
 
-                <ul>
+                <ul class="call-participants">
                     <li>
                         <strong>Titular:</strong>
                         compra o direito e paga o prêmio.
@@ -139,19 +152,20 @@
                     </li>
                 </ul>
 
-                <p>
+                <p class="call-note">
                     O prêmio é o preço da opção.
                     Ele não é o valor pago para comprar
                     o próprio subjacente pelo exercício.
                 </p>
-
-                <h2>2. Condições do exemplo</h2>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="opcoes-compra-call-derivativos-avancado-section-3">
+<h2 id="opcoes-compra-call-derivativos-avancado-section-3">2. Condições do exemplo</h2>
 
                 <p>
                     Considere uma call fictícia com:
                 </p>
 
-                <ul>
+                <ul class="call-contract-data">
                     <li>Exposição total a 100 unidades de uma ação.</li>
                     <li>Preço de exercício: R$ 50 por unidade.</li>
                     <li>Prêmio pago: R$ 3 por unidade.</li>
@@ -159,18 +173,19 @@
                     <li>Liquidação financeira pela diferença positiva.</li>
                 </ul>
 
-                <p>
+                <p class="call-calculation">
                     <strong>Prêmio total:</strong><br>
                     100 × R$ 3 = R$ 300.
                 </p>
 
-                <p>
+                <p class="call-note">
                     A quantidade de 100 unidades é uma hipótese
                     do exercício, não uma regra universal
                     de tamanho dos contratos.
                 </p>
-
-                <h2>3. Payoff do titular</h2>
+</section>
+<section class="lesson-section call-payoff-section " aria-labelledby="opcoes-compra-call-derivativos-avancado-section-4">
+<h2 id="opcoes-compra-call-derivativos-avancado-section-4">3. Payoff do titular</h2>
 
                 <p>
                     Payoff é o valor recebido no vencimento
@@ -178,14 +193,14 @@
                     de descontar o prêmio inicial.
                 </p>
 
-                <p>
+                <p class="call-formula">
                     <strong>
                         Payoff da call comprada =
                         Q × máximo(Sₜ − K, 0).
                     </strong>
                 </p>
 
-                <ul>
+                <ul class="call-variables">
                     <li><strong>Q:</strong> quantidade de unidades.</li>
                     <li><strong>Sₜ:</strong> referência final do subjacente.</li>
                     <li><strong>K:</strong> preço de exercício.</li>
@@ -195,7 +210,7 @@
                     Se a ação terminar a R$ 60:
                 </p>
 
-                <p>
+                <p class="call-calculation">
                     Payoff = 100 × máximo(60 − 50, 0)<br>
                     Payoff = R$ 1.000.
                 </p>
@@ -204,19 +219,20 @@
                     Se terminar a R$ 45:
                 </p>
 
-                <p>
+                <p class="call-calculation">
                     Payoff = 100 × máximo(45 − 50, 0)<br>
                     Payoff = R$ 0.
                 </p>
-
-                <h2>4. Resultado após o prêmio</h2>
+</section>
+<section class="lesson-section call-result-section " aria-labelledby="opcoes-compra-call-derivativos-avancado-section-5">
+<h2 id="opcoes-compra-call-derivativos-avancado-section-5">4. Resultado após o prêmio</h2>
 
                 <p>
                     O resultado da posição comprada
                     considera o desembolso inicial:
                 </p>
 
-                <p>
+                <p class="call-formula">
                     <strong>
                         Resultado = payoff − prêmio total.
                     </strong>
@@ -226,26 +242,31 @@
                     Com referência final de R$ 60:
                 </p>
 
-                <p>
+                <p class="call-calculation">
                     Resultado = R$ 1.000 − R$ 300<br>
                     Resultado = R$ 700.
                 </p>
 
-                <p>
+                <p class="call-warning">
                     O recebimento de R$ 1.000
                     não é integralmente lucro:
                     R$ 300 foram pagos para adquirir a opção.
                 </p>
-
-                <h2>5. Comparando cenários</h2>
+<ol class="call-result-route" aria-label="Resultado total com referência final de 60 reais por unidade">
+<li><span>Recebimento no vencimento</span><strong>R$ 1.000</strong><small>Payoff de 100 × (60 − 50).</small></li>
+<li><span>Desembolso inicial</span><strong>− R$ 300</strong><small>Prêmio de 100 × R$ 3.</small></li>
+<li><span>Resultado após o prêmio</span><strong>+ R$ 700</strong><small>Nas simplificações do exemplo.</small></li></ol>
+</section>
+<section class="lesson-section " aria-labelledby="opcoes-compra-call-derivativos-avancado-section-6">
+<h2 id="opcoes-compra-call-derivativos-avancado-section-6">5. Comparando cenários</h2>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table call-scenarios-table"
                     role="region"
                     aria-label="Payoff e resultado da call comprada no vencimento"
                     tabindex="0"
                 >
-                    <table>
+                    <table><caption>Call comprada no vencimento · Q = 100, K = R$ 50, prêmio = R$ 3 por unidade</caption>
                         <thead>
                             <tr>
                                 <th scope="col">Preço final da ação</th>
@@ -293,8 +314,26 @@
                         </tbody>
                     </table>
                 </div>
-
-                <h2>6. Exercício vantajoso não significa lucro total</h2>
+<figure class="call-payoff-chart"><figcaption>Payoff e resultado percorrem curvas diferentes</figcaption>
+<svg viewBox="0 0 620 480" role="img" aria-labelledby="call-chart-title call-chart-description" focusable="false">
+<title id="call-chart-title">Payoff e resultado da call comprada no vencimento</title>
+<desc id="call-chart-description">Exposição a 100 unidades, exercício a 50 reais e prêmio de 3 reais por unidade. Eixo horizontal: referência final de 45 a 60 reais por unidade. Eixo vertical: valores totais em reais, com faixa de menos 400 a 1100. A linha verde tracejada mostra o payoff: zero até 50 e mil reais em 60. A linha azul contínua mostra o resultado após o prêmio: menos 300 até 50, zero em 53 e mais 700 em 60. A diferença entre as curvas é sempre o prêmio total de 300 reais. Sem custos, tributos ou valor do dinheiro no tempo.</desc>
+<rect x="80" y="70" width="440" height="300" rx="10" class="call-plot-background"/>
+<path d="M80 290H520M226.666667 70V370" class="call-plot-grid"/>
+<polyline points="80.000000,290.000000 226.666667,290.000000 314.666667,230.000000 520.000000,90.000000" class="call-curve-payoff"/><polyline points="80.000000,350.000000 226.666667,350.000000 314.666667,290.000000 520.000000,150.000000" class="call-curve-result"/><circle cx="314.666667" cy="290.000000" r="6" class="call-balance-point"/>
+<g class="call-axis-labels"><text x="80" y="28">Valor total (R$)</text>
+<text x="64" y="95" text-anchor="end">1.000</text><text x="64" y="155" text-anchor="end">700</text>
+<text x="64" y="295" text-anchor="end">0</text><text x="64" y="355" text-anchor="end">−300</text>
+<text x="80" y="412" text-anchor="middle">45</text><text x="226.666667" y="412" text-anchor="middle">50</text><text x="314.666667" y="412" text-anchor="middle">53</text><text x="520" y="412" text-anchor="middle">60</text>
+<text x="520" y="460" text-anchor="end">Referência final (R$ / unidade)</text></g></svg>
+<ul class="call-chart-legend"><li><span class="call-key-payoff" aria-hidden="true"></span><strong>Payoff</strong><span>Linha tracejada · recebimento antes do prêmio.</span></li>
+<li><span class="call-key-result" aria-hidden="true"></span><strong>Resultado</strong><span>Linha contínua · payoff menos R$ 300.</span></li></ul>
+<dl class="call-chart-landmarks"><div><dt>Preço de exercício</dt><dd>R$ 50</dd><p>A partir deste preço, o payoff começa a crescer.</p></div>
+<div><dt>Ponto de equilíbrio</dt><dd>R$ 53</dd><p>Payoff de R$ 300 e resultado total igual a zero.</p></div></dl>
+<p>O gráfico representa os valores totais das 100 unidades, somente no vencimento. Não representa o preço de negociação da opção antes dessa data.</p></figure>
+</section>
+<section class="lesson-section call-exercise-section " aria-labelledby="opcoes-compra-call-derivativos-avancado-section-7">
+<h2 id="opcoes-compra-call-derivativos-avancado-section-7">6. Exercício vantajoso não significa lucro total</h2>
 
                 <p>
                     Com preço final de R$ 52,
@@ -321,45 +360,50 @@
                     e eventual exercício automático dependem
                     das regras da opção e do intermediário.
                 </p>
-
-                <h2>7. Ponto de equilíbrio</h2>
+<div class="call-positive-payoff"><span>Referência final de R$ 52 · dentro do dinheiro</span>
+<dl><div><dt>Payoff recebido</dt><dd>R$ 200</dd></div><div><dt>Prêmio pago</dt><dd>R$ 300</dd></div><div><dt>Resultado completo</dt><dd>− R$ 100</dd></div></dl>
+<p>A diferença positiva de R$ 2 por unidade não cobre o prêmio de R$ 3 por unidade.</p></div>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="opcoes-compra-call-derivativos-avancado-section-8">
+<h2 id="opcoes-compra-call-derivativos-avancado-section-8">7. Ponto de equilíbrio</h2>
 
                 <p>
                     No vencimento, sem custos e sem considerar
                     o valor do dinheiro no tempo:
                 </p>
 
-                <p>
+                <p class="call-formula">
                     <strong>
                         Ponto de equilíbrio da call comprada =
                         preço de exercício + prêmio por unidade.
                     </strong>
                 </p>
 
-                <p>
+                <p class="call-calculation">
                     R$ 50 + R$ 3 = R$ 53.
                 </p>
 
-                <ul>
+                <ul class="call-balance-zones">
                     <li>Abaixo de R$ 53: resultado negativo.</li>
                     <li>Em R$ 53: resultado zero.</li>
                     <li>Acima de R$ 53: resultado positivo.</li>
                 </ul>
 
-                <p>
+                <p class="call-note">
                     Esse ponto de equilíbrio é do resultado
                     no vencimento.
                     Antes dele, o preço de negociação
                     da opção pode incluir outros componentes.
                 </p>
-
-                <h2>8. Dentro, no e fora do dinheiro</h2>
+</section>
+<section class="lesson-section " aria-labelledby="opcoes-compra-call-derivativos-avancado-section-9">
+<h2 id="opcoes-compra-call-derivativos-avancado-section-9">8. Dentro, no e fora do dinheiro</h2>
 
                 <p>
                     Para uma call:
                 </p>
 
-                <ul>
+                <ul class="call-moneyness">
                     <li>
                         <strong>Dentro do dinheiro:</strong>
                         preço do subjacente acima
@@ -379,22 +423,23 @@
                     </li>
                 </ul>
 
-                <p>
+                <p class="call-warning">
                     Essas classificações comparam
                     o subjacente com o exercício.
                     Não descontam o prêmio pago.
                     Por isso, estar dentro do dinheiro
                     não garante lucro na operação.
                 </p>
-
-                <h2>9. Resultado do lançador</h2>
+</section>
+<section class="lesson-section call-writer-section " aria-labelledby="opcoes-compra-call-derivativos-avancado-section-10">
+<h2 id="opcoes-compra-call-derivativos-avancado-section-10">9. Resultado do lançador</h2>
 
                 <p>
                     Para a call vendida isoladamente,
                     nas mesmas simplificações:
                 </p>
 
-                <p>
+                <p class="call-formula">
                     <strong>
                         Resultado do lançador =
                         prêmio recebido − Q × máximo(Sₜ − K, 0).
@@ -405,7 +450,7 @@
                     Se a referência final for R$ 60:
                 </p>
 
-                <p>
+                <p class="call-calculation">
                     Resultado = R$ 300 − R$ 1.000<br>
                     Resultado = −R$ 700.
                 </p>
@@ -416,7 +461,7 @@
                     de prêmio recebido, antes de custos.
                 </p>
 
-                <p>
+                <p class="call-warning">
                     Para uma call de ação vendida a descoberto,
                     a perda potencial não possui teto teórico
                     se o preço da ação puder subir sem limite.
@@ -424,16 +469,20 @@
                     fica limitado ao prêmio.
                 </p>
 
-                <p>
+                <p class="call-note">
                     Uma posição coberta com ações
                     tem resultado conjunto diferente.
                     Não confunda o resultado da opção isolada
                     com o da carteira que a acompanha.
                 </p>
+<div class="call-counterparties"><div><span>Titular · call comprada</span><strong>+ R$ 700</strong><p>Recebe R$ 1.000 de payoff e desconta R$ 300 de prêmio pago.</p></div>
+<div><span>Lançador · call vendida</span><strong>− R$ 700</strong><p>Recebe R$ 300 de prêmio e paga R$ 1.000 pela obrigação.</p></div></div>
+<p class="call-small-note">Comparação da opção isolada com referência final de R$ 60, sem custos e demais efeitos desconsiderados.</p>
+</section>
+<section class="lesson-section call-holder-section " aria-labelledby="opcoes-compra-call-derivativos-avancado-section-11">
+<h2 id="opcoes-compra-call-derivativos-avancado-section-11">10. Limite de perda do titular</h2>
 
-                <h2>10. Limite de perda do titular</h2>
-
-                <p>
+                <p class="call-note">
                     Na compra isolada da call do exemplo,
                     mantida até a liquidação financeira,
                     a perda máxima é o prêmio de R$ 300,
@@ -449,14 +498,15 @@
                     constituem uma exposição adicional.
                 </p>
 
-                <p>
+                <p class="call-warning">
                     Não estenda automaticamente o limite
                     de perda da opção comprada
                     a qualquer operação realizada depois
                     de seu exercício.
                 </p>
-
-                <h2>11. Vencimento e negociação antecipada</h2>
+</section>
+<section class="lesson-section call-expiry-section " aria-labelledby="opcoes-compra-call-derivativos-avancado-section-12">
+<h2 id="opcoes-compra-call-derivativos-avancado-section-12">11. Vencimento e negociação antecipada</h2>
 
                 <p>
                     Uma opção de estilo europeu permite
@@ -466,7 +516,7 @@
                     ao longo de sua vigência.
                 </p>
 
-                <p>
+                <p class="call-note">
                     Estilo de exercício não é o mesmo
                     que possibilidade de negociação.
                     Uma opção europeia pode ser negociada
@@ -474,28 +524,29 @@
                     e as condições permitirem.
                 </p>
 
-                <p>
+                <p class="call-warning">
                     Antes do vencimento, seu preço depende
                     também de tempo restante, volatilidade,
                     juros e outras características.
                     Não utilize apenas o payoff final
                     para avaliar uma venda antecipada.
                 </p>
-
-                <h2>12. Atividade de reflexão</h2>
+</section>
+<section class="lesson-section lesson-activity " aria-labelledby="opcoes-compra-call-derivativos-avancado-section-13">
+<h2 id="opcoes-compra-call-derivativos-avancado-section-13">12. Atividade de reflexão</h2>
 
                 <p>
                     Considere uma call financeira com:
                 </p>
 
-                <ul>
+                <ul class="call-task-data">
                     <li>Quantidade: 200 unidades.</li>
                     <li>Preço de exercício: R$ 30.</li>
                     <li>Prêmio pago: R$ 2 por unidade.</li>
                     <li>Preço final do subjacente: R$ 35.</li>
                 </ul>
 
-                <ol>
+                <ol class="call-task-steps">
                     <li>Qual foi o prêmio total?</li>
                     <li>Qual é o payoff?</li>
                     <li>Qual é o resultado após o prêmio?</li>
@@ -506,30 +557,30 @@
                     </li>
                 </ol>
 
-                <details>
+                <details class="call-answer">
                     <summary>Conferir o raciocínio</summary>
 
-                    <p>
+                    <p class="call-calculation">
                         <strong>Prêmio total:</strong><br>
                         200 × R$ 2 = R$ 400.
                     </p>
 
-                    <p>
+                    <p class="call-calculation">
                         <strong>Payoff a R$ 35:</strong><br>
                         200 × (35 − 30) = R$ 1.000.
                     </p>
 
-                    <p>
+                    <p class="call-calculation">
                         <strong>Resultado:</strong><br>
                         R$ 1.000 − R$ 400 = R$ 600.
                     </p>
 
-                    <p>
+                    <p class="call-calculation">
                         <strong>Ponto de equilíbrio:</strong><br>
                         R$ 30 + R$ 2 = R$ 32.
                     </p>
 
-                    <p>
+                    <p class="call-calculation">
                         <strong>Se terminasse a R$ 31:</strong><br>
                         Payoff = 200 × (31 − 30) = R$ 200.<br>
                         Resultado = R$ 200 − R$ 400 = −R$ 200.
@@ -541,8 +592,9 @@
                         o prêmio inicial.
                     </p>
                 </details>
-
-                <h2>Resumo da aula</h2>
+</section>
+<section class="lesson-section lesson-summary " aria-labelledby="opcoes-compra-call-derivativos-avancado-section-14">
+<h2 id="opcoes-compra-call-derivativos-avancado-section-14">Resumo da aula</h2>
 
                 <ul>
                     <li>A call confere um direito ao titular.</li>
@@ -556,8 +608,9 @@
                     Na próxima aula, estudaremos
                     <strong>opções de venda — put</strong>.
                 </p>
-
-                <h2>Referências para aprofundamento</h2>
+</section>
+<section class="lesson-section lesson-references " aria-labelledby="opcoes-compra-call-derivativos-avancado-section-15">
+<h2 id="opcoes-compra-call-derivativos-avancado-section-15">Referências para aprofundamento</h2>
 
                 <ul>
                     <li>
@@ -586,29 +639,30 @@
                         </a>.
                     </li>
                 </ul>
-            </div>
+</section>
+</div>
 
-            <button
+            <div class="diagnostic-actions"><button
                 class="auth-submit"
                 type="button"
                 data-complete-lesson
                 disabled
             >
                 Verificando progresso...
-            </button>
+            </button></div>
 
             <p data-lesson-progress role="status" aria-live="polite"></p>
 
             <div class="result-actions">
                 <a
-                    class="secondary-button"
+                    class="secondary-action"
                     href="/aulas/avancado/06-derivativos/03-ajuste-diario-margens-e-alavancagem.html"
                 >
                     Aula anterior
                 </a>
 
                 <a
-                    class="primary-button"
+                    class="secondary-action"
                     href="/aulas.html?moduloId=1013"
                     data-lesson-back
                 >

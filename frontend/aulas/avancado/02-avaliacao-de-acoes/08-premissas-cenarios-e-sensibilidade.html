@@ -10,10 +10,11 @@
 
     <title>Premissas, cenários e sensibilidade | FINPATH</title>
 
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=mercado-intermediario-1">
+    <link rel="stylesheet" href="/styles/aulas/avancado/02-avaliacao-de-acoes/08-premissas-cenarios-e-sensibilidade.css?v=1">
 </head>
 
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-premissas-cenarios-acoes">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -61,14 +62,18 @@
             data-lesson-id="127"
             aria-labelledby="lesson-title"
         >
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>
                     Avaliação de ações
                 </span>
 
                 <h1 id="lesson-title" data-lesson-title>
                     Premissas, cenários e sensibilidade
-                </h1>
+                </h1><p class="lesson-hero-subtitle">Investigue o que sustenta cada estimativa: registre hipóteses, teste variáveis e compare cenários com coerência econômica.</p></div><div class="sense-hero-panel"><span>Cenário-base · exemplo hipotético retomado</span>
+    <div><span>WACC</span><strong>10% ao ano</strong></div>
+    <div><span>Crescimento terminal · g</span><strong>3% ao ano</strong></div>
+    <div class="sense-hero-total"><span>Valor estimado por ação</span><strong>≈ R$ 15,43</strong></div>
+    <small>Referência de comparação, sem garantia de preço. Os valores mudam quando as hipóteses do modelo são alteradas.</small></div>
             </div>
 
             <p data-lesson-message role="status" aria-live="polite">
@@ -76,21 +81,28 @@
             </p>
 
             <div class="lesson-content" data-lesson-content hidden>
-                <p>
+                <p class="lesson-meta">
                     <strong>Nível:</strong> Avançado ·
                     <strong>Trilha:</strong> Análise de investimentos ·
                     <strong>Módulo:</strong> Avaliação de ações ·
                     <strong>Aula:</strong> 8 de 9.
                 </p>
 
-                <p>
+                <p class="lesson-intro">
                     Uma avaliação depende de hipóteses sobre resultados,
                     investimentos, riscos e crescimento.
                     Nesta aula, investigaremos como essas hipóteses
                     afetam o valor calculado.
                 </p>
 
-                <h2>Objetivos da aula</h2>
+                <nav class="sense-index" aria-label="Nesta aula"><strong>Nesta aula</strong>
+<a href="#premissas-cenarios-acoes-section-2">Premissas</a>
+<a href="#premissas-cenarios-acoes-section-3">Cenário-base</a>
+<a href="#premissas-cenarios-acoes-section-4">Matriz de sensibilidade</a>
+<a href="#premissas-cenarios-acoes-section-5">Cenários</a>
+<a href="#premissas-cenarios-acoes-section-8">Organize a análise</a>
+<a href="#premissas-cenarios-acoes-section-11">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="premissas-cenarios-acoes-section-1">
+<h2 id="premissas-cenarios-acoes-section-1">Objetivos da aula</h2>
 
                 <ul>
                     <li>Distinguir informação observada e premissa de projeção.</li>
@@ -106,8 +118,9 @@
                     fluxos ao final de cada ano
                     e taxas anuais compatíveis.
                 </p>
-
-                <h2>1. O que é uma premissa?</h2>
+</section>
+<section class="lesson-section sense-document " aria-labelledby="premissas-cenarios-acoes-section-2">
+<h2 id="premissas-cenarios-acoes-section-2">1. O que é uma premissa?</h2>
 
                 <p>
                     Uma premissa é uma hipótese utilizada
@@ -126,9 +139,10 @@
                     ela continua sujeita a incerteza.
                 </p>
 
-                <h3>Premissas que podem afetar uma avaliação</h3>
+                <div class="sense-information"><div><span>Informação observada</span><h3>Dado histórico</h3><p>Receita divulgada no último exercício.</p></div>
+<div><span>Hipótese de projeção</span><h3>Estimativa futura</h3><p>Receita esperada para o próximo ano, ainda sujeita a incerteza.</p></div></div><h3>Premissas que podem afetar uma avaliação</h3>
 
-                <ul>
+                <ul class="sense-checklist">
                     <li>Crescimento das vendas e participação de mercado.</li>
                     <li>Custos, despesas e margens.</li>
                     <li>Investimentos necessários à operação.</li>
@@ -143,14 +157,15 @@
                     Primeiro construa uma explicação econômica;
                     depois examine o resultado.
                 </blockquote>
-
-                <h2>2. Retomando o exemplo de fluxo de caixa descontado</h2>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="premissas-cenarios-acoes-section-3">
+<h2 id="premissas-cenarios-acoes-section-3">2. Retomando o exemplo de fluxo de caixa descontado</h2>
 
                 <p>
                     Na aula 6, utilizamos:
                 </p>
 
-                <ul>
+                <ul class="sense-base-data">
                     <li>FCFF do ano 1: R$ 10 milhões.</li>
                     <li>FCFF do ano 2: R$ 12 milhões.</li>
                     <li>FCFF do ano 3: R$ 14 milhões.</li>
@@ -166,7 +181,7 @@
                     obtivemos:
                 </p>
 
-                <p>
+                <p class="sense-calculation">
                     <strong>
                         Valor das operações ≈ R$ 184,30 milhões.
                     </strong><br>
@@ -178,13 +193,14 @@
                     </strong>
                 </p>
 
-                <p>
+                <p class="sense-note">
                     Esse é o resultado do cenário-base,
                     não uma garantia de preço.
                     Agora vamos modificar algumas premissas.
                 </p>
-
-                <h2>3. Análise de sensibilidade</h2>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="premissas-cenarios-acoes-section-4">
+<h2 id="premissas-cenarios-acoes-section-4">3. Análise de sensibilidade</h2>
 
                 <p>
                     A análise de sensibilidade investiga
@@ -206,20 +222,20 @@
                     Para cada combinação:
                 </p>
 
-                <p>
+                <p class="sense-formula">
                     <strong>
                         FCFF<sub>4</sub> = 14 × (1 + g)
                     </strong>
                 </p>
 
-                <p>
+                <p class="sense-formula">
                     <strong>
                         VT<sub>3</sub> =
                         FCFF<sub>4</sub> ÷ (WACC − g)
                     </strong>
                 </p>
 
-                <p>
+                <p class="sense-formula">
                     <strong>
                         Valor das operações =
                         10 ÷ (1 + WACC)
@@ -235,7 +251,7 @@
                     Para chegar ao valor por ação:
                 </p>
 
-                <p>
+                <p class="sense-formula">
                     <strong>
                         Valor por ação =
                         (valor das operações − 40 + 10) ÷ 10
@@ -250,7 +266,7 @@
                 </p>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table sense-matrix"
                     role="region"
                     aria-label="Sensibilidade do valor por ação ao WACC e ao crescimento terminal"
                     tabindex="0"
@@ -273,31 +289,31 @@
                         <tbody>
                             <tr>
                                 <th scope="row">9%</th>
-                                <td>R$ 15,76</td>
-                                <td>R$ 18,57</td>
-                                <td>R$ 22,49</td>
+                                <td class="sense-tone-3">R$ 15,76</td>
+                                <td class="sense-tone-4">R$ 18,57</td>
+                                <td class="sense-tone-5">R$ 22,49</td>
                             </tr>
 
                             <tr>
                                 <th scope="row">10%</th>
-                                <td>R$ 13,36</td>
-                                <td><strong>R$ 15,43</strong></td>
-                                <td>R$ 18,18</td>
+                                <td class="sense-tone-2">R$ 13,36</td>
+                                <td class="sense-matrix-base"><strong>R$ 15,43</strong><span>Base</span></td>
+                                <td class="sense-tone-4">R$ 18,18</td>
                             </tr>
 
                             <tr>
                                 <th scope="row">11%</th>
-                                <td>R$ 11,50</td>
-                                <td>R$ 13,08</td>
-                                <td>R$ 15,11</td>
+                                <td class="sense-tone-1">R$ 11,50</td>
+                                <td class="sense-tone-2">R$ 13,08</td>
+                                <td class="sense-tone-3">R$ 15,11</td>
                             </tr>
                         </tbody>
                     </table>
-                </div>
+                </div><p class="sense-matrix-key">Na matriz, tons mais escuros indicam valores calculados maiores, sem representar probabilidades ou recomendações. A borda e o selo “Base” identificam WACC de 10% e g de 3%.</p>
 
                 <h3>Como ler a matriz?</h3>
 
-                <ul>
+                <ul class="sense-reading">
                     <li>
                         Na mesma coluna, compare diferentes WACCs,
                         mantendo g constante.
@@ -320,14 +336,18 @@
                     a redução é de aproximadamente 15,24%.
                 </p>
 
-                <p>
+                <p class="sense-note">
                     A matriz demonstra a resposta matemática
                     do modelo. Ela não comprova
                     que todas as combinações sejam
                     igualmente plausíveis.
                 </p>
-
-                <h2>4. Cenários alteram conjuntos de premissas</h2>
+<figure class="sense-wacc"><figcaption>Teste isolado do WACC · g mantido em 3%</figcaption>
+<div><div><span>WACC de 10%</span><strong>≈ R$ 15,43</strong></div><div><span>WACC de 11%</span><strong>≈ R$ 13,08</strong></div></div>
+<p>Redução de aproximadamente <strong>15,24%</strong>, calculada antes do arredondamento dos valores por ação. As demais condições do exercício permanecem definidas.</p></figure>
+</section>
+<section class="lesson-section sense-document " aria-labelledby="premissas-cenarios-acoes-section-5">
+<h2 id="premissas-cenarios-acoes-section-5">4. Cenários alteram conjuntos de premissas</h2>
 
                 <p>
                     Um cenário descreve uma situação econômica
@@ -351,7 +371,7 @@
                 </p>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table sense-scenarios-table"
                     role="region"
                     aria-label="Comparação dos cenários de avaliação"
                     tabindex="0"
@@ -413,24 +433,30 @@
                     de caixa e menor taxa exigida.
                 </p>
 
-                <p>
+                <p class="sense-note">
                     Essas associações são hipóteses do exercício,
                     não relações obrigatórias.
                     Um cenário real precisa justificar
                     cada mudança e suas conexões.
                 </p>
 
-                <p>
+                <p class="sense-warning">
                     Também não devemos elevar o crescimento
                     sem considerar os investimentos necessários.
                     Os FCFFs e a fase terminal precisam
                     refletir esse financiamento da expansão.
                 </p>
-
-                <h2>5. Sensibilidade e cenário não são sinônimos</h2>
+<figure class="sense-scenarios"><figcaption>Três conjuntos de hipóteses · mesmos ajustes de dívida e caixa</figcaption>
+<div><div class="sense-adverse"><span>Cenário adverso</span><h3>R$ 6,40</h3><dl><div><dt>FCFF anos 1, 2 e 3</dt><dd>8; 9; 10 milhões</dd></div><div><dt>WACC</dt><dd>12% ao ano</dd></div><div><dt>g terminal</dt><dd>2% ao ano</dd></div></dl><p>Menor geração de caixa e maior taxa exigida, nas hipóteses do exercício.</p></div>
+<div class="sense-base"><span>Cenário-base</span><h3>R$ 15,43</h3><dl><div><dt>FCFF anos 1, 2 e 3</dt><dd>10; 12; 14 milhões</dd></div><div><dt>WACC</dt><dd>10% ao ano</dd></div><div><dt>g terminal</dt><dd>3% ao ano</dd></div></dl><p>Referência utilizada para comparar as alterações de premissas.</p></div>
+<div class="sense-favorable"><span>Cenário favorável</span><h3>R$ 26,91</h3><dl><div><dt>FCFF anos 1, 2 e 3</dt><dd>12; 15; 18 milhões</dd></div><div><dt>WACC</dt><dd>9% ao ano</dd></div><div><dt>g terminal</dt><dd>3,5% ao ano</dd></div></dl><p>Maior geração de caixa e menor taxa exigida, nas hipóteses do exercício.</p></div></div>
+<p>Valores estimados por ação. Os cenários não têm probabilidades atribuídas e não delimitam as possíveis cotações.</p></figure>
+</section>
+<section class="lesson-section " aria-labelledby="premissas-cenarios-acoes-section-6">
+<h2 id="premissas-cenarios-acoes-section-6">5. Sensibilidade e cenário não são sinônimos</h2>
 
                 <div
-                    class="lesson-table lesson-table--text"
+                    class="lesson-table lesson-table--text sense-tools-table"
                     role="region"
                     aria-label="Diferenças entre sensibilidade e cenários"
                     tabindex="0"
@@ -482,8 +508,11 @@
                     mas não constitui necessariamente
                     uma descrição completa de um cenário.
                 </p>
-
-                <h2>6. Um intervalo de valores não é uma garantia</h2>
+<div class="sense-tools"><div><span>Teste de variáveis selecionadas</span><h3>Sensibilidade</h3><p>Identifica quanto o resultado responde à mudança das variáveis, com as demais condições definidas.</p></div>
+<div><span>Conjunto de condições econômicas</span><h3>Cenário</h3><p>Conecta eventos e hipóteses para explicar os efeitos sobre o negócio e sua avaliação.</p></div></div>
+</section>
+<section class="lesson-section sense-caution-section " aria-labelledby="premissas-cenarios-acoes-section-7">
+<h2 id="premissas-cenarios-acoes-section-7">6. Um intervalo de valores não é uma garantia</h2>
 
                 <p>
                     Os cenários produziram valores
@@ -492,7 +521,7 @@
                     ficará dentro desse intervalo.
                 </p>
 
-                <p>
+                <p class="sense-warning">
                     O intervalo também não é,
                     automaticamente, um intervalo estatístico
                     de confiança. Não atribuímos probabilidades
@@ -514,10 +543,11 @@
                     exige hipóteses justificadas
                     e continua sujeita a erro.
                 </p>
+</section>
+<section class="lesson-section " aria-labelledby="premissas-cenarios-acoes-section-8">
+<h2 id="premissas-cenarios-acoes-section-8">7. Como organizar premissas verificáveis?</h2>
 
-                <h2>7. Como organizar premissas verificáveis?</h2>
-
-                <ol>
+                <ol class="sense-workflow">
                     <li>
                         <strong>Defina a data da avaliação.</strong>
                         Identifique quais informações
@@ -558,23 +588,24 @@
                     de forma consistente.
                 </p>
 
-                <p>
+                <p class="sense-note">
                     Evite também contar o mesmo efeito
                     repetidamente, reduzindo fluxos
                     e acrescentando ajustes de risco
                     sem explicar o que cada um representa.
                 </p>
+</section>
+<section class="lesson-section sense-document " aria-labelledby="premissas-cenarios-acoes-section-9">
+<h2 id="premissas-cenarios-acoes-section-9">8. Como comunicar o resultado?</h2>
 
-                <h2>8. Como comunicar o resultado?</h2>
-
-                <p>
+                <p class="sense-communication">
                     Em vez de apresentar apenas
                     “a ação vale R$ 15,43”,
                     informe que esse valor foi obtido
                     com determinado conjunto de premissas.
                 </p>
 
-                <ul>
+                <ul class="sense-checklist">
                     <li>Qual método foi utilizado?</li>
                     <li>Quais fluxos e taxas foram considerados?</li>
                     <li>Quais variáveis mais influenciam o resultado?</li>
@@ -582,14 +613,15 @@
                     <li>Quais limitações não foram capturadas?</li>
                 </ul>
 
-                <p>
+                <p class="sense-note">
                     Casas decimais ajudam a conferir
                     a execução dos cálculos.
                     Elas não demonstram que a estimativa
                     econômica possui a mesma precisão.
                 </p>
-
-                <h2>Conceitos importantes</h2>
+</section>
+<section class="lesson-section lesson-concepts" aria-labelledby="premissas-cenarios-acoes-section-10">
+<h2 id="premissas-cenarios-acoes-section-10">Conceitos importantes</h2>
 
                 <ul>
                     <li>
@@ -617,8 +649,9 @@
                         diferirem das projeções.
                     </li>
                 </ul>
-
-                <h2>Atividade de reflexão</h2>
+</section>
+<section class="lesson-section lesson-activity" aria-labelledby="premissas-cenarios-acoes-section-11">
+<h2 id="premissas-cenarios-acoes-section-11">Atividade de reflexão</h2>
 
                 <p>
                     Retome os FCFFs de R$ 10, R$ 12
@@ -641,15 +674,15 @@
                     um cenário econômico completo?
                 </p>
 
-                <details>
+                <details class="sense-answer">
                     <summary>Conferir a resolução</summary>
 
-                    <p>
+                    <p class="sense-calculation">
                         FCFF<sub>4</sub> =
                         14 × 1,03 = 14,42 milhões.
                     </p>
 
-                    <p>
+                    <p class="sense-calculation">
                         VT<sub>3</sub> =
                         14,42 ÷ (0,11 − 0,03).<br>
                         <strong>
@@ -657,7 +690,7 @@
                         </strong>
                     </p>
 
-                    <p>
+                    <p class="sense-calculation">
                         Valor das operações =
                         10 ÷ 1,11
                         + 12 ÷ 1,11²
@@ -665,20 +698,20 @@
                         + 180,25 ÷ 1,11³.
                     </p>
 
-                    <p>
+                    <p class="sense-formula">
                         <strong>
                             Valor das operações
                             ≈ R$ 160,78 milhões.
                         </strong>
                     </p>
 
-                    <p>
+                    <p class="sense-calculation">
                         Capital próprio ≈
                         160,78 − 40 + 10
                         = R$ 130,78 milhões.
                     </p>
 
-                    <p>
+                    <p class="sense-calculation">
                         Valor por ação ≈
                         130,78 milhões ÷ 10 milhões.<br>
                         <strong>
@@ -697,8 +730,9 @@
                         e seus outros efeitos relevantes.
                     </p>
                 </details>
-
-                <h2>Resumo</h2>
+</section>
+<section class="lesson-section lesson-summary" aria-labelledby="premissas-cenarios-acoes-section-12">
+<h2 id="premissas-cenarios-acoes-section-12">Resumo</h2>
 
                 <p>
                     Premissas precisam de justificativa.
@@ -722,8 +756,9 @@
                         estudo de caso de análise fundamentalista
                     </strong>.
                 </p>
-
-                <h2>Referências e leitura complementar</h2>
+</section>
+<section class="lesson-section lesson-references" aria-labelledby="premissas-cenarios-acoes-section-13">
+<h2 id="premissas-cenarios-acoes-section-13">Referências e leitura complementar</h2>
 
                 <ul>
                     <li>
@@ -756,7 +791,8 @@
                         NYU Stern. Em inglês.
                     </li>
                 </ul>
-            </div>
+</section>
+</div>
 
             <div class="diagnostic-actions">
                 <button

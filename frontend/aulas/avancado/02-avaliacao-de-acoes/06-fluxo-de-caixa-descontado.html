@@ -10,10 +10,11 @@
 
     <title>Fluxo de caixa descontado | FINPATH</title>
 
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=mercado-intermediario-1">
+    <link rel="stylesheet" href="/styles/aulas/avancado/02-avaliacao-de-acoes/06-fluxo-de-caixa-descontado.css?v=1">
 </head>
 
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-fluxo-caixa-descontado-acoes">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -61,14 +62,18 @@
             data-lesson-id="125"
             aria-labelledby="lesson-title"
         >
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>
                     Avaliação de ações
                 </span>
 
                 <h1 id="lesson-title" data-lesson-title>
                     Fluxo de caixa descontado
-                </h1>
+                </h1><p class="lesson-hero-subtitle">Traga os fluxos projetados para a mesma data e acompanhe o caminho das operações até o valor estimado para cada ação.</p></div><div class="dcf-hero-panel"><span>Premissas e estimativa · exemplo hipotético</span>
+    <div><span>WACC fornecido</span><strong>10% ao ano</strong></div>
+    <div><span>Crescimento terminal · g</span><strong>3% ao ano</strong></div>
+    <div class="dcf-hero-total"><span>Valor estimado por ação</span><strong>≈ R$ 15,43</strong></div>
+    <small>Fluxos nominais ao final de cada ano. A estimativa depende das projeções, taxas e ajustes adotados.</small></div>
             </div>
 
             <p data-lesson-message role="status" aria-live="polite">
@@ -76,14 +81,14 @@
             </p>
 
             <div class="lesson-content" data-lesson-content hidden>
-                <p>
+                <p class="lesson-meta">
                     <strong>Nível:</strong> Avançado ·
                     <strong>Trilha:</strong> Análise de investimentos ·
                     <strong>Módulo:</strong> Avaliação de ações ·
                     <strong>Aula:</strong> 6 de 9.
                 </p>
 
-                <p>
+                <p class="lesson-intro">
                     Na avaliação por múltiplos, utilizamos
                     referências de mercado.
                     No fluxo de caixa descontado,
@@ -92,7 +97,14 @@
                     considerando prazo e risco.
                 </p>
 
-                <h2>Objetivos da aula</h2>
+                <nav class="dcf-index" aria-label="Nesta aula"><strong>Nesta aula</strong>
+<a href="#fluxo-caixa-descontado-acoes-section-3">Fluxo e taxa</a>
+<a href="#fluxo-caixa-descontado-acoes-section-4">Construção do FCFF</a>
+<a href="#fluxo-caixa-descontado-acoes-section-5">Linha do tempo</a>
+<a href="#fluxo-caixa-descontado-acoes-section-6">Valor terminal</a>
+<a href="#fluxo-caixa-descontado-acoes-section-8">Valor por ação</a>
+<a href="#fluxo-caixa-descontado-acoes-section-12">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="fluxo-caixa-descontado-acoes-section-1">
+<h2 id="fluxo-caixa-descontado-acoes-section-1">Objetivos da aula</h2>
 
                 <ul>
                     <li>Distinguir FCFF e FCFE.</li>
@@ -109,8 +121,9 @@
                     expressos na mesma moeda.
                     As taxas são fornecidas para os cálculos.
                 </p>
-
-                <h2>1. Ideia central do modelo</h2>
+</section>
+<section class="lesson-section dcf-document " aria-labelledby="fluxo-caixa-descontado-acoes-section-2">
+<h2 id="fluxo-caixa-descontado-acoes-section-2">1. Ideia central do modelo</h2>
 
                 <p>
                     Um recebimento esperado no futuro
@@ -119,7 +132,7 @@
                     Para vários pagamentos:
                 </p>
 
-                <p>
+                <p class="dcf-formula">
                     <strong>
                         Valor presente =
                         Σ [fluxo esperado no período t
@@ -140,11 +153,12 @@
                     A precisão do cálculo não elimina
                     a incerteza da avaliação.
                 </blockquote>
-
-                <h2>2. FCFF e FCFE</h2>
+</section>
+<section class="lesson-section " aria-labelledby="fluxo-caixa-descontado-acoes-section-3">
+<h2 id="fluxo-caixa-descontado-acoes-section-3">2. FCFF e FCFE</h2>
 
                 <div
-                    class="lesson-table lesson-table--text"
+                    class="lesson-table lesson-table--text dcf-perspectives"
                     role="region"
                     aria-label="Comparação entre FCFF e FCFE"
                     tabindex="0"
@@ -200,7 +214,7 @@
                     para chegar ao capital próprio.
                 </p>
 
-                <p>
+                <p class="dcf-note">
                     Descontar FCFE pelo custo do capital próprio
                     fornece o valor dos fluxos dos acionistas.
                     Não devemos subtrair novamente uma dívida
@@ -212,14 +226,18 @@
                     podem exigir ajustes em qualquer abordagem.
                     Identifique o que o modelo efetivamente avaliou.
                 </p>
-
-                <h2>3. Construindo o FCFF</h2>
+<div class="dcf-pairing"><div><span>Perspectiva dos financiadores do negócio</span><h3>FCFF → WACC</h3>
+<p>Descontar os fluxos para obter o valor das operações e fazer os ajustes para chegar ao capital próprio.</p></div>
+<div><span>Perspectiva dos acionistas</span><h3>FCFE → Ke</h3><p>Descontar os fluxos dos acionistas pelo custo do capital próprio, sem deduzir novamente a dívida já considerada.</p></div></div>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="fluxo-caixa-descontado-acoes-section-4">
+<h2 id="fluxo-caixa-descontado-acoes-section-4">3. Construindo o FCFF</h2>
 
                 <p>
                     Uma expressão simplificada é:
                 </p>
 
-                <p>
+                <p class="dcf-formula">
                     <strong>
                         FCFF = EBIT × (1 − T)
                         + depreciação e amortização
@@ -228,7 +246,7 @@
                     </strong>
                 </p>
 
-                <ul>
+                <ul class="dcf-variables">
                     <li>
                         <strong>EBIT:</strong>
                         resultado antes de juros
@@ -256,7 +274,7 @@
                     Considere, em milhões de reais:
                 </p>
 
-                <ul>
+                <ul class="dcf-example-data">
                     <li>EBIT: 20.</li>
                     <li>Hipótese de T: 25%.</li>
                     <li>Depreciação e amortização já deduzidas no EBIT: 4.</li>
@@ -264,13 +282,13 @@
                     <li>Aumento do capital de giro operacional: 2.</li>
                 </ul>
 
-                <p>
+                <p class="dcf-calculation">
                     FCFF = 20 × (1 − 0,25) + 4 − 7 − 2.<br>
                     FCFF = 15 + 4 − 7 − 2.<br>
                     <strong>FCFF = R$ 10 milhões.</strong>
                 </p>
 
-                <p>
+                <p class="dcf-warning">
                     Os 25% são uma hipótese didática,
                     não uma alíquota aplicável
                     indistintamente às empresas.
@@ -278,21 +296,28 @@
                     adequadamente os tributos e seus efeitos.
                 </p>
 
-                <p>
+                <p class="dcf-note">
                     Não subtraímos juros nem amortizações
                     de empréstimos nessa construção do FCFF.
                     Misturar pagamentos de dívida nesse fluxo
                     e usar WACC pode gerar inconsistências.
                 </p>
-
-                <h2>4. Projeções explícitas</h2>
+<figure class="dcf-construction"><figcaption>Construção do FCFF · valores em R$ milhões</figcaption>
+<ol><li><span>EBIT após a hipótese de tributos</span><strong>15</strong><small>20 × (1 − 0,25).</small></li>
+<li><span>Somar depreciação e amortização</span><strong>+ 4</strong><small>Já deduzidas no EBIT.</small></li>
+<li><span>Deduzir investimentos</span><strong>− 7</strong><small>CAPEX considerado.</small></li>
+<li><span>Deduzir aumento do giro operacional</span><strong>− 2</strong><small>Recursos adicionais na operação.</small></li></ol>
+<div class="dcf-result"><span>15 + 4 − 7 − 2</span><strong>FCFF = R$ 10 milhões</strong><p>Fluxo antes dos pagamentos de juros e amortizações de empréstimos, nas hipóteses do exemplo.</p></div></figure>
+</section>
+<section class="lesson-section dcf-document " aria-labelledby="fluxo-caixa-descontado-acoes-section-5">
+<h2 id="fluxo-caixa-descontado-acoes-section-5">4. Projeções explícitas</h2>
 
                 <p>
                     Suponha que a análise tenha projetado
                     os seguintes FCFFs:
                 </p>
 
-                <ul>
+                <ul class="dcf-explicit-flows">
                     <li>Final do ano 1: R$ 10 milhões.</li>
                     <li>Final do ano 2: R$ 12 milhões.</li>
                     <li>Final do ano 3: R$ 14 milhões.</li>
@@ -306,8 +331,12 @@
                     ao estudar custo de capital.
                 </p>
 
-                <div
-                    class="lesson-table"
+                <figure class="dcf-discount"><figcaption>Mesmo destino: a data de avaliação · WACC de 10% ao ano</figcaption>
+<ol><li><span>Final do ano 1</span><strong>R$ 10 milhões</strong><small>10 ÷ 1,10</small><b>VP ≈ R$ 9,09 milhões</b></li>
+<li><span>Final do ano 2</span><strong>R$ 12 milhões</strong><small>12 ÷ 1,10<sup>2</sup></small><b>VP ≈ R$ 9,92 milhões</b></li>
+<li><span>Final do ano 3</span><strong>R$ 14 milhões</strong><small>14 ÷ 1,10<sup>3</sup></small><b>VP ≈ R$ 10,52 milhões</b></li></ol>
+<p>Cada fluxo é descontado pelo seu prazo. Os valores presentes estão todos na data de hoje.</p></figure><div
+                    class="lesson-table dcf-explicit-table"
                     role="region"
                     aria-label="Valores presentes dos fluxos explícitos"
                     tabindex="0"
@@ -355,8 +384,9 @@
                     não podemos simplesmente ignorar
                     os fluxos posteriores.
                 </p>
-
-                <h2>5. Valor terminal</h2>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="fluxo-caixa-descontado-acoes-section-6">
+<h2 id="fluxo-caixa-descontado-acoes-section-6">5. Valor terminal</h2>
 
                 <p>
                     O valor terminal representa,
@@ -371,7 +401,7 @@
                     No modelo de crescimento constante:
                 </p>
 
-                <p>
+                <p class="dcf-formula">
                     <strong>
                         VT<sub>3</sub> =
                         FCFF<sub>4</sub> ÷ (WACC − g)
@@ -382,12 +412,12 @@
                     Primeiro, projetamos o fluxo do ano seguinte:
                 </p>
 
-                <p>
+                <p class="dcf-calculation">
                     FCFF<sub>4</sub> = 14 × 1,03.<br>
                     <strong>FCFF<sub>4</sub> = 14,42 milhões.</strong>
                 </p>
 
-                <p>
+                <p class="dcf-calculation">
                     VT<sub>3</sub> =
                     14,42 ÷ (0,10 − 0,03).<br>
                     <strong>VT<sub>3</sub> = R$ 206 milhões.</strong>
@@ -399,7 +429,7 @@
                     Precisamos descontá-lo:
                 </p>
 
-                <p>
+                <p class="dcf-calculation">
                     VP do valor terminal =
                     206 ÷ 1,10³.<br>
                     <strong>
@@ -407,38 +437,42 @@
                     </strong>
                 </p>
 
-                <p>
+                <p class="dcf-note">
                     O FCFF do ano 3 entra separadamente
                     na projeção explícita.
                     O valor terminal começa nos fluxos
                     do ano 4, evitando contá-los duas vezes.
                 </p>
 
-                <h3>Condições da perpetuidade</h3>
+                <figure class="dcf-terminal"><figcaption>Data do terminal e data de avaliação são diferentes</figcaption>
+<div class="dcf-terminal-dates"><div><span>Final do ano 3 · valor dos fluxos do ano 4 em diante</span><strong>R$ 206 milhões</strong><small>14,42 ÷ (0,10 − 0,03).</small></div>
+<div><span>Hoje · após descontar três anos</span><strong>≈ R$ 154,77 milhões</strong><small>206 ÷ 1,10<sup>3</sup>.</small></div></div>
+<p>O FCFF de R$ 14 milhões do ano 3 entra separadamente. O primeiro fluxo usado na perpetuidade é o FCFF do ano 4, de R$ 14,42 milhões.</p></figure><h3>Condições da perpetuidade</h3>
 
-                <ul>
+                <ul class="dcf-checklist">
                     <li>WACC deve ser maior que g nessa fórmula.</li>
                     <li>Taxas e fluxos precisam usar bases compatíveis.</li>
                     <li>O crescimento deve ser economicamente sustentável.</li>
                     <li>Os fluxos devem incluir o reinvestimento necessário para sustentar esse crescimento.</li>
                 </ul>
 
-                <p>
+                <p class="dcf-warning">
                     Escolher qualquer g abaixo do WACC
                     não torna a projeção adequada.
                     Maturidade, concorrência,
                     necessidades de investimento
                     e condições econômicas também importam.
                 </p>
-
-                <h2>6. Valor das operações</h2>
+</section>
+<section class="lesson-section dcf-document " aria-labelledby="fluxo-caixa-descontado-acoes-section-7">
+<h2 id="fluxo-caixa-descontado-acoes-section-7">6. Valor das operações</h2>
 
                 <p>
                     Somamos os valores presentes
                     dos fluxos explícitos e do valor terminal:
                 </p>
 
-                <p>
+                <p class="dcf-formula">
                     <strong>
                         Valor das operações =
                         Σ [FCFF<sub>t</sub> ÷ (1 + WACC)<sup>t</sup>]
@@ -451,7 +485,7 @@
                     com precisão antes do arredondamento:
                 </p>
 
-                <p>
+                <p class="dcf-calculation">
                     Valor das operações ≈
                     9,09 + 9,92 + 10,52 + 154,77.<br>
                     <strong>
@@ -465,33 +499,39 @@
                     Isso mostra por que as hipóteses
                     de longo prazo merecem atenção.
                 </p>
-
-                <h2>7. Do valor das operações ao valor por ação</h2>
+<figure class="dcf-composition"><figcaption>De onde vem o valor das operações no exemplo?</figcaption>
+<div class="dcf-composition-bar" aria-hidden="true"><span></span><span></span></div>
+<div class="dcf-composition-cards"><div><span>VP dos fluxos explícitos · anos 1 a 3</span><strong>≈ R$ 29,53 milhões</strong><small>Soma dos valores presentes dos três anos.</small></div>
+<div><span>VP do terminal · cerca de 83,98% do total</span><strong>≈ R$ 154,77 milhões</strong><small>Fluxos posteriores ao horizonte explícito.</small></div></div>
+<p>Total: aproximadamente R$ 184,30 milhões. A apresentação é arredondada; o cálculo mantém mais casas decimais. A participação do terminal evidencia a importância das premissas de longo prazo.</p></figure>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="fluxo-caixa-descontado-acoes-section-8">
+<h2 id="fluxo-caixa-descontado-acoes-section-8">7. Do valor das operações ao valor por ação</h2>
 
                 <p>
                     Considere agora:
                 </p>
 
-                <ul>
+                <ul class="dcf-variables">
                     <li>Dívida financeira considerada na avaliação: R$ 40 milhões.</li>
                     <li>Caixa excedente não incluído nas operações projetadas: R$ 10 milhões.</li>
                     <li>Quantidade constante de ações com direitos iguais: 10 milhões.</li>
                     <li>Ausência de outros ajustes.</li>
                 </ul>
 
-                <p>
+                <p class="dcf-formula">
                     Capital próprio =
                     valor das operações − dívida + caixa excedente.
                 </p>
 
-                <p>
+                <p class="dcf-calculation">
                     Capital próprio ≈ 184,30 − 40 + 10.<br>
                     <strong>
                         Capital próprio ≈ R$ 154,30 milhões.
                     </strong>
                 </p>
 
-                <p>
+                <p class="dcf-calculation">
                     Valor por ação =
                     capital próprio ÷ quantidade de ações.<br>
                     <strong>
@@ -512,10 +552,14 @@
                     outros direitos, ativos não operacionais
                     e instrumentos potencialmente dilutivos.
                 </p>
+<ol class="dcf-equity-bridge"><li><span>Ponto de partida · operações</span><strong>≈ R$ 184,30 milhões</strong><small>Todos os fluxos trazidos a valor presente.</small></li>
+<li><span>Deduzir dívida e adicionar caixa excedente</span><strong>≈ R$ 154,30 milhões</strong><small>184,30 − 40 + 10: capital próprio.</small></li>
+<li><span>Dividir pelas 10 milhões de ações</span><strong>≈ R$ 15,43 por ação</strong><small>Estimativa condicionada às hipóteses, sem outros ajustes.</small></li></ol>
+</section>
+<section class="lesson-section " aria-labelledby="fluxo-caixa-descontado-acoes-section-9">
+<h2 id="fluxo-caixa-descontado-acoes-section-9">8. Consistência e erros comuns</h2>
 
-                <h2>8. Consistência e erros comuns</h2>
-
-                <ul>
+                <ul class="dcf-checklist">
                     <li>
                         <strong>Fluxo e taxa:</strong>
                         não descontar FCFF pelo custo
@@ -548,15 +592,16 @@
                     </li>
                 </ul>
 
-                <p>
+                <p class="dcf-note">
                     O fluxo de caixa operacional publicado na DFC
                     também não deve ser tratado automaticamente
                     como FCFF ou FCFE.
                     Classificações, investimentos e financiamento
                     podem exigir ajustes.
                 </p>
-
-                <h2>9. Interpretando o resultado</h2>
+</section>
+<section class="lesson-section dcf-caution-section " aria-labelledby="fluxo-caixa-descontado-acoes-section-10">
+<h2 id="fluxo-caixa-descontado-acoes-section-10">9. Interpretando o resultado</h2>
 
                 <p>
                     Um valor estimado superior à cotação
@@ -580,8 +625,9 @@
                     indefinidamente apenas para justificar
                     um preço desejado.
                 </p>
-
-                <h2>Conceitos importantes</h2>
+</section>
+<section class="lesson-section lesson-concepts" aria-labelledby="fluxo-caixa-descontado-acoes-section-11">
+<h2 id="fluxo-caixa-descontado-acoes-section-11">Conceitos importantes</h2>
 
                 <ul>
                     <li>
@@ -612,8 +658,9 @@
                         os valores são descontados.
                     </li>
                 </ul>
-
-                <h2>Atividade de reflexão</h2>
+</section>
+<section class="lesson-section lesson-activity" aria-labelledby="fluxo-caixa-descontado-acoes-section-12">
+<h2 id="fluxo-caixa-descontado-acoes-section-12">Atividade de reflexão</h2>
 
                 <p>
                     Uma empresa hipotética encerrará suas operações
@@ -624,7 +671,7 @@
                     já estão nestes FCFE:
                 </p>
 
-                <ul>
+                <ul class="dcf-practice-flows">
                     <li>Final do ano 1: R$ 11 milhões.</li>
                     <li>Final do ano 2: R$ 12,1 milhões.</li>
                 </ul>
@@ -637,10 +684,10 @@
                     É necessário adicionar uma perpetuidade?
                 </p>
 
-                <details>
+                <details class="dcf-answer">
                     <summary>Conferir a resolução</summary>
 
-                    <p>
+                    <p class="dcf-calculation">
                         Valor = 11 ÷ 1,10 + 12,1 ÷ 1,10².<br>
                         Valor = 10 + 10.<br>
                         <strong>
@@ -662,8 +709,9 @@
                         já considerada na formação desses fluxos.
                     </p>
                 </details>
-
-                <h2>Resumo</h2>
+</section>
+<section class="lesson-section lesson-summary" aria-labelledby="fluxo-caixa-descontado-acoes-section-13">
+<h2 id="fluxo-caixa-descontado-acoes-section-13">Resumo</h2>
 
                 <p>
                     Identifique o fluxo que será avaliado,
@@ -687,8 +735,9 @@
                     outra abordagem de avaliação
                     do capital próprio.
                 </p>
-
-                <h2>Referências e leitura complementar</h2>
+</section>
+<section class="lesson-section lesson-references" aria-labelledby="fluxo-caixa-descontado-acoes-section-14">
+<h2 id="fluxo-caixa-descontado-acoes-section-14">Referências e leitura complementar</h2>
 
                 <ul>
                     <li>
@@ -720,7 +769,8 @@
                         NYU Stern. Em inglês.
                     </li>
                 </ul>
-            </div>
+</section>
+</div>
 
             <div class="diagnostic-actions">
                 <button

@@ -11,10 +11,11 @@
 
     <title>Payoff e resultado das opções | FINPATH</title>
 
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=mercado-intermediario-1">
+    <link rel="stylesheet" href="/styles/aulas/avancado/06-derivativos/06-payoff-e-resultado-das-opcoes.css?v=1">
 </head>
 
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-payoff-resultado-opcoes-derivativos-avancado">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -62,14 +63,18 @@
             data-lesson-id="156"
             aria-labelledby="lesson-title"
         >
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>
                     Derivativos
                 </span>
 
                 <h1 id="lesson-title" data-lesson-title>
                     Payoff e resultado das opções
-                </h1>
+                </h1><p class="lesson-hero-subtitle">Organize os sinais, compare as quatro posições básicas e acompanhe o resultado de uma combinação de opções no vencimento.</p></div><div class="options-hero-panel"><span>Call isolada · referência final de R$ 60</span>
+    <div><span>Payoff total</span><strong>R$ 1.000</strong></div>
+    <div><span>Prêmio total pago</span><strong>R$ 300</strong></div>
+    <div class="options-hero-total"><span>Resultado após o prêmio</span><strong>+ R$ 700</strong></div>
+    <small>100 unidades, exercício de R$ 50 e prêmio de R$ 3 por unidade. Exemplo da comparação numérica, nas simplificações da aula.</small></div>
             </div>
 
             <p data-lesson-message role="status" aria-live="polite">
@@ -77,21 +82,28 @@
             </p>
 
             <div class="lesson-content" data-lesson-content hidden>
-                <p>
+                <p class="lesson-meta">
                     <strong>Nível:</strong> Avançado ·
                     <strong>Trilha:</strong> Análise de investimentos ·
                     <strong>Módulo:</strong> Derivativos ·
                     <strong>Aula:</strong> 6 de 9.
                 </p>
 
-                <p>
+                <p class="lesson-intro">
                     Nas aulas anteriores, estudamos calls e puts.
                     Agora vamos organizar os sinais, comparar
                     as quatro posições básicas e somar
                     os resultados de uma combinação.
                 </p>
 
-                <h2>Objetivos da aula</h2>
+                <nav class="options-index" aria-label="Nesta aula"><strong>Nesta aula</strong>
+<a href="#payoff-resultado-opcoes-derivativos-avancado-section-3">Quatro posições</a>
+<a href="#payoff-resultado-opcoes-derivativos-avancado-section-4">Por unidade</a>
+<a href="#payoff-resultado-opcoes-derivativos-avancado-section-5">Gráfico da call</a>
+<a href="#payoff-resultado-opcoes-derivativos-avancado-section-7">Combinação</a>
+<a href="#payoff-resultado-opcoes-derivativos-avancado-section-8">Trava de alta</a>
+<a href="#payoff-resultado-opcoes-derivativos-avancado-section-12">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="payoff-resultado-opcoes-derivativos-avancado-section-1">
+<h2 id="payoff-resultado-opcoes-derivativos-avancado-section-1">Objetivos da aula</h2>
 
                 <ul>
                     <li>Distinguir payoff e resultado após o prêmio.</li>
@@ -109,8 +121,9 @@
                     Desconsideramos custos, tributos,
                     inadimplência e valor do dinheiro no tempo.
                 </p>
-
-                <h2>1. Organizando os sinais</h2>
+</section>
+<section class="lesson-section " aria-labelledby="payoff-resultado-opcoes-derivativos-avancado-section-2">
+<h2 id="payoff-resultado-opcoes-derivativos-avancado-section-2">1. Organizando os sinais</h2>
 
                 <p>
                     Quem compra uma opção paga o prêmio.
@@ -130,7 +143,7 @@
                     o prêmio pago ou recebido no início.
                 </p>
 
-                <ul>
+                <ul class="options-signs">
                     <li>
                         <strong>Posição comprada:</strong>
                         payoff recebido menos prêmio pago.
@@ -141,14 +154,15 @@
                         prêmio recebido menos payoff devido.
                     </li>
                 </ul>
-
-                <h2>2. As quatro fórmulas básicas</h2>
+</section>
+<section class="lesson-section " aria-labelledby="payoff-resultado-opcoes-derivativos-avancado-section-3">
+<h2 id="payoff-resultado-opcoes-derivativos-avancado-section-3">2. As quatro fórmulas básicas</h2>
 
                 <p>
                     Nas expressões por unidade:
                 </p>
 
-                <ul>
+                <ul class="options-variables">
                     <li><strong>Sₜ:</strong> preço final do subjacente.</li>
                     <li><strong>K:</strong> preço de exercício.</li>
                     <li><strong>c:</strong> prêmio da call.</li>
@@ -156,12 +170,12 @@
                 </ul>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table options-formula-table"
                     role="region"
                     aria-label="Fórmulas por unidade para as quatro posições básicas"
                     tabindex="0"
                 >
-                    <table>
+                    <table><caption>Fórmulas por unidade · fluxo no vencimento e resultado após o prêmio</caption>
                         <thead>
                             <tr>
                                 <th scope="col">Posição</th>
@@ -198,15 +212,16 @@
                     </table>
                 </div>
 
-                <p>
+                <p class="options-note">
                     Para obter o resultado total,
                     multiplique pela quantidade de unidades
                     correspondente à posição.
                     Considere o multiplicador do contrato,
                     quando houver.
                 </p>
-
-                <h2>3. Comparação numérica</h2>
+</section>
+<section class="lesson-section " aria-labelledby="payoff-resultado-opcoes-derivativos-avancado-section-4">
+<h2 id="payoff-resultado-opcoes-derivativos-avancado-section-4">3. Comparação numérica</h2>
 
                 <p>
                     Suponha exercício de R$ 50.
@@ -215,19 +230,19 @@
                     em um exemplo hipotético.
                 </p>
 
-                <p>
+                <p class="options-unit-note">
                     A tabela apresenta resultados
                     <strong>por unidade</strong>,
                     já incluindo o prêmio:
                 </p>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table options-numeric-table"
                     role="region"
                     aria-label="Resultados por unidade das quatro posições básicas"
                     tabindex="0"
                 >
-                    <table>
+                    <table><caption>Resultados em reais por unidade · exercício de R$ 50 e prêmio de R$ 3 para cada opção</caption>
                         <thead>
                             <tr>
                                 <th scope="col">Preço final</th>
@@ -282,14 +297,15 @@
                     </table>
                 </div>
 
-                <p>
+                <p class="options-note">
                     Para 100 unidades, multiplique
                     cada resultado por 100.
                     Por exemplo, a call comprada
                     a preço final de R$ 60 gera R$ 700.
                 </p>
-
-                <h2>4. Lendo o gráfico de uma call</h2>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="payoff-resultado-opcoes-derivativos-avancado-section-5">
+<h2 id="payoff-resultado-opcoes-derivativos-avancado-section-5">4. Lendo o gráfico de uma call</h2>
 
                 <p>
                     Considere novamente a call comprada
@@ -297,92 +313,23 @@
                     prêmio de R$ 3 e quantidade de 100 unidades.
                 </p>
 
-                <figure>
-                    <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        viewBox="0 0 640 390"
-                        width="100%"
-                        role="img"
-                        aria-labelledby="call-chart-title call-chart-description"
-                    >
-                        <title id="call-chart-title">
+                <figure class="options-call-chart"><span class="options-chart-label">Call comprada · 100 unidades · K = R$ 50 · prêmio = R$ 3 por unidade</span>
+                    <svg viewBox="0 0 620 480" role="img" aria-labelledby="call-chart-title call-chart-description" focusable="false"><title id="call-chart-title">
                             Payoff e resultado de uma call comprada
-                        </title>
-
-                        <desc id="call-chart-description">
+                        </title><desc id="call-chart-description">
                             Até o preço final de 50 reais,
                             o payoff é zero e o resultado é menos 300 reais.
                             Acima de 50 reais, ambos aumentam.
                             O resultado fica 300 reais abaixo do payoff
                             e cruza zero no preço final de 53 reais.
                         </desc>
-
-                        <rect
-                            x="0" y="0" width="640" height="390"
-                            fill="#ffffff"
-                        />
-
-                        <g stroke="#e2e8f0" stroke-width="1">
-                            <line x1="80" y1="110" x2="500" y2="110" />
-                            <line x1="80" y1="210" x2="500" y2="210" />
-                            <line x1="80" y1="290" x2="500" y2="290" />
-                        </g>
-
-                        <g stroke="#475569" stroke-width="2">
-                            <line x1="80" y1="55" x2="80" y2="315" />
-                            <line x1="80" y1="260" x2="500" y2="260" />
-                        </g>
-
-                        <line
-                            x1="240" y1="80" x2="240" y2="315"
-                            stroke="#94a3b8"
-                            stroke-dasharray="5 5"
-                        />
-
-                        <polyline
-                            points="80,260 240,260 480,110"
-                            fill="none"
-                            stroke="#2563eb"
-                            stroke-width="4"
-                        />
-
-                        <polyline
-                            points="80,290 240,290 480,140"
-                            fill="none"
-                            stroke="#b45309"
-                            stroke-width="4"
-                            stroke-dasharray="9 5"
-                        />
-
-                        <circle cx="288" cy="260" r="5" fill="#b45309" />
-
-                        <g
-                            fill="#334155"
-                            font-family="Arial, sans-serif"
-                            font-size="15"
-                        >
-                            <text x="80" y="25">Valores totais em R$</text>
-                            <text x="16" y="115">1.500</text>
-                            <text x="30" y="215">500</text>
-                            <text x="49" y="253">0</text>
-                            <text x="22" y="295">−300</text>
-
-                            <text x="73" y="340">40</text>
-                            <text x="230" y="340">50</text>
-                            <text x="278" y="340">53</text>
-                            <text x="469" y="340">65</text>
-
-                            <text x="330" y="370">Preço final da ação em R$</text>
-                        </g>
-
-                        <g
-                            font-family="Arial, sans-serif"
-                            font-size="15"
-                        >
-                            <text x="495" y="112" fill="#2563eb">Payoff</text>
-                            <text x="495" y="145" fill="#b45309">Resultado</text>
-                        </g>
-                    </svg>
+<rect x="80" y="70" width="440" height="300" rx="10" class="options-plot-background"/>
+<path d="M80 310H520M256 70V370" class="options-plot-grid"/>
+<polyline points="80.000000,310.000000 256.000000,310.000000 308.800000,265.000000 520.000000,85.000000" class="options-call-payoff"/><polyline points="80.000000,355.000000 256.000000,355.000000 308.800000,310.000000 520.000000,130.000000" class="options-call-result"/><circle cx="308.800000" cy="310.000000" r="6" class="options-call-balance"/>
+<g class="options-axis-labels"><text x="80" y="28">Valor total (R$)</text>
+<text x="64" y="90" text-anchor="end">1.500</text><text x="64" y="240" text-anchor="end">500</text><text x="64" y="315" text-anchor="end">0</text><text x="64" y="360" text-anchor="end">−300</text>
+<text x="80" y="412" text-anchor="middle">40</text><text x="256" y="412" text-anchor="middle">50</text><text x="308.8" y="412" text-anchor="middle">53</text><text x="520" y="412" text-anchor="middle">65</text>
+<text x="520" y="460" text-anchor="end">Preço final da ação (R$)</text></g></svg>
 
                     <figcaption>
                         O prêmio total de R$ 300 desloca
@@ -390,16 +337,18 @@
                         em relação ao payoff.
                         O equilíbrio ocorre em R$ 53.
                     </figcaption>
-                </figure>
+                <ul class="options-chart-legend"><li><span class="options-key-payoff" aria-hidden="true"></span><strong>Payoff</strong><span>Linha tracejada · fluxo antes do prêmio.</span></li>
+<li><span class="options-key-result" aria-hidden="true"></span><strong>Resultado</strong><span>Linha contínua · payoff menos R$ 300.</span></li></ul></figure>
 
-                <p>
+                <p class="options-note">
                     O eixo horizontal mostra o preço final
                     do subjacente, não a passagem do tempo.
                     O gráfico descreve resultados no vencimento,
                     não a cotação diária da opção.
                 </p>
-
-                <h2>5. Limites das posições isoladas</h2>
+</section>
+<section class="lesson-section " aria-labelledby="payoff-resultado-opcoes-derivativos-avancado-section-6">
+<h2 id="payoff-resultado-opcoes-derivativos-avancado-section-6">5. Limites das posições isoladas</h2>
 
                 <p>
                     Para opções sobre uma ação
@@ -407,7 +356,7 @@
                     sem posições adicionais:
                 </p>
 
-                <ul>
+                <ul class="options-position-limits">
                     <li>
                         <strong>Call comprada:</strong>
                         perda limitada ao prêmio;
@@ -433,14 +382,15 @@
                     </li>
                 </ul>
 
-                <p>
+                <p class="options-warning">
                     Esses limites pressupõem as condições
                     de liquidação e a análise até o vencimento.
                     Novas posições geradas pelo exercício físico
                     exigem avaliação própria.
                 </p>
-
-                <h2>6. Somando duas posições</h2>
+</section>
+<section class="lesson-section options-combination-section " aria-labelledby="payoff-resultado-opcoes-derivativos-avancado-section-7">
+<h2 id="payoff-resultado-opcoes-derivativos-avancado-section-7">6. Somando duas posições</h2>
 
                 <p>
                     O resultado de uma combinação é a soma
@@ -452,7 +402,7 @@
                     Em um exemplo separado, considere:
                 </p>
 
-                <ul>
+                <ul class="options-spread-legs">
                     <li>
                         Compra de call com exercício R$ 50
                         e prêmio de R$ 5 por unidade.
@@ -476,26 +426,31 @@
                     de bull call spread.
                 </p>
 
-                <p>
+                <p class="options-calculation">
                     <strong>Desembolso inicial líquido:</strong><br>
                     100 × (R$ 5 − R$ 2) = R$ 300.
                 </p>
+<dl class="options-premium-flow"><div><dt>Prêmio pago · call de exercício R$ 50</dt><dd>R$ 500</dd><p>100 × R$ 5 por unidade.</p></div>
+<div><dt>Prêmio recebido · call de exercício R$ 60</dt><dd>R$ 200</dd><p>100 × R$ 2 por unidade.</p></div>
+<div><dt>Desembolso líquido inicial</dt><dd>R$ 300</dd><p>R$ 500 pagos − R$ 200 recebidos.</p></div></dl>
+<p class="options-note">Exemplo separado da call isolada: a call comprada desta combinação custa R$ 5 por unidade, e a call vendida gera R$ 2 por unidade.</p>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="payoff-resultado-opcoes-derivativos-avancado-section-8">
+<h2 id="payoff-resultado-opcoes-derivativos-avancado-section-8">7. Resultado da combinação</h2>
 
-                <h2>7. Resultado da combinação</h2>
-
-                <p>
+                <p class="options-calculation">
                     <strong>Resultado total:</strong><br>
                     100 × [máximo(Sₜ − 50, 0)
                     − máximo(Sₜ − 60, 0) − 3].
                 </p>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table options-spread-table"
                     role="region"
                     aria-label="Resultado da combinação de calls"
                     tabindex="0"
                 >
-                    <table>
+                    <table><caption>Trava de alta · 100 unidades em cada perna · prêmio líquido de R$ 300</caption>
                         <thead>
                             <tr>
                                 <th scope="col">Preço final</th>
@@ -544,16 +499,31 @@
                     </table>
                 </div>
 
-                <p>
+                <p class="options-note">
                     Acima de R$ 60, o aumento do payoff
                     da call comprada é compensado
                     pelo aumento da obrigação da call vendida.
                     O ganho deixa de crescer.
                 </p>
+<figure class="options-spread-chart"><figcaption>Trava de alta: o resultado cresce até o teto</figcaption>
+<svg viewBox="0 0 620 480" role="img" aria-labelledby="options-spread-title options-spread-description" focusable="false">
+<title id="options-spread-title">Resultado total da combinação de calls no vencimento</title>
+<desc id="options-spread-description">Compra de call com exercício a 50 e prêmio de 5 reais por unidade, e venda de call com exercício a 60 e prêmio de 2 reais por unidade. Cem unidades em cada posição. O eixo horizontal mostra preços finais de 40 a 70 reais. O eixo vertical mostra resultado total em reais, de menos 400 a 800. O resultado é menos 300 até o preço de 50, aumenta entre 50 e 60, cruza zero em 53 e fica limitado a mais 700 a partir de 60. Nas simplificações da aula e mantendo as duas posições.</desc>
+<rect x="80" y="70" width="440" height="300" rx="10" class="options-plot-background"/>
+<path d="M80 270H520M226.666667 70V370M373.333333 70V370" class="options-plot-grid"/>
+<polyline points="80.000000,345.000000 226.666667,345.000000 270.666667,270.000000 373.333333,95.000000 520.000000,95.000000" class="options-spread-result"/>
+<circle cx="270.666667" cy="270.000000" r="6" class="options-spread-balance"/>
+<g class="options-axis-labels"><text x="80" y="28">Resultado total (R$)</text>
+<text x="64" y="100" text-anchor="end">700</text><text x="64" y="275" text-anchor="end">0</text><text x="64" y="350" text-anchor="end">−300</text>
+<text x="80" y="412" text-anchor="middle">40</text><text x="226.666667" y="412" text-anchor="middle">50</text><text x="373.333333" y="412" text-anchor="middle">60</text><text x="520" y="412" text-anchor="middle">70</text>
+<text x="520" y="460" text-anchor="end">Preço final da ação (R$)</text></g></svg>
+<p>O ponto marcado indica o equilíbrio em R$ 53. A linha mostra o resultado total após o prêmio líquido de R$ 300; não é o payoff isolado de uma das calls.</p>
+<p>O eixo horizontal é preço, não tempo. A combinação tem perda máxima de R$ 300 e ganho máximo de R$ 700 nas condições definidas.</p></figure>
+</section>
+<section class="lesson-section " aria-labelledby="payoff-resultado-opcoes-derivativos-avancado-section-9">
+<h2 id="payoff-resultado-opcoes-derivativos-avancado-section-9">8. Limites e equilíbrio da combinação</h2>
 
-                <h2>8. Limites e equilíbrio da combinação</h2>
-
-                <ul>
+                <ul class="options-spread-limits">
                     <li>
                         <strong>Perda máxima:</strong>
                         desembolso líquido de R$ 300.
@@ -570,7 +540,7 @@
                     </li>
                 </ul>
 
-                <p>
+                <p class="options-warning">
                     Esses limites dependem de manter
                     as duas posições nas quantidades
                     e condições definidas.
@@ -584,8 +554,9 @@
                     em outros estilos precisam ser considerados
                     em uma operação real.
                 </p>
-
-                <h2>9. Vender antes do vencimento</h2>
+</section>
+<section class="lesson-section options-exit-section " aria-labelledby="payoff-resultado-opcoes-derivativos-avancado-section-10">
+<h2 id="payoff-resultado-opcoes-derivativos-avancado-section-10">9. Vender antes do vencimento</h2>
 
                 <p>
                     Se uma opção comprada por R$ 3
@@ -594,7 +565,7 @@
                     por unidade, antes de custos.
                 </p>
 
-                <p>
+                <p class="options-note">
                     Nesse caso, utilize o preço efetivo
                     de encerramento.
                     Não substitua esse preço automaticamente
@@ -607,10 +578,14 @@
                     podem fazer o preço da opção
                     diferir de seu valor de exercício imediato.
                 </p>
+<ol class="options-exit-route"><li><span>Preço efetivo de compra</span><strong>R$ 3</strong><small>Por unidade.</small></li>
+<li><span>Preço efetivo de venda</span><strong>R$ 4</strong><small>Por unidade, antes do vencimento.</small></li>
+<li><span>Resultado da negociação</span><strong>+ R$ 1</strong><small>Por unidade, antes de custos.</small></li></ol>
+</section>
+<section class="lesson-section " aria-labelledby="payoff-resultado-opcoes-derivativos-avancado-section-11">
+<h2 id="payoff-resultado-opcoes-derivativos-avancado-section-11">10. Erros frequentes</h2>
 
-                <h2>10. Erros frequentes</h2>
-
-                <ul>
+                <ul class="options-mistakes">
                     <li>Apresentar payoff como se fosse lucro.</li>
                     <li>Esquecer o prêmio da posição vendida.</li>
                     <li>Trocar o sinal da obrigação do lançador.</li>
@@ -619,52 +594,53 @@
                     <li>Usar resultado de vencimento em uma venda antecipada.</li>
                 </ul>
 
-                <p>
+                <p class="options-note">
                     Para conferir uma combinação,
                     calcule cada parte separadamente
                     e depois some seus fluxos e prêmios.
                 </p>
-
-                <h2>11. Atividade de reflexão</h2>
+</section>
+<section class="lesson-section lesson-activity " aria-labelledby="payoff-resultado-opcoes-derivativos-avancado-section-12">
+<h2 id="payoff-resultado-opcoes-derivativos-avancado-section-12">11. Atividade de reflexão</h2>
 
                 <p>
                     Utilize a combinação estudada:
                 </p>
 
-                <ul>
+                <ul class="options-task-data">
                     <li>Call comprada: exercício R$ 50, prêmio R$ 5.</li>
                     <li>Call vendida: exercício R$ 60, prêmio R$ 2.</li>
                     <li>100 unidades em cada posição.</li>
                     <li>Preço final da ação: R$ 55.</li>
                 </ul>
 
-                <ol>
+                <ol class="options-task-steps">
                     <li>Qual foi o prêmio líquido pago?</li>
                     <li>Qual é o fluxo de cada opção no vencimento?</li>
                     <li>Qual é o resultado total?</li>
                     <li>Se a ação terminasse em R$ 65, o ganho aumentaria?</li>
                 </ol>
 
-                <details>
+                <details class="options-answer">
                     <summary>Conferir o raciocínio</summary>
 
-                    <p>
+                    <p class="options-calculation">
                         <strong>Prêmio líquido:</strong><br>
                         100 × (5 − 2) = R$ 300 pagos.
                     </p>
 
-                    <p>
+                    <p class="options-calculation">
                         <strong>A R$ 55:</strong><br>
                         Call comprada: 100 × (55 − 50) = R$ 500.<br>
                         Call vendida: fluxo zero.
                     </p>
 
-                    <p>
+                    <p class="options-calculation">
                         <strong>Resultado:</strong><br>
                         R$ 500 − R$ 300 = R$ 200.
                     </p>
 
-                    <p>
+                    <p class="options-calculation">
                         <strong>A R$ 65:</strong><br>
                         Call comprada: R$ 1.500.<br>
                         Call vendida: −R$ 500.<br>
@@ -680,8 +656,9 @@
                         igual ou superior a R$ 60.
                     </p>
                 </details>
-
-                <h2>Resumo da aula</h2>
+</section>
+<section class="lesson-section lesson-summary " aria-labelledby="payoff-resultado-opcoes-derivativos-avancado-section-13">
+<h2 id="payoff-resultado-opcoes-derivativos-avancado-section-13">Resumo da aula</h2>
 
                 <ul>
                     <li>Payoff e resultado precisam ser separados.</li>
@@ -695,8 +672,9 @@
                     Na próxima aula, estudaremos
                     <strong>swaps</strong>.
                 </p>
-
-                <h2>Referências para aprofundamento</h2>
+</section>
+<section class="lesson-section lesson-references " aria-labelledby="payoff-resultado-opcoes-derivativos-avancado-section-14">
+<h2 id="payoff-resultado-opcoes-derivativos-avancado-section-14">Referências para aprofundamento</h2>
 
                 <ul>
                     <li>
@@ -734,29 +712,30 @@
                         </a>.
                     </li>
                 </ul>
-            </div>
+</section>
+</div>
 
-            <button
+            <div class="diagnostic-actions"><button
                 class="auth-submit"
                 type="button"
                 data-complete-lesson
                 disabled
             >
                 Verificando progresso...
-            </button>
+            </button></div>
 
             <p data-lesson-progress role="status" aria-live="polite"></p>
 
             <div class="result-actions">
                 <a
-                    class="secondary-button"
+                    class="secondary-action"
                     href="/aulas/avancado/06-derivativos/05-opcoes-de-venda-put.html"
                 >
                     Aula anterior
                 </a>
 
                 <a
-                    class="primary-button"
+                    class="secondary-action"
                     href="/aulas.html?moduloId=1013"
                     data-lesson-back
                 >

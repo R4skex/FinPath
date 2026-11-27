@@ -10,10 +10,11 @@
 
     <title>Modelo de desconto de dividendos | FINPATH</title>
 
-    <link rel="stylesheet" href="/styles/main.css?v=study-navigation-1">
+    <link rel="stylesheet" href="/styles/main.css?v=mercado-intermediario-1">
+    <link rel="stylesheet" href="/styles/aulas/avancado/02-avaliacao-de-acoes/07-modelo-de-desconto-de-dividendos.css?v=1">
 </head>
 
-<body class="result-page lesson-page study-content-page">
+<body class="result-page lesson-page study-content-page lesson-design lesson-desconto-dividendos-acoes">
     <header class="navbar track-navbar">
         <a class="logo" href="/index.html">
             FIN<span>PATH</span>
@@ -61,14 +62,18 @@
             data-lesson-id="126"
             aria-labelledby="lesson-title"
         >
-            <div class="result-header">
+            <div class="result-header"><div class="lesson-hero-copy">
                 <span class="auth-eyebrow" data-lesson-module>
                     Avaliação de ações
                 </span>
 
                 <h1 id="lesson-title" data-lesson-title>
                     Modelo de desconto de dividendos
-                </h1>
+                </h1><p class="lesson-hero-subtitle">Parta do próximo dividendo esperado, identifique as fases da projeção e traga cada recebimento para a data de avaliação.</p></div><div class="ddm-hero-panel"><span>Modelo de Gordon · exemplo hipotético</span>
+    <div><span>Próximo dividendo · D<sub>1</sub></span><strong>R$ 2,08</strong></div>
+    <div><span>Ke de 12% · g de 4% ao ano</span><strong>Ke &gt; g</strong></div>
+    <div class="ddm-hero-total"><span>Valor estimado por ação</span><strong>R$ 26,00</strong></div>
+    <small>Dividendos anuais por ação, ao final de cada ano. Premissas constantes, sem custos ou efeitos tributários.</small></div>
             </div>
 
             <p data-lesson-message role="status" aria-live="polite">
@@ -76,14 +81,14 @@
             </p>
 
             <div class="lesson-content" data-lesson-content hidden>
-                <p>
+                <p class="lesson-meta">
                     <strong>Nível:</strong> Avançado ·
                     <strong>Trilha:</strong> Análise de investimentos ·
                     <strong>Módulo:</strong> Avaliação de ações ·
                     <strong>Aula:</strong> 7 de 9.
                 </p>
 
-                <p>
+                <p class="lesson-intro">
                     Na aula anterior, avaliamos fluxos de caixa
                     livres. Agora utilizaremos os dividendos
                     esperados para estimar o valor de uma ação.
@@ -91,7 +96,14 @@
                     e trazê-los a valor presente.
                 </p>
 
-                <h2>Objetivos da aula</h2>
+                <nav class="ddm-index" aria-label="Nesta aula"><strong>Nesta aula</strong>
+<a href="#desconto-dividendos-acoes-section-3">Dividendo passado e futuro</a>
+<a href="#desconto-dividendos-acoes-section-4">Dividendos constantes</a>
+<a href="#desconto-dividendos-acoes-section-5">Gordon</a>
+<a href="#desconto-dividendos-acoes-section-6">Duas etapas</a>
+<a href="#desconto-dividendos-acoes-section-9">Sensibilidade</a>
+<a href="#desconto-dividendos-acoes-section-12">Pratique</a></nav><section class="lesson-section lesson-objectives" aria-labelledby="desconto-dividendos-acoes-section-1">
+<h2 id="desconto-dividendos-acoes-section-1">Objetivos da aula</h2>
 
                 <ul>
                     <li>Compreender a lógica do desconto de dividendos.</li>
@@ -108,8 +120,9 @@
                     Os pagamentos ocorrem ao final de cada ano.
                     Desconsideramos custos e efeitos tributários.
                 </p>
-
-                <h2>1. Ideia central do modelo</h2>
+</section>
+<section class="lesson-section ddm-document " aria-labelledby="desconto-dividendos-acoes-section-2">
+<h2 id="desconto-dividendos-acoes-section-2">1. Ideia central do modelo</h2>
 
                 <p>
                     O modelo de desconto de dividendos,
@@ -118,14 +131,14 @@
                     pelo valor presente de seus dividendos futuros.
                 </p>
 
-                <p>
+                <p class="ddm-formula">
                     <strong>
                         V<sub>0</sub> =
                         Σ [D<sub>t</sub> ÷ (1 + Ke)<sup>t</sup>]
                     </strong>
                 </p>
 
-                <ul>
+                <ul class="ddm-variables">
                     <li>
                         <strong>V<sub>0</sub>:</strong>
                         valor estimado por ação hoje.
@@ -145,7 +158,7 @@
                     </li>
                 </ul>
 
-                <p>
+                <p class="ddm-note">
                     Como os recebimentos pertencem aos acionistas,
                     utilizamos o custo do capital próprio.
                     Não substituímos essa taxa pelo WACC,
@@ -158,14 +171,15 @@
                     O último pagamento realizado,
                     sozinho, não descreve todo o valor da ação.
                 </blockquote>
-
-                <h2>2. Dividendo passado e dividendo futuro</h2>
+</section>
+<section class="lesson-section " aria-labelledby="desconto-dividendos-acoes-section-3">
+<h2 id="desconto-dividendos-acoes-section-3">2. Dividendo passado e dividendo futuro</h2>
 
                 <p>
                     É importante distinguir:
                 </p>
 
-                <ul>
+                <ul class="ddm-dividend-dates">
                     <li>
                         <strong>D<sub>0</sub>:</strong>
                         dividendo de referência já pago.
@@ -176,7 +190,7 @@
                     </li>
                 </ul>
 
-                <p>
+                <p class="ddm-note">
                     Se a avaliação ocorre após o pagamento
                     de D<sub>0</sub>, esse valor não deve
                     ser somado novamente aos recebimentos futuros.
@@ -187,7 +201,7 @@
                     entre esses pagamentos:
                 </p>
 
-                <p>
+                <p class="ddm-formula">
                     <strong>
                         D<sub>1</sub> =
                         D<sub>0</sub> × (1 + g)
@@ -199,8 +213,9 @@
                     O pagamento futuro pode ser diferente
                     do valor estimado.
                 </p>
-
-                <h2>3. Dividendos constantes</h2>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="desconto-dividendos-acoes-section-4">
+<h2 id="desconto-dividendos-acoes-section-4">3. Dividendos constantes</h2>
 
                 <p>
                     Se a ação pagar um dividendo constante D
@@ -208,7 +223,7 @@
                     com Ke constante e positivo:
                 </p>
 
-                <p>
+                <p class="ddm-formula">
                     <strong>V<sub>0</sub> = D ÷ Ke</strong>
                 </p>
 
@@ -217,12 +232,12 @@
                     e Ke de 12% ao ano:
                 </p>
 
-                <p>
+                <p class="ddm-calculation">
                     V<sub>0</sub> = 2 ÷ 0,12.<br>
                     <strong>V<sub>0</sub> ≈ R$ 16,67.</strong>
                 </p>
 
-                <p>
+                <p class="ddm-warning">
                     O resultado pressupõe uma sequência
                     indefinida de pagamentos constantes.
                     Não seria adequado usar essa fórmula
@@ -230,8 +245,13 @@
                     as atividades em poucos anos,
                     sem ajustar os fluxos e a liquidação.
                 </p>
-
-                <h2>4. Modelo de Gordon</h2>
+<div class="ddm-constant"><span>Perpetuidade sem crescimento · hipótese da aula</span>
+<div><div><span>Dividendo esperado a cada ano</span><strong>R$ 2,00</strong></div><div><span>Ke constante e positivo</span><strong>12% ao ano</strong></div></div>
+<p>R$ 2 ÷ 0,12</p><strong>Valor hoje ≈ R$ 16,67 por ação</strong>
+<small>Pressupõe pagamentos constantes por tempo indefinido. O encerramento das atividades exigiria outro tratamento dos fluxos.</small></div>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="desconto-dividendos-acoes-section-5">
+<h2 id="desconto-dividendos-acoes-section-5">4. Modelo de Gordon</h2>
 
                 <p>
                     O modelo de Gordon considera dividendos
@@ -239,7 +259,7 @@
                     indefinidamente:
                 </p>
 
-                <p>
+                <p class="ddm-formula">
                     <strong>
                         V<sub>0</sub> =
                         D<sub>1</sub> ÷ (Ke − g)
@@ -259,7 +279,7 @@
                     Considere:
                 </p>
 
-                <ul>
+                <ul class="ddm-example-data">
                     <li>D<sub>0</sub> já pago: R$ 2,00.</li>
                     <li>Crescimento esperado: 4% ao ano.</li>
                     <li>Custo do capital próprio: 12% ao ano.</li>
@@ -269,7 +289,7 @@
                     Primeiro, calculamos o próximo dividendo:
                 </p>
 
-                <p>
+                <p class="ddm-calculation">
                     D<sub>1</sub> = 2 × 1,04.<br>
                     <strong>D<sub>1</sub> = R$ 2,08.</strong>
                 </p>
@@ -278,13 +298,13 @@
                     Depois, aplicamos a fórmula:
                 </p>
 
-                <p>
+                <p class="ddm-calculation">
                     V<sub>0</sub> = 2,08 ÷ (0,12 − 0,04).<br>
                     V<sub>0</sub> = 2,08 ÷ 0,08.<br>
                     <strong>V<sub>0</sub> = R$ 26,00.</strong>
                 </p>
 
-                <p>
+                <p class="ddm-note">
                     Utilizar D<sub>0</sub> diretamente produziria
                     R$ 25, mas não seguiria a sequência
                     de dividendos especificada.
@@ -292,9 +312,12 @@
                     o próximo pagamento.
                 </p>
 
-                <h3>Quando a fórmula não deve ser aplicada diretamente?</h3>
+                <figure class="ddm-gordon"><figcaption>Do dividendo de referência ao valor estimado · crescimento de 4%</figcaption>
+<ol><li><span>Referência já paga · D<sub>0</sub></span><strong>R$ 2,00</strong><small>Após o pagamento, não entra novamente como recebimento futuro.</small></li>
+<li><span>Projetar o próximo · D<sub>1</sub></span><strong>R$ 2,08</strong><small>2 × 1,04. É o numerador de Gordon neste exemplo.</small></li>
+<li><span>Aplicar Ke − g = 0,08</span><strong>R$ 26,00</strong><small>2,08 ÷ (0,12 − 0,04). Valor por ação hoje, nas hipóteses adotadas.</small></li></ol></figure><h3>Quando a fórmula não deve ser aplicada diretamente?</h3>
 
-                <p>
+                <p class="ddm-warning">
                     Se g for igual ou superior a Ke,
                     a expressão não fornece
                     um valor finito adequado nessa estrutura.
@@ -310,8 +333,9 @@
                     e com os recursos necessários
                     para sustentá-lo.
                 </p>
-
-                <h2>5. Modelo em duas etapas</h2>
+</section>
+<section class="lesson-section ddm-document " aria-labelledby="desconto-dividendos-acoes-section-6">
+<h2 id="desconto-dividendos-acoes-section-6">5. Modelo em duas etapas</h2>
 
                 <p>
                     Nem toda empresa está imediatamente
@@ -326,7 +350,7 @@
                     com Ke constante de 12% ao ano:
                 </p>
 
-                <ul>
+                <ul class="ddm-stages">
                     <li>Dividendo no ano 1: R$ 2,00.</li>
                     <li>Dividendo no ano 2: R$ 2,20.</li>
                     <li>Dividendo no ano 3: R$ 2,42.</li>
@@ -338,7 +362,7 @@
                     será o do ano 4:
                 </p>
 
-                <p>
+                <p class="ddm-calculation">
                     D<sub>4</sub> = 2,42 × 1,03.<br>
                     <strong>D<sub>4</sub> = R$ 2,4926.</strong>
                 </p>
@@ -347,22 +371,26 @@
                     Aplicamos Gordon no final do ano 3:
                 </p>
 
-                <p>
+                <p class="ddm-calculation">
                     V<sub>3</sub> =
                     2,4926 ÷ (0,12 − 0,03).<br>
                     <strong>V<sub>3</sub> ≈ R$ 27,695556.</strong>
                 </p>
 
-                <p>
+                <p class="ddm-note">
                     V<sub>3</sub> representa o valor,
                     naquela data, dos dividendos
                     do ano 4 em diante.
                     Não é uma cotação futura garantida.
                 </p>
 
-                <h3>Transportando os valores para hoje</h3>
+                <figure class="ddm-terminal"><figcaption>O terminal está no ano 3 e precisa ser descontado até hoje</figcaption>
+<div class="ddm-terminal-dates"><div><span>Final do ano 3 · dividendos do ano 4 em diante</span><strong>V<sub>3</sub> ≈ R$ 27,695556</strong>
+<small>Próximo dividendo: D<sub>4</sub> = R$ 2,4926. Crescimento estável de 3% e Ke de 12%.</small></div>
+<div><span>Data de hoje · valor presente do terminal</span><strong>≈ R$ 19,713149</strong><small>V<sub>3</sub> ÷ 1,12<sup>3</sup>. O desconto é por três anos.</small></div></div>
+<p>Os dividendos dos anos 1, 2 e 3 entram separadamente. O terminal representa somente os pagamentos do ano 4 em diante.</p></figure><h3>Transportando os valores para hoje</h3>
 
-                <p>
+                <p class="ddm-formula">
                     <strong>
                         V<sub>0</sub> =
                         D<sub>1</sub> ÷ (1 + Ke)
@@ -373,7 +401,7 @@
                 </p>
 
                 <div
-                    class="lesson-table"
+                    class="lesson-table ddm-present-values"
                     role="region"
                     aria-label="Valores presentes do modelo em duas etapas"
                     tabindex="0"
@@ -424,21 +452,25 @@
                     Somando os valores com precisão:
                 </p>
 
-                <p>
+                <p class="ddm-calculation">
                     V<sub>0</sub> ≈ 24,975198.<br>
                     <strong>
                         Valor estimado por ação ≈ R$ 24,98.
                     </strong>
                 </p>
 
-                <p>
+                <p class="ddm-note">
                     Arredonde apenas o resultado final.
                     Somar parcelas previamente arredondadas
                     para centavos pode alterar
                     o último centavo da resposta.
                 </p>
-
-                <h2>6. Evitando a dupla contagem</h2>
+<div class="ddm-two-stage-result"><span>Mesmo instante de avaliação · todos os valores por ação</span>
+<p>VP de D<sub>1</sub> + VP de D<sub>2</sub> + VP de D<sub>3</sub> + VP do terminal</p>
+<strong>V<sub>0</sub> ≈ R$ 24,98</strong><small>Resultado do cenário em duas etapas. Os cálculos mantêm casas adicionais e arredondam a apresentação final.</small></div>
+</section>
+<section class="lesson-section ddm-document " aria-labelledby="desconto-dividendos-acoes-section-7">
+<h2 id="desconto-dividendos-acoes-section-7">6. Evitando a dupla contagem</h2>
 
                 <p>
                     O dividendo do ano 3
@@ -446,7 +478,7 @@
                     são componentes diferentes:
                 </p>
 
-                <ul>
+                <ul class="ddm-horizon">
                     <li>
                         D<sub>3</sub> corresponde
                         ao pagamento daquele ano.
@@ -457,7 +489,7 @@
                     </li>
                 </ul>
 
-                <p>
+                <p class="ddm-note">
                     Ambos são descontados por três anos.
                     O fato de o terminal usar D<sub>4</sub>
                     no numerador não significa
@@ -472,14 +504,15 @@
                     os mesmos dividendos futuros.
                 </p>
 
-                <p>
+                <p class="ddm-warning">
                     Como todos os cálculos desta aula
                     já são por ação,
                     não dividimos o resultado
                     pela quantidade de ações novamente.
                 </p>
-
-                <h2>7. Quando o modelo é mais útil?</h2>
+</section>
+<section class="lesson-section " aria-labelledby="desconto-dividendos-acoes-section-8">
+<h2 id="desconto-dividendos-acoes-section-8">7. Quando o modelo é mais útil?</h2>
 
                 <p>
                     A abordagem tende a ser mais informativa
@@ -489,7 +522,7 @@
                     com os recursos gerados para os acionistas.
                 </p>
 
-                <p>
+                <p class="ddm-note">
                     Dividendos atuais muito baixos
                     ou nulos não significam,
                     automaticamente, valor zero.
@@ -513,8 +546,9 @@
                     sem considerar os investimentos
                     e o financiamento necessários.
                 </p>
-
-                <h2>8. Sensibilidade às premissas</h2>
+</section>
+<section class="lesson-section lesson-example " aria-labelledby="desconto-dividendos-acoes-section-9">
+<h2 id="desconto-dividendos-acoes-section-9">8. Sensibilidade às premissas</h2>
 
                 <p>
                     No exemplo de Gordon,
@@ -524,7 +558,7 @@
                     reduz o valor estimado:
                 </p>
 
-                <p>
+                <p class="ddm-calculation">
                     V<sub>0</sub> = 2,08 ÷ (0,13 − 0,04).<br>
                     <strong>V<sub>0</sub> ≈ R$ 23,11.</strong>
                 </p>
@@ -536,7 +570,7 @@
                     precisamos atualizar também D<sub>1</sub>:
                 </p>
 
-                <p>
+                <p class="ddm-calculation">
                     D<sub>1</sub> = 2 × 1,05 = R$ 2,10.<br>
                     V<sub>0</sub> = 2,10 ÷ (0,12 − 0,05).<br>
                     <strong>V<sub>0</sub> = R$ 30,00.</strong>
@@ -549,10 +583,16 @@
                     Na próxima aula,
                     aprofundaremos cenários e sensibilidade.
                 </p>
+<figure class="ddm-sensitivity"><figcaption>Três cenários de Gordon · D<sub>0</sub> de R$ 2,00 em todos eles</figcaption>
+<div><div><span>Cenário de referência</span><h3>R$ 26,00</h3><dl><div><dt>Ke</dt><dd>12% ao ano</dd></div><div><dt>g</dt><dd>4% ao ano</dd></div><div><dt>D<sub>1</sub></dt><dd>R$ 2,08</dd></div></dl></div>
+<div><span>Ke passa a 13%</span><h3>≈ R$ 23,11</h3><dl><div><dt>Ke</dt><dd>13% ao ano</dd></div><div><dt>g</dt><dd>4% ao ano</dd></div><div><dt>D<sub>1</sub></dt><dd>R$ 2,08</dd></div></dl></div>
+<div><span>g passa a 5%</span><h3>R$ 30,00</h3><dl><div><dt>Ke</dt><dd>12% ao ano</dd></div><div><dt>g</dt><dd>5% ao ano</dd></div><div><dt>D<sub>1</sub></dt><dd>R$ 2,10</dd></div></dl></div></div>
+<p>Ao alterar g, o próximo dividendo também foi atualizado. A comparação mostra o efeito das premissas, sem indicar qual cenário é mais correto.</p></figure>
+</section>
+<section class="lesson-section ddm-caution-section " aria-labelledby="desconto-dividendos-acoes-section-10">
+<h2 id="desconto-dividendos-acoes-section-10">Erros comuns</h2>
 
-                <h2>Erros comuns</h2>
-
-                <ul>
+                <ul class="ddm-checklist">
                     <li>
                         Usar o último dividendo pago
                         no lugar do próximo dividendo esperado.
@@ -579,8 +619,9 @@
                         como pagamentos futuros certos.
                     </li>
                 </ul>
-
-                <h2>Conceitos importantes</h2>
+</section>
+<section class="lesson-section lesson-concepts" aria-labelledby="desconto-dividendos-acoes-section-11">
+<h2 id="desconto-dividendos-acoes-section-11">Conceitos importantes</h2>
 
                 <ul>
                     <li>
@@ -610,8 +651,9 @@
                         com hipóteses diferentes.
                     </li>
                 </ul>
-
-                <h2>Atividade de reflexão</h2>
+</section>
+<section class="lesson-section lesson-activity" aria-labelledby="desconto-dividendos-acoes-section-12">
+<h2 id="desconto-dividendos-acoes-section-12">Atividade de reflexão</h2>
 
                 <p>
                     Uma ação acabou de pagar
@@ -628,15 +670,15 @@
                     e qual é o valor estimado por ação?
                 </p>
 
-                <details>
+                <details class="ddm-answer">
                     <summary>Conferir a resolução</summary>
 
-                    <p>
+                    <p class="ddm-calculation">
                         D<sub>1</sub> = 1,50 × 1,04.<br>
                         <strong>D<sub>1</sub> = R$ 1,56.</strong>
                     </p>
 
-                    <p>
+                    <p class="ddm-calculation">
                         V<sub>0</sub> =
                         1,56 ÷ (0,10 − 0,04).<br>
                         V<sub>0</sub> = 1,56 ÷ 0,06.<br>
@@ -654,8 +696,9 @@
                         de cotação ou recebimento.
                     </p>
                 </details>
-
-                <h2>Resumo</h2>
+</section>
+<section class="lesson-section lesson-summary" aria-labelledby="desconto-dividendos-acoes-section-13">
+<h2 id="desconto-dividendos-acoes-section-13">Resumo</h2>
 
                 <p>
                     O DDM avalia recebimentos
@@ -681,8 +724,9 @@
                         premissas, cenários e sensibilidade
                     </strong>.
                 </p>
-
-                <h2>Referências e leitura complementar</h2>
+</section>
+<section class="lesson-section lesson-references" aria-labelledby="desconto-dividendos-acoes-section-14">
+<h2 id="desconto-dividendos-acoes-section-14">Referências e leitura complementar</h2>
 
                 <ul>
                     <li>
@@ -714,7 +758,8 @@
                         NYU Stern. Em inglês.
                     </li>
                 </ul>
-            </div>
+</section>
+</div>
 
             <div class="diagnostic-actions">
                 <button
